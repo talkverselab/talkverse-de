@@ -417,7 +417,7 @@ class _MenuGrid extends StatelessWidget {
       (tr('회화'), [
         _MenuItem(label: tr('회화'), sub: 'Gespräch', badge: 'Ch', color: AppColors.rojo,
           builder: (_) => const DialogueHomeScreen()),
-        // AI 회화 작성(일본어앱 맞춤 회화 이식, CURRICULUM_SPEC §11) — 작성기·결제 흐름이 준비될 때까지 숨김(kCustomScriptLive=false)
+        // AI 회화 작성(일본어앱 맞춤 회화 이식, CURRICULUM_SPEC §11) — kCustomScriptLive 로 켜고 끔(2026-11-29 공개)
         if (kCustomScriptLive)
           _MenuItem(label: tr('AI 회화 작성'), sub: 'KI-Dialog', badge: 'AI', color: AppColors.rojoDeep,
             builder: (_) => const CustomScriptScreen()),
