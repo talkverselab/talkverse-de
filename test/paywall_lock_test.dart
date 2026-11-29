@@ -23,7 +23,7 @@ void main() {
     Entitlement.debugPremium = false;
   });
 
-  testWidgets('묶음 JSON rev 2 — 1단계 무료, 2단계 이상 잠김, 회화 R0·R1 무료·R2 이상 잠김, 문법 2스텝·언어감각 1급', (t) async {
+  testWidgets('묶음 JSON rev 2 — 1단계 무료, 2단계 이상 잠김, 회화 R0·R1 무료·R2 이상 잠김, 문법 2스텝·언어감각 S5 까지', (t) async {
     await t.runAsync(() async {
       await DialogueService.instance.ensureLoaded();
       svc.fetchOverride = (_) async => null;
@@ -36,7 +36,8 @@ void main() {
       expect(svc.dialogueFree(r1), isTrue);
       expect(svc.dialogueFree(r2), isFalse);
       expect(svc.freeSteps, 2);
-      expect(svc.freeSenseLevels, 1);
+      expect(svc.freeSenseLevels, 5); // 전 언어 S5 까지 무료(VI_STANDARD §3)
+      expect(svc.plan!.rev, greaterThan(3)); // 서버 rev 3 보다 높아야 앱 값이 쓰인다
 
       // 서버가 2단계도 무료로 바꾸면 그대로 따른다
       svc.fetchOverride = (_) async => json.encode({

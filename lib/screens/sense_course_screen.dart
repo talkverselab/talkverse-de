@@ -2,6 +2,8 @@ import 'dart:convert';
 
 import 'package:flutter/material.dart';
 
+import '../core/cliff.dart';
+
 import '../services/script_sync.dart';
 import '../data/entitlement.dart';
 import '../services/curriculum_service.dart';
@@ -52,7 +54,7 @@ class SenseCourse {
     await p.setStringList(_kDoneKey, s.toList());
   }
 
-  /// 무료 급인가 — 앞에서 [CurriculumService.freeSenseLevels] 급까지(서버 커리큘럼 JSON, 기본 1급, PAYWALL_SPEC §2).
+  /// 무료 급인가 — 앞에서 [CurriculumService.freeSenseLevels] 급까지(서버 커리큘럼 JSON, 기본 5급 = S5 까지 — 2026-11-29 전 언어 통일, VI_STANDARD §3).
   static bool levelFree(Map<String, dynamic> d, Map<String, dynamic> lv) =>
       (d['levels'] as List).indexOf(lv) < CurriculumService.instance.freeSenseLevels;
 
@@ -126,7 +128,7 @@ class _SenseCourseScreenState extends State<SenseCourseScreen> {
     for (final lv in (d['levels'] as List).cast<Map<String, dynamic>>()) {
       children.add(Padding(
         padding: const EdgeInsets.fromLTRB(2, 18, 2, 8),
-        child: Text('${lv['id']}  ${lv['title']}',
+        child: Text('${senseLabel(lv['id'] as String)}  ${lv['title']}',
             style: const TextStyle(fontSize: 14, fontWeight: FontWeight.w800, color: AppColors.sumi)),
       ));
       var n = 1;
@@ -235,7 +237,7 @@ class _SenseLessonScreenState extends State<SenseLessonScreen> {
     return Scaffold(
       backgroundColor: AppColors.washi,
       appBar: AppBar(
-        title: Text('${lv['id']} · ${isRef ? tr('참고') : trf('{0}회', [n])}  ${ls['title']}', overflow: TextOverflow.ellipsis),
+        title: Text('${senseLabel(lv['id'] as String)} · ${isRef ? tr('참고') : trf('{0}회', [n])}  ${ls['title']}', overflow: TextOverflow.ellipsis),
         actions: const [KoReadingToggleAction()],
       ),
       body: ListView(

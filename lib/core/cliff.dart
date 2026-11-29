@@ -22,5 +22,11 @@ String levelLabel(String key) {
   return m == null ? key : 'L${m.group(1)}';
 }
 
+/// 언어감각 급 id L1~L10 → 화면 S1~S10(S = 세션, VI_STANDARD §2). 내부 id·열람 기록 id 는 `L<n>` 그대로.
+String senseLabel(String id) {
+  final m = RegExp(r'^L(\d+)$').firstMatch(id);
+  return m == null ? id : 'S${m.group(1)}';
+}
+
 /// 한 단원 = 20어.
 const kWordUnit = 20;

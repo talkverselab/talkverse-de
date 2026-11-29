@@ -326,14 +326,14 @@ class CurPlan {
   final int rev;
   final List<CurStage> stages;
   final int freeSteps, freeSenseLevels; // 문법 스텝·언어감각 급의 무료 한도(PAYWALL_SPEC §2)
-  const CurPlan(this.rev, this.stages, {this.freeSteps = 2, this.freeSenseLevels = 1});
+  const CurPlan(this.rev, this.stages, {this.freeSteps = 2, this.freeSenseLevels = 5});
   static CurPlan? parse(String raw) {
     try {
       final j = json.decode(raw) as Map;
       final st = [for (final s in (j['stages'] as List? ?? const [])) if (s is Map) CurStage.fromJson(s)];
       if (st.isEmpty) return null;
       return CurPlan((j['rev'] as num?)?.toInt() ?? 0, st,
-          freeSteps: (j['freeSteps'] as num?)?.toInt() ?? 2, freeSenseLevels: (j['freeSenseLevels'] as num?)?.toInt() ?? 1);
+          freeSteps: (j['freeSteps'] as num?)?.toInt() ?? 2, freeSenseLevels: (j['freeSenseLevels'] as num?)?.toInt() ?? 5);
     } catch (_) {
       return null;
     }
@@ -441,7 +441,7 @@ class CurriculumService {
   }
 
   int get freeSteps => plan?.freeSteps ?? 2;
-  int get freeSenseLevels => plan?.freeSenseLevels ?? 1;
+  int get freeSenseLevels => plan?.freeSenseLevels ?? 5; // S5 까지 무료(전 언어 통일 2026-11-29)
 
   /// 통과 점수(단계 JSON 의 pass, 없으면 80) — 시험 판정과 화면 문구 둘 다.
   int passFor(String? key) => (key == null ? null : stage(key)?.pass) ?? kPassPercent;
