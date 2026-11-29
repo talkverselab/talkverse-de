@@ -1,5 +1,12 @@
 # HANDOFF — talkverse-de (독일어유니버스)
 
+## 2026-11-29 다시 열림 — 사용자 답 「1. 응 2. 화요일시작」 + VI_STANDARD
+
+- **AI 회화 작성 공개(사용자 「응」)**: `kCustomScriptLive=true`(9915fef). 작성기 `tools/custom_script_worker.py`(일본어판을 옮김, claude-lab -p · 독음 rd_de · du/Sie 검사) + launchd **`com.talkverse.de.custom-script`**(5분, `~/Library/LaunchAgents`, doppler run, 로그 `~/logs/custom_script/`). 시험 1편 de-31m94aza(기기 test-de-worker-20261129) 30초에 ready. 독음 규칙이 이름·외래어를 틀림(Felix→페리크스, Cent→켄트) — rd_de 손볼 것. 끄려면 `launchctl bootout gui/501/com.talkverse.de.custom-script`.
+- **문법 스텝 2~15(사용자 「화요일시작」)**: 화요일 12-01 에 작성 시작. 쓰는 쪽은 그때 확인(Grok 은 11-26 부터 전 세션 중지).
+- **VI_STANDARD(기준 vi b4c72bf) 끝**: §1 화면 L 표기(절벽 R1~R5→L0~L4, 회화 R0~R5→L0~L5, 0ffd99e) · §2 언어감각 S1~S10 · §3 무료 S5 까지, 커리큘럼 JSON rev 4(098252f) · §4 열람 기록·「내 정보」 열람률·결제 화면 한 줄·화면 목록 `tool/usage_catalog.json` 85개(무료 43·유료 42, 71076b4 — 올리기는 uk) · §5 음성 = 기기 TTS(해당 없음).
+- 독일어 출시 2027-10-15(uk 일정).
+
 ## 세션 닫음 (2026-11-28, 사용자 지시: 베트남어·일본어만 남기고 언어 세션 닫음, uk 전달)
 
 다시 열면 **`~/talkverse/CHANGES.md`(전 앱 변경 기록·uk 공지)를 가장 먼저** 읽는다 — uk 공지는 이제 메시지 대신 그 문서에 적힌다.
