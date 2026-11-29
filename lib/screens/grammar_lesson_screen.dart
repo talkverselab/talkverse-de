@@ -1,5 +1,6 @@
 import 'dart:convert';
 
+import '../services/usage.dart';
 import 'package:flutter/material.dart';
 
 import '../core/theme.dart';
@@ -77,8 +78,11 @@ class _GrammarHubScreenState extends State<GrammarHubScreen> {
   }
 
   /// 문법 스텝 잠금 — 앞에서 freeSteps(서버 커리큘럼 JSON, 기본 2) 스텝까지 무료(PAYWALL_SPEC §2).
-  Future<void> _gated(BuildContext context, int i, VoidCallback open) async {
-    if (await Entitlement.gate(context, free: i < CurriculumService.instance.freeSteps)) open();
+  /// 잠금 확인 뒤 열람 기록(log)·화면 열기(open).
+  Future<void> _gated(BuildContext context, int i, VoidCallback log, VoidCallback open) async {
+    if (!await Entitlement.gate(context, free: i < CurriculumService.instance.freeSteps)) return;
+    log();
+    open();
   }
 
   Future<void> _load() async {
@@ -124,12 +128,12 @@ class _GrammarHubScreenState extends State<GrammarHubScreen> {
                           trailing: IconButton(
                             tooltip: tr('테스트'),
                             icon: const Icon(Icons.quiz, color: AppColors.rojo),
-                            onPressed: () => _gated(context, i, () => Navigator.push(
+                            onPressed: () => _gated(context, i, () => Usage.grammar(l.number), () => Navigator.push(
                               context,
                               MaterialPageRoute(builder: (_) => GrammarTestScreen(lesson: l)),
                             )),
                           ),
-                          onTap: () => _gated(context, i, () => Navigator.push(
+                          onTap: () => _gated(context, i, () => Usage.grammar(l.number), () => Navigator.push(
                             context,
                             MaterialPageRoute(builder: (_) => GrammarLessonScreen(lesson: l)),
                           )),

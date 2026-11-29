@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 
+import '../services/usage.dart';
 import '../core/l10n.dart';
 import '../core/platform.dart';
 import '../core/pane.dart';
@@ -208,6 +209,7 @@ class _DialogueScreenState extends State<DialogueScreen> {
   void initState() {
     super.initState();
     DialogueService.instance.setLastOpened(d.id);
+    Usage.dialogue(d.id); // 열람 기록 — 잠긴 편은 gate 에서 막혀 여기 오지 않는다
   }
 
   @override

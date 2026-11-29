@@ -1,5 +1,6 @@
 import 'dart:convert';
 
+import '../services/usage.dart';
 import 'package:flutter/material.dart';
 
 import '../core/cliff.dart';
@@ -194,7 +195,10 @@ class _SenseLessonScreenState extends State<SenseLessonScreen> {
   void initState() {
     super.initState();
     SenseCourse.load().then((d) {
-      if (mounted) setState(() => _all = SenseCourse.flat(d));
+      if (!mounted) return;
+      final all = SenseCourse.flat(d);
+      setState(() => _all = all);
+      if (widget.index < all.length) Usage.sense('${all[widget.index].$2['id']}');
     });
   }
 

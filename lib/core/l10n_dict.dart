@@ -4,6 +4,10 @@
 // ignore_for_file: lines_longer_than_80_chars
 
 const Map<String, String> kDictEn = {
+  '유료 화면의 {0}% 이상을 열람하면 환불되지 않습니다': 'No refund once {0}% or more of paid screens have been viewed',
+  '환불 규정': 'Refund policy',
+  '환불 심사 때 이용 기록이 스토어에 제공될 수 있습니다.': 'Your usage records may be provided to the store when a refund is reviewed.',
+  '유료 화면 열람 {0}/{1} ({2}%)': 'Paid screens opened {0}/{1} ({2}%)',
   '다른 언어 배우기': 'Learn another language',
   'Talkverse 의 다른 언어로 이동': 'Switch to another Talkverse language',
   // 이용권·결제(2026-11-09 가격 확정)
@@ -426,6 +430,10 @@ const Map<String, String> kDictEn = {
 };
 
 const Map<String, String> kDictJa = {
+  '유료 화면의 {0}% 이상을 열람하면 환불되지 않습니다': '有料画面の{0}%以上を閲覧すると返金できません',
+  '환불 규정': '返金規定',
+  '환불 심사 때 이용 기록이 스토어에 제공될 수 있습니다.': '返金審査の際、利用記録がストアに提供される場合があります。',
+  '유료 화면 열람 {0}/{1} ({2}%)': '有料画面の閲覧 {0}/{1}（{2}%）',
   '다른 언어 배우기': '他の言語を学ぶ',
   'Talkverse 의 다른 언어로 이동': 'Talkverse の他の言語へ',
   // 이용권·결제(2026-11-09 가격 확정)
@@ -837,6 +845,10 @@ const Map<String, String> kDictJa = {
 };
 
 const Map<String, String> kDictZh = {
+  '유료 화면의 {0}% 이상을 열람하면 환불되지 않습니다': '浏览付费页面达到{0}%以上后不予退款',
+  '환불 규정': '退款规定',
+  '환불 심사 때 이용 기록이 스토어에 제공될 수 있습니다.': '审核退款时，使用记录可能会提供给应用商店。',
+  '유료 화면 열람 {0}/{1} ({2}%)': '已浏览付费页面 {0}/{1} ({2}%)',
   '다른 언어 배우기': '学习其他语言',
   'Talkverse 의 다른 언어로 이동': '切换到 Talkverse 的其他语言',
   // 이용권·결제(2026-11-09 가격 확정)

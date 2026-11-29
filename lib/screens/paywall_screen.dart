@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 
+import '../services/usage.dart';
 import '../core/l10n.dart';
 import '../core/platform.dart';
 import '../data/account.dart';
@@ -139,7 +140,7 @@ class _PaywallScreenState extends State<PaywallScreen> {
                     ),
                     Text(
                       // 스토어 이름은 그 플랫폼 것만(iOS 에 Google Play, 안드로이드에 App Store 가 보이지 않게 — 심사 점검 2026-11-23)
-                      isIOS ? tr('결제는 App Store 에서 처리됩니다. 표시 가격은 스토어 가격을 따르며 세금이 포함될 수 있습니다. 숨은 요금은 없습니다.') : tr('결제는 Google Play 에서 처리됩니다. 표시 가격은 스토어 가격을 따르며 세금이 포함될 수 있습니다. 숨은 요금은 없습니다.'),
+                      '${isIOS ? tr('결제는 App Store 에서 처리됩니다. 표시 가격은 스토어 가격을 따르며 세금이 포함될 수 있습니다. 숨은 요금은 없습니다.') : tr('결제는 Google Play 에서 처리됩니다. 표시 가격은 스토어 가격을 따르며 세금이 포함될 수 있습니다. 숨은 요금은 없습니다.')} ${Usage.storeRefundLine}',
                       textAlign: TextAlign.center,
                       style: const TextStyle(fontSize: 11, color: AppColors.tintaLight, height: 1.4),
                     ),

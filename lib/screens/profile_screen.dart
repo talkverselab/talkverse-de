@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 
+import '../widgets/usage_rate_tile.dart';
 import 'about_screen.dart';
 import 'login_screen.dart';
 
@@ -76,6 +77,7 @@ class ProfileScreen extends StatelessWidget {
           _SectionTitle(tr('계정')),
           const SizedBox(height: 8),
           const _AccountSection(),
+          const UsageRateTile(),
           const SizedBox(height: 16),
           _SectionTitle(tr('설정')),
           const SizedBox(height: 8),
