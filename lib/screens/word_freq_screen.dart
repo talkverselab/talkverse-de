@@ -77,7 +77,7 @@ class _WordFreqScreenState extends State<WordFreqScreen> {
     if (key == 'ALL') return tr('전체');
     if (key == 'C') return tr('회화');
     final r = _words.where((w) => w.level == key);
-    return r.isEmpty ? key : '$key · ${r.first.rank}-${r.last.rank}';
+    return r.isEmpty ? cliffLabel(key) : '${cliffLabel(key)} · ${r.first.rank}-${r.last.rank}';
   }
 
   @override
@@ -216,7 +216,7 @@ class _UnitBlock extends StatelessWidget {
             Container(
               padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 2),
               decoration: BoxDecoration(color: color, borderRadius: BorderRadius.circular(2)),
-              child: Text(conv ? tr('회화') : first.level, style: const TextStyle(color: AppColors.washi, fontSize: 10, fontWeight: FontWeight.w800)),
+              child: Text(conv ? tr('회화') : cliffLabel(first.level), style: const TextStyle(color: AppColors.washi, fontSize: 10, fontWeight: FontWeight.w800)),
             ),
           ]),
         ),

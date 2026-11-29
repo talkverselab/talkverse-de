@@ -1,5 +1,6 @@
 import 'dart:async';
 
+import '../core/cliff.dart';
 import 'package:drift/drift.dart' hide Column;
 import 'package:flutter/material.dart';
 import '../core/prefs.dart';
@@ -132,7 +133,7 @@ class _SpeakingPracticeScreenState extends State<SpeakingPracticeScreen> {
                       title: Text(e.meta.title,
                           style: const TextStyle(fontWeight: FontWeight.w700)),
                       subtitle: Text(
-                          trf('{0} · {1}문장 · 3단계 통과 {2}', [e.meta.level, e.total, e.passed3]),
+                          trf('{0} · {1}문장 · 3단계 통과 {2}', [levelLabel(e.meta.level), e.total, e.passed3]),
                           style: const TextStyle(fontSize: 12)),
                       trailing: const Icon(Icons.mic, color: AppColors.rojo),
                       onTap: () async {

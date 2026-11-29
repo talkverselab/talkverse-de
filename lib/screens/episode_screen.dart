@@ -1,4 +1,5 @@
 import '../core/embed_env.dart';
+import '../core/cliff.dart';
 import 'dart:convert';
 
 import 'package:drift/drift.dart' hide Column;
@@ -163,7 +164,7 @@ class _EpisodeScreenState extends State<EpisodeScreen> {
     return Scaffold(
       backgroundColor: AppColors.cal,
       appBar: AppBar(
-        title: Text('${widget.meta.level} · ${widget.meta.title}'),
+        title: Text('${levelLabel(widget.meta.level)} · ${widget.meta.title}'),
         actions: [
           IconButton(
             tooltip: tr('문장 카드로 연습'),

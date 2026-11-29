@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 
+import '../core/cliff.dart';
 import '../core/l10n.dart';
 import '../core/platform.dart';
 import '../core/theme.dart';
@@ -38,7 +39,7 @@ class WordSheet extends StatelessWidget {
           const SizedBox(height: 12),
           Wrap(spacing: 6, runSpacing: 6, children: [
             if (w.pos.isNotEmpty) _tag(w.pos),
-            if (w.level.isNotEmpty) _tag(w.level == 'R5' ? tr('절벽 밖') : '${w.level} · ${w.rank}${tr('위')}'),
+            if (w.level.isNotEmpty) _tag(w.level == 'R5' ? tr('절벽 밖') : '${cliffLabel(w.level)} · ${w.rank}${tr('위')}'),
             if (w.en.isNotEmpty) _tag(w.en, muted: true),
           ]),
         ]),

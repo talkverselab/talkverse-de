@@ -1,4 +1,5 @@
 import 'dart:convert';
+import '../core/cliff.dart';
 import 'dart:math';
 
 import 'dart:io';
@@ -421,7 +422,7 @@ class CurriculumService {
   CurStage? stage(String key) => plan?.stages.where((s) => s.key == key).firstOrNull;
 
   /// 단계 이름 — JSON 이 있으면 「1단계」 등, 없으면 회화 레벨 이름.
-  String stageTitle(String key) => stage(key)?.title ?? '$key ${DialogueService.levelKo[key] ?? ''}'.trim();
+  String stageTitle(String key) => stage(key)?.title ?? '${levelLabel(key)} ${DialogueService.levelKo[key] ?? ''}'.trim();
   String stageDesc(String key) => stage(key)?.desc ?? '';
   /// 이용권 없이 열리는 단계인가(서버 free, JSON 이 없으면 첫 단계만).
   bool stageFree(String key) {
