@@ -1,0 +1,382 @@
+{
+ "total_tokens": 111069076,
+ "types": 219450,
+ "variants": {
+  "whole": [
+   {
+    "level": "L0A",
+    "from": 1,
+    "to": 66,
+    "words": 66,
+    "share": 54.79,
+    "cum": 54.79,
+    "per100": 83.02,
+    "known": 50.9,
+    "full_lines": 3.0,
+    "held": 98.5
+   },
+   {
+    "level": "L0B",
+    "from": 67,
+    "to": 92,
+    "words": 26,
+    "share": 5.18,
+    "cum": 59.98,
+    "per100": 19.93,
+    "known": 56.4,
+    "full_lines": 4.7,
+    "held": 96.2
+   },
+   {
+    "level": "L1",
+    "from": 93,
+    "to": 773,
+    "words": 681,
+    "share": 22.01,
+    "cum": 81.98,
+    "per100": 3.23,
+    "known": 83.6,
+    "full_lines": 39.1,
+    "held": 43.8
+   },
+   {
+    "level": "L2",
+    "from": 774,
+    "to": 4495,
+    "words": 3722,
+    "share": 10.81,
+    "cum": 92.79,
+    "per100": 0.29,
+    "known": 96.0,
+    "full_lines": 79.8,
+    "held": 6.5
+   },
+   {
+    "level": "L3",
+    "from": 4496,
+    "to": 7088,
+    "words": 2593,
+    "share": 1.8,
+    "cum": 94.59,
+    "per100": 0.07,
+    "known": 97.0,
+    "full_lines": 84.4,
+    "held": 1.1
+   },
+   {
+    "level": "L4",
+    "from": 7089,
+    "to": 12694,
+    "words": 5606,
+    "share": 1.8,
+    "cum": 96.4,
+    "per100": 0.03,
+    "known": 98.4,
+    "full_lines": 91.2,
+    "held": 0.5
+   }
+  ],
+  "top5000": [
+   {
+    "level": "L0A",
+    "from": 1,
+    "to": 53,
+    "words": 53,
+    "share": 54.87,
+    "cum": 54.87,
+    "per100": 103.54,
+    "known": 48.6,
+    "full_lines": 1.9,
+    "held": 100.0
+   },
+   {
+    "level": "L0B",
+    "from": 54,
+    "to": 70,
+    "words": 17,
+    "share": 4.9,
+    "cum": 59.78,
+    "per100": 28.85,
+    "known": 51.8,
+    "full_lines": 3.0,
+    "held": 88.2
+   },
+   {
+    "level": "L1",
+    "from": 71,
+    "to": 399,
+    "words": 329,
+    "share": 22.12,
+    "cum": 81.9,
+    "per100": 6.72,
+    "known": 78.1,
+    "full_lines": 29.6,
+    "held": 64.4
+   },
+   {
+    "level": "L2",
+    "from": 400,
+    "to": 1444,
+    "words": 1045,
+    "share": 10.86,
+    "cum": 92.75,
+    "per100": 1.04,
+    "known": 89.4,
+    "full_lines": 55.6,
+    "held": 20.0
+   },
+   {
+    "level": "L3",
+    "from": 1445,
+    "to": 1879,
+    "words": 435,
+    "share": 1.81,
+    "cum": 94.57,
+    "per100": 0.42,
+    "known": 91.5,
+    "full_lines": 62.0,
+    "held": 9.2
+   },
+   {
+    "level": "L4",
+    "from": 1880,
+    "to": 2504,
+    "words": 625,
+    "share": 1.81,
+    "cum": 96.38,
+    "per100": 0.29,
+    "known": 93.4,
+    "full_lines": 69.9,
+    "held": 6.6
+   }
+  ],
+  "top3000": [
+   {
+    "level": "L0A",
+    "from": 1,
+    "to": 49,
+    "words": 49,
+    "share": 54.82,
+    "cum": 54.82,
+    "per100": 111.88,
+    "known": 47.0,
+    "full_lines": 1.7,
+    "held": 100.0
+   },
+   {
+    "level": "L0B",
+    "from": 50,
+    "to": 64,
+    "words": 15,
+    "share": 4.95,
+    "cum": 59.77,
+    "per100": 33.02,
+    "known": 50.7,
+    "full_lines": 2.8,
+    "held": 93.3
+   },
+   {
+    "level": "L1",
+    "from": 65,
+    "to": 325,
+    "words": 261,
+    "share": 22.11,
+    "cum": 81.88,
+    "per100": 8.47,
+    "known": 75.6,
+    "full_lines": 25.0,
+    "held": 70.9
+   },
+   {
+    "level": "L2",
+    "from": 326,
+    "to": 1050,
+    "words": 725,
+    "share": 10.87,
+    "cum": 92.75,
+    "per100": 1.5,
+    "known": 86.6,
+    "full_lines": 46.9,
+    "held": 25.5
+   },
+   {
+    "level": "L3",
+    "from": 1051,
+    "to": 1326,
+    "words": 276,
+    "share": 1.81,
+    "cum": 94.56,
+    "per100": 0.66,
+    "known": 88.8,
+    "full_lines": 53.7,
+    "held": 16.3
+   },
+   {
+    "level": "L4",
+    "from": 1327,
+    "to": 1701,
+    "words": 375,
+    "share": 1.81,
+    "cum": 96.37,
+    "per100": 0.48,
+    "known": 91.2,
+    "full_lines": 60.6,
+    "held": 10.9
+   }
+  ],
+  "top2000": [
+   {
+    "level": "L0A",
+    "from": 1,
+    "to": 45,
+    "words": 45,
+    "share": 54.58,
+    "cum": 54.58,
+    "per100": 121.29,
+    "known": 44.9,
+    "full_lines": 1.1,
+    "held": 100.0
+   },
+   {
+    "level": "L0B",
+    "from": 46,
+    "to": 59,
+    "words": 14,
+    "share": 5.28,
+    "cum": 59.86,
+    "per100": 37.7,
+    "known": 50.1,
+    "full_lines": 2.5,
+    "held": 100.0
+   },
+   {
+    "level": "L1",
+    "from": 60,
+    "to": 271,
+    "words": 212,
+    "share": 22.05,
+    "cum": 81.9,
+    "per100": 10.4,
+    "known": 72.7,
+    "full_lines": 19.4,
+    "held": 75.9
+   },
+   {
+    "level": "L2",
+    "from": 272,
+    "to": 789,
+    "words": 518,
+    "share": 10.85,
+    "cum": 92.76,
+    "per100": 2.09,
+    "known": 83.7,
+    "full_lines": 39.2,
+    "held": 33.0
+   },
+   {
+    "level": "L3",
+    "from": 790,
+    "to": 978,
+    "words": 189,
+    "share": 1.81,
+    "cum": 94.57,
+    "per100": 0.96,
+    "known": 85.9,
+    "full_lines": 45.2,
+    "held": 16.9
+   },
+   {
+    "level": "L4",
+    "from": 979,
+    "to": 1223,
+    "words": 245,
+    "share": 1.81,
+    "cum": 96.38,
+    "per100": 0.74,
+    "known": 88.0,
+    "full_lines": 50.6,
+    "held": 16.7
+   }
+  ]
+ },
+ "dialogue": {
+  "episodes": 64,
+  "lines": 635,
+  "tokens": 3540,
+  "unknown": 48
+ },
+ "by_region": {
+  "R0": {
+   "lines": 84,
+   "tokens": 208,
+   "known": [
+    44.7,
+    52.4,
+    88.0,
+    98.1,
+    98.6,
+    98.6
+   ]
+  },
+  "R1": {
+   "lines": 144,
+   "tokens": 763,
+   "known": [
+    58.3,
+    63.4,
+    87.3,
+    97.5,
+    98.2,
+    99.5
+   ]
+  },
+  "R2": {
+   "lines": 147,
+   "tokens": 839,
+   "known": [
+    48.5,
+    54.2,
+    83.0,
+    96.4,
+    97.1,
+    98.1
+   ]
+  },
+  "R3": {
+   "lines": 136,
+   "tokens": 791,
+   "known": [
+    47.3,
+    53.4,
+    80.3,
+    95.2,
+    96.3,
+    98.2
+   ]
+  },
+  "R4": {
+   "lines": 61,
+   "tokens": 465,
+   "known": [
+    52.9,
+    57.8,
+    81.7,
+    93.3,
+    96.6,
+    97.8
+   ]
+  },
+  "R5": {
+   "lines": 63,
+   "tokens": 474,
+   "known": [
+    49.8,
+    54.6,
+    84.6,
+    95.6,
+    96.0,
+    97.9
+   ]
+  }
+ }
+}
