@@ -1,5 +1,12 @@
 # HANDOFF — talkverse-de (독일어유니버스)
 
+## 2026-12-01 절벽구간 이름 L0A·L0B·L1·L2·L3 (uk 전달 사용자 지시, VI_STANDARD §1)
+
+- 6e2ce09: 화면 글자만 바꿈(내부 키·page id 그대로, usage_catalog 변동 없음). 11-29 때 일본어·중국어 안내문 변환이 일부만 돼 「R1・L1・L2・R4」로 섞여 있던 것(통합 앱 1.0.0+27 에 들어감)을 같이 고침. 회귀 테스트 `test/cliff_label_test.dart`.
+- 회화 단계는 L1~L4 만: R1~R4 → L1~L4, R0(왕초보)·R5(절벽 밖)는 번호 없이 한글 이름만. 회화 R0~R5 여섯 묶음·커리큘럼 5단계를 네 단계로 어떻게 묶을지는 **사용자 확정 대기**(편은 옮기지 않음).
+- 회화가 읽히는 비율(낱말 토큰, 표면형 또는 spaCy 기본형이 단어표에 있으면 읽힘 — 굴절형 처리가 거칠어 낮게 나올 수 있음), 누적 L0A/L0B/L1/L2/L3: R0 49/53/64/72/76 · R1 60/61/70/77/82 · R2 51/56/66/75/80 · R3 51/55/68/76/81 · R4 54/59/70/77/82 · R5 53/56/69/80/84 %. 단계가 올라가도 비율이 거의 같다 = 회화 단계와 구간이 맞물려 있지 않음.
+- **오늘(화)이 문법 스텝 2~15 시작일** — 쓸 사람을 사용자에게 물음(언어 세션 Grok 은 12-01 에도 정지). 답 오면 시작.
+
 ## 2026-11-29 다시 열림 — 사용자 답 「1. 응 2. 화요일시작」 + VI_STANDARD
 
 - **AI 회화 작성 공개(사용자 「응」)**: `kCustomScriptLive=true`(9915fef). 작성기 `tools/custom_script_worker.py`(일본어판을 옮김, claude-lab -p · 독음 rd_de · du/Sie 검사) + launchd **`com.talkverse.de.custom-script`**(5분, `~/Library/LaunchAgents`, doppler run, 로그 `~/logs/custom_script/`). 시험 1편 de-31m94aza(기기 test-de-worker-20261129) 30초에 ready. 독음 규칙이 이름·외래어를 틀림(Felix→페리크스, Cent→켄트) — rd_de 손볼 것. 끄려면 `launchctl bootout gui/501/com.talkverse.de.custom-script`.
