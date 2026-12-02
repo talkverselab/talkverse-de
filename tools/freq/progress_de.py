@@ -12,6 +12,9 @@ sys.path.insert(0, str(ROOT / 'tools'))
 from rd_de import rd
 e = html.escape
 DENOM, CONFIRMED = 5000, True   # 2026-12-02 사용자 「2,644 다음은 학습범위 제외라고 하자」 — 5,000 분모·베트남어 방식 확정
+# L4 끝 다시 산정(12-02 밤 사용자 uk 창 「L3 뒤 1,200개는 베트남어만 쓰는 방식」): L0A~L3 끝은 그대로, L4 끝만 사용자가 de 창에서 다시 고른다.
+L4_RECALC = True      # 고르면 False 로 바꾸고 L4_END 에 그 순위
+L4_END = None
 LV = ['L0', 'L1', 'L2', 'L3', 'L4']; SEG = ['L0A', 'L0B', 'L1', 'L2', 'L3', 'L4']
 col = {'L0': 'c0', 'L0A': 'c0', 'L0B': 'c1', 'L1': 'c2', 'L2': 'c3', 'L3': 'c5', 'L4': 'c6', '밖': 'c4'}
 GOAL = {'L0': ('화자들이 가장 많이 쓰는 문장', '자주 쓰는 문장', None), 'L1': ('챗으로 갈 수 있는 교두보', '짧은 채팅(8줄)', 40), 'L2': ('친구를 만들 수 있는 교두보', '연애 위주의 긴 채팅·대화(8~12줄)', 30),
@@ -23,7 +26,10 @@ n = lambda x: f'{x:,}'
 ALL = list(csv.DictReader(open(ROOT / 'data/freq/de_lemma_freq_top20000.csv', encoding='utf-8')))
 A = json.load(open(ROOT / 'data/freq/cliff_analysis_de.json', encoding='utf-8'))
 R = ALL[:DENOM]; F = [int(r['freq']) for r in R]; TOT = sum(F)
-V = A['variants'][f'vi_top{DENOM}']; ENDS = [o['to'] for o in V]          # L0A·L0B·L1·L2·L3·L4 끝
+V = [dict(o) for o in A['variants'][f'vi_top{DENOM}']]; ENDS = [o['to'] for o in V]          # L0A·L0B·L1·L2·L3·L4 끝
+if L4_END:
+    F0 = [int(r['freq']) for r in ALL[:DENOM]]; T0 = sum(F0); V[5].update(to=L4_END, words=L4_END - V[4]['to'], share=round(sum(F0[V[4]['to']:L4_END]) / T0 * 100, 2), cum=round(sum(F0[:L4_END]) / T0 * 100, 2))
+    V[5]['per100'] = round(V[5]['share'] / V[5]['words'] * 100, 2); ENDS[5] = L4_END
 END = ENDS[-1]
 seg_of = lambda rank: next((s for s, t in zip(SEG, ENDS) if rank <= t), '밖')
 lv_of = lambda rank: {'L0A': 'L0', 'L0B': 'L0'}.get(seg_of(rank), seg_of(rank))
@@ -135,7 +141,14 @@ state = '사용자 확정' if CONFIRMED else '확정 전 — 임시 안'
 rng = f'L0 1~{ENDS[1]}위 · L1 ~{n(ENDS[2])} · L2 ~{n(ENDS[3])} · L3 ~{n(ENDS[4])} · L4 ~{n(ENDS[5])}위'
 now = datetime.datetime.now().strftime('%Y년 %-m월 %-d일 %H:%M')
 out = ['<!DOCTYPE html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">', open(ROOT / 'tools/freq/progress_head.html', encoding='utf-8').read(), '</head><body><main>']
-out.append(f'<header><h1>독일어 절벽구간과 진행률</h1><p class="mut">{now} 기준입니다. ' + (f'확정한 절벽구간 다섯 단계({rng}, 원형 단위)로 회화와 낱말이 어디까지 됐는지 정리했고, 아래쪽에 구간을 끊은 방법과 그래프, 낱말 목록을 붙였습니다. {n(END)}위 다음은 학습범위에서 제외합니다. 회화는 {len(EP)}편입니다.' if CONFIRMED else f'절벽구간은 아직 {state}입니다. 위쪽 두 표는 상위 {n(DENOM)} 원형을 분모로, 베트남어에서 확정한 끊는 법으로 낸 다섯 단계({rng}, 원형 단위)로 채웠습니다. 다른 안은 아래 「고를 안」 표에 있습니다. 회화는 {len(EP)}편입니다.') + '</p></header>')
+out.append(f'<header><h1>독일어 절벽구간과 진행률</h1><p class="mut">{now} 기준입니다. ' + (f'확정한 절벽구간 다섯 단계({rng}, 원형 단위)로 회화와 낱말이 어디까지 됐는지 정리했고, 아래쪽에 구간을 끊은 방법과 그래프, 낱말 목록을 붙였습니다. ' + (f'<b>L4 끝은 다시 산정 중입니다</b>(아래 「L4 끝 후보」) — 표의 L4는 옛 값 {n(END)}위로 둔 것입니다. ' if L4_RECALC else f'{n(END)}위 다음은 학습범위에서 제외합니다. ') + f'회화는 {len(EP)}편입니다.' if CONFIRMED else f'절벽구간은 아직 {state}입니다. 위쪽 두 표는 상위 {n(DENOM)} 원형을 분모로, 베트남어에서 확정한 끊는 법으로 낸 다섯 단계({rng}, 원형 단위)로 채웠습니다. 다른 안은 아래 「고를 안」 표에 있습니다. 회화는 {len(EP)}편입니다.') + '</p></header>')
+if L4_RECALC:
+    T_ALL = A['total_tokens']; FA = [int(r['freq']) for r in ALL]; c5 = lambda e: sum(F[:e]) / TOT * 100; ca = lambda e: sum(FA[:e]) / T_ALL * 100
+    CAND = [(1879, 'L1 뒤 나머지의 70% 자리(이탈리아어·스페인어·포르투갈어 방식의 L3 끝)'), (2504, 'L1 뒤 나머지의 80% 자리(이탈리아어·스페인어·포르투갈어 방식의 L4 끝)'),
+            (2562, '자막 낱말 전체의 90%를 덮는 자리'), (2644, 'L3 끝 + 1,200개(베트남어만 쓰는 방식 — 거둠)')]
+    crow = ''.join(f'<tr><th>{n(e)}위</th><td class="tx">{why}</td><td>{n(e - ENDS[4])}</td><td>{c5(e):.1f}%</td><td>{ca(e):.1f}%</td><td>{n(F[e - 1])}</td></tr>' for e, why in CAND)
+    out.append('<section><h2>L4 끝 후보 — 다시 고를 것</h2><p class="mut">L0A~L3 끝(53 · 70 · 399 · 720 · 1,444위)은 확정한 그대로입니다. L4 끝만 다시 고릅니다.</p><div class="tw" style="margin-top:10px"><table><thead><tr><th>L4 끝</th><th style="text-align:left">근거</th><th>L4 낱말 수</th><th>상위 5,000 중 누적</th><th>자막 낱말 전체 중 누적</th><th>그 순위의 횟수</th></tr></thead><tbody>' + crow + '</tbody></table></div>'
+               '<p class="mut" style="margin-top:8px">낱말 100개를 더할 때 늘어나는 몫이 0.1%p 아래로 떨어지는 자리는 4,384위라, 변곡점으로 끊으면 L4가 3,000개 가까이 됩니다.</p></section>')
 if not CONFIRMED:
     out.append('<p class="note"><b>확정 전입니다.</b> 구간이 정해지면 위쪽 두 표의 편 수와 낱말 수가 그 구간으로 다시 계산됩니다. 앱의 구간·단원은 바꾸지 않았습니다.</p>')
 out.append('<section><h2>레벨의 뜻과 회화 목표</h2><div class="tw"><table><thead><tr><th>레벨</th><th style="text-align:left">뜻</th><th style="text-align:left">형식</th><th>지금 있는 것</th><th style="text-align:left">새로 쓰는 회화 / 목표</th><th style="text-align:left">음성</th></tr></thead><tbody>'
