@@ -76,6 +76,80 @@
     "held": 0.5
    }
   ],
+  "vi_whole": [
+   {
+    "level": "L0A",
+    "from": 1,
+    "to": 66,
+    "words": 66,
+    "share": 54.79,
+    "cum": 54.79,
+    "per100": 83.02,
+    "known": 50.9,
+    "full_lines": 3.0,
+    "held": 98.5
+   },
+   {
+    "level": "L0B",
+    "from": 67,
+    "to": 92,
+    "words": 26,
+    "share": 5.18,
+    "cum": 59.98,
+    "per100": 19.93,
+    "known": 56.4,
+    "full_lines": 4.7,
+    "held": 96.2
+   },
+   {
+    "level": "L1",
+    "from": 93,
+    "to": 773,
+    "words": 681,
+    "share": 22.01,
+    "cum": 81.98,
+    "per100": 3.23,
+    "known": 83.6,
+    "full_lines": 39.1,
+    "held": 43.8
+   },
+   {
+    "level": "L2",
+    "from": 774,
+    "to": 1656,
+    "words": 883,
+    "share": 5.4,
+    "cum": 87.39,
+    "per100": 0.61,
+    "known": 90.6,
+    "full_lines": 58.7,
+    "held": 14.0
+   },
+   {
+    "level": "L3",
+    "from": 1657,
+    "to": 4495,
+    "words": 2839,
+    "share": 5.41,
+    "cum": 92.79,
+    "per100": 0.19,
+    "known": 96.0,
+    "full_lines": 79.8,
+    "held": 4.2
+   },
+   {
+    "level": "L4",
+    "from": 4496,
+    "to": 5695,
+    "words": 1200,
+    "share": 0.98,
+    "cum": 93.78,
+    "per100": 0.08,
+    "known": 96.5,
+    "full_lines": 82.0,
+    "held": 1.1
+   }
+  ],
   "top5000": [
    {
     "level": "L0A",
@@ -148,6 +222,80 @@
     "known": 93.4,
     "full_lines": 69.9,
     "held": 6.6
+   }
+  ],
+  "vi_top5000": [
+   {
+    "level": "L0A",
+    "from": 1,
+    "to": 53,
+    "words": 53,
+    "share": 54.87,
+    "cum": 54.87,
+    "per100": 103.54,
+    "known": 48.6,
+    "full_lines": 1.9,
+    "held": 100.0
+   },
+   {
+    "level": "L0B",
+    "from": 54,
+    "to": 70,
+    "words": 17,
+    "share": 4.9,
+    "cum": 59.78,
+    "per100": 28.85,
+    "known": 51.8,
+    "full_lines": 3.0,
+    "held": 88.2
+   },
+   {
+    "level": "L1",
+    "from": 71,
+    "to": 399,
+    "words": 329,
+    "share": 22.12,
+    "cum": 81.9,
+    "per100": 6.72,
+    "known": 78.1,
+    "full_lines": 29.6,
+    "held": 64.4
+   },
+   {
+    "level": "L2",
+    "from": 400,
+    "to": 720,
+    "words": 321,
+    "share": 5.43,
+    "cum": 87.33,
+    "per100": 1.69,
+    "known": 83.2,
+    "full_lines": 38.1,
+    "held": 29.6
+   },
+   {
+    "level": "L3",
+    "from": 721,
+    "to": 1444,
+    "words": 724,
+    "share": 5.43,
+    "cum": 92.75,
+    "per100": 0.75,
+    "known": 89.4,
+    "full_lines": 55.6,
+    "held": 15.7
+   },
+   {
+    "level": "L4",
+    "from": 1445,
+    "to": 2644,
+    "words": 1200,
+    "share": 3.95,
+    "cum": 96.7,
+    "per100": 0.33,
+    "known": 93.7,
+    "full_lines": 70.6,
+    "held": 7.2
    }
   ],
   "top3000": [
@@ -224,6 +372,80 @@
     "held": 10.9
    }
   ],
+  "vi_top3000": [
+   {
+    "level": "L0A",
+    "from": 1,
+    "to": 49,
+    "words": 49,
+    "share": 54.82,
+    "cum": 54.82,
+    "per100": 111.88,
+    "known": 47.0,
+    "full_lines": 1.7,
+    "held": 100.0
+   },
+   {
+    "level": "L0B",
+    "from": 50,
+    "to": 64,
+    "words": 15,
+    "share": 4.95,
+    "cum": 59.77,
+    "per100": 33.02,
+    "known": 50.7,
+    "full_lines": 2.8,
+    "held": 93.3
+   },
+   {
+    "level": "L1",
+    "from": 65,
+    "to": 325,
+    "words": 261,
+    "share": 22.11,
+    "cum": 81.88,
+    "per100": 8.47,
+    "known": 75.6,
+    "full_lines": 25.0,
+    "held": 70.9
+   },
+   {
+    "level": "L2",
+    "from": 326,
+    "to": 555,
+    "words": 230,
+    "share": 5.43,
+    "cum": 87.31,
+    "per100": 2.36,
+    "known": 81.1,
+    "full_lines": 34.6,
+    "held": 34.3
+   },
+   {
+    "level": "L3",
+    "from": 556,
+    "to": 1050,
+    "words": 495,
+    "share": 5.44,
+    "cum": 92.75,
+    "per100": 1.1,
+    "known": 86.6,
+    "full_lines": 46.9,
+    "held": 21.4
+   },
+   {
+    "level": "L4",
+    "from": 1051,
+    "to": 2250,
+    "words": 1200,
+    "share": 5.5,
+    "cum": 98.24,
+    "per100": 0.46,
+    "known": 92.9,
+    "full_lines": 67.2,
+    "held": 10.3
+   }
+  ],
   "top2000": [
    {
     "level": "L0A",
@@ -296,6 +518,80 @@
     "known": 88.0,
     "full_lines": 50.6,
     "held": 16.7
+   }
+  ],
+  "vi_top2000": [
+   {
+    "level": "L0A",
+    "from": 1,
+    "to": 45,
+    "words": 45,
+    "share": 54.58,
+    "cum": 54.58,
+    "per100": 121.29,
+    "known": 44.9,
+    "full_lines": 1.1,
+    "held": 100.0
+   },
+   {
+    "level": "L0B",
+    "from": 46,
+    "to": 59,
+    "words": 14,
+    "share": 5.28,
+    "cum": 59.86,
+    "per100": 37.7,
+    "known": 50.1,
+    "full_lines": 2.5,
+    "held": 100.0
+   },
+   {
+    "level": "L1",
+    "from": 60,
+    "to": 271,
+    "words": 212,
+    "share": 22.05,
+    "cum": 81.9,
+    "per100": 10.4,
+    "known": 72.7,
+    "full_lines": 19.4,
+    "held": 75.9
+   },
+   {
+    "level": "L2",
+    "from": 272,
+    "to": 442,
+    "words": 171,
+    "share": 5.42,
+    "cum": 87.32,
+    "per100": 3.17,
+    "known": 79.9,
+    "full_lines": 32.8,
+    "held": 47.4
+   },
+   {
+    "level": "L3",
+    "from": 443,
+    "to": 789,
+    "words": 347,
+    "share": 5.43,
+    "cum": 92.76,
+    "per100": 1.57,
+    "known": 83.7,
+    "full_lines": 39.2,
+    "held": 25.9
+   },
+   {
+    "level": "L4",
+    "from": 790,
+    "to": 1989,
+    "words": 1200,
+    "share": 7.21,
+    "cum": 99.96,
+    "per100": 0.6,
+    "known": 92.2,
+    "full_lines": 64.6,
+    "held": 12.7
    }
   ]
  },

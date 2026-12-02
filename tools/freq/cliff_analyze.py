@@ -15,15 +15,18 @@ def ends(f, start, base, targets):
     return out + [None] * (len(targets) - len(out))
 
 
-def levels(f, total):
+def levels(f, total, vi=False):
     a, b = ends(f, 0, total, [55, 60])
     (l1,) = ends(f, b, total - sum(f[:b]), [55])
-    l2, l3, l4 = ends(f, l1, total - sum(f[:l1]), [60, 70, 80])
+    if vi:   # 12-02 베트남어 확정 방식: L2·L3 = 나머지의 30·60%, L4 = 그 뒤 1,200개(표 끝을 넘지 않게)
+        l2, l3 = ends(f, l1, total - sum(f[:l1]), [30, 60]); l4 = min(l3 + 1200, len(f))
+    else:
+        l2, l3, l4 = ends(f, l1, total - sum(f[:l1]), [60, 70, 80])
     return [a, b, l1, l2, l3, l4]
 
 
-def table(f, total):
-    e = levels(f, total); prev = 0; out = []
+def table(f, total, vi=False):
+    e = levels(f, total, vi); prev = 0; out = []
     for n, end in zip(NAMES, e):
         sh = sum(f[prev:end]) / total * 100
         out.append({'level': n, 'from': prev + 1, 'to': end, 'words': end - prev, 'share': round(sh, 2), 'cum': round(sum(f[:end]) / total * 100, 2), 'per100': round(sh / (end - prev) * 100, 2)})
@@ -34,6 +37,7 @@ def table(f, total):
 res = {'total_tokens': TOTAL, 'types': 219450, 'variants': {}}
 for key, f, tot in (('whole', F, TOTAL), ('top5000', F[:5000], sum(F[:5000])), ('top3000', F[:3000], sum(F[:3000])), ('top2000', F[:2000], sum(F[:2000]))):
     res['variants'][key] = table(f, tot); print(key, [o['to'] for o in res['variants'][key]], [o['cum'] for o in res['variants'][key]])
+    res['variants']['vi_' + key] = table(f, tot, True); print('vi_' + key, [o['to'] for o in res['variants']['vi_' + key]], [o['cum'] for o in res['variants']['vi_' + key]])
 # 그래프용 누적 곡선(순위 1~8000, 전체 표 분모)
 cum = []; s = 0
 for i, x in enumerate(F[:8000], 1):
