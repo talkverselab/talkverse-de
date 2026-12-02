@@ -1,5 +1,10 @@
 # HANDOFF — talkverse-de (독일어유니버스)
 
+## 2026-12-02 L0 「자주 쓰는 문장」 초안 (uk 전달 사용자 지시 「L0를 지금 바로 생성」)
+
+- 9b37304: `data/drafts/l0/de_l0_sentences.tsv`(독일어·뜻, 손으로 고치는 원본) → `~/.venvs/de/bin/python tools/l0_build.py 92` → `de_l0_sentences.json`(233문장, 하루 20문장 12일차, 독음·뜻). L0 낱말(빈도표 1~92위, 음향 자막 Musik·활용형 hab 제외 90개) 중 문장에 나온 것 90/90.
+- **Claude 초안까지만.** Gemini·Grok 검수, 음성, 앱 반영(assets 로 옮기기·화면)은 사용자가 풀 때까지 기다림. 독음은 규칙(rd_de)이라 틀린 곳 있음(예: gesagt 「게자크트」) — 검수 때 고칠 것.
+
 ## 2026-12-01 절벽구간 이름 L0A·L0B·L1·L2·L3 (uk 전달 사용자 지시, VI_STANDARD §1)
 
 - 6e2ce09: 화면 글자만 바꿈(내부 키·page id 그대로, usage_catalog 변동 없음). 11-29 때 일본어·중국어 안내문 변환이 일부만 돼 「R1・L1・L2・R4」로 섞여 있던 것(통합 앱 1.0.0+27 에 들어감)을 같이 고침. 회귀 테스트 `test/cliff_label_test.dart`.
