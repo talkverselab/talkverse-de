@@ -134,7 +134,7 @@ def wrow(l):
 state = '사용자 확정' if CONFIRMED else '확정 전 — 임시 안'
 rng = f'L0 1~{ENDS[1]}위 · L1 ~{n(ENDS[2])} · L2 ~{n(ENDS[3])} · L3 ~{n(ENDS[4])} · L4 ~{n(ENDS[5])}위'
 now = datetime.datetime.now().strftime('%Y년 %-m월 %-d일 %H:%M')
-out = [open(ROOT / 'tools/freq/progress_head.html', encoding='utf-8').read(), '<main>']
+out = ['<!DOCTYPE html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">', open(ROOT / 'tools/freq/progress_head.html', encoding='utf-8').read(), '</head><body><main>']
 out.append(f'<header><h1>독일어 절벽구간과 진행률</h1><p class="mut">{now} 기준입니다. 절벽구간은 아직 {state}입니다. 위쪽 두 표는 상위 {n(DENOM)} 원형을 분모로, 베트남어에서 확정한 끊는 법으로 낸 다섯 단계({rng}, 원형 단위)로 채웠습니다. 다른 안은 아래 「고를 안」 표에 있습니다. 회화는 {len(EP)}편입니다.</p></header>')
 if not CONFIRMED:
     out.append('<p class="note"><b>확정 전입니다.</b> 구간이 정해지면 위쪽 두 표의 편 수와 낱말 수가 그 구간으로 다시 계산됩니다. 앱의 구간·단원은 바꾸지 않았습니다.</p>')
@@ -144,6 +144,18 @@ out.append('<section><h2>레벨의 뜻과 회화 목표</h2><div class="tw"><tab
 out.append('<section><h2>레벨별 낱말 목표</h2><div class="tw"><table><thead><tr><th>레벨</th><th>회화 편 수(지금)</th><th>회화 편 수(예정)</th><th>학습 낱말</th><th>제외</th><th>목표(95%)</th><th style="text-align:left">그 레벨까지 배우면서 만나는 낱말 / 목표</th><th>더 넣을 낱말</th><th style="text-align:left">전체 회화 어디에든 나오는 낱말</th></tr></thead><tbody>'
            + ''.join(wrow(l) for l in LV) + '</tbody></table></div>'
            f'<p class="mut" style="margin-top:10px">「그 레벨까지 배우면서 만나는 낱말」은 이런 뜻입니다. 예를 들어 L1 줄은, L0 문장과 L1 회화를 모두 공부한 사람이 L1 낱말 {n(WS["L1"]["learn"])}개 가운데 실제로 한 번이라도 본 낱말 수입니다. 목표는 학습 낱말의 95%입니다. 「더 넣을 낱말」이 목표까지 남은 수이고, 새 회화로 채웁니다. L4는 주제별로 골라 배우는 단계라 낱말 목표를 두지 않습니다. 오른쪽 칸은 레벨과 상관없이 앱의 어느 회화나 L0 문장에든 나오는 낱말 수입니다. 뜻풀이는 지금 앱 단어표에 있는 1,500개 남짓에만 붙어 있습니다.</p></section>')
+
+# ── 새 회화 리뷰 진행(12-02 저녁 전 언어, 사용자 「진행률 아티팩트에 리뷰진행률도 올려 아티팩트 링크도 달아주고」) ──
+# REVIEW_PAGES 에 리뷰 아티팩트 주소를 넣으면 링크가 붙는다. 새 회화 원고는 data/drafts/new/<레벨>/*.json, 리뷰 판정은 리뷰 페이지 db 에서 셈.
+REVIEW_PAGES = []   # [(이름, 주소)]
+newd = {l: len(glob.glob(str(ROOT / f'data/drafts/new/{l}/*.json'))) for l in ('L1', 'L2', 'L3')}
+reviewed = {l: 0 for l in newd}; inapp = {l: 0 for l in newd}
+rrows = ''.join(f'<tr><th><span class="dot {col[l]}"></span>{l}</th><td class="m">{meter(newd[l], GOAL[l][2], col[l])}</td><td>{reviewed[l]}</td><td>{inapp[l]}</td></tr>' for l in newd)
+rrows = f'<tr><th><span class="dot c0"></span>L0</th><td>문장 {l0n}개</td><td class="tx">리뷰 없이 게시(사용자 12-02)</td><td>{l0n}</td></tr>' + rrows
+links = ' · '.join(f'<a href="{e(u)}">{e(t)}</a>' for t, u in REVIEW_PAGES) if REVIEW_PAGES else f'리뷰 페이지 없음 — 초안 {sum(newd.values())}편'
+out.append('<section><h2>새 회화 리뷰 진행</h2><div class="tw"><table><thead><tr><th>레벨</th><th style="text-align:left">쓴 편 수 / 목표</th><th>사용자 리뷰를 마친 편</th><th>앱에 넣은 편</th></tr></thead><tbody>'
+           + rrows + f'</tbody></table></div><p style="margin-top:10px">리뷰 페이지: {links}</p>'
+           '<p class="mut" style="margin-top:6px">L1~L3 새 회화는 절벽구간이 확정된 뒤 씁니다. 언어 세션의 Grok은 지금 멈춰 있어서, 쓰기 시작하면 Claude 초안을 먼저 리뷰 페이지에 올리고 편마다 판정·메모를 받습니다. L0 「자주 쓰는 문장」은 사용자 지시로 리뷰 없이 바로 앱에 넣었습니다.</p></section>')
 
 # ── ③ 구간 표 · 특징 · 고를 안 ────────────────────────────────────────────────
 out.append('<h1 style="margin-top:14px">절벽구간</h1><section><h2>구간 — L0 · L1 · L2 · L3 · L4</h2>')
@@ -226,7 +238,7 @@ for o in V:
     out.append(f'<details class="lv"><summary><span class="dot {col[o["level"]]}"></span><b>{o["level"]}</b><span class="sm">{n(o["from"])}~{n(o["to"])}위 · 학습 {n(ln)}개{exs}</span></summary><ul class="tiles">' + ''.join(tile(i, w) for i, w in ws) + '</ul></details>')
 rest = ALL[END:END + 400]
 out.append(f'<details class="lv"><summary><span class="dot c4"></span><b>학습범위 밖</b><span class="sm">{n(END + 1)}위~ · 지우지 않고 둠(앞 400개만 보임)</span></summary><ul class="tiles">' + ''.join(f'<li class="x"><span class="rk">{END + 1 + k}</span><span class="vi" lang="de">{e(r["word"])}</span></li>' for k, r in enumerate(rest)) + '</ul></details>')
-out.append('</div></section></main>')
+out.append('</div></section></main></body></html>')
 dst = ROOT / 'data/freq/artifact/index.html'; dst.write_text('\n'.join(out), encoding='utf-8')
 json.dump({'provisional': not CONFIRMED, 'denom': DENOM, 'ends': dict(zip(SEG, ENDS)), 'episodes': {x['id']: x['cliff'] for x in EP}, 'words': WS}, open(ROOT / 'data/freq/progress_de.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
 print('옛 회화', dict(cnt), '| 낱말', {l: (WS[l]['learn'], WS[l]['ex'], WS[l]['upto'], WS[l]['any']) for l in LV}, '| 제외', nex, '| 아는 낱말 누적', [round(k, 1) for k in known_cum], '| 크기', dst.stat().st_size)
