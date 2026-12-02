@@ -174,6 +174,7 @@ _2026-11-03 새로 씀. 앞 판(2026-10-11 메모·Zealot 확인 필요)은 이 
 - **앱 안 업데이트**: master 푸시 → CI 가 서명 APK·`latest.json` 을 `latest` 릴리스에 올림 → 앱 설정 「앱 업데이트」(Android 전용, iOS 는 TestFlight).
 - **케이블 설치**: `adb -s <기기> install --user 0 -r <apk>` — 프로필을 안 주면 듀얼 메신저 프로필에도 깔려 아이콘이 둘 생긴다.
 - **공개 저장소**: 자막·말뭉치 제공처, 책·드라마·영화 이름, 저작권 있는 원문을 코드·에셋·문서·파일명 어디에도 넣지 않는다.
+- **음성학·조음 자료(문법 세션, 12-02)**: `~/talkverse/grammar-anim/phon/`(읽기만, 안내 `phon/data/README.md`) — 22개 언어 음소 목록(자동 추출·검수 전, 독일어 항목은 쓰기 전에 검수), 입 단면 조음도 SVG(`src/commons/sagittal_cc0/` CC0 우선, `articulation_named/` 는 출처 표시 필요). 「알파벳과 발음」·독음 규칙(`rd_de`)을 고칠 때 참고.
 - **코드 규칙**: 화면 문구는 `tr()`/`trf()` + `lib/core/l10n_dict.dart` 세 사전, 플랫폼 판단은 `lib/core/platform.dart`, 아래 고정 버튼은 `bottomInset(context)`, iOS 재생 카테고리·마이크 권한 문구는 지우지 않는다. 대상어 칸 이름 `es` 는 템플릿 흔적.
 
 ## 2026-11-10 종료 상태 (사용자 지시 "M6 꽉 참 — 정리 후 세션 닫기")
