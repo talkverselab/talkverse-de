@@ -1,0 +1,183 @@
+<title>독일어 절벽구간과 진행률</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<style>
+/* 배치: 한 단 문서. 위에서 분모를 고르면 표·그래프·낱말 목록이 함께 바뀐다. */
+:root{
+  --bg:#f6f7f9; --panel:#ffffff; --ink:#16202b; --sub:#5a6675; --line:#dfe3e9; --grid:#e9ecf1;
+  --accent:#1f5fae; --accent-soft:#dbe7f6; --cut:#b4472c; --mark:#fff3d6;
+  --font:"Pretendard","Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",system-ui,sans-serif;
+  --mono:ui-monospace,"SF Mono",Menlo,Consolas,monospace;
+}
+@media (prefers-color-scheme: dark){ :root:not([data-theme="light"]){
+  --bg:#12161c; --panel:#1a2029; --ink:#e8edf3; --sub:#9aa7b6; --line:#2c3541; --grid:#252d38;
+  --accent:#7fb2ee; --accent-soft:#22364f; --cut:#f0906f; --mark:#3a3116; color-scheme:dark } }
+:root[data-theme="dark"]{
+  --bg:#12161c; --panel:#1a2029; --ink:#e8edf3; --sub:#9aa7b6; --line:#2c3541; --grid:#252d38;
+  --accent:#7fb2ee; --accent-soft:#22364f; --cut:#f0906f; --mark:#3a3116; color-scheme:dark }
+body{background:var(--bg);color:var(--ink);font-family:var(--font);font-size:15px;line-height:1.65;
+  padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:28px 56px}
+main{max-width:920px;margin:0 auto;display:flex;flex-direction:column;gap:28px}
+h1{font-size:26px;line-height:1.25;margin:0;text-wrap:balance}
+h2{font-size:18px;margin:0 0 4px;text-wrap:balance}
+p{margin:0;max-width:68ch}
+.sub{color:var(--sub);font-size:13.5px}
+section{display:flex;flex-direction:column;gap:12px;min-width:0}
+.panel{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:16px;min-width:0}
+.seg{display:flex;flex-wrap:wrap;gap:8px}
+.seg button{font:inherit;font-size:14px;padding:7px 12px;border-radius:6px;border:1px solid var(--line);background:var(--panel);color:var(--ink);cursor:pointer}
+.seg button[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:var(--bg);font-weight:700}
+.seg button:focus-visible,summary:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums;font-size:13.5px}
+th,td{padding:7px 9px;text-align:right;border-bottom:1px solid var(--line);white-space:nowrap}
+th{color:var(--sub);font-weight:600;font-size:12.5px;vertical-align:bottom;white-space:normal;min-width:64px}
+th:first-child,td:first-child{text-align:left;font-weight:700}
+td.pick{background:var(--mark)}
+.charts{display:grid;gap:16px}
+figure{margin:0}
+figcaption{font-weight:700;margin-bottom:2px}
+svg{display:block;width:100%;height:auto;overflow:visible}
+svg text{font-family:var(--font);fill:var(--sub);font-size:11px}
+.tip{font-size:12.5px;color:var(--sub);min-height:1.6em;font-variant-numeric:tabular-nums}
+details{border:1px solid var(--line);border-radius:8px;background:var(--panel)}
+summary{cursor:pointer;padding:10px 14px;font-weight:700}
+summary span{font-weight:400;color:var(--sub);font-size:13px}
+.words{padding:0 14px 14px;display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:2px 16px;font-size:13px}
+.words div{display:flex;gap:6px;min-width:0;border-bottom:1px solid var(--grid);padding:2px 0}
+.words i{font-style:normal;color:var(--sub);font-family:var(--mono);font-size:11.5px;min-width:34px;text-align:right}
+.words b{font-weight:600}.words em{font-style:normal;color:var(--sub);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+ul{margin:0;padding-left:20px;max-width:70ch}li{margin:3px 0}
+</style>
+<main>
+<header>
+  <h1>독일어 절벽구간과 진행률</h1>
+  <p class="sub">2026-12-01 · 자국(독일·오스트리아·스위스) 영화·드라마 대사 자막 26,368개, 낱말 1억 1,766만 개를 원형으로 묶어 다시 센 표 · 앱의 구간은 아직 바꾸지 않음</p>
+</header>
+
+<section>
+  <h2>절벽구간 — 고를 안</h2>
+  <p class="sub">구간이 아직 확정 전입니다. 확정되면 이 페이지 앞쪽에 레벨의 뜻과 회화 목표, 레벨별 낱말 목표, 회화별 커버율을 더합니다.</p>
+  <p>끝 순위는 표를 어디까지 100%로 보느냐에 따라 크게 달라집니다. 자료가 클수록 드문 낱말이 표 뒤에 길게 붙어서 뒤 구간이 밀리기 때문입니다. 네 가지 분모를 나란히 두었으니 고르면 아래 표·그래프·낱말 목록이 함께 바뀝니다.</p>
+  <div class="seg" id="seg" role="group" aria-label="분모">
+    <button id="v-top2000" data-v="top2000">상위 2,000 원형</button>
+    <button id="v-top3000" data-v="top3000">상위 3,000 원형</button>
+    <button id="v-top5000" data-v="top5000">상위 5,000 원형</button>
+    <button id="v-whole" data-v="whole">표 전체 (219,450 원형)</button>
+  </div>
+  <div class="seg" id="meth" role="group" aria-label="끊는 법">
+    <button id="m-vi" data-m="vi">베트남어 확정 방식 (L2·L3 = 30·60%, L4 = 그 뒤 1,200개)</button>
+    <button id="m-old" data-m="old">12-01 방식 (L2·L3·L4 = 60·70·80%)</button>
+  </div>
+  <div class="panel scroll"><table id="cmp"></table></div>
+  <p class="sub">끝 순위 견줌표. 칠한 줄이 지금 고른 분모와 끊는 법입니다. L0A·L0B·L1 은 두 방식이 같습니다.</p>
+</section>
+
+<section>
+  <h2>합친 안 표</h2>
+  <div class="panel scroll"><table id="tbl"></table></div>
+  <p class="sub">끊는 법: ① 전체 누적 55%·60% 직전 = L0A·L0B 끝 ② L0를 뺀 나머지의 55% 직전 = L1 끝 ③ L0·L1을 뺀 나머지에서, 베트남어 확정 방식은 30·60% 직전 = L2·L3 끝이고 L4 는 그 뒤 낱말 1,200개(L4 끝이 학습 범위의 끝), 12-01 방식은 60·70·80% 직전 = L2·L3·L4 끝. 「아는 낱말」「통째로 읽히는 줄」은 지금 회화 64편(635줄, 낱말 3,540개)을 그 구간까지의 낱말로 읽었을 때의 누적 비율이고, 「회화가 담은 낱말」은 그 구간 낱말 가운데 회화에 한 번이라도 나오는 비율입니다.</p>
+</section>
+
+<section>
+  <h2>누적 그래프</h2>
+  <div class="charts">
+    <figure class="panel"><figcaption>L0 포함 전체 누적</figcaption><svg id="c0" viewBox="0 0 860 300" role="img" aria-label="전체 누적 그래프"></svg><div class="tip" id="t0"></div></figure>
+    <figure class="panel"><figcaption>L0 제외 (나머지를 100%로)</figcaption><svg id="c1" viewBox="0 0 860 300" role="img" aria-label="L0 제외 누적 그래프"></svg><div class="tip" id="t1"></div></figure>
+    <figure class="panel"><figcaption>L0·L1 제외 (나머지를 100%로)</figcaption><svg id="c2" viewBox="0 0 860 300" role="img" aria-label="L0·L1 제외 누적 그래프"></svg><div class="tip" id="t2"></div></figure>
+  </div>
+  <p class="sub">세로선은 끊는 자리입니다. 그래프 위에 손가락이나 마우스를 올리면 그 순위의 낱말과 누적 값을 보여 줍니다.</p>
+</section>
+
+<section>
+  <h2>회화 단계별로 읽히는 비율</h2>
+  <div class="panel scroll"><table id="reg"></table></div>
+  <p class="sub">지금 앱의 회화 묶음별로, 각 구간까지의 낱말로 아는 낱말 비율(누적)입니다. 등장인물 이름은 뺐습니다.</p>
+</section>
+
+<section>
+  <h2>구간별 낱말 목록</h2>
+  <p class="sub">순위 · 낱말 · 한글 독음 · 뜻. 뜻은 지금 앱 단어표에 있는 1,500개 남짓만 들어 있고, 나머지는 단어 작성이 멈춰 있어 비워 두었습니다. 독음은 규칙으로 만든 것이라 외래어는 틀릴 수 있습니다. 목록은 5,000위까지만 싣습니다.</p>
+  <div id="lists" style="display:flex;flex-direction:column;gap:8px"></div>
+</section>
+
+<section>
+  <h2>이 표를 읽을 때 알아 둘 점</h2>
+  <ul>
+    <li>예전 표(11-03)는 지워져서 같은 방식으로 다시 셌습니다. 예전은 자막 28,337개·1억 2,746만 낱말이었고, 이번은 원어가 독일어가 아닌 합작 작품을 빼서 26,368개·1억 1,766만 낱말입니다.</li>
+    <li>예전 경계(원형+품사 단위로 89·130·317·1,084위)와 같은 방식으로 재면 이번 표는 96·146·379·1,285위입니다. 분석기가 달라서 생긴 차이로 봅니다.</li>
+    <li>이 표는 품사를 합쳐 원형 하나에 한 줄입니다. 사람·땅 이름, 외국어, 깨진 글자는 뺐습니다(전체 낱말의 4.0%).</li>
+    <li>자동 분석이라 활용형이 원형으로 묶이지 않고 따로 남은 줄이 일부 있습니다(예: gefällt, könnt). 뒤 순위일수록 많습니다.</li>
+  </ul>
+</section>
+</main>
+<script>
+const $=s=>document.querySelector(s), NS='http://www.w3.org/2000/svg', LV=['L0A','L0B','L1','L2','L3','L4'];
+const VN={top2000:'상위 2,000',top3000:'상위 3,000',top5000:'상위 5,000',whole:'표 전체'};
+const fmt=n=>n.toLocaleString('ko-KR');
+let D, cur='top5000', meth='vi';
+const key=()=>(meth==='vi'?'vi_':'')+cur;
+try{const s=localStorage.getItem('de-cliff-v'); if(s&&VN[s]) cur=s; const m=localStorage.getItem('de-cliff-m'); if(m==='old'||m==='vi') meth=m}catch(e){}
+function el(n,a,t){const e=document.createElementNS(NS,n);for(const k in a)e.setAttribute(k,a[k]);if(t!=null)e.textContent=t;return e}
+function sliceFor(v){return v==='whole'?{f:D.freq,total:D.total}:(()=>{const n=+v.slice(3),f=D.freq.slice(0,n);return{f,total:f.reduce((a,b)=>a+b,0)}})()}
+function chart(id,tipId,f,start,base,cuts,xmax){
+  const svg=$(id);svg.textContent='';const W=860,H=300,L=44,R=14,T=14,B=30,pw=W-L-R,ph=H-T-B;
+  const n=Math.min(xmax,f.length)-start; const cum=new Float64Array(n+1);let s=0;
+  for(let i=0;i<n;i++){s+=f[start+i];cum[i+1]=s/base*100}
+  const X=r=>L+(r-start)/n*pw, Y=p=>T+ph-p/100*ph;
+  for(const p of [0,20,40,60,80,100]){svg.append(el('line',{x1:L,x2:W-R,y1:Y(p),y2:Y(p),stroke:'var(--grid)','stroke-width':1}));svg.append(el('text',{x:L-6,y:Y(p)+4,'text-anchor':'end'},p+'%'))}
+  const step=[100,200,500,1000,2000,5000].find(q=>n/q<=8)||5000;
+  for(let r=Math.ceil((start+1)/step)*step;r<=start+n;r+=step)svg.append(el('text',{x:X(r),y:H-8,'text-anchor':'middle'},fmt(r)+'위'));
+  let d='M'+X(start)+' '+Y(0);const k=Math.max(1,Math.floor(n/600));
+  for(let i=1;i<=n;i+=(i<200?1:k))d+='L'+X(start+i).toFixed(1)+' '+Y(cum[i]).toFixed(1);
+  d+='L'+X(start+n).toFixed(1)+' '+Y(cum[n]).toFixed(1);
+  svg.append(el('path',{d:d+'L'+X(start+n)+' '+Y(0)+'Z',fill:'var(--accent-soft)',stroke:'none'}));
+  svg.append(el('path',{d,fill:'none',stroke:'var(--accent)','stroke-width':2,'stroke-linejoin':'round'}));
+  let lastx=-99;
+  cuts.forEach(c=>{if(c.to<=start||c.to>start+n)return;const x=X(c.to);svg.append(el('line',{x1:x,x2:x,y1:T,y2:T+ph,stroke:'var(--cut)','stroke-width':1.5,'stroke-dasharray':'4 3'}));
+    const dy=(x-lastx<46)?24:12;lastx=x;const t=el('text',{x:x+3,y:T+dy,fill:'var(--cut)'},c.level+' '+fmt(c.to));t.style.fill='var(--cut)';svg.append(t)});
+  const cross=el('line',{y1:T,y2:T+ph,stroke:'var(--ink)','stroke-width':1,opacity:0});const dot=el('circle',{r:4,fill:'var(--accent)',stroke:'var(--panel)','stroke-width':2,opacity:0});svg.append(cross,dot);
+  const hit=el('rect',{x:L,y:T,width:pw,height:ph,fill:'transparent'});svg.append(hit);
+  const tip=$(tipId);tip.textContent='';
+  const move=e=>{const b=svg.getBoundingClientRect(),px=((e.touches?e.touches[0].clientX:e.clientX)-b.left)/b.width*W;
+    let i=Math.round((px-L)/pw*n);i=Math.max(1,Math.min(n,i));const r=start+i,x=X(r),y=Y(cum[i]);
+    cross.setAttribute('x1',x);cross.setAttribute('x2',x);cross.setAttribute('opacity',.35);dot.setAttribute('cx',x);dot.setAttribute('cy',y);dot.setAttribute('opacity',1);
+    const w=D.words[r-1];tip.textContent=fmt(r)+'위'+(w?' '+w[0]+(w[2]?' ('+w[2]+')':''):'')+' · '+fmt(f[r-1])+'회 · 누적 '+cum[i].toFixed(1)+'%'};
+  hit.addEventListener('mousemove',move);hit.addEventListener('touchstart',move,{passive:true});hit.addEventListener('touchmove',move,{passive:true});
+  hit.addEventListener('mouseleave',()=>{cross.setAttribute('opacity',0);dot.setAttribute('opacity',0)});
+}
+function render(){
+  const V=D.variants[key()], {f,total}=sliceFor(cur);
+  document.querySelectorAll('#meth button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.m===meth));
+  document.querySelectorAll('#seg button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.v===cur));
+  let h='<tr><th>끊는 법</th><th>분모</th>'+LV.map(l=>'<th>'+l+' 끝</th>').join('')+'</tr>';
+  for(const m of ['vi','old'])for(const k of ['top2000','top3000','top5000','whole']){const c=(k===cur&&m===meth)?' class="pick"':'';
+    h+='<tr><td'+c+'>'+(m==='vi'?'베트남어 확정':'12-01')+'</td><td'+c+' style="text-align:left">'+VN[k]+'</td>'+D.variants[(m==='vi'?'vi_':'')+k].map(o=>'<td'+c+'>'+fmt(o.to)+'</td>').join('')+'</tr>'}
+  $('#cmp').innerHTML=h;
+  h='<tr><th>구간</th><th>빈도 순위</th><th>낱말 수</th><th>덮는 몫 (%p)</th><th>전체 누적 (%)</th><th>낱말 100개당 (%p)</th><th>회화에서 아는 낱말 (누적 %)</th><th>통째로 읽히는 줄 (누적 %)</th><th>회화가 담은 낱말 (%)</th></tr>';
+  for(const o of V)h+='<tr><td>'+o.level+'</td><td>'+fmt(o.from)+'~'+fmt(o.to)+'</td><td>'+fmt(o.words)+'</td><td>'+o.share.toFixed(2)+'</td><td>'+o.cum.toFixed(2)+'</td><td>'+o.per100.toFixed(2)+'</td><td>'+o.known.toFixed(1)+'</td><td>'+o.full_lines.toFixed(1)+'</td><td>'+o.held.toFixed(1)+'</td></tr>';
+  const last=V[5];h+='<tr><td>'+(meth==='vi'?'학습범위 밖':'L4 밖')+'</td><td>'+fmt(last.to+1)+'~</td><td>–</td><td>'+(100-last.cum).toFixed(2)+'</td><td>100.00</td><td>–</td><td>–</td><td>–</td><td>–</td></tr>';
+  $('#tbl').innerHTML=h;
+  const e=V.map(o=>o.to), sum=(a,b)=>{let s=0;for(let i=a;i<b;i++)s+=f[i];return s};
+  const xm=Math.min(f.length,Math.max(Math.round(e[5]*1.25),300));
+  chart('#c0','#t0',f,0,total,V,xm);
+  chart('#c1','#t1',f,e[1],total-sum(0,e[1]),V.slice(2),xm);
+  chart('#c2','#t2',f,e[2],total-sum(0,e[2]),V.slice(3),xm);
+  const box=$('#lists');box.textContent='';
+  for(const o of V){const d=document.createElement('details');const to=Math.min(o.to,D.words.length);
+    const s=document.createElement('summary');s.innerHTML=o.level+' <span>'+fmt(o.from)+'~'+fmt(o.to)+'위 · '+fmt(o.words)+'개'+(o.to>D.words.length?' (목록은 '+fmt(D.words.length)+'위까지)':'')+'</span>';d.append(s);
+    d.addEventListener('toggle',()=>{if(!d.open||d.dataset.done)return;d.dataset.done=1;const w=document.createElement('div');w.className='words';let t='';
+      for(let r=o.from;r<=to;r++){const x=D.words[r-1];t+='<div><i>'+r+'</i><b>'+x[0]+'</b><em>'+x[1]+(x[2]?' · '+x[2]:'')+'</em></div>'}
+      w.innerHTML=t||'<div>5,000위 밖이라 목록이 없습니다</div>';d.append(w)});
+    box.append(d)}
+}
+function regions(){
+  const NAME={R0:'왕초보',R1:'L1 초보',R2:'L2 중급',R3:'L3 고급',R4:'L4 최상급',R5:'절벽 밖'};
+  let h='<tr><th>회화 묶음</th><th>줄</th><th>낱말</th>'+LV.map(l=>'<th>'+l+' 까지</th>').join('')+'</tr>';
+  for(const k in D.by_region){const r=D.by_region[k];h+='<tr><td>'+NAME[k]+'</td><td>'+r.lines+'</td><td>'+fmt(r.tokens)+'</td>'+r.known.map(x=>'<td>'+x.toFixed(1)+'</td>').join('')+'</tr>'}
+  $('#reg').innerHTML=h;
+  const p=document.createElement('p');p.className='sub';p.textContent='이 표는 「표 전체」 분모·12-01 방식의 끝 순위(66·92·773·4,495·7,088·12,694위)로 잰 값입니다.';$('#reg').closest('section').append(p);
+}
+$('#seg').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;cur=b.dataset.v;try{localStorage.setItem('de-cliff-v',cur)}catch(_){ }render()});
+$('#meth').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;meth=b.dataset.m;try{localStorage.setItem('de-cliff-m',meth)}catch(_){ }render()});
+fetch('data.json').then(r=>r.json()).then(j=>{D=j;render();regions()}).catch(()=>{$('#tbl').innerHTML='<tr><td>자료를 불러오지 못했습니다. 페이지를 다시 열어 주세요.</td></tr>'});
+</script>
