@@ -128,7 +128,7 @@ class _EpisodePlayPaneState extends State<EpisodePlayPane> {
     return t.tl.replaceAll(RegExp(r'\([^)]*\)'), '').replaceAll(RegExp(r'\{[a-z_]+\}'), '').trim();
   }
 
-  String _gender(String sp) => d.voiceGender(sp); // 지금 회화는 화자 성별이 데이터에 정해져 있다(A 민준 남 · B 레나 여)
+  String _gender(String sp) => d.voiceGender(sp); // 지금 회화는 화자 성별이 데이터에 정해져 있다(A 학습자 · B 레나 여)
 
   @override
   Widget build(BuildContext context) {

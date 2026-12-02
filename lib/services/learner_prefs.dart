@@ -32,10 +32,13 @@ class LearnerPrefs {
   /// 화자 코드 → 목소리 성별. A = 학습자(프로필), C = 남성 조연, 그 밖(B·D) = 여성.
   static String voiceGender(String speaker) => speaker == 'A' ? gender.value : (speaker == 'C' ? 'male' : 'female');
 
-  /// 본문의 `{name}` 치환. 이름이 없으면 「○○」.
+  /// 이름을 정하지 않았을 때 쓰는 기본 이름 — 전 언어 남 Alex · 여 Stella(2026-12-02 사용자 「글로벌앱이야」, uk 전달).
+  static String get defaultName => isFemale ? 'Stella' : 'Alex';
+
+  /// 본문의 `{name}` 치환. 이름이 없으면 성별에 맞는 기본 이름(Alex·Stella).
   static String fill(String text, {bool ko = false}) {
     if (!text.contains('{')) return text;
-    final n = name.value.isNotEmpty ? name.value : '○○';
+    final n = name.value.isNotEmpty ? name.value : defaultName;
     return text.replaceAll('{name}', n).replaceAll(RegExp(r'\{(country|city|lang)\}'), '○○');
   }
 }

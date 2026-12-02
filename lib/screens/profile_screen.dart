@@ -163,7 +163,7 @@ class _LearnerSection extends StatelessWidget {
             _SettingItem(
                 icon: Icons.badge_outlined,
                 title: tr('이름'),
-                subtitle: name.isNotEmpty ? trf('{0} — 회화 속 「나」로 나와요', [name]) : tr('없음 — 회화에서 「○○」로 보여요'),
+                subtitle: name.isNotEmpty ? trf('{0} — 회화 속 「나」로 나와요', [name]) : trf('없음 — 회화에서 「{0}」로 보여요', [LearnerPrefs.defaultName]),
                 onTap: () => _editName(context)),
             _SettingItem(
                 icon: gender == 'female' ? Icons.face_3 : Icons.face,
