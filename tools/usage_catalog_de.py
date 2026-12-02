@@ -5,6 +5,7 @@
   회화: 편 id. 무료 = 커리큘럼 JSON 의 free 단계 dialogueIds(+ 옛 L1 이야기). 나머지 pro.
   언어감각: sense/<회 id>. 무료 = 앞에서 freeSenseLevels 급(빈 급 제외).
   문법 스텝: grammar/lesson<번호>. 무료 = 번호 순 앞에서 freeSteps 개.
+  자주 쓰는 문장: l0/day<일차>(20문장씩). 무료.
 회화·언어감각·문법이 늘거나 잠금 범위가 바뀌면 다시 내보내고 uk 세션에 알린다(올리기는 uk)."""
 import glob, json, os, re, sys
 R = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -27,6 +28,10 @@ for i, lv in enumerate(levels):
 ls = sorted((J(f) for f in glob.glob(f'{A}/grammar/lesson*.json')), key=lambda x: int(x['lesson']))
 for i, g in enumerate(ls):
     add(f"grammar/lesson{int(g['lesson'])}", 'free' if i < cur.get('freeSteps', 2) else 'pro', g.get('title', ''))
+
+n = sum(len(s['sentences']) for s in J(f'{A}/sentences/de_l0_sentences.json')['sets'])
+for d in range(1, -(-n // 20) + 1):
+    add(f'l0/day{d}', 'free', f'L0 자주 쓰는 문장 {d}일차')
 
 ok = re.compile(r'^[\w./:#-]{1,120}$', re.A)
 bad = [p['page'] for p in pages if not ok.match(p['page'])]

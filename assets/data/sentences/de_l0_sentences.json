@@ -1,0 +1,1487 @@
+{
+ "_meta": {
+  "what": "L0 자주 쓰는 문장 — 2026-12-02 게시(사용자 「리뷰없이 바로 게시」)",
+  "date": "2026-12-02",
+  "sentences": 233,
+  "l0_end_rank": 92,
+  "l0_words": 90,
+  "l0_covered": 90,
+  "l0_missing": [],
+  "excluded": {
+   "Musik": "음향 자막(대사 아님)",
+   "hab": "haben 의 활용형"
+  }
+ },
+ "sets": [
+  {
+   "id": "l0_1",
+   "title": "자주 쓰는 문장 1일차",
+   "sentences": [
+    {
+     "id": "s001",
+     "de": "Hallo!",
+     "rd": "할로!",
+     "ko": "안녕!"
+    },
+    {
+     "id": "s002",
+     "de": "Guten Morgen!",
+     "rd": "구텐 모르겐!",
+     "ko": "좋은 아침이에요!"
+    },
+    {
+     "id": "s003",
+     "de": "Guten Tag!",
+     "rd": "구텐 탁!",
+     "ko": "안녕하세요!"
+    },
+    {
+     "id": "s004",
+     "de": "Guten Abend!",
+     "rd": "구텐 아벤트!",
+     "ko": "좋은 저녁이에요!"
+    },
+    {
+     "id": "s005",
+     "de": "Tschüss, bis morgen!",
+     "rd": "취스, 비스 모르겐!",
+     "ko": "안녕, 내일 봐!"
+    },
+    {
+     "id": "s006",
+     "de": "Wie geht's?",
+     "rd": "비 게츠?",
+     "ko": "어떻게 지내?"
+    },
+    {
+     "id": "s007",
+     "de": "Wie geht es Ihnen?",
+     "rd": "비 게트 에스 이넨?",
+     "ko": "어떻게 지내세요?"
+    },
+    {
+     "id": "s008",
+     "de": "Mir geht es gut, danke.",
+     "rd": "미어 게트 에스 구트, 당케.",
+     "ko": "잘 지내요, 고마워요."
+    },
+    {
+     "id": "s009",
+     "de": "Und dir?",
+     "rd": "운트 디어?",
+     "ko": "너는?"
+    },
+    {
+     "id": "s010",
+     "de": "Danke schön!",
+     "rd": "당케 쇤!",
+     "ko": "정말 고마워요!"
+    },
+    {
+     "id": "s011",
+     "de": "Vielen Dank!",
+     "rd": "필렌 당크!",
+     "ko": "대단히 감사합니다!"
+    },
+    {
+     "id": "s012",
+     "de": "Bitte schön.",
+     "rd": "비테 쇤.",
+     "ko": "천만에요. / 여기 있어요."
+    },
+    {
+     "id": "s013",
+     "de": "Kein Problem.",
+     "rd": "카인 프로블렘.",
+     "ko": "문제없어."
+    },
+    {
+     "id": "s014",
+     "de": "Entschuldigung!",
+     "rd": "엔트슐디궁!",
+     "ko": "실례합니다! / 죄송해요!"
+    },
+    {
+     "id": "s015",
+     "de": "Tut mir leid.",
+     "rd": "투트 미어 라이트.",
+     "ko": "미안해."
+    },
+    {
+     "id": "s016",
+     "de": "Das macht nichts.",
+     "rd": "다스 마흐트 니히츠.",
+     "ko": "괜찮아, 별일 아니야."
+    },
+    {
+     "id": "s017",
+     "de": "Ja, klar.",
+     "rd": "야, 클라어.",
+     "ko": "응, 당연하지."
+    },
+    {
+     "id": "s018",
+     "de": "Nein, danke.",
+     "rd": "나인, 당케.",
+     "ko": "아니요, 괜찮아요."
+    },
+    {
+     "id": "s019",
+     "de": "Ja, bitte.",
+     "rd": "야, 비테.",
+     "ko": "네, 부탁해요."
+    },
+    {
+     "id": "s020",
+     "de": "Vielleicht.",
+     "rd": "필라이히트.",
+     "ko": "아마도."
+    }
+   ]
+  },
+  {
+   "id": "l0_2",
+   "title": "자주 쓰는 문장 2일차",
+   "sentences": [
+    {
+     "id": "s021",
+     "de": "Ich weiß nicht.",
+     "rd": "이히 바이스 니히트.",
+     "ko": "모르겠어."
+    },
+    {
+     "id": "s022",
+     "de": "Ich weiß es nicht mehr.",
+     "rd": "이히 바이스 에스 니히트 메어.",
+     "ko": "이제 기억이 안 나."
+    },
+    {
+     "id": "s023",
+     "de": "Das weiß ich auch nicht.",
+     "rd": "다스 바이스 이히 아우흐 니히트.",
+     "ko": "그건 나도 몰라."
+    },
+    {
+     "id": "s024",
+     "de": "Was ist das?",
+     "rd": "바스 이스트 다스?",
+     "ko": "이게 뭐야?"
+    },
+    {
+     "id": "s025",
+     "de": "Wer ist das?",
+     "rd": "베어 이스트 다스?",
+     "ko": "저 사람 누구야?"
+    },
+    {
+     "id": "s026",
+     "de": "Wo bist du?",
+     "rd": "보 비스트 두?",
+     "ko": "너 어디야?"
+    },
+    {
+     "id": "s027",
+     "de": "Wo ist er jetzt?",
+     "rd": "보 이스트 에어 예츠트?",
+     "ko": "그 사람 지금 어디 있어?"
+    },
+    {
+     "id": "s028",
+     "de": "Was machst du?",
+     "rd": "바스 마흐스트 두?",
+     "ko": "뭐 해?"
+    },
+    {
+     "id": "s029",
+     "de": "Was machst du da?",
+     "rd": "바스 마흐스트 두 다?",
+     "ko": "거기서 뭐 하는 거야?"
+    },
+    {
+     "id": "s030",
+     "de": "Was ist los?",
+     "rd": "바스 이스트 로스?",
+     "ko": "무슨 일이야?"
+    },
+    {
+     "id": "s031",
+     "de": "Was ist mit dir los?",
+     "rd": "바스 이스트 미트 디어 로스?",
+     "ko": "너 무슨 일 있어?"
+    },
+    {
+     "id": "s032",
+     "de": "Was soll das?",
+     "rd": "바스 졸 다스?",
+     "ko": "이게 무슨 짓이야?"
+    },
+    {
+     "id": "s033",
+     "de": "Was willst du?",
+     "rd": "바스 빌스트 두?",
+     "ko": "뭘 원해?"
+    },
+    {
+     "id": "s034",
+     "de": "Was willst du von mir?",
+     "rd": "바스 빌스트 두 폰 미어?",
+     "ko": "나한테 뭘 바라는 거야?"
+    },
+    {
+     "id": "s035",
+     "de": "Was hast du gesagt?",
+     "rd": "바스 하스트 두 게작트?",
+     "ko": "뭐라고 했어?"
+    },
+    {
+     "id": "s036",
+     "de": "Warum nicht?",
+     "rd": "바룸 니히트?",
+     "ko": "왜 안 돼?"
+    },
+    {
+     "id": "s037",
+     "de": "Aber warum?",
+     "rd": "아버 바룸?",
+     "ko": "근데 왜?"
+    },
+    {
+     "id": "s038",
+     "de": "Ja, aber nicht jetzt.",
+     "rd": "야, 아버 니히트 예츠트.",
+     "ko": "응, 근데 지금은 말고."
+    },
+    {
+     "id": "s039",
+     "de": "Das ist schön, aber ich habe keine Zeit.",
+     "rd": "다스 이스트 쇤, 아버 이히 하베 카이네 차이트.",
+     "ko": "좋긴 한데, 나 시간이 없어."
+    },
+    {
+     "id": "s040",
+     "de": "Warum sagst du das?",
+     "rd": "바룸 작스트 두 다스?",
+     "ko": "왜 그런 말을 해?"
+    }
+   ]
+  },
+  {
+   "id": "l0_3",
+   "title": "자주 쓰는 문장 3일차",
+   "sentences": [
+    {
+     "id": "s041",
+     "de": "Wie bitte?",
+     "rd": "비 비테?",
+     "ko": "뭐라고요?"
+    },
+    {
+     "id": "s042",
+     "de": "Wie heißt du?",
+     "rd": "비 하이스트 두?",
+     "ko": "이름이 뭐야?"
+    },
+    {
+     "id": "s043",
+     "de": "Ich heiße {name}.",
+     "rd": "이히 하이세 {name}.",
+     "ko": "내 이름은 {name}(이)야."
+    },
+    {
+     "id": "s044",
+     "de": "Ich komme aus Korea.",
+     "rd": "이히 코메 아우스 코레아.",
+     "ko": "나는 한국에서 왔어."
+    },
+    {
+     "id": "s045",
+     "de": "Woher kommst du?",
+     "rd": "보헤어 콤스트 두?",
+     "ko": "어디에서 왔어?"
+    },
+    {
+     "id": "s046",
+     "de": "Ich bin hier.",
+     "rd": "이히 빈 히어.",
+     "ko": "나 여기 있어."
+    },
+    {
+     "id": "s047",
+     "de": "Ich bin gleich da.",
+     "rd": "이히 빈 글라이히 다.",
+     "ko": "금방 갈게."
+    },
+    {
+     "id": "s048",
+     "de": "Ich bin schon da.",
+     "rd": "이히 빈 숀 다.",
+     "ko": "나 벌써 왔어."
+    },
+    {
+     "id": "s049",
+     "de": "Ich komme gleich.",
+     "rd": "이히 코메 글라이히.",
+     "ko": "곧 갈게."
+    },
+    {
+     "id": "s050",
+     "de": "Ich komme mit.",
+     "rd": "이히 코메 미트.",
+     "ko": "나도 같이 갈게."
+    },
+    {
+     "id": "s051",
+     "de": "Komm mal her!",
+     "rd": "콤 말 헤어!",
+     "ko": "이리 좀 와 봐!"
+    },
+    {
+     "id": "s052",
+     "de": "Komm, wir gehen.",
+     "rd": "콤, 비어 게엔.",
+     "ko": "자, 가자."
+    },
+    {
+     "id": "s053",
+     "de": "Ich muss jetzt gehen.",
+     "rd": "이히 무스 예츠트 게엔.",
+     "ko": "나 이제 가야 해."
+    },
+    {
+     "id": "s054",
+     "de": "Wir müssen gehen.",
+     "rd": "비어 뮈센 게엔.",
+     "ko": "우리 가야 해."
+    },
+    {
+     "id": "s055",
+     "de": "Ich gehe nach Hause.",
+     "rd": "이히 게에 나흐 하우제.",
+     "ko": "나 집에 가."
+    },
+    {
+     "id": "s056",
+     "de": "Gehen wir?",
+     "rd": "게엔 비어?",
+     "ko": "갈까?"
+    },
+    {
+     "id": "s057",
+     "de": "Wohin gehst du?",
+     "rd": "보힌 게스트 두?",
+     "ko": "어디 가?"
+    },
+    {
+     "id": "s058",
+     "de": "Ich habe keine Zeit.",
+     "rd": "이히 하베 카이네 차이트.",
+     "ko": "나 시간 없어."
+    },
+    {
+     "id": "s059",
+     "de": "Ich habe keine Ahnung.",
+     "rd": "이히 하베 카이네 아눙.",
+     "ko": "전혀 모르겠어."
+    },
+    {
+     "id": "s060",
+     "de": "Ich habe Hunger.",
+     "rd": "이히 하베 훙어.",
+     "ko": "배고파."
+    }
+   ]
+  },
+  {
+   "id": "l0_4",
+   "title": "자주 쓰는 문장 4일차",
+   "sentences": [
+    {
+     "id": "s061",
+     "de": "Ich habe es dir doch gesagt.",
+     "rd": "이히 하베 에스 디어 도흐 게작트.",
+     "ko": "내가 말했잖아."
+    },
+    {
+     "id": "s062",
+     "de": "Ich habe es nicht so gemeint.",
+     "rd": "이히 하베 에스 니히트 조 게마인트.",
+     "ko": "그런 뜻이 아니었어."
+    },
+    {
+     "id": "s063",
+     "de": "Hast du Zeit?",
+     "rd": "하스트 두 차이트?",
+     "ko": "시간 있어?"
+    },
+    {
+     "id": "s064",
+     "de": "Hast du das gesehen?",
+     "rd": "하스트 두 다스 게젠?",
+     "ko": "그거 봤어?"
+    },
+    {
+     "id": "s065",
+     "de": "Das habe ich nicht gesagt.",
+     "rd": "다스 하베 이히 니히트 게작트.",
+     "ko": "난 그런 말 안 했어."
+    },
+    {
+     "id": "s066",
+     "de": "Das ist gut.",
+     "rd": "다스 이스트 구트.",
+     "ko": "그거 좋네."
+    },
+    {
+     "id": "s067",
+     "de": "Das ist sehr gut.",
+     "rd": "다스 이스트 제어 구트.",
+     "ko": "아주 좋아."
+    },
+    {
+     "id": "s068",
+     "de": "Das ist nicht gut.",
+     "rd": "다스 이스트 니히트 구트.",
+     "ko": "그건 좋지 않아."
+    },
+    {
+     "id": "s069",
+     "de": "Das ist ganz schön viel.",
+     "rd": "다스 이스트 간츠 쇤 필.",
+     "ko": "그거 꽤 많네."
+    },
+    {
+     "id": "s070",
+     "de": "Das ist nicht so einfach.",
+     "rd": "다스 이스트 니히트 조 아인파흐.",
+     "ko": "그게 그렇게 쉽지 않아."
+    },
+    {
+     "id": "s071",
+     "de": "Das ist mir egal.",
+     "rd": "다스 이스트 미어 에갈.",
+     "ko": "난 상관없어."
+    },
+    {
+     "id": "s072",
+     "de": "Das ist alles.",
+     "rd": "다스 이스트 알레스.",
+     "ko": "그게 전부야."
+    },
+    {
+     "id": "s073",
+     "de": "Das ist doch nicht wahr!",
+     "rd": "다스 이스트 도흐 니히트 바어!",
+     "ko": "그럴 리가 없어!"
+    },
+    {
+     "id": "s074",
+     "de": "Das ist mein Mann.",
+     "rd": "다스 이스트 마인 만.",
+     "ko": "이쪽은 제 남편이에요."
+    },
+    {
+     "id": "s075",
+     "de": "Das ist meine Frau.",
+     "rd": "다스 이스트 마이네 프라우.",
+     "ko": "이쪽은 제 아내예요."
+    },
+    {
+     "id": "s076",
+     "de": "Das ist für dich.",
+     "rd": "다스 이스트 퓌어 디히.",
+     "ko": "이건 널 위한 거야."
+    },
+    {
+     "id": "s077",
+     "de": "Das ist von mir.",
+     "rd": "다스 이스트 폰 미어.",
+     "ko": "이건 내가 주는 거야."
+    },
+    {
+     "id": "s078",
+     "de": "Das kann nicht sein.",
+     "rd": "다스 칸 니히트 자인.",
+     "ko": "그럴 리 없어."
+    },
+    {
+     "id": "s079",
+     "de": "Das kann ich nicht.",
+     "rd": "다스 칸 이히 니히트.",
+     "ko": "난 그거 못 해."
+    },
+    {
+     "id": "s080",
+     "de": "Das kann man so nicht sagen.",
+     "rd": "다스 칸 만 조 니히트 자겐.",
+     "ko": "그렇게 말할 수는 없지."
+    }
+   ]
+  },
+  {
+   "id": "l0_5",
+   "title": "자주 쓰는 문장 5일차",
+   "sentences": [
+    {
+     "id": "s081",
+     "de": "Das geht nicht.",
+     "rd": "다스 게트 니히트.",
+     "ko": "그건 안 돼."
+    },
+    {
+     "id": "s082",
+     "de": "Das geht schon.",
+     "rd": "다스 게트 숀.",
+     "ko": "그 정도는 괜찮아."
+    },
+    {
+     "id": "s083",
+     "de": "Das mache ich.",
+     "rd": "다스 마헤 이히.",
+     "ko": "그건 내가 할게."
+    },
+    {
+     "id": "s084",
+     "de": "Das machen wir so.",
+     "rd": "다스 마헨 비어 조.",
+     "ko": "그렇게 하자."
+    },
+    {
+     "id": "s085",
+     "de": "Das will ich nicht.",
+     "rd": "다스 빌 이히 니히트.",
+     "ko": "난 그러고 싶지 않아."
+    },
+    {
+     "id": "s086",
+     "de": "Das wird schon wieder.",
+     "rd": "다스 비어트 숀 비더.",
+     "ko": "다시 괜찮아질 거야."
+    },
+    {
+     "id": "s087",
+     "de": "Das sehe ich auch so.",
+     "rd": "다스 제에 이히 아우흐 조.",
+     "ko": "나도 그렇게 생각해."
+    },
+    {
+     "id": "s088",
+     "de": "Das sagst du immer.",
+     "rd": "다스 작스트 두 이머.",
+     "ko": "넌 항상 그렇게 말하잖아."
+    },
+    {
+     "id": "s089",
+     "de": "Es ist schon gut.",
+     "rd": "에스 이스트 숀 구트.",
+     "ko": "이제 됐어, 괜찮아."
+    },
+    {
+     "id": "s090",
+     "de": "Es geht mir nicht gut.",
+     "rd": "에스 게트 미어 니히트 구트.",
+     "ko": "나 몸이 안 좋아."
+    },
+    {
+     "id": "s091",
+     "de": "Es tut mir sehr leid.",
+     "rd": "에스 투트 미어 제어 라이트.",
+     "ko": "정말 미안해요."
+    },
+    {
+     "id": "s092",
+     "de": "Es gibt ein Problem.",
+     "rd": "에스 깁트 아인 프로블렘.",
+     "ko": "문제가 하나 있어."
+    },
+    {
+     "id": "s093",
+     "de": "Es gibt nichts mehr.",
+     "rd": "에스 깁트 니히츠 메어.",
+     "ko": "이제 아무것도 없어."
+    },
+    {
+     "id": "s094",
+     "de": "Es ist noch nicht zu spät.",
+     "rd": "에스 이스트 노흐 니히트 추 슈페트.",
+     "ko": "아직 늦지 않았어."
+    },
+    {
+     "id": "s095",
+     "de": "Es ist alles in Ordnung.",
+     "rd": "에스 이스트 알레스 인 오르드눙.",
+     "ko": "다 괜찮아."
+    },
+    {
+     "id": "s096",
+     "de": "Alles gut?",
+     "rd": "알레스 구트?",
+     "ko": "다 괜찮아?"
+    },
+    {
+     "id": "s097",
+     "de": "Alles klar.",
+     "rd": "알레스 클라어.",
+     "ko": "알겠어."
+    },
+    {
+     "id": "s098",
+     "de": "Ist alles in Ordnung?",
+     "rd": "이스트 알레스 인 오르드눙?",
+     "ko": "다 괜찮은 거야?"
+    },
+    {
+     "id": "s099",
+     "de": "Ist das dein Ernst?",
+     "rd": "이스트 다스 다인 에른스트?",
+     "ko": "너 진심이야?"
+    },
+    {
+     "id": "s100",
+     "de": "Ist das für mich?",
+     "rd": "이스트 다스 퓌어 미히?",
+     "ko": "이거 나 주는 거야?"
+    }
+   ]
+  },
+  {
+   "id": "l0_6",
+   "title": "자주 쓰는 문장 6일차",
+   "sentences": [
+    {
+     "id": "s101",
+     "de": "Ist da noch wer?",
+     "rd": "이스트 다 노흐 베어?",
+     "ko": "거기 누구 더 있어?"
+    },
+    {
+     "id": "s102",
+     "de": "Bist du noch da?",
+     "rd": "비스트 두 노흐 다?",
+     "ko": "아직 거기 있어?"
+    },
+    {
+     "id": "s103",
+     "de": "Bist du dir sicher?",
+     "rd": "비스트 두 디어 지허?",
+     "ko": "확실해?"
+    },
+    {
+     "id": "s104",
+     "de": "Sind Sie Herr Müller?",
+     "rd": "진트 지 헤어 뮐러?",
+     "ko": "뮐러 씨 되세요?"
+    },
+    {
+     "id": "s105",
+     "de": "Wer sind Sie?",
+     "rd": "베어 진트 지?",
+     "ko": "누구세요?"
+    },
+    {
+     "id": "s106",
+     "de": "Ich bin mir nicht sicher.",
+     "rd": "이히 빈 미어 니히트 지허.",
+     "ko": "잘 모르겠어, 확신이 안 서."
+    },
+    {
+     "id": "s107",
+     "de": "Ich bin so müde.",
+     "rd": "이히 빈 조 뮈데.",
+     "ko": "나 너무 피곤해."
+    },
+    {
+     "id": "s108",
+     "de": "Ich bin auch dabei.",
+     "rd": "이히 빈 아우흐 다바이.",
+     "ko": "나도 낄게."
+    },
+    {
+     "id": "s109",
+     "de": "Ich bin für dich da.",
+     "rd": "이히 빈 퓌어 디히 다.",
+     "ko": "내가 네 곁에 있을게."
+    },
+    {
+     "id": "s110",
+     "de": "Ich kann nicht mehr.",
+     "rd": "이히 칸 니히트 메어.",
+     "ko": "더는 못 하겠어."
+    },
+    {
+     "id": "s111",
+     "de": "Ich kann das nicht machen.",
+     "rd": "이히 칸 다스 니히트 마헨.",
+     "ko": "난 그렇게 못 해."
+    },
+    {
+     "id": "s112",
+     "de": "Ich kann dich nicht sehen.",
+     "rd": "이히 칸 디히 니히트 제엔.",
+     "ko": "네가 안 보여."
+    },
+    {
+     "id": "s113",
+     "de": "Kann ich dir helfen?",
+     "rd": "칸 이히 디어 헬펜?",
+     "ko": "도와줄까?"
+    },
+    {
+     "id": "s114",
+     "de": "Kann ich mal sehen?",
+     "rd": "칸 이히 말 제엔?",
+     "ko": "좀 봐도 돼?"
+    },
+    {
+     "id": "s115",
+     "de": "Können Sie mir helfen?",
+     "rd": "쾨넨 지 미어 헬펜?",
+     "ko": "저 좀 도와주실 수 있어요?"
+    },
+    {
+     "id": "s116",
+     "de": "Können wir jetzt gehen?",
+     "rd": "쾨넨 비어 예츠트 게엔?",
+     "ko": "우리 이제 가도 돼?"
+    },
+    {
+     "id": "s117",
+     "de": "Kannst du das noch mal sagen?",
+     "rd": "칸스트 두 다스 노흐 말 자겐?",
+     "ko": "다시 한 번 말해 줄래?"
+    },
+    {
+     "id": "s118",
+     "de": "Kannst du mir das geben?",
+     "rd": "칸스트 두 미어 다스 게벤?",
+     "ko": "그거 나한테 줄 수 있어?"
+    },
+    {
+     "id": "s119",
+     "de": "Ich will nach Hause.",
+     "rd": "이히 빌 나흐 하우제.",
+     "ko": "집에 가고 싶어."
+    },
+    {
+     "id": "s120",
+     "de": "Ich will nur wissen, warum.",
+     "rd": "이히 빌 누어 비센, 바룸.",
+     "ko": "그냥 이유를 알고 싶어."
+    }
+   ]
+  },
+  {
+   "id": "l0_7",
+   "title": "자주 쓰는 문장 7일차",
+   "sentences": [
+    {
+     "id": "s121",
+     "de": "Ich will es nicht wissen.",
+     "rd": "이히 빌 에스 니히트 비센.",
+     "ko": "알고 싶지 않아."
+    },
+    {
+     "id": "s122",
+     "de": "Ich will mit dir gehen.",
+     "rd": "이히 빌 미트 디어 게엔.",
+     "ko": "너랑 같이 가고 싶어."
+    },
+    {
+     "id": "s123",
+     "de": "Willst du mitkommen?",
+     "rd": "빌스트 두 미트코멘?",
+     "ko": "같이 갈래?"
+    },
+    {
+     "id": "s124",
+     "de": "Wollen wir was machen?",
+     "rd": "볼렌 비어 바스 마헨?",
+     "ko": "우리 뭐 좀 할까?"
+    },
+    {
+     "id": "s125",
+     "de": "Wir wollen nur mit Ihnen reden.",
+     "rd": "비어 볼렌 누어 미트 이넨 레덴.",
+     "ko": "저희는 그냥 당신과 얘기하고 싶을 뿐이에요."
+    },
+    {
+     "id": "s126",
+     "de": "Was soll ich machen?",
+     "rd": "바스 졸 이히 마헨?",
+     "ko": "나 어떻게 해야 해?"
+    },
+    {
+     "id": "s127",
+     "de": "Was soll ich sagen?",
+     "rd": "바스 졸 이히 자겐?",
+     "ko": "뭐라고 말해야 할까?"
+    },
+    {
+     "id": "s128",
+     "de": "Was sollen wir jetzt tun?",
+     "rd": "바스 졸렌 비어 예츠트 툰?",
+     "ko": "우리 이제 어떻게 해야 해?"
+    },
+    {
+     "id": "s129",
+     "de": "Soll ich dir was sagen?",
+     "rd": "졸 이히 디어 바스 자겐?",
+     "ko": "내가 한마디 해 줄까?"
+    },
+    {
+     "id": "s130",
+     "de": "Du sollst nicht immer alles wissen wollen.",
+     "rd": "두 졸스트 니히트 이머 알레스 비센 볼렌.",
+     "ko": "뭐든 다 알려고 하지 마."
+    },
+    {
+     "id": "s131",
+     "de": "Was kann ich für Sie tun?",
+     "rd": "바스 칸 이히 퓌어 지 툰?",
+     "ko": "무엇을 도와드릴까요?"
+    },
+    {
+     "id": "s132",
+     "de": "Was hast du jetzt vor?",
+     "rd": "바스 하스트 두 예츠트 포어?",
+     "ko": "이제 뭐 할 거야?"
+    },
+    {
+     "id": "s133",
+     "de": "Was gibt es?",
+     "rd": "바스 깁트 에스?",
+     "ko": "무슨 일이야?"
+    },
+    {
+     "id": "s134",
+     "de": "Was gibt es denn da zu sehen?",
+     "rd": "바스 깁트 에스 덴 다 추 제엔?",
+     "ko": "거기 뭐 볼 게 있다고?"
+    },
+    {
+     "id": "s135",
+     "de": "Was ist denn hier los?",
+     "rd": "바스 이스트 덴 히어 로스?",
+     "ko": "여기 대체 무슨 일이야?"
+    },
+    {
+     "id": "s136",
+     "de": "Wer hat das gesagt?",
+     "rd": "베어 하트 다스 게작트?",
+     "ko": "누가 그렇게 말했어?"
+    },
+    {
+     "id": "s137",
+     "de": "Wer hat dir das gegeben?",
+     "rd": "베어 하트 디어 다스 게게벤?",
+     "ko": "누가 너한테 그걸 줬어?"
+    },
+    {
+     "id": "s138",
+     "de": "Wer kommt noch?",
+     "rd": "베어 콤트 노흐?",
+     "ko": "누가 또 와?"
+    },
+    {
+     "id": "s139",
+     "de": "Wie macht man das?",
+     "rd": "비 마흐트 만 다스?",
+     "ko": "그건 어떻게 해?"
+    },
+    {
+     "id": "s140",
+     "de": "Wie soll ich das wissen?",
+     "rd": "비 졸 이히 다스 비센?",
+     "ko": "내가 그걸 어떻게 알아?"
+    }
+   ]
+  },
+  {
+   "id": "l0_8",
+   "title": "자주 쓰는 문장 8일차",
+   "sentences": [
+    {
+     "id": "s141",
+     "de": "Wie sieht es aus?",
+     "rd": "비 지트 에스 아우스?",
+     "ko": "상황이 어때?"
+    },
+    {
+     "id": "s142",
+     "de": "Du siehst gut aus.",
+     "rd": "두 지스트 구트 아우스.",
+     "ko": "너 좋아 보인다."
+    },
+    {
+     "id": "s143",
+     "de": "Du hast recht.",
+     "rd": "두 하스트 레히트.",
+     "ko": "네 말이 맞아."
+    },
+    {
+     "id": "s144",
+     "de": "Du bist dran.",
+     "rd": "두 비스트 드란.",
+     "ko": "네 차례야."
+    },
+    {
+     "id": "s145",
+     "de": "Du machst das sehr gut.",
+     "rd": "두 마흐스트 다스 제어 구트.",
+     "ko": "너 아주 잘하고 있어."
+    },
+    {
+     "id": "s146",
+     "de": "Du kannst es mir sagen.",
+     "rd": "두 칸스트 에스 미어 자겐.",
+     "ko": "나한테 말해도 돼."
+    },
+    {
+     "id": "s147",
+     "de": "Du kannst jetzt gehen.",
+     "rd": "두 칸스트 예츠트 게엔.",
+     "ko": "이제 가도 돼."
+    },
+    {
+     "id": "s148",
+     "de": "Du weißt doch, wie er ist.",
+     "rd": "두 바이스트 도흐, 비 에어 이스트.",
+     "ko": "그 사람 어떤지 너도 알잖아."
+    },
+    {
+     "id": "s149",
+     "de": "Du musst mir nichts sagen.",
+     "rd": "두 무스트 미어 니히츠 자겐.",
+     "ko": "나한테 아무 말 안 해도 돼."
+    },
+    {
+     "id": "s150",
+     "de": "Sag mal, was machst du hier?",
+     "rd": "작 말, 바스 마흐스트 두 히어?",
+     "ko": "있잖아, 너 여기서 뭐 해?"
+    },
+    {
+     "id": "s151",
+     "de": "Sag es mir, bitte.",
+     "rd": "작 에스 미어, 비테.",
+     "ko": "나한테 말해 줘, 부탁이야."
+    },
+    {
+     "id": "s152",
+     "de": "Sag doch was!",
+     "rd": "작 도흐 바스!",
+     "ko": "뭐라고 말 좀 해 봐!"
+    },
+    {
+     "id": "s153",
+     "de": "Gib mir das mal.",
+     "rd": "깁 미어 다스 말.",
+     "ko": "그것 좀 줘 봐."
+    },
+    {
+     "id": "s154",
+     "de": "Gib mir noch ein bisschen Zeit.",
+     "rd": "깁 미어 노흐 아인 비스헨 차이트.",
+     "ko": "시간을 조금만 더 줘."
+    },
+    {
+     "id": "s155",
+     "de": "Mach dir keine Sorgen.",
+     "rd": "마흐 디어 카이네 조르겐.",
+     "ko": "걱정하지 마."
+    },
+    {
+     "id": "s156",
+     "de": "Mach schon!",
+     "rd": "마흐 숀!",
+     "ko": "얼른 해!"
+    },
+    {
+     "id": "s157",
+     "de": "Mach das nicht noch mal!",
+     "rd": "마흐 다스 니히트 노흐 말!",
+     "ko": "다시는 그러지 마!"
+    },
+    {
+     "id": "s158",
+     "de": "Sieh mal!",
+     "rd": "지 말!",
+     "ko": "이것 좀 봐!"
+    },
+    {
+     "id": "s159",
+     "de": "Geh nicht!",
+     "rd": "게 니히트!",
+     "ko": "가지 마!"
+    },
+    {
+     "id": "s160",
+     "de": "Lass mich in Ruhe!",
+     "rd": "라스 미히 인 루에!",
+     "ko": "나 좀 내버려 둬!"
+    }
+   ]
+  },
+  {
+   "id": "l0_9",
+   "title": "자주 쓰는 문장 9일차",
+   "sentences": [
+    {
+     "id": "s161",
+     "de": "Warte mal!",
+     "rd": "바르테 말!",
+     "ko": "잠깐만!"
+    },
+    {
+     "id": "s162",
+     "de": "Moment mal.",
+     "rd": "모멘트 말.",
+     "ko": "잠깐만요."
+    },
+    {
+     "id": "s163",
+     "de": "Noch nicht.",
+     "rd": "노흐 니히트.",
+     "ko": "아직 아니야."
+    },
+    {
+     "id": "s164",
+     "de": "Noch mal, bitte.",
+     "rd": "노흐 말, 비테.",
+     "ko": "한 번 더 부탁해요."
+    },
+    {
+     "id": "s165",
+     "de": "Schon gut.",
+     "rd": "숀 구트.",
+     "ko": "됐어, 괜찮아."
+    },
+    {
+     "id": "s166",
+     "de": "Na gut.",
+     "rd": "나 구트.",
+     "ko": "그래, 좋아."
+    },
+    {
+     "id": "s167",
+     "de": "Na und?",
+     "rd": "나 운트?",
+     "ko": "그래서 뭐?"
+    },
+    {
+     "id": "s168",
+     "de": "Ach so!",
+     "rd": "아흐 조!",
+     "ko": "아, 그렇구나!"
+    },
+    {
+     "id": "s169",
+     "de": "Genau.",
+     "rd": "게나우.",
+     "ko": "맞아, 바로 그거야."
+    },
+    {
+     "id": "s170",
+     "de": "Stimmt.",
+     "rd": "슈팀트.",
+     "ko": "맞아."
+    },
+    {
+     "id": "s171",
+     "de": "Natürlich.",
+     "rd": "나튀얼리히.",
+     "ko": "물론이지."
+    },
+    {
+     "id": "s172",
+     "de": "Immer noch?",
+     "rd": "이머 노흐?",
+     "ko": "아직도?"
+    },
+    {
+     "id": "s173",
+     "de": "Nicht schon wieder!",
+     "rd": "니히트 숀 비더!",
+     "ko": "또야? 제발!"
+    },
+    {
+     "id": "s174",
+     "de": "Wieder mal zu spät.",
+     "rd": "비더 말 추 슈페트.",
+     "ko": "또 늦었네."
+    },
+    {
+     "id": "s175",
+     "de": "Wir sehen uns!",
+     "rd": "비어 제엔 운스!",
+     "ko": "또 보자!"
+    },
+    {
+     "id": "s176",
+     "de": "Wir sehen uns dann morgen.",
+     "rd": "비어 제엔 운스 단 모르겐.",
+     "ko": "그럼 내일 봐."
+    },
+    {
+     "id": "s177",
+     "de": "Wir machen das schon.",
+     "rd": "비어 마헨 다스 숀.",
+     "ko": "우리가 알아서 할게."
+    },
+    {
+     "id": "s178",
+     "de": "Wir haben es gleich.",
+     "rd": "비어 하벤 에스 글라이히.",
+     "ko": "금방 끝나."
+    },
+    {
+     "id": "s179",
+     "de": "Wir sind gleich wieder da.",
+     "rd": "비어 진트 글라이히 비더 다.",
+     "ko": "우리 금방 돌아올게."
+    },
+    {
+     "id": "s180",
+     "de": "Wir können es ja mal machen.",
+     "rd": "비어 쾨넨 에스 야 말 마헨.",
+     "ko": "한번 해 볼 수는 있지."
+    }
+   ]
+  },
+  {
+   "id": "l0_10",
+   "title": "자주 쓰는 문장 10일차",
+   "sentences": [
+    {
+     "id": "s181",
+     "de": "Sie ist nicht da.",
+     "rd": "지 이스트 니히트 다.",
+     "ko": "그 여자는 여기 없어."
+    },
+    {
+     "id": "s182",
+     "de": "Sie kommt gleich wieder.",
+     "rd": "지 콤트 글라이히 비더.",
+     "ko": "그 여자 금방 다시 올 거야."
+    },
+    {
+     "id": "s183",
+     "de": "Sie hat es mir gesagt.",
+     "rd": "지 하트 에스 미어 게작트.",
+     "ko": "그 여자가 나한테 말해 줬어."
+    },
+    {
+     "id": "s184",
+     "de": "Er ist ein guter Mann.",
+     "rd": "에어 이스트 아인 구터 만.",
+     "ko": "그 사람은 좋은 남자야."
+    },
+    {
+     "id": "s185",
+     "de": "Er hat es nicht so gemeint.",
+     "rd": "에어 하트 에스 니히트 조 게마인트.",
+     "ko": "그 사람은 그런 뜻이 아니었어."
+    },
+    {
+     "id": "s186",
+     "de": "Er will dich sehen.",
+     "rd": "에어 빌 디히 제엔.",
+     "ko": "그 사람이 널 보고 싶어 해."
+    },
+    {
+     "id": "s187",
+     "de": "Ich sehe ihn nicht.",
+     "rd": "이히 제에 인 니히트.",
+     "ko": "그 사람이 안 보여."
+    },
+    {
+     "id": "s188",
+     "de": "Ich gebe es ihm morgen.",
+     "rd": "이히 게베 에스 임 모르겐.",
+     "ko": "내일 그 사람에게 줄게."
+    },
+    {
+     "id": "s189",
+     "de": "Ich sage es ihnen.",
+     "rd": "이히 자게 에스 이넨.",
+     "ko": "그 사람들한테 말할게."
+    },
+    {
+     "id": "s190",
+     "de": "Kommt ihr mit uns?",
+     "rd": "콤트 이어 미트 운스?",
+     "ko": "너희 우리랑 같이 갈래?"
+    },
+    {
+     "id": "s191",
+     "de": "Wo wart ihr denn?",
+     "rd": "보 바어트 이어 덴?",
+     "ko": "너희 대체 어디 있었어?"
+    },
+    {
+     "id": "s192",
+     "de": "Ist das euer Ernst?",
+     "rd": "이스트 다스 오이어 에른스트?",
+     "ko": "너희 진심이야?"
+    },
+    {
+     "id": "s193",
+     "de": "Was macht ihr da?",
+     "rd": "바스 마흐트 이어 다?",
+     "ko": "너희 거기서 뭐 해?"
+    },
+    {
+     "id": "s194",
+     "de": "Wenn du willst, komme ich mit.",
+     "rd": "벤 두 빌스트, 코메 이히 미트.",
+     "ko": "네가 원하면 같이 갈게."
+    },
+    {
+     "id": "s195",
+     "de": "Wenn es geht, dann morgen.",
+     "rd": "벤 에스 게트, 단 모르겐.",
+     "ko": "가능하면 내일로 하자."
+    },
+    {
+     "id": "s196",
+     "de": "Ich weiß, dass du es gut meinst.",
+     "rd": "이히 바이스, 다스 두 에스 구트 마인스트.",
+     "ko": "네가 좋은 뜻으로 그러는 거 알아."
+    },
+    {
+     "id": "s197",
+     "de": "Ich wusste nicht, dass du hier bist.",
+     "rd": "이히 부스테 니히트, 다스 두 히어 비스트.",
+     "ko": "네가 여기 있는 줄 몰랐어."
+    },
+    {
+     "id": "s198",
+     "de": "Ich glaube, das ist keine gute Idee.",
+     "rd": "이히 글라우베, 다스 이스트 카이네 구테 이데.",
+     "ko": "그건 좋은 생각이 아닌 것 같아."
+    },
+    {
+     "id": "s199",
+     "de": "Ich habe mehr als du.",
+     "rd": "이히 하베 메어 알스 두.",
+     "ko": "내가 너보다 더 많이 가졌어."
+    },
+    {
+     "id": "s200",
+     "de": "Das ist mehr als genug.",
+     "rd": "다스 이스트 메어 알스 게누크.",
+     "ko": "그 정도면 충분하고도 남아."
+    }
+   ]
+  },
+  {
+   "id": "l0_11",
+   "title": "자주 쓰는 문장 11일차",
+   "sentences": [
+    {
+     "id": "s201",
+     "de": "Er oder ich?",
+     "rd": "에어 오더 이히?",
+     "ko": "그 사람이야, 나야?"
+    },
+    {
+     "id": "s202",
+     "de": "Mit oder ohne Zucker?",
+     "rd": "미트 오더 오네 추커?",
+     "ko": "설탕 넣을까, 뺄까?"
+    },
+    {
+     "id": "s203",
+     "de": "Um was geht es?",
+     "rd": "움 바스 게트 에스?",
+     "ko": "무슨 일 때문이야?"
+    },
+    {
+     "id": "s204",
+     "de": "Es geht um dich.",
+     "rd": "에스 게트 움 디히.",
+     "ko": "너에 관한 일이야."
+    },
+    {
+     "id": "s205",
+     "de": "Nach dir.",
+     "rd": "나흐 디어.",
+     "ko": "너 먼저."
+    },
+    {
+     "id": "s206",
+     "de": "Bei uns ist alles gut.",
+     "rd": "바이 운스 이스트 알레스 구트.",
+     "ko": "우리 쪽은 다 괜찮아."
+    },
+    {
+     "id": "s207",
+     "de": "Wie war es bei dir?",
+     "rd": "비 바어 에스 바이 디어?",
+     "ko": "너는 어땠어?"
+    },
+    {
+     "id": "s208",
+     "de": "Ich bin bei meiner Frau.",
+     "rd": "이히 빈 바이 마이너 프라우.",
+     "ko": "난 아내와 같이 있어."
+    },
+    {
+     "id": "s209",
+     "de": "Vor dir war noch keiner da.",
+     "rd": "포어 디어 바어 노흐 카이너 다.",
+     "ko": "너 오기 전엔 아직 아무도 없었어."
+    },
+    {
+     "id": "s210",
+     "de": "Aus welchem Land kommen Sie?",
+     "rd": "아우스 벨헴 란트 코멘 지?",
+     "ko": "어느 나라에서 오셨어요?"
+    },
+    {
+     "id": "s211",
+     "de": "An mir liegt es nicht.",
+     "rd": "안 미어 리크트 에스 니히트.",
+     "ko": "내 탓이 아니야."
+    },
+    {
+     "id": "s212",
+     "de": "Auf dich kann man sich immer verlassen.",
+     "rd": "아우프 디히 칸 만 지히 이머 페어라센.",
+     "ko": "너는 언제나 믿을 수 있어."
+    },
+    {
+     "id": "s213",
+     "de": "Man weiß ja nie.",
+     "rd": "만 바이스 야 니.",
+     "ko": "사람 일은 모르는 거야."
+    },
+    {
+     "id": "s214",
+     "de": "So ist das also.",
+     "rd": "조 이스트 다스 알조.",
+     "ko": "아, 그런 거구나."
+    },
+    {
+     "id": "s215",
+     "de": "Also dann, bis später!",
+     "rd": "알조 단, 비스 슈페터!",
+     "ko": "그럼, 나중에 봐!"
+    },
+    {
+     "id": "s216",
+     "de": "Dieser Mann war auch hier.",
+     "rd": "디저 만 바어 아우흐 히어.",
+     "ko": "이 남자도 여기 있었어."
+    },
+    {
+     "id": "s217",
+     "de": "Diese Frau kenne ich.",
+     "rd": "디제 프라우 케네 이히.",
+     "ko": "이 여자분 내가 알아."
+    },
+    {
+     "id": "s218",
+     "de": "Alle sind schon da.",
+     "rd": "알레 진트 숀 다.",
+     "ko": "다들 벌써 와 있어."
+    },
+    {
+     "id": "s219",
+     "de": "Das wissen doch alle.",
+     "rd": "다스 비센 도흐 알레.",
+     "ko": "그건 다들 알잖아."
+    },
+    {
+     "id": "s220",
+     "de": "Nur noch ein bisschen.",
+     "rd": "누어 노흐 아인 비스헨.",
+     "ko": "조금만 더."
+    }
+   ]
+  },
+  {
+   "id": "l0_12",
+   "title": "자주 쓰는 문장 12일차",
+   "sentences": [
+    {
+     "id": "s221",
+     "de": "Ich wollte nur Hallo sagen.",
+     "rd": "이히 볼테 누어 할로 자겐.",
+     "ko": "그냥 인사하려고 했어."
+    },
+    {
+     "id": "s222",
+     "de": "Ich werde es ihm sagen.",
+     "rd": "이히 베어데 에스 임 자겐.",
+     "ko": "내가 그 사람한테 말할게."
+    },
+    {
+     "id": "s223",
+     "de": "Das wird nichts mehr.",
+     "rd": "다스 비어트 니히츠 메어.",
+     "ko": "그건 이제 글렀어."
+    },
+    {
+     "id": "s224",
+     "de": "Was wird das denn?",
+     "rd": "바스 비어트 다스 덴?",
+     "ko": "이게 대체 뭐가 되려는 거야?"
+    },
+    {
+     "id": "s225",
+     "de": "Ich liebe dich.",
+     "rd": "이히 리베 디히.",
+     "ko": "사랑해."
+    },
+    {
+     "id": "s226",
+     "de": "Ich dich auch.",
+     "rd": "이히 디히 아우흐.",
+     "ko": "나도 널 (사랑해)."
+    },
+    {
+     "id": "s227",
+     "de": "Ich freue mich für dich.",
+     "rd": "이히 프로이에 미히 퓌어 디히.",
+     "ko": "네가 잘돼서 기뻐."
+    },
+    {
+     "id": "s228",
+     "de": "Herzlichen Glückwunsch!",
+     "rd": "헤르츨리헨 글뤽분슈!",
+     "ko": "축하해!"
+    },
+    {
+     "id": "s229",
+     "de": "Viel Glück!",
+     "rd": "필 글뤽!",
+     "ko": "행운을 빌어!"
+    },
+    {
+     "id": "s230",
+     "de": "Schönen Tag noch!",
+     "rd": "쇠넨 탁 노흐!",
+     "ko": "좋은 하루 보내세요!"
+    },
+    {
+     "id": "s231",
+     "de": "Schön, dich zu sehen.",
+     "rd": "쇤, 디히 추 제엔.",
+     "ko": "만나서 반가워."
+    },
+    {
+     "id": "s232",
+     "de": "Gute Nacht!",
+     "rd": "구테 나흐트!",
+     "ko": "잘 자!"
+    },
+    {
+     "id": "s233",
+     "de": "Bis dann!",
+     "rd": "비스 단!",
+     "ko": "그때 봐!"
+    }
+   ]
+  }
+ ]
+}

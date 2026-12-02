@@ -98,6 +98,7 @@ flutter:
     - assets/data/dialogues/R5/travel/
     - assets/data/dialogues/R5/work/
     - assets/data/freq/
+    - assets/data/sentences/
     - assets/data/grammar/
     - assets/data/vocab/
     - assets/images/ipa/

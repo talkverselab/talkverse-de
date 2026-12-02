@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 
+import 'l0_course_screen.dart';
 import '../core/pane.dart';
 import '../core/platform.dart';
 import '../core/theme.dart';
@@ -415,6 +416,9 @@ class _MenuGrid extends StatelessWidget {
         // 「성·수」 타일은 빈 화면이라 심사 전에 뺌(2026-11-22) — 화면이 생기면 다시 넣는다.
       ]),
       (tr('회화'), [
+        // L0 자주 쓰는 문장(2026-12-02) — 회화에 앞서 가장 많이 쓰는 문장부터. 전부 무료.
+        _MenuItem(label: tr('L0 자주 쓰는 문장'), sub: 'Sätze', badge: 'L0', color: AppColors.oliva,
+          builder: (_) => const L0CourseScreen()),
         _MenuItem(label: tr('회화'), sub: 'Gespräch', badge: 'Ch', color: AppColors.rojo,
           builder: (_) => const DialogueHomeScreen()),
         // AI 회화 작성(일본어앱 맞춤 회화 이식, CURRICULUM_SPEC §11) — kCustomScriptLive 로 켜고 끔(2026-11-29 공개)

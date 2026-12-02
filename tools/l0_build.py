@@ -10,6 +10,17 @@ sys.path.insert(0, str(Path(__file__).parent))
 from rd_de import rd
 ROOT = Path(__file__).resolve().parent.parent
 END = int(sys.argv[1]) if len(sys.argv) > 1 else 92
+# 규칙 독음(rd_de)이 틀리는 곳을 손으로 바로잡는다(2026-12-02 게시 전 훑어봄). 왼쪽이 규칙이 낸 글자.
+RDFIX = [('게자크트', '게작트'), ('자크스트', '작스트'), ('자크 ', '작 '), ('콤메', '코메'), ('피렌 당크', '필렌 당크'), ('이히 게 나흐', '이히 게에 나흐'),
+         ('다스 제 이히', '다스 제에 이히'), ('이히 제 인', '이히 제에 인'), ('기프 ', '깁 '), ('헤어츠리헨', '헤르츨리헨'), ('글뤼크분슈', '글뤽분슈'),
+         ('바어테', '바르테'), ('오어트눙', '오르드눙'), ('에언스트', '에른스트'), ('조어겐', '조르겐'), ('켄네', '케네'), ('게트스', '게츠')]
+
+
+def fix(r):
+    for a, b in RDFIX: r = r.replace(a, b)
+    return r
+
+
 EXCL = {'Musik': '음향 자막(대사 아님)', 'hab': 'haben 의 활용형'}
 W = [r['word'] for r in csv.DictReader(open(ROOT / 'data/freq/de_lemma_freq_top20000.csv', encoding='utf-8'))][:END]
 target = [w for w in W if w not in EXCL]
@@ -26,10 +37,12 @@ for i, (de, ko) in enumerate(rows, 1):
         for c in (lem, lem.lower(), t.text, t.text.lower()):
             if c in target: hit.add(c)
     for h in hit: seen.setdefault(h, i)
-    sents.append({'id': f's{i:03d}', 'de': de, 'rd': rd(de.replace('{name}', '')).strip() if '{name}' not in de else rd(de.split('{name}')[0]).strip() + ' {name}.', 'ko': ko})
+    sents.append({'id': f's{i:03d}', 'de': de, 'rd': fix(rd(de).strip() if '{name}' not in de else rd(de.split('{name}')[0]).strip() + ' {name}.'), 'ko': ko})
 miss = [w for w in target if w not in seen]
 sets = [{'id': f'l0_{k + 1}', 'title': f'자주 쓰는 문장 {k + 1}일차', 'sentences': sents[k * 20:(k + 1) * 20]} for k in range(-(-len(sents) // 20))]
-meta = {'what': 'L0 자주 쓰는 문장 — Claude 초안(검수 전)', 'date': '2026-12-02', 'sentences': len(sents), 'l0_end_rank': END, 'l0_words': len(target),
+meta = {'what': 'L0 자주 쓰는 문장 — 2026-12-02 게시(사용자 「리뷰없이 바로 게시」)', 'date': '2026-12-02', 'sentences': len(sents), 'l0_end_rank': END, 'l0_words': len(target),
         'l0_covered': len(target) - len(miss), 'l0_missing': miss, 'excluded': EXCL}
-json.dump({'_meta': meta, 'sets': sets}, open(ROOT / 'data/drafts/l0/de_l0_sentences.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+for out in ('data/drafts/l0/de_l0_sentences.json', 'assets/data/sentences/de_l0_sentences.json'):   # 초안 보관 + 앱이 읽는 파일
+    (ROOT / out).parent.mkdir(parents=True, exist_ok=True)
+    json.dump({'_meta': meta, 'sets': sets}, open(ROOT / out, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
 print('문장', len(sents), '일차', len(sets), '| L0 낱말', len(target), '담김', len(target) - len(miss), f'({(len(target) - len(miss)) / len(target) * 100:.1f}%)', '빠짐', miss)
