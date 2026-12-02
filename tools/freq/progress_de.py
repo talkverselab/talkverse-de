@@ -11,7 +11,7 @@ ROOT = Path(__file__).resolve().parent.parent.parent
 sys.path.insert(0, str(ROOT / 'tools'))
 from rd_de import rd
 e = html.escape
-DENOM, CONFIRMED = 5000, False
+DENOM, CONFIRMED = 5000, True   # 2026-12-02 사용자 「2,644 다음은 학습범위 제외라고 하자」 — 5,000 분모·베트남어 방식 확정
 LV = ['L0', 'L1', 'L2', 'L3', 'L4']; SEG = ['L0A', 'L0B', 'L1', 'L2', 'L3', 'L4']
 col = {'L0': 'c0', 'L0A': 'c0', 'L0B': 'c1', 'L1': 'c2', 'L2': 'c3', 'L3': 'c5', 'L4': 'c6', '밖': 'c4'}
 GOAL = {'L0': ('화자들이 가장 많이 쓰는 문장', '자주 쓰는 문장', None), 'L1': ('챗으로 갈 수 있는 교두보', '짧은 채팅(8줄)', 40), 'L2': ('친구를 만들 수 있는 교두보', '연애 위주의 긴 채팅·대화(8~12줄)', 30),
@@ -135,7 +135,7 @@ state = '사용자 확정' if CONFIRMED else '확정 전 — 임시 안'
 rng = f'L0 1~{ENDS[1]}위 · L1 ~{n(ENDS[2])} · L2 ~{n(ENDS[3])} · L3 ~{n(ENDS[4])} · L4 ~{n(ENDS[5])}위'
 now = datetime.datetime.now().strftime('%Y년 %-m월 %-d일 %H:%M')
 out = ['<!DOCTYPE html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">', open(ROOT / 'tools/freq/progress_head.html', encoding='utf-8').read(), '</head><body><main>']
-out.append(f'<header><h1>독일어 절벽구간과 진행률</h1><p class="mut">{now} 기준입니다. 절벽구간은 아직 {state}입니다. 위쪽 두 표는 상위 {n(DENOM)} 원형을 분모로, 베트남어에서 확정한 끊는 법으로 낸 다섯 단계({rng}, 원형 단위)로 채웠습니다. 다른 안은 아래 「고를 안」 표에 있습니다. 회화는 {len(EP)}편입니다.</p></header>')
+out.append(f'<header><h1>독일어 절벽구간과 진행률</h1><p class="mut">{now} 기준입니다. ' + (f'확정한 절벽구간 다섯 단계({rng}, 원형 단위)로 회화와 낱말이 어디까지 됐는지 정리했고, 아래쪽에 구간을 끊은 방법과 그래프, 낱말 목록을 붙였습니다. {n(END)}위 다음은 학습범위에서 제외합니다. 회화는 {len(EP)}편입니다.' if CONFIRMED else f'절벽구간은 아직 {state}입니다. 위쪽 두 표는 상위 {n(DENOM)} 원형을 분모로, 베트남어에서 확정한 끊는 법으로 낸 다섯 단계({rng}, 원형 단위)로 채웠습니다. 다른 안은 아래 「고를 안」 표에 있습니다. 회화는 {len(EP)}편입니다.') + '</p></header>')
 if not CONFIRMED:
     out.append('<p class="note"><b>확정 전입니다.</b> 구간이 정해지면 위쪽 두 표의 편 수와 낱말 수가 그 구간으로 다시 계산됩니다. 앱의 구간·단원은 바꾸지 않았습니다.</p>')
 out.append('<section><h2>레벨의 뜻과 회화 목표</h2><div class="tw"><table><thead><tr><th>레벨</th><th style="text-align:left">뜻</th><th style="text-align:left">형식</th><th>지금 있는 것</th><th style="text-align:left">새로 쓰는 회화 / 목표</th><th style="text-align:left">음성</th></tr></thead><tbody>'
@@ -182,8 +182,8 @@ for m, mn in (('vi_', '베트남어 확정 방식'), ('', '12-01 방식(60·70·
     for k, kn in VN.items():
         pk = ' class="pick"' if (m == 'vi_' and k == f'top{DENOM}') else ''
         orow += f'<tr><th{pk}>{mn}</th><td class="tx"{pk and " style=\"background:color-mix(in srgb,var(--c2) 18%,transparent)\""}>{kn}</td>' + ''.join(f'<td{pk}>{n(o["to"])}</td>' for o in A['variants'][m + k]) + '</tr>'
-out.append('<h2 style="margin-top:22px">고를 안</h2><div class="tw"><table class="opt"><thead><tr><th>끊는 법</th><th style="text-align:left">분모</th>' + ''.join(f'<th>{s} 끝</th>' for s in SEG) + f'</tr></thead><tbody>{orow}</tbody></table></div>'
-           '<p class="mut" style="margin-top:10px">끝 순위는 표를 어디까지 100%로 보느냐에 따라 달라집니다. 자료가 클수록 드문 낱말이 뒤에 길게 붙어 뒤 구간이 밀리기 때문입니다. 칠한 줄이 이 페이지 위쪽 표에 쓴 임시 안입니다. L0A · L0B · L1은 두 끊는 법이 같습니다.</p></section>')
+out.append('<h2 style="margin-top:22px">' + ('다른 안과 견줌' if CONFIRMED else '고를 안') + '</h2><div class="tw"><table class="opt"><thead><tr><th>끊는 법</th><th style="text-align:left">분모</th>' + ''.join(f'<th>{s} 끝</th>' for s in SEG) + f'</tr></thead><tbody>{orow}</tbody></table></div>'
+           '<p class="mut" style="margin-top:10px">끝 순위는 표를 어디까지 100%로 보느냐에 따라 달라집니다. 자료가 클수록 드문 낱말이 뒤에 길게 붙어 뒤 구간이 밀리기 때문입니다. 칠한 줄이 ' + ('확정한 안(2026-12-02)' if CONFIRMED else '이 페이지 위쪽 표에 쓴 임시 안') + '입니다. L0A · L0B · L1은 두 끊는 법이 같습니다.</p></section>')
 
 # ── ④ 그래프 3개(가로축 3,000 낱말까지) ───────────────────────────────────────
 XMAX = 3000; X0, X1, Y0, Y1 = 44, 706, 266.0, 16.0
