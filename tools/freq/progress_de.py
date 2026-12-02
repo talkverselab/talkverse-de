@@ -148,7 +148,13 @@ if L4_RECALC:
             (2562, '자막 낱말 전체의 90%를 덮는 자리'), (2644, 'L3 끝 + 1,200개(베트남어만 쓰는 방식 — 거둠)')]
     crow = ''.join(f'<tr><th>{n(e)}위</th><td class="tx">{why}</td><td>{n(e - ENDS[4])}</td><td>{c5(e):.1f}%</td><td>{ca(e):.1f}%</td><td>{n(F[e - 1])}</td></tr>' for e, why in CAND)
     out.append('<section><h2>L4 끝 후보 — 다시 고를 것</h2><p class="mut">L0A~L3 끝(53 · 70 · 399 · 720 · 1,444위)은 확정한 그대로입니다. L4 끝만 다시 고릅니다.</p><div class="tw" style="margin-top:10px"><table><thead><tr><th>L4 끝</th><th style="text-align:left">근거</th><th>L4 낱말 수</th><th>상위 5,000 중 누적</th><th>자막 낱말 전체 중 누적</th><th>그 순위의 횟수</th></tr></thead><tbody>' + crow + '</tbody></table></div>'
-               '<p class="mut" style="margin-top:8px">낱말 100개를 더할 때 늘어나는 몫이 0.1%p 아래로 떨어지는 자리는 4,384위라, 변곡점으로 끊으면 L4가 3,000개 가까이 됩니다.</p></section>')
+               '<p class="mut" style="margin-top:8px">낱말 100개를 더할 때 늘어나는 몫이 0.1%p 아래로 떨어지는 자리는 4,384위라, 변곡점으로 끊으면 L4가 3,000개 가까이 됩니다.</p>'
+               '<h2 style="margin-top:22px">전 구간을 이탈리아어 방식으로 다시 낸 안</h2><p class="mut">러시아어가 12-02 밤 고른 방식입니다. 사람 이름 · 사전 밖 말 · 감탄음 · 활용형을 뺀 원형 상위 N개를 모집단으로, L0A · L0B는 55 · 60%, L1은 L0 뒤 나머지의 55%, L2 · L3 · L4는 L1 뒤 나머지의 60 · 70 · 80%에서 끊습니다. 순위는 이 페이지 낱말 목록의 순위(뺀 말 포함)로 바꿔 적었습니다.</p>'
+               '<div class="tw" style="margin-top:10px"><table><thead><tr><th>안</th><th>L0A 끝</th><th>L0B 끝</th><th>L1 끝</th><th>L2 끝</th><th>L3 끝</th><th>L4 끝</th></tr></thead><tbody>'
+               '<tr><th>지금 확정(L4만 다시)</th><td>53</td><td>70</td><td>399</td><td>720</td><td>1,444</td><td>?</td></tr>'
+               '<tr><th>이탈리아어 방식 · 모집단 2,500</th><td>46</td><td>61</td><td>300</td><td>940</td><td>1,178</td><td>1,498</td></tr>'
+               '<tr><th>이탈리아어 방식 · 모집단 3,000</th><td>47</td><td>63</td><td>323</td><td>1,063</td><td>1,344</td><td>1,731</td></tr>'
+               '</tbody></table></div></section>')
 if not CONFIRMED:
     out.append('<p class="note"><b>확정 전입니다.</b> 구간이 정해지면 위쪽 두 표의 편 수와 낱말 수가 그 구간으로 다시 계산됩니다. 앱의 구간·단원은 바꾸지 않았습니다.</p>')
 out.append('<section><h2>레벨의 뜻과 회화 목표</h2><div class="tw"><table><thead><tr><th>레벨</th><th style="text-align:left">뜻</th><th style="text-align:left">형식</th><th>지금 있는 것</th><th style="text-align:left">새로 쓰는 회화 / 목표</th><th style="text-align:left">음성</th></tr></thead><tbody>'
