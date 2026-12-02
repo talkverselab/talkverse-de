@@ -89,12 +89,6 @@ ul{margin:0;padding-left:20px;max-width:70ch}li{margin:3px 0}
 </section>
 
 <section>
-  <h2>회화 단계별로 읽히는 비율</h2>
-  <div class="panel scroll"><table id="reg"></table></div>
-  <p class="sub">지금 앱의 회화 묶음별로, 각 구간까지의 낱말로 아는 낱말 비율(누적)입니다. 등장인물 이름은 뺐습니다.</p>
-</section>
-
-<section>
   <h2>구간별 낱말 목록</h2>
   <p class="sub">순위 · 낱말 · 한글 독음 · 뜻. 뜻은 지금 앱 단어표에 있는 1,500개 남짓만 들어 있고, 나머지는 단어 작성이 멈춰 있어 비워 두었습니다. 독음은 규칙으로 만든 것이라 외래어는 틀릴 수 있습니다. 목록은 5,000위까지만 싣습니다.</p>
   <div id="lists" style="display:flex;flex-direction:column;gap:8px"></div>
@@ -170,14 +164,7 @@ function render(){
       w.innerHTML=t||'<div>5,000위 밖이라 목록이 없습니다</div>';d.append(w)});
     box.append(d)}
 }
-function regions(){
-  const NAME={R0:'왕초보',R1:'L1 초보',R2:'L2 중급',R3:'L3 고급',R4:'L4 최상급',R5:'절벽 밖'};
-  let h='<tr><th>회화 묶음</th><th>줄</th><th>낱말</th>'+LV.map(l=>'<th>'+l+' 까지</th>').join('')+'</tr>';
-  for(const k in D.by_region){const r=D.by_region[k];h+='<tr><td>'+NAME[k]+'</td><td>'+r.lines+'</td><td>'+fmt(r.tokens)+'</td>'+r.known.map(x=>'<td>'+x.toFixed(1)+'</td>').join('')+'</tr>'}
-  $('#reg').innerHTML=h;
-  const p=document.createElement('p');p.className='sub';p.textContent='이 표는 「표 전체」 분모·12-01 방식의 끝 순위(66·92·773·4,495·7,088·12,694위)로 잰 값입니다.';$('#reg').closest('section').append(p);
-}
 $('#seg').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;cur=b.dataset.v;try{localStorage.setItem('de-cliff-v',cur)}catch(_){ }render()});
 $('#meth').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;meth=b.dataset.m;try{localStorage.setItem('de-cliff-m',meth)}catch(_){ }render()});
-fetch('data.json').then(r=>r.json()).then(j=>{D=j;render();regions()}).catch(()=>{$('#tbl').innerHTML='<tr><td>자료를 불러오지 못했습니다. 페이지를 다시 열어 주세요.</td></tr>'});
+fetch('data.json').then(r=>r.json()).then(j=>{D=j;render()}).catch(()=>{$('#tbl').innerHTML='<tr><td>자료를 불러오지 못했습니다. 페이지를 다시 열어 주세요.</td></tr>'});
 </script>
