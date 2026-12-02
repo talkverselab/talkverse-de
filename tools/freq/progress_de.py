@@ -13,8 +13,8 @@ from rd_de import rd
 e = html.escape
 DENOM, CONFIRMED = 5000, True   # 2026-12-02 사용자 「2,644 다음은 학습범위 제외라고 하자」 — 5,000 분모·베트남어 방식 확정
 # L4 끝 다시 산정(12-02 밤 사용자 uk 창 「L3 뒤 1,200개는 베트남어만 쓰는 방식」): L0A~L3 끝은 그대로, L4 끝만 사용자가 de 창에서 다시 고른다.
-L4_RECALC = True      # 고르면 False 로 바꾸고 L4_END 에 그 순위
-L4_END = None
+L4_RECALC = False     # 2026-12-02 사용자 de 창 「추천은 안 1의 2,504」 — L1 뒤 나머지의 80% 자리(it·es·pt 방식의 L4 끝)
+L4_END = 2504
 LV = ['L0', 'L1', 'L2', 'L3', 'L4']; SEG = ['L0A', 'L0B', 'L1', 'L2', 'L3', 'L4']
 col = {'L0': 'c0', 'L0A': 'c0', 'L0B': 'c1', 'L1': 'c2', 'L2': 'c3', 'L3': 'c5', 'L4': 'c6', '밖': 'c4'}
 GOAL = {'L0': ('화자들이 가장 많이 쓰는 문장', '자주 쓰는 문장', None), 'L1': ('챗으로 갈 수 있는 교두보', '짧은 채팅(8줄)', 40), 'L2': ('친구를 만들 수 있는 교두보', '연애 위주의 긴 채팅·대화(8~12줄)', 30),
@@ -194,7 +194,7 @@ FEAT = [('L0A', '말의 뼈대', '관사·대명사·전치사와 sein·haben·k
 frows = ''.join(f'<tr><th><span class="dot {col[s]}"></span>{s}</th><td class="tx"><b>{t}</b></td><td class="tx">{d} 명사 {share(s, ("NOUN",))}% · 동사 {share(s, ("VERB", "AUX"))}%. 낱말 하나가 {man(fr(s)[0])}~{man(fr(s)[1])}번 나옵니다.</td><td class="tx" lang="de">{x}</td></tr>' for s, t, d, x in FEAT)
 out.append(f'<h2 style="margin-top:22px">구간별 특징</h2><div class="tw"><table><thead><tr><th>구간</th><th style="text-align:left">성격</th><th style="text-align:left">어떤 낱말인가</th><th style="text-align:left">보기</th></tr></thead><tbody>{frows}</tbody></table></div>')
 out.append(f'<p class="mut" style="margin-top:10px">L0는 L0A와 L0B 둘로 나뉩니다. 이 안에서 학습 범위는 1~{n(END)}위이고, 그 뒤는 학습범위 밖입니다. 횟수는 자막 낱말 1억 1,766만 개 가운데 나온 수입니다.</p>'
-           '<p class="mut" style="margin-top:6px">끊는 법: L0A · L0B는 전체의 55 · 60%. L1은 L0를 뺀 나머지의 55%. L2 · L3는 L0 · L1을 뺀 나머지의 60%까지를 덮는 몫이 같게 둘로 나눈 것. L4는 그 뒤 낱말 1,200개.</p>')
+           '<p class="mut" style="margin-top:6px">끊는 법: L0A · L0B는 전체의 55 · 60%. L1은 L0를 뺀 나머지의 55%. L2 · L3는 L0 · L1을 뺀 나머지의 60%까지를 덮는 몫이 같게 둘로 나눈 것. L4는 L1 뒤 나머지의 80% 자리까지(2026-12-02 확정).</p>')
 VN = {'top2000': '상위 2,000 원형', 'top3000': '상위 3,000 원형', 'top5000': '상위 5,000 원형', 'whole': '표 전체(219,450 원형)'}
 orow = ''
 for m, mn in (('vi_', '베트남어 확정 방식'), ('', '12-01 방식(60·70·80%)')):
@@ -238,7 +238,7 @@ def graph(label, start, parts, tail):
 c = lambda i: V[i]['cum']
 out.append(f'<section><h2>그래프 1 — L0 포함, 전체 낱말로</h2>{graph("L0 포함", 0, [("L0A", ENDS[0]), ("L0B", ENDS[1])], "그 뒤")}<p class="mut" style="margin-top:8px">세로는 전체 대사에서 차지하는 누적 몫입니다. 낱말 {ENDS[1]}개가 {c(1):.0f}%를 덮습니다.</p></section>')
 out.append(f'<section><h2>그래프 2 — L0 제외, {ENDS[1] + 1}위부터 남은 낱말로</h2>{graph("L0 제외", ENDS[1], [("L1", ENDS[2])], "그 뒤")}<p class="mut" style="margin-top:8px">L0가 덮는 {c(1):.0f}%를 빼고 남은 {100 - c(1):.0f}%를 100%로 놓았습니다. 그 55%에 닿는 {n(ENDS[2])}위가 L1의 끝입니다.</p></section>')
-out.append(f'<section><h2>그래프 3 — L0 · L1 제외, {ENDS[2] + 1}위부터 남은 낱말로</h2>{graph("L0·L1 제외", ENDS[2], [("L2", ENDS[3]), ("L3", ENDS[4]), ("L4", ENDS[5])], "학습범위 밖")}<p class="mut" style="margin-top:8px">L0 · L1이 덮는 {c(2):.0f}%를 빼고 남은 {100 - c(2):.0f}%를 100%로 놓았습니다. 30%와 60%에서 끊어 L2 · L3가 되고, 그 뒤 1,200개가 L4입니다.</p></section>')
+out.append(f'<section><h2>그래프 3 — L0 · L1 제외, {ENDS[2] + 1}위부터 남은 낱말로</h2>{graph("L0·L1 제외", ENDS[2], [("L2", ENDS[3]), ("L3", ENDS[4]), ("L4", ENDS[5])], "학습범위 밖")}<p class="mut" style="margin-top:8px">L0 · L1이 덮는 {c(2):.0f}%를 빼고 남은 {100 - c(2):.0f}%를 100%로 놓았습니다. 30%와 60%에서 끊어 L2 · L3가 되고, 80%에 닿는 {n(ENDS[5])}위까지가 L4입니다.</p></section>')
 
 # ── ⑤ 낱말 목록 ───────────────────────────────────────────────────────────────
 nex = sum(1 for w in EX if EX[w])
