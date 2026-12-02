@@ -164,6 +164,18 @@ _2026-11-03 새로 씀. 앞 판(2026-10-11 메모·Zealot 확인 필요)은 이 
 - iOS: `bash tools/ios_release.sh`(백그라운드, 8~12분, 빌드 번호 = KST yymmddHHMM) → 끝나면 ipa 를 풀어 `codesign -d --entitlements :-` 에 `applesignin` 확인.
 - 빌드 뒤 잡음(xcconfig·xcscheme·Podfile·swiftpm·launch_background 등 CRLF)은 커밋하지 않는다.
 
+### 운영 사실 (2026-12-02 CLAUDE.md 에서 옮김 — 지금도 맞는 것만)
+- **이름**: Zealot 앱이름 「독일어유니버스」(고정). Android applicationId `com.talkverse.german_universe`, iOS 번들 ID `com.talkverse.germanUniverse`. 저장소 `talkverselab/talkverse-de`(공개).
+- **서명 키**: `android/app/signing-key.jks` + `android/key.properties`(둘 다 커밋 금지, `.gitignore`). SHA-1 `9C:C4:BC:93:26:38:BE:43:A3:98:2D:F2:0B:71:C4:75:02:88:47:6B` — 폰에 깔린 앱과 같은 키. CI 는 리포 시크릿 `ANDROID_DEBUG_KEYSTORE_BASE64` 를 복원해 서명(`Restore signing key` 단계를 지우거나 release 서명을 debug 로 되돌리지 말 것 — 러너가 매번 새 키를 만든다).
+  - **새 키스토어를 만들지 말고 `signing-key.jks` 를 지우거나 덮어쓰지 말 것** — 서명이 바뀌면 앱을 지우고 다시 깔아야 해 학습 기록이 사라진다. M4·M6 의 `~/.android/debug.keystore` 는 **다른 키**라 복사해 쓰면 안 된다.
+  - 없어지면 Doppler `keys/prd` 의 `SIGNKEY_*`(어느 이름인지는 `SIGNKEY_INDEX`) 또는 PC `D:\keys\talkverse-de\` 에서 복원.
+  - 설치가 `INSTALL_FAILED_UPDATE_INCOMPATIBLE` 이면 앱을 지우지 말고 `apksigner verify --print-certs <apk> | grep SHA-1` 부터.
+- **로컬 빌드**: `flutter build apk --release --build-number=<N>`(N 은 `latest.json` 의 `build`·직전 Zealot 빌드보다 큰 수 — pubspec 은 `+1` 이라 안 주면 설치 거부). `tools/zealot_push.sh` 는 서명 SHA-1 이 다르면 올리지 않는다.
+- **앱 안 업데이트**: master 푸시 → CI 가 서명 APK·`latest.json` 을 `latest` 릴리스에 올림 → 앱 설정 「앱 업데이트」(Android 전용, iOS 는 TestFlight).
+- **케이블 설치**: `adb -s <기기> install --user 0 -r <apk>` — 프로필을 안 주면 듀얼 메신저 프로필에도 깔려 아이콘이 둘 생긴다.
+- **공개 저장소**: 자막·말뭉치 제공처, 책·드라마·영화 이름, 저작권 있는 원문을 코드·에셋·문서·파일명 어디에도 넣지 않는다.
+- **코드 규칙**: 화면 문구는 `tr()`/`trf()` + `lib/core/l10n_dict.dart` 세 사전, 플랫폼 판단은 `lib/core/platform.dart`, 아래 고정 버튼은 `bottomInset(context)`, iOS 재생 카테고리·마이크 권한 문구는 지우지 않는다. 대상어 칸 이름 `es` 는 템플릿 흔적.
+
 ## 2026-11-10 종료 상태 (사용자 지시 "M6 꽉 참 — 정리 후 세션 닫기")
 - 정리: build/·.dart_tool/·android/.gradle·ios/Pods·tools/__pycache__ 삭제(약 4.2GB). 다시 빌드할 땐 `flutter pub get` → iOS 는 `pod install`.
 - Grok 재작성: 26편 중 14편(R0~R2) 답 `data/review/grok/out/`, 남은 12편(R3~R5, r3_friends_b1 포함). Grok 주간 한도 11/16 초기화 — 그 뒤 재개. 터널은 `ssh -fN -L '127.0.0.1:9258:[::1]:9258' pc`(th 가 9259 로 옮겼으면 일반 꼴도 됨, `/json/list` 로 de 방인지 확인).
