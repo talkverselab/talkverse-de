@@ -122,7 +122,7 @@ def main():
     if not (chg or add or rem):
         return
     # 공개 원고에 작업 기록 칸·AI 이름이 남아 있으면 올리지 않는다(출처 공개 금지, uk 심사 점검 2026-11-23)
-    bad = [p for p in chg + add if re.search(r'"(review|draft|grok|grok_rewrite)"\s*:|\b(Grok|Claude|Gemini)\b', (DATA / p).read_text(encoding='utf-8'))]
+    bad = [p for p in chg + add if re.search(r'"(review|draft|grok|grok_rewrite|written_by)"\s*:|\b(Grok|Claude|Gemini)\b', (DATA / p).read_text(encoding='utf-8'))]
     if bad:
         sys.exit('작업 기록 칸·AI 이름이 남은 원고: ' + ', '.join(bad))
     if subprocess.run([sys.executable, str(ROOT / 'tools/turn_lock.py')], cwd=ROOT).returncode != 0:
