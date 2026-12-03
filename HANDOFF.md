@@ -16,6 +16,14 @@
 - 회화 단계 이름은 그대로(R1~R4 → L1~L4, R0·R5 는 번호 없이 한글 이름) — 편을 확정 구간으로 다시 나누는 일은 안 함.
 - 테스트 69개 통과(전 63), analyze 깨끗. 문서 `docs/DIALOGUE_RULES_de.md`·`docs/APP_STRATEGY_de.md` 의 옛 상한(81·280·822·1,500)은 안 고침.
 
+## 2026-12-03 화면 언어 고르기 (uk 전달, 베트남어 방식)
+
+- **1단계 화면 문구 — 끝**: 처음 켤 때·프로필에서 21개(ko + en·ja·zh-Hant·th·id·ms·fil·my·km·lo·hi·uz·kk·mn·es·pt·fr·it·nl·vi, de 는 뺌) 중 고름. `lib/core/ui_lang.dart`·`tr_text.dart`·`screens/ui_lang_select_screen.dart`. 원문 `data/i18n/ui_src.json`(537), 번역 `data/i18n/tr/<코드>.json`, 묶음 `assets/data/i18n/` — 서버 원고 rev 13 으로 올림. 도구: `python3 tools/i18n/extract_ui.py` → 번역 → `check_tr.py` → `pack_ui.py` → `tools/script_publish.py --publish`.
+- **2단계 학습 자료 뜻풀이 — 영어만 끝**: 원문 3,875개(`tools/i18n/extract_content.py` → `data/i18n/content_src/`·조각 `content_chunks/`), 번역 `data/i18n/content_tr/<코드>/c1…c7.json`, 검사 `check_content.py <코드>`, 묶음 `pack_content.py` → `build/i18n_content/` → `script_publish.py --publish`(rev 와 따로, 기준 `data/i18n/content_rev.json`). 영어 묶음 올림. 나머지 19개 언어는 아직(uk: 영어 먼저).
+- 번역은 haiku 하위 에이전트(동시에 2개까지 — 한도는 전 세션 공용). 지침 `data/i18n/TRANSLATE_BRIEF.md`·`TRANSLATE_CONTENT_BRIEF.md`·`TRANSLATOR_TASK.md`. 원어민 검수 없음.
+- 남은 점: 기기에서 안 돌려 봄 · 독음과 글자가 같은 뜻풀이 약 34개는 한국어로 남음(`data/i18n/content_skipped.json`) · 옛 中文(간체) 선택은 번체로 이어받음 · 로그인이 선택이라 고르기 화면은 처음 켤 때 나옴.
+- **빌드 대기**: 12-03 의 변경(구간·무료 범위·화면 언어·건너뛰기 등)은 전부 푸시만 했고 빌드는 M6 디스크 여유 30GB 미만이라 미룸. 여유가 되면 안드로이드(CI → `tools/zealot_push.sh --ci`)와 iOS(`tools/ios_release.sh`)를 함께(사용자 12-03 「iOS도 함께」). CI 는 커밋에 [skip ci] 를 붙여 와서 마지막에 빈 커밋이나 [skip ci] 없는 커밋으로 한 번 돌릴 것.
+
 ## 2026-12-03 새 회화 프롬프트 — 섀도잉 구성 기준으로 처음부터 새로 씀 (전자책 세션이 전한 사용자 지시)
 
 - **새로 쓴 것**: 규칙 `docs/DIALOGUE_PROMPT_de.md`(작가가 방 첫 메시지로 한 번 읽음) · 편 계획 `data/drafts/dialogue/plan_de.tsv`(첫 묶음 30편 = L1·L2·L3 각 10편) · 편별 요청문 `data/drafts/dialogue/prompts/<편id>.md`(도구 `tools/dialogue_prompts.py`) · 넣을 낱말 `data/freq/words_todo_de.json`(`tools/freq/progress_de.py` 가 내보냄).
