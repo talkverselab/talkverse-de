@@ -1,0 +1,114 @@
+{
+ "id": "l1_n20",
+ "level": "L1",
+ "form": "짧은 채팅",
+ "title": "문 앞의 차",
+ "scene": "아파서 누워 있는데 Mia 가 안부를 묻더니 당장 문 앞에 나가 보라고 한다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "Mia"
+ },
+ "register": "casual",
+ "twist": 6,
+ "dictation": [
+  1,
+  8
+ ],
+ "expressions": [
+  {
+   "de": "wie geht's dir?",
+   "easy": "Fühlst du dich gut oder schlecht?",
+   "ko": "좀 어때?"
+  },
+  {
+   "de": "Immer noch krank?",
+   "easy": "Bist du noch nicht gesund?",
+   "ko": "아직도 아파?"
+  },
+  {
+   "de": "Schau einfach nach",
+   "easy": "Geh hin und sieh es dir an",
+   "ko": "그냥 가서 봐"
+  },
+  {
+   "de": "Nächstes Mal",
+   "easy": "Wenn es wieder so ist",
+   "ko": "다음엔"
+  }
+ ],
+ "words": [
+  "Name",
+  "niemand",
+  "Mal",
+  "ruhig",
+  "laut",
+  "sofort"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "es": "Na, wie geht's dir? Immer noch krank?",
+   "ko": "좀 어때? 아직도 아파?",
+   "emotion": "worried",
+   "src": "base"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "es": "Ja. Ich liege im Bett. Niemand ist da.",
+   "ko": "응. 침대에 누워 있어. 아무도 없어.",
+   "emotion": "sad",
+   "src": "base"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "es": "Dann geh mal sofort zur Tür.",
+   "ko": "그럼 지금 바로 문 앞에 가 봐.",
+   "emotion": "teasing",
+   "src": "base"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "es": "Wieso? Hat es geklingelt? Ich hab nichts gehört.",
+   "ko": "왜? 초인종 울렸어? 아무 소리도 못 들었는데.",
+   "emotion": "surprised",
+   "src": "base"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "es": "Ich war nicht laut. Schau einfach nach!",
+   "ko": "내가 조용히 했거든. 그냥 가서 봐!",
+   "emotion": "amused",
+   "src": "base"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "es": "Da steht Tee! Und ein Zettel mit meinem Namen.",
+   "ko": "차가 놓여 있네! 내 이름이 적힌 쪽지도.",
+   "emotion": "surprised",
+   "src": "base"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "es": "Trink ihn warm und bleib ruhig im Bett.",
+   "ko": "따뜻할 때 마시고 그냥 침대에 있어.",
+   "emotion": "gentle",
+   "src": "base"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "es": "Danke, Mia. Nächstes Mal koche ich für dich.",
+   "ko": "고마워, 미아. 다음엔 내가 요리해 줄게.",
+   "emotion": "shy",
+   "src": "base"
+  }
+ ],
+ "written_by": "c"
+}

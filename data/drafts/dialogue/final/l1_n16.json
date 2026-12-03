@@ -1,0 +1,114 @@
+{
+ "id": "l1_n16",
+ "level": "L1",
+ "form": "짧은 채팅",
+ "title": "거품 속 이름",
+ "scene": "Mia 가 올린 라테 아트 사진에 댓글을 다는데, 거품 위에 적힌 이름이 학습자 이름이다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "Mia"
+ },
+ "register": "casual",
+ "twist": 7,
+ "dictation": [
+  3,
+  4
+ ],
+ "expressions": [
+  {
+   "de": "früh am Morgen",
+   "easy": "wenn der Tag gerade anfängt",
+   "ko": "아침 일찍"
+  },
+  {
+   "de": "Davon will ich mehr sehen",
+   "easy": "Zeig mir bitte noch mehr",
+   "ko": "그거 더 보고 싶어"
+  },
+  {
+   "de": "ein paar Fotos",
+   "easy": "einige Bilder, nicht viele",
+   "ko": "사진 몇 장"
+  },
+  {
+   "de": "Das bin ja ich",
+   "easy": "Oh, das ist mein Name",
+   "ko": "이거 나잖아"
+  }
+ ],
+ "words": [
+  "davon",
+  "Mhm",
+  "paar",
+  "rein",
+  "früh",
+  "gern"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "es": "Wow, hast du das Bild im Kaffee gemacht?",
+   "ko": "와, 커피에 있는 그림 네가 만든 거야?",
+   "emotion": "surprised",
+   "src": "base"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "es": "Mhm. Ich übe das früh am Morgen.",
+   "ko": "응. 아침 일찍 연습해.",
+   "emotion": "neutral",
+   "src": "base"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "es": "Davon will ich mehr sehen!",
+   "ko": "그거 더 보고 싶어!",
+   "emotion": "excited",
+   "src": "base"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "es": "Gern. Ich stelle gleich ein paar Fotos rein.",
+   "ko": "좋아. 곧 사진 몇 장 올릴게.",
+   "emotion": "cheerful",
+   "src": "base"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "es": "Moment. Da steht doch ein Name im Schaum.",
+   "ko": "잠깐. 거품에 이름이 적혀 있는데.",
+   "emotion": "surprised",
+   "src": "base"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "es": "Ach, hast du es gesehen?",
+   "ko": "아, 그거 봤어?",
+   "emotion": "flustered",
+   "src": "base"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "es": "Da steht {name}! Das bin ja ich!",
+   "ko": "{name}라고 적혀 있네! 이거 나잖아!",
+   "emotion": "excited",
+   "src": "base"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "es": "Ups. Der Kaffee wartet hier auf dich.",
+   "ko": "앗. 그 커피가 여기서 널 기다리고 있어.",
+   "emotion": "shy",
+   "src": "base"
+  }
+ ],
+ "written_by": "c"
+}

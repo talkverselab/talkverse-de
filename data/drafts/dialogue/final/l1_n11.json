@@ -1,0 +1,114 @@
+{
+ "id": "l1_n11",
+ "level": "L1",
+ "form": "짧은 채팅",
+ "title": "오늘의 낱말",
+ "scene": "언어교류 앱에서 오늘 배운 낱말을 하나씩 주고받는데, Lena 가 고른 낱말이 고백처럼 들린다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "Lena"
+ },
+ "register": "casual",
+ "twist": 5,
+ "dictation": [
+  4,
+  5
+ ],
+ "expressions": [
+  {
+   "de": "Darf ich fragen",
+   "easy": "Ich möchte gern etwas wissen",
+   "ko": "물어봐도 돼?"
+  },
+  {
+   "de": "was das heißt",
+   "easy": "was dieses Wort bedeutet",
+   "ko": "그게 무슨 뜻인지"
+  },
+  {
+   "de": "Meinst du das ernst?",
+   "easy": "Ist das kein Spaß?",
+   "ko": "그거 진심이야?"
+  },
+  {
+   "de": "Schreib einfach zurück",
+   "easy": "Antworte mir doch einfach",
+   "ko": "그냥 답장해"
+  }
+ ],
+ "words": [
+  "gehören",
+  "morgen",
+  "raus",
+  "wohl",
+  "fragen",
+  "zurück"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "es": "Dein Wort für heute, {name}?",
+   "ko": "{name}, 오늘의 낱말은?",
+   "emotion": "cheerful",
+   "src": "base"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "es": "Mein Wort ist rausgehen. Morgen gehe ich raus!",
+   "ko": "내 낱말은 밖에 나가다야. 내일은 밖에 나갈 거야!",
+   "emotion": "cheerful",
+   "src": "base"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "es": "Gut! Meins ist schwerer: zusammengehören.",
+   "ko": "좋아! 내 건 더 어려워. 서로 짝이다.",
+   "emotion": "neutral",
+   "src": "base"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "es": "Darf ich fragen, was das heißt?",
+   "ko": "그게 무슨 뜻인지 물어봐도 돼?",
+   "emotion": "polite",
+   "src": "base"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "es": "Zwei Dinge gehören zusammen. Wie wir zwei wohl.",
+   "ko": "두 가지가 서로 짝이라는 거야. 아마 우리 둘처럼.",
+   "emotion": "shy",
+   "src": "base"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "es": "Moment. Meinst du das ernst?",
+   "ko": "잠깐. 그거 진심이야?",
+   "emotion": "flustered",
+   "src": "base"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "es": "Frag nicht so viel. Schreib einfach zurück!",
+   "ko": "너무 많이 묻지 마. 그냥 답장이나 해!",
+   "emotion": "tsukkomi",
+   "src": "base"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "es": "Okay. Mein neues Lieblingswort: zusammengehören.",
+   "ko": "알았어. 내가 새로 제일 좋아하는 낱말은 서로 짝이다야.",
+   "emotion": "shy",
+   "src": "base"
+  }
+ ],
+ "written_by": "c"
+}

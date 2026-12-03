@@ -119,7 +119,7 @@
   {
    "num": 9,
    "speaker": "B",
-   "es": "Die brauchen Sie nicht. Ihr Körper schafft das allein, wenn Sie ruhig bleiben.",
+   "es": "Die brauchen Sie nicht. Ihr Körper schafft das allein, wenn Sie sich ausruhen.",
    "ko": "필요 없어요. 푹 쉬시면 몸이 알아서 이겨 내요.",
    "emotion": "gentle"
   },
@@ -133,8 +133,8 @@
   {
    "num": 11,
    "speaker": "B",
-   "es": "Der Gedanke ist nett, aber Schlaf ist die beste Medizin.",
-   "ko": "생각은 고맙지만, 잠이 제일 좋은 약이에요.",
+   "es": "Kein schlechter Gedanke, aber Schlaf ist die beste Medizin.",
+   "ko": "나쁜 생각은 아니지만, 잠이 제일 좋은 약이에요.",
    "emotion": "amused"
   },
   {

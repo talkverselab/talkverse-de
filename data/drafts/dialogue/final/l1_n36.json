@@ -1,0 +1,114 @@
+{
+ "id": "l1_n36",
+ "level": "L1",
+ "form": "짧은 채팅",
+ "title": "잘못 보낸 문자",
+ "scene": "Mia 에게서 뜻밖의 문자가 오고, Mia 는 잘못 보냈다고 둘러대다가 사실을 털어놓는다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "Mia"
+ },
+ "register": "casual",
+ "twist": 7,
+ "dictation": [
+  1,
+  5
+ ],
+ "expressions": [
+  {
+   "de": "Ich denk an dich",
+   "easy": "Du bist in meinen Gedanken",
+   "ko": "네 생각 하고 있어"
+  },
+  {
+   "de": "Na gut",
+   "easy": "Okay, ich sage die Wahrheit",
+   "ko": "알았어"
+  },
+  {
+   "de": "Ich langweile mich hier zu Tode",
+   "easy": "Mir ist furchtbar langweilig",
+   "ko": "나 여기서 심심해 죽겠어"
+  },
+  {
+   "de": "schon mal",
+   "easy": "jetzt gleich, bevor ich da bin",
+   "ko": "미리"
+  }
+ ],
+ "words": [
+  "Hund",
+  "seufzt",
+  "drauf",
+  "könnsten",
+  "Tod",
+  "Zimmer"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "es": "Ich denk an dich. Könntest du heute kommen?",
+   "ko": "네 생각 하고 있어. 오늘 올 수 있어?",
+   "emotion": "shy",
+   "src": "base"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "es": "Mia? Ist die Nachricht wirklich für mich?",
+   "ko": "미아? 이 문자 진짜 나한테 보낸 거야?",
+   "emotion": "surprised",
+   "src": "base"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "es": "Ups. Die war für meinen Hund.",
+   "ko": "앗. 그거 우리 개한테 보낸 거야.",
+   "emotion": "flustered",
+   "src": "base"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "es": "Dein Hund hat ein Handy? Cool.",
+   "ko": "너희 개가 휴대폰이 있어? 멋지네.",
+   "emotion": "teasing",
+   "src": "base"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "es": "Na gut. Ich langweile mich hier zu Tode.",
+   "ko": "알았어. 나 여기서 심심해 죽겠어.",
+   "emotion": "annoyed",
+   "src": "base"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "es": "Also war sie doch für mich?",
+   "ko": "그럼 결국 나한테 보낸 거였어?",
+   "emotion": "amused",
+   "src": "base"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "es": "Ja. Dein Name stand schon richtig drauf.",
+   "ko": "응. 네 이름은 처음부터 제대로 적혀 있었어.",
+   "emotion": "shy",
+   "src": "base"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "es": "Ich komme. Räum schon mal dein Zimmer auf!",
+   "ko": "갈게. 네 방 미리 치워 놔!",
+   "emotion": "cheerful",
+   "src": "base"
+  }
+ ],
+ "written_by": "c"
+}

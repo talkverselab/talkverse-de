@@ -1,0 +1,175 @@
+{
+ "id": "l3_n24",
+ "level": "L3",
+ "form": "장면 회화",
+ "title": "발표 주제는 너",
+ "scene": "독일어 수업이 끝난 복도에서 Lena 가 {name} 에게 금요일 발표 과제를 알려 준다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "Lena"
+ },
+ "register": "casual",
+ "twist": 13,
+ "dictation": [
+  4,
+  13
+ ],
+ "expressions": [
+  {
+   "de": "zu zweit",
+   "easy": "mit zwei Personen zusammen",
+   "ko": "둘이서"
+  },
+  {
+   "de": "jetzt kommt's",
+   "easy": "Jetzt sage ich das Wichtigste.",
+   "ko": "이제부터가 진짜야"
+  },
+  {
+   "de": "keine Wahl",
+   "easy": "keine andere Möglichkeit",
+   "ko": "선택의 여지가 없음"
+  },
+  {
+   "de": "Das kommt rein",
+   "easy": "Das nehmen wir in den Vortrag.",
+   "ko": "그거 넣자"
+  },
+  {
+   "de": "Keine Sorge",
+   "easy": "Du musst keine Angst haben.",
+   "ko": "걱정 마"
+  }
+ ],
+ "words": [
+  "schluchzen",
+  "nachdem",
+  "Schloss",
+  "Aufgabe",
+  "Achtung",
+  "ankommen",
+  "entfernt",
+  "leiden",
+  "Klasse",
+  "bieten",
+  "Meer",
+  "weiße",
+  "Party",
+  "Wahl"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "es": "{name}, warte mal! Hast du die Aufgabe für Freitag schon gelesen?",
+   "ko": "{name}, 잠깐만! 금요일 과제 읽어 봤어?",
+   "emotion": "cheerful",
+   "src": "base"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "es": "Nur kurz. Wir sollen zu zweit etwas vor der Klasse vorstellen, oder?",
+   "ko": "대충만. 둘이서 반 앞에서 뭘 발표하는 거지?",
+   "emotion": "neutral",
+   "src": "base"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "es": "Genau. Und Achtung, jetzt kommt's: Das Thema ist der Partner.",
+   "ko": "맞아. 근데 잘 들어, 이게 핵심이야. 주제가 짝이야.",
+   "emotion": "teasing",
+   "src": "base"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "es": "Moment. Heißt das, ich halte einen Vortrag über dich?",
+   "ko": "잠깐. 그럼 내가 너에 대해 발표한다는 거야?",
+   "emotion": "surprised",
+   "src": "base"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "es": "Und ich über dich. Wir hatten leider keine Wahl.",
+   "ko": "나는 너에 대해서. 아쉽지만 선택권이 없었어.",
+   "emotion": "amused",
+   "src": "base"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "es": "Na super. Was soll ich denn über dich erzählen?",
+   "ko": "참 잘됐네. 너에 대해 뭘 말하라는 거야?",
+   "emotion": "flustered",
+   "src": "base"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "es": "Die Wahrheit. Ich komme nie zu spät und fahre bei jedem Wetter Rad.",
+   "ko": "사실대로. 난 절대 안 늦고 날씨가 어떻든 자전거 탄다고.",
+   "emotion": "stiff",
+   "src": "base"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "es": "Und dass du mal mit dem Rad bis ans Meer gefahren bist.",
+   "ko": "그리고 자전거로 바다까지 간 적 있다는 것도.",
+   "emotion": "teasing",
+   "src": "base"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "es": "Stimmt. Nachdem ich angekommen war, hab ich zwei Tage nur geschlafen.",
+   "ko": "맞아. 도착하고 나서 이틀 동안 잠만 잤지.",
+   "emotion": "amused",
+   "src": "base"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "es": "Das kommt rein. Und was erzählst du über mich?",
+   "ko": "그거 넣는다. 넌 나에 대해 뭐라고 할 건데?",
+   "emotion": "worried",
+   "src": "base"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "es": "Dass du auf jeder Party zuerst das Essen suchst.",
+   "ko": "파티만 가면 먹을 것부터 찾는다고.",
+   "emotion": "teasing",
+   "src": "base"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "es": "Lena! Das kannst du doch nicht sagen!",
+   "ko": "레나! 그런 걸 말하면 어떡해!",
+   "emotion": "shout",
+   "src": "base"
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "es": "Keine Sorge. Ich sag auch, dass du der netteste Mensch im Kurs bist.",
+   "ko": "걱정 마. 네가 우리 반에서 제일 착한 사람이라는 말도 할 거야.",
+   "emotion": "gentle",
+   "src": "base"
+  },
+  {
+   "num": 14,
+   "speaker": "A",
+   "es": "Okay, jetzt hab ich fast Angst vor Freitag. Aber danke.",
+   "ko": "그래, 이제 금요일이 좀 무섭다. 그래도 고마워.",
+   "emotion": "shy",
+   "src": "base"
+  }
+ ],
+ "written_by": "c"
+}

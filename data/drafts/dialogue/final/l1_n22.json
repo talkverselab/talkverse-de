@@ -1,0 +1,114 @@
+{
+ "id": "l1_n22",
+ "level": "L1",
+ "form": "짧은 채팅",
+ "title": "손님의 정체",
+ "scene": "Felix 가 오늘 집에 누가 와도 되냐고 묻는데, 알고 보니 손님은 Felix 의 어머니다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "Felix"
+ },
+ "register": "casual",
+ "twist": 5,
+ "dictation": [
+  3,
+  6
+ ],
+ "expressions": [
+  {
+   "de": "auf dem Weg",
+   "easy": "schon losgefahren und bald da",
+   "ko": "오는 중"
+  },
+  {
+   "de": "von weit her",
+   "easy": "aus einem Ort, der nicht nah ist",
+   "ko": "멀리서"
+  },
+  {
+   "de": "Das wusste ich nicht",
+   "easy": "Das ist neu für mich",
+   "ko": "그건 몰랐어"
+  },
+  {
+   "de": "Keine Panik",
+   "easy": "Bleib ganz ruhig",
+   "ko": "당황하지 마"
+  }
+ ],
+ "words": [
+  "Weg",
+  "wussen",
+  "Auto",
+  "weit",
+  "Scheiße",
+  "Hand"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "es": "Darf heute jemand zu uns kommen?",
+   "ko": "오늘 우리 집에 누가 와도 돼?",
+   "emotion": "polite",
+   "src": "base"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "es": "Klar. Wer denn?",
+   "ko": "그럼. 누군데?",
+   "emotion": "cheerful",
+   "src": "base"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "es": "Sie ist schon auf dem Weg. Mit dem Auto.",
+   "ko": "벌써 오고 있어. 차 타고.",
+   "emotion": "flustered",
+   "src": "base"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "es": "Sie? Kommt sie von weit her?",
+   "ko": "여자야? 멀리서 와?",
+   "emotion": "teasing",
+   "src": "base"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "es": "Aus Hamburg. Es ist meine Mutter.",
+   "ko": "함부르크에서. 우리 엄마야.",
+   "emotion": "shy",
+   "src": "base"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "es": "Mist! Das wusste ich nicht. Die Küche ist ein Chaos!",
+   "ko": "큰일이다! 그건 몰랐어. 부엌이 엉망이야!",
+   "emotion": "shout",
+   "src": "base"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "es": "Keine Panik. Sie hat immer Kuchen in der Hand.",
+   "ko": "당황하지 마. 엄마는 늘 케이크를 들고 오셔.",
+   "emotion": "gentle",
+   "src": "base"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "es": "Gut. Ich trenne schnell noch den Müll!",
+   "ko": "좋아. 얼른 분리수거부터 할게!",
+   "emotion": "flustered",
+   "src": "base"
+  }
+ ],
+ "written_by": "c"
+}

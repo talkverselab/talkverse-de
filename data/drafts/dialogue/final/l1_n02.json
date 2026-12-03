@@ -1,0 +1,114 @@
+{
+ "id": "l1_n02",
+ "level": "L1",
+ "form": "짧은 채팅",
+ "title": "쉬는 날의 카페",
+ "scene": "카페 여는 시간을 묻자 Mia 가 오늘은 쉬는 날이라면서도 문을 열어 주겠다고 한다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "Mia"
+ },
+ "register": "casual",
+ "twist": 4,
+ "dictation": [
+  4,
+  6
+ ],
+ "expressions": [
+  {
+   "de": "Weißt du was?",
+   "easy": "Ich habe eine Idee",
+   "ko": "있잖아"
+  },
+  {
+   "de": "Echt jetzt?",
+   "easy": "Ist das wirklich wahr?",
+   "ko": "진짜로?"
+  },
+  {
+   "de": "Ich lass dich rein",
+   "easy": "Ich mache dir die Tür auf",
+   "ko": "내가 들여보내 줄게"
+  },
+  {
+   "de": "Ich bin eh hier",
+   "easy": "Ich bin sowieso schon da",
+   "ko": "어차피 여기 있어"
+  }
+ ],
+ "words": [
+  "mussen",
+  "über",
+  "etwas",
+  "euch",
+  "lassen",
+  "Kind"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "es": "Hey Mia, wann macht ihr heute auf?",
+   "ko": "미아, 오늘 너희 몇 시에 열어?",
+   "emotion": "neutral",
+   "src": "base"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "es": "Heute gar nicht. Montags haben wir zu.",
+   "ko": "오늘은 안 열어. 월요일은 쉬어.",
+   "emotion": "neutral",
+   "src": "base"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "es": "Schade. Ich muss etwas lernen und brauche Kaffee.",
+   "ko": "아쉽다. 공부할 게 있어서 커피가 필요한데.",
+   "emotion": "sad",
+   "src": "base"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "es": "Weißt du was? Ich lass dich rein.",
+   "ko": "있잖아, 내가 들여보내 줄게.",
+   "emotion": "teasing",
+   "src": "base"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "es": "Echt jetzt? Ich freu mich wie ein Kind!",
+   "ko": "진짜로? 애처럼 신난다!",
+   "emotion": "excited",
+   "src": "base"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "es": "Ich bin eh hier und putze die Maschine.",
+   "ko": "어차피 여기서 기계 닦고 있거든.",
+   "emotion": "amused",
+   "src": "base"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "es": "Super, ich bin in zehn Minuten bei euch.",
+   "ko": "좋아, 십 분 뒤에 너희 가게로 갈게.",
+   "emotion": "cheerful",
+   "src": "base"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "es": "Ich freu mich über Besuch. Klopf zweimal!",
+   "ko": "손님 오면 좋지. 두 번 두드려!",
+   "emotion": "cheerful",
+   "src": "base"
+  }
+ ],
+ "written_by": "c"
+}

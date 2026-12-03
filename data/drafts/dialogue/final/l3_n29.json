@@ -1,0 +1,175 @@
+{
+ "id": "l3_n29",
+ "level": "L3",
+ "form": "장면 회화",
+ "title": "어린이 표",
+ "scene": "버스에 탄 {name} 이 기사에게 표를 보여 주는데 잘못 산 표다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "버스 기사"
+ },
+ "register": "polite",
+ "twist": 12,
+ "dictation": [
+  7,
+  13
+ ],
+ "expressions": [
+  {
+   "de": "Das geht vielen so",
+   "easy": "Viele Leute haben das gleiche Problem.",
+   "ko": "그런 사람 많아요"
+  },
+  {
+   "de": "Ach was",
+   "easy": "Nein, das ist nicht nötig.",
+   "ko": "아니에요, 괜찮아요"
+  },
+  {
+   "de": "dann passt das",
+   "easy": "Dann ist alles in Ordnung.",
+   "ko": "그러면 됩니다"
+  },
+  {
+   "de": "Fragen kostet nichts",
+   "easy": "Man darf immer fragen.",
+   "ko": "묻는 데 돈 안 들어요"
+  },
+  {
+   "de": "Das ist mir noch nie passiert",
+   "easy": "Das erlebe ich zum ersten Mal.",
+   "ko": "이런 일은 처음이에요"
+  }
+ ],
+ "words": [
+  "aufmachen",
+  "gell",
+  "Raum",
+  "angeblich",
+  "wofür",
+  "ruf",
+  "drücken",
+  "Erde",
+  "Paar",
+  "unverständlich",
+  "treiben",
+  "auffallen",
+  "trauen",
+  "aufnehmen"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "es": "Guten Morgen. Fährt dieser Bus zum Stadtpark?",
+   "ko": "안녕하세요. 이 버스 시립공원 가나요?",
+   "emotion": "polite",
+   "src": "base"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "es": "Ja, da fahr ich hin. Zeigen Sie mal Ihren Fahrschein, bitte.",
+   "ko": "네, 그쪽으로 갑니다. 표 좀 보여 주세요.",
+   "emotion": "neutral",
+   "src": "base"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "es": "Hier, bitte. Den habe ich gerade am Automaten gekauft.",
+   "ko": "여기요. 방금 발매기에서 샀어요.",
+   "emotion": "cheerful",
+   "src": "base"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "es": "Hm. Das ist eine Kinderkarte. Die gilt für Sie leider nicht.",
+   "ko": "음. 이건 어린이 표네요. 손님은 이걸로 못 타세요.",
+   "emotion": "stiff",
+   "src": "base"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "es": "Was? Oh nein. Der Automat war für mich komplett unverständlich.",
+   "ko": "네? 아, 이런. 발매기가 하나도 이해가 안 됐어요.",
+   "emotion": "flustered",
+   "src": "base"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "es": "Das geht vielen so. Die Dinger versteht angeblich nicht mal mein Chef.",
+   "ko": "그런 분 많아요. 그 기계는 우리 사장님도 모른다던데요.",
+   "emotion": "amused",
+   "src": "base"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "es": "Und jetzt? Muss ich wieder aussteigen?",
+   "ko": "그럼 어떡하죠? 다시 내려야 하나요?",
+   "emotion": "worried",
+   "src": "base"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "es": "Ach was. Zahlen Sie einfach den Rest bei mir nach, dann passt das.",
+   "ko": "아니에요. 모자란 금액만 저한테 더 내시면 됩니다.",
+   "emotion": "gentle",
+   "src": "base"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "es": "Vielen Dank! Ich bin neu hier und habe mich nicht getraut zu fragen.",
+   "ko": "정말 감사합니다! 여기 온 지 얼마 안 돼서 물어볼 용기가 없었어요.",
+   "emotion": "shy",
+   "src": "base"
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "es": "Fragen kostet nichts. Wo genau wollen Sie denn hin?",
+   "ko": "묻는 데 돈 안 들어요. 정확히 어디 가세요?",
+   "emotion": "cheerful",
+   "src": "base"
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "es": "Zum Sprachkurs am Stadtpark. Muss ich vorher den Knopf drücken?",
+   "ko": "시립공원 옆 어학원요. 내리기 전에 버튼을 눌러야 하나요?",
+   "emotion": "polite",
+   "src": "base"
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "es": "Brauchen Sie nicht. Es sind nur ein paar Haltestellen, ich rufe Sie dann.",
+   "ko": "안 누르셔도 돼요. 몇 정거장 안 되니까 제가 불러 드릴게요.",
+   "emotion": "gentle",
+   "src": "base"
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "es": "Wirklich? Das ist mir noch nie passiert.",
+   "ko": "정말요? 이런 일은 처음이에요.",
+   "emotion": "surprised",
+   "src": "base"
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "es": "Setzen Sie sich ruhig hin. Bei mir geht keiner verloren, gell?",
+   "ko": "편하게 앉으세요. 제 버스에서는 아무도 길 안 잃어요, 그렇죠?",
+   "emotion": "teasing",
+   "src": "base"
+  }
+ ],
+ "written_by": "c"
+}

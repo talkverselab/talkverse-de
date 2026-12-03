@@ -1,0 +1,149 @@
+{
+ "id": "l2_n28",
+ "level": "L2",
+ "form": "긴 채팅·대화",
+ "title": "둘 다 깜빡",
+ "scene": "사귄 지 백 일째 되는 날을 잊고 지나간 다음 날, Mia 에게 털어놓는다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "Mia"
+ },
+ "register": "casual",
+ "twist": 6,
+ "dictation": [
+  1,
+  7
+ ],
+ "expressions": [
+  {
+   "de": "ich muss dir was sagen",
+   "easy": "ich habe etwas Wichtiges für dich",
+   "ko": "너한테 할 말이 있어"
+  },
+  {
+   "de": "Oh je",
+   "easy": "Oh nein, das ist sicher nicht schön",
+   "ko": "아이고, 이런"
+  },
+  {
+   "de": "Nicht dein Ernst!",
+   "easy": "Das kann ich nicht glauben!",
+   "ko": "설마, 진심이야?"
+  },
+  {
+   "de": "Nur wir zwei",
+   "easy": "du und ich, sonst niemand",
+   "ko": "우리 둘이서만"
+  }
+ ],
+ "words": [
+  "frisch",
+  "kochen",
+  "Professor",
+  "Wald",
+  "weinen",
+  "Straße",
+  "schießen",
+  "feiern",
+  "danken"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "es": "Mia, ich muss dir was sagen. Bitte nicht weinen.",
+   "ko": "미아, 할 말이 있어. 울지는 마.",
+   "emotion": "worried",
+   "src": "base"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "es": "Oh je. Das klingt nicht gut. Was ist passiert?",
+   "ko": "아이고. 느낌이 안 좋은데. 무슨 일이야?",
+   "emotion": "worried",
+   "src": "base"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "es": "Gestern waren wir hundert Tage zusammen. Ich hab es vergessen.",
+   "ko": "어제가 우리 백 일이었어. 내가 깜빡했어.",
+   "emotion": "sad",
+   "src": "base"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "es": "Gestern? Warte mal. Wirklich gestern?",
+   "ko": "어제? 잠깐만. 진짜 어제였어?",
+   "emotion": "surprised",
+   "src": "base"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "es": "Ja. Mein Professor hat mich bis abends im Seminar festgehalten.",
+   "ko": "응. 교수님이 저녁까지 세미나에 붙잡아 두셨거든.",
+   "emotion": "sad",
+   "src": "base"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "es": "Und ich hatte Probe bis zehn. Ich hab es auch vergessen!",
+   "ko": "난 열 시까지 연습이었어. 나도 까먹었어!",
+   "emotion": "flustered",
+   "src": "base"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "es": "Nicht dein Ernst! Du auch? Ich hab mich so schlecht gefühlt!",
+   "ko": "설마! 너도? 나 얼마나 미안했는데!",
+   "emotion": "surprised",
+   "src": "base"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "es": "Wir sind beide furchtbar. Aber wenigstens passen wir zusammen.",
+   "ko": "우리 둘 다 최악이네. 그래도 잘 맞긴 한다.",
+   "emotion": "amused",
+   "src": "base"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "es": "Dann feiern wir heute. Ich koche, du bringst frisches Brot mit.",
+   "ko": "그럼 오늘 축하하자. 내가 요리할게, 넌 갓 구운 빵 가져와.",
+   "emotion": "cheerful",
+   "src": "base"
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "es": "Und vorher gehen wir im Wald hinter deiner Straße spazieren. Nur wir zwei.",
+   "ko": "그 전에 너희 동네 뒤 숲에서 산책하자. 우리 둘이서만.",
+   "emotion": "gentle",
+   "src": "base"
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "es": "Gern. Ich danke dir, dass du nicht sauer bist.",
+   "ko": "좋아. 화 안 내 줘서 고마워.",
+   "emotion": "gentle",
+   "src": "base"
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "es": "Sauer? Ich bin froh! Tag hunderteins klingt eh viel besser.",
+   "ko": "화? 난 다행인걸! 백한 번째 날이 어차피 훨씬 멋지게 들려.",
+   "emotion": "teasing",
+   "src": "base"
+  }
+ ],
+ "written_by": "c"
+}

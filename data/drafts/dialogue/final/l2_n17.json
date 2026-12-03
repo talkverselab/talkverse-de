@@ -1,0 +1,133 @@
+{
+ "id": "l2_n17",
+ "level": "L2",
+ "form": "긴 채팅·대화",
+ "title": "수프보다 따뜻한",
+ "scene": "감기로 누워 있는 날, Jonas 가 갑자기 병문안을 온다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "Jonas"
+ },
+ "register": "casual",
+ "twist": 10,
+ "dictation": [
+  3,
+  8
+ ],
+ "expressions": [
+  {
+   "de": "hat mir Bescheid gesagt",
+   "easy": "hat es mir erzählt",
+   "ko": "나한테 알려 줬어"
+  },
+  {
+   "de": "Nicht so dramatisch",
+   "easy": "Es ist nicht so schlimm",
+   "ko": "그렇게 심각한 거 아니야"
+  },
+  {
+   "de": "Ich hab Suppe dabei",
+   "easy": "Ich habe Suppe mitgebracht",
+   "ko": "수프 가져왔어"
+  },
+  {
+   "de": "Das übernehme ich",
+   "easy": "Das mache ich für dich",
+   "ko": "그건 내가 맡을게"
+  }
+ ],
+ "words": [
+  "übernehmen",
+  "Bescheid",
+  "Auftrag",
+  "sanft",
+  "plötzlich",
+  "Krieg",
+  "komisch",
+  "bloß",
+  "dramatisch"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "es": "Jonas? Was machst du denn plötzlich hier?",
+   "ko": "요나스? 갑자기 여기 웬일이야?",
+   "emotion": "surprised",
+   "src": "base"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "es": "Lena hat mir Bescheid gesagt. Du bist krank.",
+   "ko": "레나가 알려 줬어. 너 아프다고.",
+   "emotion": "worried",
+   "src": "base"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "es": "Es ist bloß eine Erkältung. Nicht so dramatisch.",
+   "ko": "그냥 감기야. 그렇게 심각한 거 아니야.",
+   "emotion": "gentle",
+   "src": "base"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "es": "Du klingst aber komisch. Ich hab Suppe dabei.",
+   "ko": "근데 목소리가 이상한데. 수프 가져왔어.",
+   "emotion": "worried",
+   "src": "base"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "es": "Du hast Suppe gekocht? Selbst?",
+   "ko": "수프를 끓였어? 직접?",
+   "emotion": "surprised",
+   "src": "base"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "es": "Ja. Die Küche sieht jetzt aus wie nach einem Krieg.",
+   "ko": "응. 지금 부엌이 전쟁터 같아.",
+   "emotion": "amused",
+   "src": "base"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "es": "Oh nein. Und wer räumt das alles wieder auf?",
+   "ko": "저런. 그걸 누가 다 치워?",
+   "emotion": "amused",
+   "src": "base"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "es": "Das übernehme ich. Dein einziger Auftrag heute: essen und schlafen.",
+   "ko": "내가 할게. 오늘 네 임무는 딱 하나, 먹고 자는 거야.",
+   "emotion": "gentle",
+   "src": "base"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "es": "Danke. Warum bist du eigentlich so lieb zu mir?",
+   "ko": "고마워. 근데 나한테 왜 이렇게 잘해 줘?",
+   "emotion": "shy",
+   "src": "base"
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "es": "Weil es mir nicht gut geht, wenn es dir schlecht geht.",
+   "ko": "네가 아프면 나도 안 괜찮으니까.",
+   "emotion": "shy",
+   "src": "base"
+  }
+ ],
+ "written_by": "c"
+}

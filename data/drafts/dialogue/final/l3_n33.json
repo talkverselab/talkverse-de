@@ -1,0 +1,154 @@
+{
+ "id": "l3_n33",
+ "level": "L3",
+ "form": "장면 회화",
+ "title": "세탁기 속 범인",
+ "scene": "셰어하우스 욕실에서 {name} 과 Felix 가 이상한 소리를 내는 세탁기를 살펴본다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "Felix"
+ },
+ "register": "casual",
+ "twist": 8,
+ "dictation": [
+  1,
+  8
+ ],
+ "expressions": [
+  {
+   "de": "schon wieder",
+   "easy": "noch einmal, wie vorher",
+   "ko": "또"
+  },
+  {
+   "de": "letzter Versuch",
+   "easy": "Wir probieren es nur noch einmal.",
+   "ko": "마지막 시도"
+  },
+  {
+   "de": "Pass auf deinen Rücken auf",
+   "easy": "Sei vorsichtig mit deinem Rücken.",
+   "ko": "허리 조심해"
+  },
+  {
+   "de": "Hier klemmt was",
+   "easy": "Hier steckt etwas fest.",
+   "ko": "여기 뭐가 끼었어"
+  }
+ ],
+ "words": [
+  "Kirche",
+  "überzeugen",
+  "freu",
+  "Sommer",
+  "zählen",
+  "Regel",
+  "pfeifen",
+  "sobald",
+  "Rücken",
+  "Ergebnis",
+  "springen",
+  "träumen",
+  "Versuch",
+  "starten"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "es": "Felix, die Waschmaschine macht schon wieder so ein komisches Geräusch.",
+   "ko": "펠릭스, 세탁기가 또 이상한 소리를 내.",
+   "emotion": "worried",
+   "src": "base"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "es": "Ich hör's. Sie pfeift, und sobald sie schleudert, springt sie fast durchs Bad.",
+   "ko": "들려. 삑삑거리다가 탈수만 하면 욕실을 뛰어다닐 기세야.",
+   "emotion": "amused",
+   "src": "base"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "es": "Ich hab schon dreimal versucht, sie neu zu starten.",
+   "ko": "벌써 세 번이나 다시 켜 봤어.",
+   "emotion": "annoyed",
+   "src": "base"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "es": "Und das Ergebnis?",
+   "ko": "결과는?",
+   "emotion": "neutral",
+   "src": "base"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "es": "Nichts. Nach zwei Minuten bleibt sie einfach stehen.",
+   "ko": "소용없어. 이 분 지나면 그냥 멈춰 버려.",
+   "emotion": "sad",
+   "src": "base"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "es": "Okay, letzter Versuch. Ich mach mal unten die kleine Klappe auf.",
+   "ko": "좋아, 마지막 시도야. 아래쪽 작은 덮개를 열어 볼게.",
+   "emotion": "stiff",
+   "src": "base"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "es": "Pass auf deinen Rücken auf. Und, siehst du was?",
+   "ko": "허리 조심해. 어때, 뭐 보여?",
+   "emotion": "gentle",
+   "src": "base"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "es": "Oh ja. Hier klemmt was. Moment, das ist ja Geld!",
+   "ko": "응. 여기 뭐가 끼었어. 잠깐, 이거 돈이잖아!",
+   "emotion": "surprised",
+   "src": "base"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "es": "Geld? Zähl mal. Wie viel ist es denn?",
+   "ko": "돈? 세어 봐. 얼마야?",
+   "emotion": "excited",
+   "src": "base"
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "es": "Vier Euro zwanzig. Und ich bin überzeugt, die sind aus deiner Jeans.",
+   "ko": "사 유로 이십 센트. 그리고 이건 분명히 네 청바지에서 나온 거야.",
+   "emotion": "teasing",
+   "src": "base"
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "es": "Ups. Stimmt, ich hab die Taschen nicht kontrolliert.",
+   "ko": "앗. 맞아, 주머니를 확인 안 했어.",
+   "emotion": "shy",
+   "src": "base"
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "es": "Neue Regel: Taschen leeren vor dem Waschen. Von dem Geld kaufen wir Eis.",
+   "ko": "새 규칙, 빨래 전에 주머니 비우기. 이 돈으로는 아이스크림 사 먹자.",
+   "emotion": "cheerful",
+   "src": "base"
+  }
+ ],
+ "written_by": "c"
+}

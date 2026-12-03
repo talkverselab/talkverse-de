@@ -1,0 +1,191 @@
+{
+ "id": "l3_n35",
+ "level": "L3",
+ "form": "장면 회화",
+ "title": "한 시간 일찍 온 손님",
+ "scene": "친구들을 초대한 저녁, 부엌에서 Mia 와 {name} 이 음식을 준비한다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "Mia"
+ },
+ "register": "casual",
+ "twist": 11,
+ "dictation": [
+  2,
+  10
+ ],
+ "expressions": [
+  {
+   "de": "Wie sieht's bei dir aus?",
+   "easy": "Wie weit bist du?",
+   "ko": "네 쪽은 어때?"
+  },
+  {
+   "de": "die Zeit wird knapp",
+   "easy": "Wir haben nicht mehr viel Zeit.",
+   "ko": "시간이 빠듯해"
+  },
+  {
+   "de": "Keine Panik",
+   "easy": "Bleib ruhig, alles ist gut.",
+   "ko": "당황하지 마"
+  },
+  {
+   "de": "Das kann nicht sein",
+   "easy": "Das ist unmöglich.",
+   "ko": "그럴 리가 없어"
+  },
+  {
+   "de": "Was machen wir jetzt?",
+   "easy": "Was sollen wir jetzt tun?",
+   "ko": "이제 어떡해?"
+  }
+ ],
+ "words": [
+  "begleiten",
+  "kichern",
+  "lecker",
+  "Mitarbeiter",
+  "rennen",
+  "Wolf",
+  "beobachten",
+  "knapp",
+  "herum",
+  "Grenze",
+  "deutsche",
+  "Erfahrung",
+  "Information",
+  "gefällen"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "es": "Okay, die Suppe kocht. Und der Salat? Wie sieht's bei dir aus?",
+   "ko": "좋아, 수프는 끓고 있어. 샐러드는? 네 쪽은 어때?",
+   "emotion": "cheerful",
+   "src": "base"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "es": "Fast fertig. Aber die Zeit wird knapp, oder?",
+   "ko": "거의 다 됐어. 근데 시간 빠듯하지 않아?",
+   "emotion": "worried",
+   "src": "base"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "es": "Keine Panik, wir haben noch eine ganze Stunde. Probier mal.",
+   "ko": "당황하지 마, 아직 한 시간이나 남았어. 맛 좀 봐.",
+   "emotion": "gentle",
+   "src": "base"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "es": "Mmh, lecker! Wo hast du so gut kochen gelernt?",
+   "ko": "음, 맛있다! 요리를 어디서 이렇게 배웠어?",
+   "emotion": "excited",
+   "src": "base"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "es": "Durch Erfahrung. Ich hab schon viele Suppen verbrannt.",
+   "ko": "경험이지. 수프 많이 태워 봤거든.",
+   "emotion": "teasing",
+   "src": "base"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "es": "Das beruhigt mich. Gefällt dir der Tisch so?",
+   "ko": "그 말 들으니 안심이다. 식탁은 이 정도면 마음에 들어?",
+   "emotion": "amused",
+   "src": "base"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "es": "Sehr. Nur die Küche sieht aus, als wäre hier ein Wolf durchgerannt.",
+   "ko": "아주. 부엌만 늑대 한 마리가 휩쓸고 간 것 같네.",
+   "emotion": "tsukkomi",
+   "src": "base"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "es": "Das räumen wir gleich auf. Wir haben ja Zeit.",
+   "ko": "그건 금방 치우면 돼. 시간 있잖아.",
+   "emotion": "neutral",
+   "src": "base"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "es": "Moment. Hat es gerade geklingelt?",
+   "ko": "잠깐. 방금 초인종 울렸어?",
+   "emotion": "surprised",
+   "src": "base"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "es": "Das kann nicht sein. Es ist doch erst sechs!",
+   "ko": "그럴 리가 없어. 이제 여섯 시인데!",
+   "emotion": "worried",
+   "src": "base"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "es": "Doch. Jonas steht unten, mit Blumen und einer Tüte Brezeln.",
+   "ko": "맞아. 요나스가 아래에 서 있어, 꽃이랑 브레첼 한 봉지 들고.",
+   "emotion": "flustered",
+   "src": "base"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "es": "Eine Stunde zu früh! Und ich steh hier noch in der Jogginghose herum.",
+   "ko": "한 시간이나 일찍! 난 아직 추리닝 바지 입고 서 있는데.",
+   "emotion": "shout",
+   "src": "base"
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "es": "Typisch deutsche Pünktlichkeit, nur ein bisschen übertrieben.",
+   "ko": "전형적인 독일식 시간 엄수네, 좀 지나치긴 하지만.",
+   "emotion": "amused",
+   "src": "base"
+  },
+  {
+   "num": 14,
+   "speaker": "A",
+   "es": "Was machen wir jetzt? Ich renne schnell ins Bad!",
+   "ko": "이제 어떡해? 나 얼른 욕실로 뛰어갈게!",
+   "emotion": "flustered",
+   "src": "base"
+  },
+  {
+   "num": 15,
+   "speaker": "B",
+   "es": "Mach das. Ich geb ihm ein Messer, dann schneidet er das Brot.",
+   "ko": "그렇게 해. 내가 칼을 쥐여 줄게, 빵은 걔가 썰면 돼.",
+   "emotion": "cheerful",
+   "src": "base"
+  },
+  {
+   "num": 16,
+   "speaker": "A",
+   "es": "Gute Idee. Wer zu früh kommt, muss eben mithelfen.",
+   "ko": "좋은 생각이야. 일찍 온 사람은 거들어야지.",
+   "emotion": "teasing",
+   "src": "base"
+  }
+ ],
+ "written_by": "c"
+}

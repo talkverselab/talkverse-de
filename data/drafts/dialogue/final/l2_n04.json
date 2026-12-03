@@ -1,0 +1,133 @@
+{
+ "id": "l2_n04",
+ "level": "L2",
+ "form": "긴 채팅·대화",
+ "title": "레나는 다 알아",
+ "scene": "밤늦게 Lena 에게 좋아하는 사람이 생긴 것 같다고 채팅한다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "Lena"
+ },
+ "register": "casual",
+ "twist": 8,
+ "dictation": [
+  2,
+  8
+ ],
+ "expressions": [
+  {
+   "de": "was ist los?",
+   "easy": "was ist passiert?",
+   "ko": "무슨 일이야?"
+  },
+  {
+   "de": "Lass mich raten",
+   "easy": "Ich glaube, ich weiß es schon",
+   "ko": "내가 맞혀 볼게"
+  },
+  {
+   "de": "nicht mein Typ",
+   "easy": "so eine Person gefällt mir sonst nicht",
+   "ko": "내 타입이 아니야"
+  },
+  {
+   "de": "Ich wusste es längst",
+   "easy": "Das war mir schon lange klar",
+   "ko": "난 진작 알고 있었어"
+  }
+ ],
+ "words": [
+  "glaub",
+  "halb",
+  "daran",
+  "vier",
+  "Herz",
+  "darüber",
+  "irgendwie",
+  "stöhnen",
+  "Typ"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "es": "Lena, bist du noch wach? Ich glaub, ich hab ein Problem.",
+   "ko": "레나, 아직 안 자? 나 문제가 생긴 것 같아.",
+   "emotion": "worried",
+   "src": "base"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "es": "Es ist halb zwölf. Aber gut, was ist los?",
+   "ko": "지금 열한 시 반이야. 그래, 무슨 일인데?",
+   "emotion": "annoyed",
+   "src": "base"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "es": "Ich denke seit vier Tagen nur an eine Person.",
+   "ko": "나흘째 한 사람 생각만 나.",
+   "emotion": "shy",
+   "src": "base"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "es": "Aha. Und was sagt dein Herz?",
+   "ko": "아하. 그래서 네 마음은 뭐래?",
+   "emotion": "teasing",
+   "src": "base"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "es": "Es klopft irgendwie zu schnell. Eigentlich gar nicht mein Typ!",
+   "ko": "왠지 너무 빨리 뛰어. 원래 전혀 내 타입이 아닌데!",
+   "emotion": "flustered",
+   "src": "base"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "es": "Lass mich raten: Die Person sitzt im Kurs immer neben dir.",
+   "ko": "맞혀 볼까. 수업에서 늘 네 옆에 앉는 사람이지.",
+   "emotion": "teasing",
+   "src": "base"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "es": "Woher weißt du das? Ich hab nie darüber gesprochen!",
+   "ko": "어떻게 알아? 한 번도 그 얘기 안 했는데!",
+   "emotion": "surprised",
+   "src": "base"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "es": "Du redest seit Wochen von nichts anderem. Ich wusste es längst.",
+   "ko": "너 몇 주째 그 얘기만 해. 난 진작 알았어.",
+   "emotion": "amused",
+   "src": "base"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "es": "Und was mach ich jetzt? Ich muss ständig daran denken.",
+   "ko": "그럼 이제 어떡해? 자꾸 그 생각만 나.",
+   "emotion": "worried",
+   "src": "base"
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "es": "Hör auf zu stöhnen und schreib einfach Hallo. Jetzt.",
+   "ko": "끙끙대지 말고 그냥 안녕이라고 보내. 지금.",
+   "emotion": "tsukkomi",
+   "src": "base"
+  }
+ ],
+ "written_by": "c"
+}

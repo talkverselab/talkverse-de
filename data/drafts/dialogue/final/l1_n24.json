@@ -1,0 +1,114 @@
+{
+ "id": "l1_n24",
+ "level": "L1",
+ "form": "짧은 채팅",
+ "title": "이미 가게 앞",
+ "scene": "일을 마친 Mia 가 데리러 올 수 있냐고 묻는데, 학습자는 이미 가게 앞에서 기다리고 있다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "Mia"
+ },
+ "register": "casual",
+ "twist": 6,
+ "dictation": [
+  1,
+  5
+ ],
+ "expressions": [
+  {
+   "de": "Endlich Feierabend",
+   "easy": "Die Arbeit ist für heute fertig",
+   "ko": "드디어 퇴근"
+  },
+  {
+   "de": "Kannst du mich abholen?",
+   "easy": "Kommst du her und gehst mit mir?",
+   "ko": "나 데리러 올 수 있어?"
+  },
+  {
+   "de": "Vergiss es",
+   "easy": "Es ist egal, lass es",
+   "ko": "됐어"
+  },
+  {
+   "de": "Seit wann?",
+   "easy": "Wie lange schon?",
+   "ko": "언제부터?"
+  }
+ ],
+ "words": [
+  "dazu",
+  "Stunde",
+  "schauen",
+  "wichtig",
+  "vergessen",
+  "schwer"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "es": "Endlich Feierabend! Kannst du mich abholen?",
+   "ko": "드디어 퇴근! 나 데리러 올 수 있어?",
+   "emotion": "cheerful",
+   "src": "base"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "es": "Wann denn? In einer Stunde?",
+   "ko": "언제? 한 시간 뒤에?",
+   "emotion": "teasing",
+   "src": "base"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "es": "Nein, jetzt! Meine Tasche ist so schwer heute.",
+   "ko": "아니, 지금! 오늘 가방이 너무 무거워.",
+   "emotion": "annoyed",
+   "src": "base"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "es": "Ist das denn so wichtig?",
+   "ko": "그게 그렇게 중요해?",
+   "emotion": "teasing",
+   "src": "base"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "es": "Ja! Vergiss es, ich nehme den Bus.",
+   "ko": "응! 됐어, 버스 탈게.",
+   "emotion": "annoyed",
+   "src": "base"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "es": "Warte. Schau mal aus dem Fenster.",
+   "ko": "잠깐. 창밖 좀 봐.",
+   "emotion": "amused",
+   "src": "base"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "es": "Du stehst ja schon da! Seit wann?",
+   "ko": "너 벌써 거기 서 있네! 언제부터?",
+   "emotion": "surprised",
+   "src": "base"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "es": "Ich trage die Tasche. Und dazu gibt's ein Eis.",
+   "ko": "가방은 내가 들게. 덤으로 아이스크림도 사 줄게.",
+   "emotion": "gentle",
+   "src": "base"
+  }
+ ],
+ "written_by": "c"
+}

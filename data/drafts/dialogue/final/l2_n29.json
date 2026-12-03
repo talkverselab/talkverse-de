@@ -1,0 +1,133 @@
+{
+ "id": "l2_n29",
+ "level": "L2",
+ "form": "긴 채팅·대화",
+ "title": "고양이부터",
+ "scene": "Jonas 가 채팅으로 조심스럽게 같이 살자는 이야기를 꺼낸다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "Jonas"
+ },
+ "register": "casual",
+ "twist": 9,
+ "dictation": [
+  2,
+  9
+ ],
+ "expressions": [
+  {
+   "de": "Frag ruhig",
+   "easy": "Du darfst gern fragen",
+   "ko": "편하게 물어봐"
+  },
+  {
+   "de": "Warum fragst du das jetzt?",
+   "easy": "Was ist der Grund für diese Frage?",
+   "ko": "그걸 왜 지금 물어?"
+  },
+  {
+   "de": "am Anfang",
+   "easy": "in der ersten Zeit",
+   "ko": "처음에는"
+  },
+  {
+   "de": "Zieh bei uns ein",
+   "easy": "Wohn ab jetzt mit uns zusammen",
+   "ko": "우리 집에 들어와 살아"
+  }
+ ],
+ "words": [
+  "wollt",
+  "servus",
+  "Patient",
+  "Anfang",
+  "verlieben",
+  "Urlaub",
+  "verdammen",
+  "Geschäft",
+  "düster"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "es": "Servus. Darf ich dich was Wichtiges fragen?",
+   "ko": "안녕. 중요한 거 하나 물어봐도 돼?",
+   "emotion": "stiff",
+   "src": "base"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "es": "Oh, das klingt ernst. Frag ruhig.",
+   "ko": "오, 진지하네. 편하게 물어봐.",
+   "emotion": "worried",
+   "src": "base"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "es": "Die Wohnung über dem Geschäft wird frei. Groß, hell, zwei Zimmer.",
+   "ko": "가게 위층 집이 비어. 크고 밝고 방이 두 개야.",
+   "emotion": "neutral",
+   "src": "base"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "es": "Schön! Deine jetzige ist ja ziemlich düster. Ziehst du um?",
+   "ko": "좋네! 지금 집은 꽤 어둡잖아. 이사해?",
+   "emotion": "cheerful",
+   "src": "base"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "es": "Vielleicht. Aber vorher: Magst du Katzen?",
+   "ko": "아마도. 근데 그 전에. 고양이 좋아해?",
+   "emotion": "stiff",
+   "src": "base"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "es": "Katzen? Ja, klar. Warum fragst du das jetzt?",
+   "ko": "고양이? 응, 좋아하지. 그걸 왜 지금 물어?",
+   "emotion": "surprised",
+   "src": "base"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "es": "Weil meine Katze am Anfang schwierig ist. Mit neuen Leuten.",
+   "ko": "우리 고양이가 처음엔 좀 까다롭거든. 새로운 사람한테.",
+   "emotion": "worried",
+   "src": "base"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "es": "Moment. Wollt ihr zwei etwa, dass ich einziehe?",
+   "ko": "잠깐. 너희 둘, 설마 나보고 들어오라는 거야?",
+   "emotion": "surprised",
+   "src": "base"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "es": "Ja. Zwei Zimmer sind zu viel für mich allein. Zieh bei uns ein.",
+   "ko": "응. 방 두 개는 나 혼자한테 너무 많아. 우리랑 같이 살자.",
+   "emotion": "shy",
+   "src": "base"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "es": "Verdammt, ja! In deine Katze hab ich mich eh schon verliebt.",
+   "ko": "아 진짜, 좋아! 네 고양이한테는 어차피 벌써 반했어.",
+   "emotion": "excited",
+   "src": "base"
+  }
+ ],
+ "written_by": "c"
+}

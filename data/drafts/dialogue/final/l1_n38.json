@@ -1,0 +1,112 @@
+{
+ "id": "l1_n38",
+ "level": "L1",
+ "form": "짧은 채팅",
+ "title": "문 앞의 담요",
+ "scene": "난방이 고장 나 방이 너무 춥다고 Felix 에게 문자했더니 문 앞에 뭔가가 놓여 있다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "Felix"
+ },
+ "register": "casual",
+ "twist": 7,
+ "dictation": [
+  2,
+  4
+ ],
+ "expressions": [
+  {
+   "de": "frierst du auch?",
+   "easy": "Ist dir auch so kalt?",
+   "ko": "너도 추워?"
+  },
+  {
+   "de": "ist kaputt",
+   "easy": "funktioniert nicht mehr",
+   "ko": "고장 났어"
+  },
+  {
+   "de": "Das hilft ein bisschen",
+   "easy": "Danach geht es etwas besser",
+   "ko": "조금은 도움이 돼"
+  },
+  {
+   "de": "Hab ich schon",
+   "easy": "Das habe ich bereits gemacht",
+   "ko": "벌써 했어"
+  },
+  {
+   "de": "Schlaf gut",
+   "easy": "Ich wünsche dir eine gute Nacht",
+   "ko": "잘 자"
+  }
+ ],
+ "words": [],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "es": "Felix, frierst du auch? Mein Zimmer ist ein Kühlschrank!",
+   "ko": "펠릭스, 너도 추워? 내 방이 냉장고야!",
+   "emotion": "annoyed",
+   "src": "base"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "es": "Die Heizung ist kaputt. Der Techniker kommt erst morgen.",
+   "ko": "난방이 고장 났어. 기사님은 내일에야 와.",
+   "emotion": "neutral",
+   "src": "base"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "es": "Morgen? Ich trage schon zwei Pullover!",
+   "ko": "내일? 나 벌써 스웨터를 두 개 입었어!",
+   "emotion": "shout",
+   "src": "base"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "es": "Mach dir einen Tee. Das hilft ein bisschen.",
+   "ko": "차 한잔 끓여. 조금은 도움이 돼.",
+   "emotion": "gentle",
+   "src": "base"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "es": "Hab ich schon. Meine Füße sind trotzdem eiskalt.",
+   "ko": "벌써 했어. 그래도 발이 얼음장이야.",
+   "emotion": "sad",
+   "src": "base"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "es": "Schau mal vor deine Tür.",
+   "ko": "네 방문 앞 좀 봐.",
+   "emotion": "teasing",
+   "src": "base"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "es": "Deine dicke Decke? Und was nimmst du?",
+   "ko": "네 두꺼운 담요? 그럼 넌 뭘 덮어?",
+   "emotion": "surprised",
+   "src": "base"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "es": "Ich hab noch den Schlafsack. Schlaf gut!",
+   "ko": "난 침낭이 있어. 잘 자!",
+   "emotion": "gentle",
+   "src": "base"
+  }
+ ],
+ "written_by": "c"
+}

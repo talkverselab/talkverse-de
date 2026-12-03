@@ -1,0 +1,149 @@
+{
+ "id": "l2_n26",
+ "level": "L2",
+ "form": "긴 채팅·대화",
+ "title": "놓쳐서 다행",
+ "scene": "막차를 놓치고 Jonas 와 밤길을 걸어서 돌아간다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "Jonas"
+ },
+ "register": "casual",
+ "twist": 11,
+ "dictation": [
+  2,
+  11
+ ],
+ "expressions": [
+  {
+   "de": "Na super",
+   "easy": "Das ist ja gar nicht gut (man meint das Gegenteil)",
+   "ko": "아주 잘됐네(반어)"
+  },
+  {
+   "de": "Zu Fuß",
+   "easy": "ohne Bus und Bahn, man geht selbst",
+   "ko": "걸어서"
+  },
+  {
+   "de": "Das hast du mir nie erzählt!",
+   "easy": "Davon hast du noch nie gesprochen!",
+   "ko": "그런 얘기 한 번도 안 했잖아!"
+  },
+  {
+   "de": "den Zug verpasst",
+   "easy": "wir waren zu spät für den Zug",
+   "ko": "기차를 놓쳤다"
+  }
+ ],
+ "words": [
+  "überlegen",
+  "nämlich",
+  "Buch",
+  "beginnen",
+  "offen",
+  "Ort",
+  "Anwalt",
+  "übrigens",
+  "kennenlernen"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "es": "Da fährt er. Unser letzter Zug. Na super.",
+   "ko": "저기 간다. 우리 막차. 아주 잘됐네.",
+   "emotion": "annoyed",
+   "src": "base"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "es": "Zu Fuß sind es nur vierzig Minuten. Komm.",
+   "ko": "걸어가면 사십 분밖에 안 걸려. 가자.",
+   "emotion": "gentle",
+   "src": "base"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "es": "Vierzig? Puh. Hat hier noch irgendwas offen?",
+   "ko": "사십 분? 휴. 여기 아직 문 연 데 있어?",
+   "emotion": "worried",
+   "src": "base"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "es": "Der Kiosk an der Ecke. Da gibt es übrigens gute Brezeln.",
+   "ko": "모퉁이 매점. 참고로 거기 브레첼 맛있어.",
+   "emotion": "cheerful",
+   "src": "base"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "es": "Natürlich weißt du das. Kennst du jeden Ort mit Brezeln?",
+   "ko": "당연히 네가 알지. 브레첼 파는 데는 다 알아?",
+   "emotion": "teasing",
+   "src": "base"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "es": "Fast jeden. Hier in der Straße hab ich als Kind gewohnt.",
+   "ko": "거의 다. 어릴 때 이 거리에 살았어.",
+   "emotion": "gentle",
+   "src": "base"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "es": "Wirklich? Das hast du mir nie erzählt!",
+   "ko": "정말? 그런 얘기 한 번도 안 했잖아!",
+   "emotion": "surprised",
+   "src": "base"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "es": "Da oben, das Fenster. Dort hab ich mein erstes Buch gelesen.",
+   "ko": "저 위, 저 창문. 저기서 내 첫 책을 읽었어.",
+   "emotion": "gentle",
+   "src": "base"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "es": "Heute lerne ich dich ganz neu kennen.",
+   "ko": "오늘 널 완전히 새로 알게 되네.",
+   "emotion": "gentle",
+   "src": "base"
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "es": "Ich hab nämlich überlegt, ob ich dir das mal zeige.",
+   "ko": "사실 이걸 너한테 보여 줄까 생각하고 있었거든.",
+   "emotion": "shy",
+   "src": "base"
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "es": "Dann bin ich froh, dass wir den Zug verpasst haben.",
+   "ko": "그럼 기차 놓친 게 다행이다.",
+   "emotion": "cheerful",
+   "src": "base"
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "es": "Ich auch. Vielleicht beginnt hier ja etwas Neues.",
+   "ko": "나도. 어쩌면 여기서 뭔가 새로 시작될지도.",
+   "emotion": "shy",
+   "src": "base"
+  }
+ ],
+ "written_by": "c"
+}

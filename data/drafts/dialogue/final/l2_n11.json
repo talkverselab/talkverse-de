@@ -1,0 +1,133 @@
+{
+ "id": "l2_n11",
+ "level": "L2",
+ "form": "긴 채팅·대화",
+ "title": "버스는 보내고",
+ "scene": "비 오는 날, Jonas 와 버스 정류장에서 버스를 기다린다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "Jonas"
+ },
+ "register": "casual",
+ "twist": 9,
+ "dictation": [
+  1,
+  9
+ ],
+ "expressions": [
+  {
+   "de": "So ein blödes Wetter!",
+   "easy": "Das Wetter ist heute wirklich schlecht!",
+   "ko": "날씨 진짜 별로다!"
+  },
+  {
+   "de": "Typisch!",
+   "easy": "So bist du immer!",
+   "ko": "역시 너답다!"
+  },
+  {
+   "de": "Merkst du was?",
+   "easy": "Siehst du, was gerade passiert?",
+   "ko": "뭐 눈치챈 거 없어?"
+  },
+  {
+   "de": "Gut so",
+   "easy": "Das finde ich gut",
+   "ko": "잘됐다"
+  }
+ ],
+ "words": [
+  "blöd",
+  "solcher",
+  "stecken",
+  "merken",
+  "Seite",
+  "möglich",
+  "tja",
+  "Baby",
+  "wünschen"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "es": "So ein blödes Wetter! Und ich hab keinen Schirm dabei.",
+   "ko": "날씨 진짜 별로다! 우산도 안 가져왔는데.",
+   "emotion": "annoyed",
+   "src": "base"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "es": "Komm auf meine Seite. Hier wirst du nicht nass.",
+   "ko": "내 쪽으로 와. 여기는 비 안 맞아.",
+   "emotion": "gentle",
+   "src": "base"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "es": "Danke. Bei solchem Regen kommt der Bus bestimmt zu spät.",
+   "ko": "고마워. 이런 비에는 버스가 분명 늦을 거야.",
+   "emotion": "worried",
+   "src": "base"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "es": "Möglich. Deine Hände sind kalt. Steck sie in meine Jackentasche.",
+   "ko": "그럴 수도. 손이 차네. 내 주머니에 넣어.",
+   "emotion": "gentle",
+   "src": "base"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "es": "Oh. Okay. Die ist ja richtig warm.",
+   "ko": "어. 알았어. 진짜 따뜻하네.",
+   "emotion": "shy",
+   "src": "base"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "es": "Da war vorhin eine Brezel drin.",
+   "ko": "아까 거기 브레첼이 들어 있었거든.",
+   "emotion": "amused",
+   "src": "base"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "es": "Typisch! Schau, da kommt unser Bus.",
+   "ko": "역시 너답다! 봐, 우리 버스 온다.",
+   "emotion": "amused",
+   "src": "base"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "es": "Tja. Ich hab mir gewünscht, dass er später kommt.",
+   "ko": "음. 좀 더 늦게 오길 바랐는데.",
+   "emotion": "shy",
+   "src": "base"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "es": "Ich auch. Merkst du was? Wir stehen beide noch hier.",
+   "ko": "나도. 눈치챘어? 우리 둘 다 아직 여기 서 있어.",
+   "emotion": "teasing",
+   "src": "base"
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "es": "Jetzt ist er weg. Der nächste kommt in zwanzig Minuten. Gut so.",
+   "ko": "이제 갔네. 다음 버스는 이십 분 뒤야. 잘됐다.",
+   "emotion": "gentle",
+   "src": "base"
+  }
+ ],
+ "written_by": "c"
+}

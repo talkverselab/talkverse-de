@@ -1,0 +1,114 @@
+{
+ "id": "l1_n08",
+ "level": "L1",
+ "form": "짧은 채팅",
+ "title": "우산은 핑계",
+ "scene": "비가 온다며 Jonas 가 우산을 들고 도서관으로 오겠다고 하는데, 비는 이미 그쳤다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "Jonas"
+ },
+ "register": "casual",
+ "twist": 7,
+ "dictation": [
+  3,
+  7
+ ],
+ "expressions": [
+  {
+   "de": "Lern ruhig weiter",
+   "easy": "Du musst jetzt nicht aufhören",
+   "ko": "계속 공부해"
+  },
+  {
+   "de": "Ich komme schnell vorbei",
+   "easy": "Ich bin gleich kurz bei dir",
+   "ko": "얼른 들를게"
+  },
+  {
+   "de": "hör mal",
+   "easy": "Ich muss dir etwas sagen",
+   "ko": "있잖아"
+  },
+  {
+   "de": "gar nicht mehr",
+   "easy": "jetzt überhaupt nicht",
+   "ko": "이제 전혀 안"
+  }
+ ],
+ "words": [
+  "wegen",
+  "wieso",
+  "alt",
+  "weiter",
+  "hören",
+  "schnell"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "es": "Es regnet. Hast du einen Schirm?",
+   "ko": "비 와. 우산 있어?",
+   "emotion": "worried",
+   "src": "base"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "es": "Nein. Ich sitze noch in der Bibliothek.",
+   "ko": "아니. 아직 도서관에 있어.",
+   "emotion": "neutral",
+   "src": "base"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "es": "Lern ruhig weiter. Ich komme schnell vorbei.",
+   "ko": "계속 공부해. 내가 얼른 들를게.",
+   "emotion": "gentle",
+   "src": "base"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "es": "Wegen mir? Im Regen? Wieso das denn?",
+   "ko": "나 때문에? 빗속에? 왜?",
+   "emotion": "surprised",
+   "src": "base"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "es": "Mein Schirm ist alt, aber groß.",
+   "ko": "내 우산 낡았지만 커.",
+   "emotion": "neutral",
+   "src": "base"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "es": "Jonas, hör mal. Es regnet gar nicht mehr.",
+   "ko": "요나스, 있잖아. 비 이제 하나도 안 와.",
+   "emotion": "amused",
+   "src": "base"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "es": "Ich weiß. Ich wollte dich einfach sehen.",
+   "ko": "알아. 그냥 널 보고 싶었어.",
+   "emotion": "shy",
+   "src": "base"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "es": "Dann komm trotzdem. Mit Schirm!",
+   "ko": "그럼 그래도 와. 우산 들고!",
+   "emotion": "cheerful",
+   "src": "base"
+  }
+ ],
+ "written_by": "c"
+}

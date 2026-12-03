@@ -1,0 +1,175 @@
+{
+ "id": "l3_n18",
+ "level": "L3",
+ "form": "장면 회화",
+ "title": "슈니첼 품절",
+ "scene": "대학 구내식당 줄에서 Lena 와 오늘 메뉴를 고른다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "Lena"
+ },
+ "register": "casual",
+ "twist": 10,
+ "dictation": [
+  4,
+  8
+ ],
+ "expressions": [
+  {
+   "de": "Beeil dich",
+   "easy": "Mach bitte schneller",
+   "ko": "서둘러"
+  },
+  {
+   "de": "Was gibt es heute?",
+   "easy": "Welches Essen kann man heute bekommen?",
+   "ko": "오늘 뭐 나와?"
+  },
+  {
+   "de": "Das kann ich mir heute leisten",
+   "easy": "Dafür habe ich heute genug Geld",
+   "ko": "오늘은 그 정도 써도 돼"
+  },
+  {
+   "de": "Was soll das heißen?",
+   "easy": "Was meinst du damit?",
+   "ko": "그게 무슨 뜻이야?"
+  },
+  {
+   "de": "Schnitzel ist aus",
+   "easy": "Es gibt kein Schnitzel mehr",
+   "ko": "슈니첼이 다 떨어졌어"
+  }
+ ],
+ "words": [
+  "leisten",
+  "Nachbar",
+  "Adresse",
+  "gelten",
+  "verändern",
+  "Motiv",
+  "beruhigen",
+  "ah",
+  "kämpfen",
+  "Druck",
+  "drüben",
+  "bisher",
+  "wirken",
+  "informieren"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "es": "Beeil dich, {name}! Die Schlange wird jede Minute länger.",
+   "ko": "서둘러, {name}! 줄이 일 분마다 길어지고 있어.",
+   "emotion": "annoyed",
+   "src": "base"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "es": "Beruhig dich, wir stehen doch schon. Was gibt es heute?",
+   "ko": "진정해, 우리 이미 줄 섰잖아. 오늘 뭐 나와?",
+   "emotion": "amused",
+   "src": "base"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "es": "Da drüben hängt der Plan: Nudeln, Gemüsecurry oder Schnitzel.",
+   "ko": "저쪽에 식단표 붙어 있어. 면, 채소 카레, 아니면 슈니첼.",
+   "emotion": "neutral",
+   "src": "base"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "es": "Ah, Schnitzel! Das kann ich mir heute leisten, oder?",
+   "ko": "아, 슈니첼! 오늘은 그 정도 써도 되겠지?",
+   "emotion": "excited",
+   "src": "base"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "es": "Mit Studentenausweis drei Euro fünfzig. Der Preis gilt aber nur für uns.",
+   "ko": "학생증 있으면 삼 유로 오십이야. 그 값은 우리한테만 해당되지만.",
+   "emotion": "neutral",
+   "src": "base"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "es": "Perfekt. Bisher hab ich hier immer nur Nudeln gegessen.",
+   "ko": "완벽해. 지금까지 여기서 맨날 면만 먹었거든.",
+   "emotion": "cheerful",
+   "src": "base"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "es": "Mutig. Ich nehme das Curry, das gibt es immer.",
+   "ko": "용감하네. 난 카레 먹을래, 그건 항상 있으니까.",
+   "emotion": "teasing",
+   "src": "base"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "es": "Was soll das heißen? Mach mir keinen Druck!",
+   "ko": "그게 무슨 뜻이야? 부담 주지 마!",
+   "emotion": "tsukkomi",
+   "src": "base"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "es": "Nichts. Schau einfach mal auf das Schild da vorne.",
+   "ko": "아무것도 아냐. 그냥 저 앞에 표지판 좀 봐.",
+   "emotion": "amused",
+   "src": "base"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "es": "Schnitzel ist aus? Ich hab mich doch so gefreut!",
+   "ko": "슈니첼 다 떨어졌어? 얼마나 기대했는데!",
+   "emotion": "sad",
+   "src": "base"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "es": "Tja. Um halb zwei kämpfen hier alle um den Rest.",
+   "ko": "뭐, 한 시 반에는 다들 남은 걸 두고 싸우거든.",
+   "emotion": "teasing",
+   "src": "base"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "es": "Du wirkst gar nicht überrascht. Wusstest du das?",
+   "ko": "넌 하나도 안 놀란 것 같네. 알고 있었어?",
+   "emotion": "annoyed",
+   "src": "base"
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "es": "Ich hab es geahnt. Nimm das Curry, das ist wirklich gut.",
+   "ko": "짐작은 했지. 카레 먹어, 진짜 맛있어.",
+   "emotion": "gentle",
+   "src": "base"
+  },
+  {
+   "num": 14,
+   "speaker": "A",
+   "es": "Na gut. Aber morgen stehen wir um zwölf hier, ganz vorne!",
+   "ko": "알았어. 근데 내일은 열두 시에 여기 서 있는 거야, 맨 앞에!",
+   "emotion": "cheerful",
+   "src": "base"
+  }
+ ],
+ "written_by": "c"
+}

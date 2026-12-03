@@ -1,0 +1,114 @@
+{
+ "id": "l1_n29",
+ "level": "L1",
+ "form": "짧은 채팅",
+ "title": "상자 둘과 고양이",
+ "scene": "이사를 도와 달라고 Jonas 에게 부탁하는데, 옮길 짐이 생각보다 훨씬 적다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "Jonas"
+ },
+ "register": "casual",
+ "twist": 5,
+ "dictation": [
+  1,
+  5
+ ],
+ "expressions": [
+  {
+   "de": "Ich brauche Hilfe",
+   "easy": "Kannst du mir bitte helfen?",
+   "ko": "도움이 필요해"
+  },
+  {
+   "de": "Wie viel ist es?",
+   "easy": "Wie viele Sachen hast du?",
+   "ko": "얼마나 돼?"
+  },
+  {
+   "de": "Ich denke schon",
+   "easy": "Ich glaube, ja",
+   "ko": "그럴 것 같아"
+  },
+  {
+   "de": "Das ist alles?",
+   "easy": "Mehr gibt es nicht?",
+   "ko": "그게 다야?"
+  }
+ ],
+ "words": [
+  "jung",
+  "spannend",
+  "Hilfe",
+  "passen",
+  "schreiben",
+  "Mädchen"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "es": "Jonas, ich ziehe am Samstag um. Ich brauche Hilfe.",
+   "ko": "요나스, 나 토요일에 이사해. 도움이 필요해.",
+   "emotion": "worried",
+   "src": "base"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "es": "Klar. Wie viel ist es?",
+   "ko": "물론이지. 짐이 얼마나 돼?",
+   "emotion": "neutral",
+   "src": "base"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "es": "Ich schreibe dir gleich eine Liste.",
+   "ko": "곧 목록 써서 보낼게.",
+   "emotion": "stiff",
+   "src": "base"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "es": "Okay. Passt alles in mein Auto?",
+   "ko": "알았어. 내 차에 다 들어가?",
+   "emotion": "neutral",
+   "src": "base"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "es": "Ich denke schon. Zwei Kartons und eine Katze.",
+   "ko": "그럴 것 같아. 상자 두 개랑 고양이 한 마리.",
+   "emotion": "shy",
+   "src": "base"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "es": "Das ist alles? Wie spannend.",
+   "ko": "그게 다야? 아주 흥미진진하네.",
+   "emotion": "amused",
+   "src": "base"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "es": "Lach nicht! Sie ist noch jung und hat Angst.",
+   "ko": "웃지 마! 아직 어려서 겁이 많아.",
+   "emotion": "tsukkomi",
+   "src": "base"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "es": "Ein Mädchen also. Ich trage sie ganz vorsichtig.",
+   "ko": "암컷이구나. 내가 아주 조심해서 들게.",
+   "emotion": "gentle",
+   "src": "base"
+  }
+ ],
+ "written_by": "c"
+}

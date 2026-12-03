@@ -1,0 +1,149 @@
+{
+ "id": "l2_n09",
+ "level": "L2",
+ "form": "긴 채팅·대화",
+ "title": "어제 그 사람",
+ "scene": "Lena 가 어제 시내에서 본 사람이 누구냐고 채팅으로 캐묻는다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "Lena"
+ },
+ "register": "casual",
+ "twist": 9,
+ "dictation": [
+  4,
+  11
+ ],
+ "expressions": [
+  {
+   "de": "nicht so, wie du denkst",
+   "easy": "es ist anders, als du glaubst",
+   "ko": "네가 생각하는 그런 거 아니야"
+  },
+  {
+   "de": "gib es zu",
+   "easy": "sag, dass es wahr ist",
+   "ko": "인정해"
+  },
+  {
+   "de": "Genau der",
+   "easy": "Ja, diesen Mann meine ich",
+   "ko": "맞아, 바로 걔"
+  },
+  {
+   "de": "Stell ihn mir vor",
+   "easy": "Mach uns zwei bekannt",
+   "ko": "그 사람 나한테 소개해 줘"
+  }
+ ],
+ "words": [
+  "leicht",
+  "dauern",
+  "Geschichte",
+  "Stadt",
+  "fünf",
+  "schlagen",
+  "führen",
+  "Mord",
+  "Gefühl"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "es": "{name}, wer war das gestern in der Stadt neben dir?",
+   "ko": "{name}, 어제 시내에서 네 옆에 있던 사람 누구야?",
+   "emotion": "teasing",
+   "src": "base"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "es": "Gestern? Ach so, du hast uns gesehen.",
+   "ko": "어제? 아, 우리 봤구나.",
+   "emotion": "surprised",
+   "src": "base"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "es": "Natürlich. Ihr habt fünf Minuten lang gelacht. Erzähl!",
+   "ko": "당연하지. 둘이 오 분 동안 웃던데. 말해 봐!",
+   "emotion": "excited",
+   "src": "base"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "es": "Das ist eine lange Geschichte. Aber nicht so, wie du denkst.",
+   "ko": "얘기가 긴데. 근데 네가 생각하는 그런 거 아니야.",
+   "emotion": "amused",
+   "src": "base"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "es": "Ich hab da so ein Gefühl. Du bist verliebt, gib es zu!",
+   "ko": "느낌이 딱 와. 너 사랑에 빠졌지, 인정해!",
+   "emotion": "teasing",
+   "src": "base"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "es": "Falsch. Das war Felix, mein Mitbewohner. Er führt gerade Touristen durch die Stadt.",
+   "ko": "틀렸어. 내 룸메이트 펠릭스야. 요즘 관광객들한테 시내 안내해 줘.",
+   "emotion": "amused",
+   "src": "base"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "es": "Dein Mitbewohner? Der mit dem Müll und den Regeln?",
+   "ko": "룸메이트? 그 분리수거 규칙 따지는 애?",
+   "emotion": "surprised",
+   "src": "base"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "es": "Genau der. Wir haben nur Brot gekauft. Das hat ewig gedauert.",
+   "ko": "맞아, 걔. 그냥 빵 사러 간 거야. 엄청 오래 걸렸지만.",
+   "emotion": "amused",
+   "src": "base"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "es": "Moment. Dann ist er also noch frei?",
+   "ko": "잠깐. 그럼 걔 아직 솔로야?",
+   "emotion": "excited",
+   "src": "base"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "es": "Lena! Schlägt dein Herz gerade schneller?",
+   "ko": "레나! 너 지금 심장 빨리 뛰지?",
+   "emotion": "teasing",
+   "src": "base"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "es": "Vielleicht. Stell ihn mir vor. Das ist doch leicht für dich.",
+   "ko": "그럴지도. 나 소개해 줘. 너한텐 쉽잖아.",
+   "emotion": "shy",
+   "src": "base"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "es": "Okay. Aber wenn du den Müll falsch trennst, gibt's Mord und Totschlag.",
+   "ko": "알았어. 근데 너 분리수거 틀리면 난리 난다.",
+   "emotion": "amused",
+   "src": "base"
+  }
+ ],
+ "written_by": "c"
+}

@@ -1,0 +1,114 @@
+{
+ "id": "l1_n18",
+ "level": "L1",
+ "form": "짧은 채팅",
+ "title": "오늘 저녁 당번",
+ "scene": "오늘 저녁을 누가 할지 Felix 와 문자하다가 둘 다 요리를 못 한다는 걸 알고 같이 하기로 한다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "Felix"
+ },
+ "register": "casual",
+ "twist": 6,
+ "dictation": [
+  2,
+  6
+ ],
+ "expressions": [
+  {
+   "de": "Wichtige Frage",
+   "easy": "Ich muss etwas Wichtiges wissen",
+   "ko": "중요한 질문"
+  },
+  {
+   "de": "Ich habe Angst vor",
+   "easy": "Ich fürchte mich vor",
+   "ko": "~이 무서워"
+  },
+  {
+   "de": "Zu zweit schaffen wir das",
+   "easy": "Mit zwei Personen geht es gut",
+   "ko": "둘이면 해낼 수 있어"
+  },
+  {
+   "de": "Sicher ist sicher",
+   "easy": "Lieber vorsichtig sein",
+   "ko": "조심해서 나쁠 건 없지"
+  }
+ ],
+ "words": [
+  "Frage",
+  "Tür",
+  "Angst",
+  "Sohn",
+  "leben",
+  "Polizei"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "es": "Wichtige Frage: Wer kocht heute Abend?",
+   "ko": "중요한 질문. 오늘 저녁은 누가 해?",
+   "emotion": "neutral",
+   "src": "base"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "es": "Ich nicht. Ich habe Angst vor unserem Herd.",
+   "ko": "난 아니야. 우리 집 가스레인지가 무서워.",
+   "emotion": "amused",
+   "src": "base"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "es": "Ich auch! Ich lebe eigentlich nur von Brot.",
+   "ko": "나도! 난 사실 빵만 먹고 살아.",
+   "emotion": "flustered",
+   "src": "base"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "es": "Was? Du kannst auch nicht kochen?",
+   "ko": "뭐? 너도 요리 못 해?",
+   "emotion": "surprised",
+   "src": "base"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "es": "Nein. Meine Mutter sagt: Mein Sohn verbrennt sogar Wasser.",
+   "ko": "못 해. 우리 엄마가 그래. 우리 아들은 물도 태운다고.",
+   "emotion": "shy",
+   "src": "base"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "es": "Dann kochen wir zusammen. Zu zweit schaffen wir das!",
+   "ko": "그럼 같이 하자. 둘이면 해낼 수 있어!",
+   "emotion": "cheerful",
+   "src": "base"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "es": "Gut. Aber wir lassen die Tür offen.",
+   "ko": "좋아. 대신 문은 열어 두자.",
+   "emotion": "worried",
+   "src": "base"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "es": "Und das Fenster auch. Sicher ist sicher!",
+   "ko": "창문도. 조심해서 나쁠 건 없지!",
+   "emotion": "amused",
+   "src": "base"
+  }
+ ],
+ "written_by": "c"
+}

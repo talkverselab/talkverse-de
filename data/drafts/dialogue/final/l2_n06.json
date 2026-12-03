@@ -1,0 +1,133 @@
+{
+ "id": "l2_n06",
+ "level": "L2",
+ "form": "긴 채팅·대화",
+ "title": "네가 먼저 끊어",
+ "scene": "잠이 안 오는 늦은 밤, Mia 와 통화한다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "Mia"
+ },
+ "register": "casual",
+ "twist": 8,
+ "dictation": [
+  2,
+  7
+ ],
+ "expressions": [
+  {
+   "de": "es hilft nicht",
+   "easy": "es macht die Sache nicht besser",
+   "ko": "소용없어"
+  },
+  {
+   "de": "Mir fehlt irgendwas",
+   "easy": "Ich habe das Gefühl, etwas ist nicht da",
+   "ko": "뭔가 허전해"
+  },
+  {
+   "de": "Leg du auf",
+   "easy": "Mach du das Gespräch zu Ende",
+   "ko": "네가 끊어"
+  },
+  {
+   "de": "bleiben wir dran",
+   "easy": "wir machen das Telefon nicht aus",
+   "ko": "끊지 말고 있자"
+  }
+ ],
+ "words": [
+  "kannstn",
+  "Halt",
+  "langsam",
+  "versprechen",
+  "lesen",
+  "wahrscheinlich",
+  "irgendwas",
+  "Klang",
+  "fehlen"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "es": "Du bist ja noch wach. Kannst du auch nicht schlafen?",
+   "ko": "아직 안 자네. 너도 잠이 안 와?",
+   "emotion": "gentle",
+   "src": "base"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "es": "Nein. Ich hab versucht zu lesen, aber es hilft nicht.",
+   "ko": "응. 책 읽어 보려고 했는데 소용없어.",
+   "emotion": "neutral",
+   "src": "base"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "es": "Mir fehlt irgendwas. Wahrscheinlich das Schlagzeug, heute war keine Probe.",
+   "ko": "뭔가 허전해. 아마 드럼일 거야, 오늘 연습이 없었거든.",
+   "emotion": "sad",
+   "src": "base"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "es": "Erzähl mir halt was. Deine Stimme macht mich müde.",
+   "ko": "그냥 아무 얘기나 해 줘. 네 목소리 들으면 졸려.",
+   "emotion": "teasing",
+   "src": "base"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "es": "Hey! Das ist kein Kompliment.",
+   "ko": "야! 그거 칭찬 아니거든.",
+   "emotion": "tsukkomi",
+   "src": "base"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "es": "Doch. Ich mag den Klang, wenn du langsam redest.",
+   "ko": "칭찬 맞아. 네가 천천히 말할 때 그 소리가 좋아.",
+   "emotion": "shy",
+   "src": "base"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "es": "Okay. Jetzt bin ich ganz wach. Leg du auf, es ist spät.",
+   "ko": "알았어. 이제 잠이 다 깼네. 네가 끊어, 늦었어.",
+   "emotion": "flustered",
+   "src": "base"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "es": "Nein, leg du auf. Ich kann das nicht.",
+   "ko": "아니, 네가 끊어. 난 못 하겠어.",
+   "emotion": "shy",
+   "src": "base"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "es": "Ich auch nicht. Dann bleiben wir dran, bis einer schläft. Versprochen?",
+   "ko": "나도 못 해. 그럼 한 명이 잠들 때까지 끊지 말자. 약속?",
+   "emotion": "gentle",
+   "src": "base"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "es": "Versprochen. Aber wenn ich schnarche, sagst du es keinem.",
+   "ko": "약속. 근데 내가 코 골면 아무한테도 말하지 마.",
+   "emotion": "amused",
+   "src": "base"
+  }
+ ],
+ "written_by": "c"
+}

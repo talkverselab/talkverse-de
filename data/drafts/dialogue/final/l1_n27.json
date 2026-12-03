@@ -1,0 +1,114 @@
+{
+ "id": "l1_n27",
+ "level": "L1",
+ "form": "짧은 채팅",
+ "title": "독일어로 꾼 꿈",
+ "scene": "언어교류 앱에서 처음으로 독일어로 꿈을 꿨다고 Lena 에게 알리는데, 꿈에 나온 사람이 Lena 였다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "Lena"
+ },
+ "register": "casual",
+ "twist": 7,
+ "dictation": [
+  1,
+  6
+ ],
+ "expressions": [
+  {
+   "de": "auf Deutsch",
+   "easy": "in der deutschen Sprache",
+   "ko": "독일어로"
+  },
+  {
+   "de": "Fast nix",
+   "easy": "Beinahe gar nichts",
+   "ko": "거의 아무것도"
+  },
+  {
+   "de": "Wer war das überhaupt?",
+   "easy": "Sag mir endlich, welche Person das war",
+   "ko": "도대체 누구였는데?"
+  },
+  {
+   "de": "Typisch ich",
+   "easy": "So bin ich eben immer",
+   "ko": "딱 나네"
+  }
+ ],
+ "words": [
+  "versuchen",
+  "nix",
+  "setzen",
+  "überhaupt",
+  "stellen",
+  "Bruder"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "es": "Lena! Ich habe heute Nacht auf Deutsch geträumt!",
+   "ko": "레나! 나 어젯밤에 독일어로 꿈꿨어!",
+   "emotion": "excited",
+   "src": "base"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "es": "Wirklich? Was hast du denn gesagt?",
+   "ko": "정말? 뭐라고 말했는데?",
+   "emotion": "surprised",
+   "src": "base"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "es": "Fast nix. Jemand hat mir viele Fragen gestellt.",
+   "ko": "거의 아무 말도. 누가 나한테 질문을 엄청 했어.",
+   "emotion": "amused",
+   "src": "base"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "es": "Wer? Dein Lehrer? Dein Bruder?",
+   "ko": "누가? 선생님? 네 남동생?",
+   "emotion": "neutral",
+   "src": "base"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "es": "Nein. Sie hat sich neben mich gesetzt.",
+   "ko": "아니. 그 여자가 내 옆에 앉았어.",
+   "emotion": "shy",
+   "src": "base"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "es": "Sie? Wer war das überhaupt?",
+   "ko": "여자? 도대체 누구였는데?",
+   "emotion": "teasing",
+   "src": "base"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "es": "Du. Mit deinem Fahrrad, mitten im Kurs.",
+   "ko": "너. 자전거 끌고, 수업 한가운데에.",
+   "emotion": "shy",
+   "src": "base"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "es": "Typisch ich. Versuch heute Nacht, mir zu antworten!",
+   "ko": "딱 나네. 오늘 밤엔 나한테 대답해 봐!",
+   "emotion": "amused",
+   "src": "base"
+  }
+ ],
+ "written_by": "c"
+}

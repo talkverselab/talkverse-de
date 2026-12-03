@@ -1,0 +1,149 @@
+{
+ "id": "l2_n03",
+ "level": "L2",
+ "form": "긴 채팅·대화",
+ "title": "숨겨 둔 그곳",
+ "scene": "Mia 와 첫 데이트 장소를 채팅으로 정한다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "Mia"
+ },
+ "register": "casual",
+ "twist": 8,
+ "dictation": [
+  9,
+  12
+ ],
+ "expressions": [
+  {
+   "de": "du zuerst",
+   "easy": "du sollst anfangen",
+   "ko": "너 먼저"
+  },
+  {
+   "de": "Das gibt's nicht!",
+   "easy": "Das kann ich kaum glauben",
+   "ko": "말도 안 돼!"
+  },
+  {
+   "de": "stell dir vor",
+   "easy": "mach dir ein Bild davon im Kopf",
+   "ko": "상상해 봐"
+  },
+  {
+   "de": "Abgemacht",
+   "easy": "Okay, so machen wir das",
+   "ko": "좋아, 그렇게 하자"
+  }
+ ],
+ "words": [
+  "Wagen",
+  "Wort",
+  "lernen",
+  "Schule",
+  "vorstellen",
+  "schicken",
+  "total",
+  "Foto",
+  "singen"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "es": "Also, wohin gehen wir am Samstag? Du darfst wählen.",
+   "ko": "자, 토요일에 어디 갈까? 네가 골라.",
+   "emotion": "cheerful",
+   "src": "base"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "es": "Hm, ich kenne da einen Ort. Aber der ist ein bisschen komisch.",
+   "ko": "음, 아는 데가 있긴 한데. 좀 이상한 곳이야.",
+   "emotion": "shy",
+   "src": "base"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "es": "Komisch ist gut. Ich hab auch eine Idee, aber sag du zuerst.",
+   "ko": "이상한 거 좋아. 나도 생각한 데가 있는데 너 먼저 말해.",
+   "emotion": "teasing",
+   "src": "base"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "es": "Nein, du zuerst! Schick mir einfach ein Foto.",
+   "ko": "아니, 너 먼저! 그냥 사진 하나 보내 줘.",
+   "emotion": "amused",
+   "src": "base"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "es": "Kein Foto. Nur ein Wort: Dort kann man laut singen.",
+   "ko": "사진은 안 돼. 한마디만 할게. 거기선 크게 노래할 수 있어.",
+   "emotion": "teasing",
+   "src": "base"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "es": "Moment. Ist das neben der alten Schule am Fluss?",
+   "ko": "잠깐. 강가 옛날 학교 옆에 있는 데야?",
+   "emotion": "surprised",
+   "src": "base"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "es": "Was? Ja! Die kleine Bar in dem alten Wagen. Woher weißt du das?",
+   "ko": "뭐? 맞아! 낡은 차 안에 있는 작은 바. 어떻게 알아?",
+   "emotion": "surprised",
+   "src": "base"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "es": "Das war mein Ort! Ich wollte ihn dir zeigen.",
+   "ko": "거기가 내가 말한 데야! 너한테 보여 주려고 했는데.",
+   "emotion": "excited",
+   "src": "base"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "es": "Das gibt's nicht! Ich dachte, den kennt keiner.",
+   "ko": "말도 안 돼! 아무도 모르는 줄 알았는데.",
+   "emotion": "amused",
+   "src": "base"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "es": "Ich lerne dort manchmal Deutsch. Die Lieder helfen total.",
+   "ko": "나 거기서 가끔 독일어 공부해. 노래가 완전 도움 돼.",
+   "emotion": "cheerful",
+   "src": "base"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "es": "Dann stell dir vor: wir zwei, ein Lied, Samstag um acht.",
+   "ko": "그럼 상상해 봐. 우리 둘, 노래 한 곡, 토요일 여덟 시.",
+   "emotion": "teasing",
+   "src": "base"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "es": "Abgemacht. Aber du singst zuerst!",
+   "ko": "좋아, 그렇게 하자. 근데 네가 먼저 불러!",
+   "emotion": "amused",
+   "src": "base"
+  }
+ ],
+ "written_by": "c"
+}

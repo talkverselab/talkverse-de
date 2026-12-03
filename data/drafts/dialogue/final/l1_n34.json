@@ -1,0 +1,114 @@
+{
+ "id": "l1_n34",
+ "level": "L1",
+ "form": "짧은 채팅",
+ "title": "말없이 고친 사람",
+ "scene": "고장 났던 욕실 문이 멀쩡해져서 Felix 에게 물었는데, 고친 사람은 따로 있었다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "Felix"
+ },
+ "register": "casual",
+ "twist": 6,
+ "dictation": [
+  2,
+  5
+ ],
+ "expressions": [
+  {
+   "de": "geht wieder",
+   "easy": "funktioniert jetzt wieder",
+   "ko": "다시 돼"
+  },
+  {
+   "de": "lieber nicht",
+   "easy": "Das mache ich nicht so gern",
+   "ko": "안 하는 편이 좋아"
+  },
+  {
+   "de": "kein Wort gesagt",
+   "easy": "gar nichts erzählt",
+   "ko": "한마디도 안 했어"
+  },
+  {
+   "de": "Falsch gedacht",
+   "easy": "Meine Idee war nicht richtig",
+   "ko": "잘못 생각했네"
+  }
+ ],
+ "words": [
+  "lieber",
+  "falsch",
+  "manchmal",
+  "Wohnung",
+  "oben",
+  "selber"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "es": "Felix, die Badtür geht wieder! Hast du das gemacht?",
+   "ko": "펠릭스, 욕실 문이 다시 돼! 네가 고쳤어?",
+   "emotion": "surprised",
+   "src": "base"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "es": "Nein. Ich mache so was lieber nicht selber.",
+   "ko": "아니. 난 그런 건 직접 안 하는 편이야.",
+   "emotion": "amused",
+   "src": "base"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "es": "Komisch. Kommt manchmal jemand in unsere Wohnung?",
+   "ko": "이상하네. 가끔 우리 집에 누가 들어와?",
+   "emotion": "worried",
+   "src": "base"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "es": "Nur Jonas. Er war gestern kurz oben bei uns.",
+   "ko": "요나스뿐이야. 어제 잠깐 우리 집에 올라왔었어.",
+   "emotion": "neutral",
+   "src": "base"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "es": "Jonas? Er hat aber kein Wort gesagt.",
+   "ko": "요나스? 근데 한마디도 안 했잖아.",
+   "emotion": "surprised",
+   "src": "base"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "es": "Typisch. Er sieht was Kaputtes und repariert es einfach.",
+   "ko": "걔답네. 고장 난 걸 보면 그냥 고쳐 놓지.",
+   "emotion": "gentle",
+   "src": "base"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "es": "Und ich dachte, du warst es. Falsch gedacht!",
+   "ko": "난 너인 줄 알았는데. 잘못 생각했네!",
+   "emotion": "amused",
+   "src": "base"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "es": "Wir schulden ihm eine große Tüte Brezeln.",
+   "ko": "우리 걔한테 브레첼 큰 봉지 하나 빚졌다.",
+   "emotion": "cheerful",
+   "src": "base"
+  }
+ ],
+ "written_by": "c"
+}

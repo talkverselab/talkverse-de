@@ -1,0 +1,154 @@
+{
+ "id": "l3_n13",
+ "level": "L3",
+ "form": "장면 회화",
+ "title": "첫 손님",
+ "scene": "Mia 가 일하는 카페에서 처음으로 주문을 받아 보기 직전이다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "Mia"
+ },
+ "register": "casual",
+ "twist": 8,
+ "dictation": [
+  5,
+  12
+ ],
+ "expressions": [
+  {
+   "de": "Was, wenn",
+   "easy": "Was passiert, wenn",
+   "ko": "~하면 어떡해?"
+  },
+  {
+   "de": "Dann fragst du einfach nach",
+   "easy": "Bitte die Person, es noch einmal zu sagen",
+   "ko": "그럼 그냥 다시 물어봐"
+  },
+  {
+   "de": "Ich bleibe in deiner Nähe",
+   "easy": "Ich bin nicht weit weg von dir",
+   "ko": "내가 근처에 있을게"
+  },
+  {
+   "de": "wie immer",
+   "easy": "so wie jedes Mal",
+   "ko": "늘 그렇듯이"
+  }
+ ],
+ "words": [
+  "Idiot",
+  "Glas",
+  "wunderschön",
+  "solange",
+  "Nähe",
+  "mancher",
+  "sieben",
+  "wahnsinnig",
+  "Klaviermusik",
+  "Vogel",
+  "Blume",
+  "still",
+  "Himmel",
+  "hey"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "es": "Hey {name}, bist du bereit? Gleich nimmst du deine erste Bestellung auf.",
+   "ko": "야 {name}, 준비됐어? 곧 네 첫 주문을 받는 거야.",
+   "emotion": "cheerful",
+   "src": "base"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "es": "Ich bin wahnsinnig nervös. Was, wenn ich alles falsch verstehe?",
+   "ko": "나 미치게 떨려. 다 잘못 알아들으면 어떡해?",
+   "emotion": "worried",
+   "src": "base"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "es": "Solange du lächelst, ist alles gut. Manche Gäste merken das gar nicht.",
+   "ko": "웃고만 있으면 다 괜찮아. 어떤 손님들은 눈치도 못 채.",
+   "emotion": "gentle",
+   "src": "base"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "es": "Und wenn jemand ganz schnell spricht?",
+   "ko": "누가 엄청 빨리 말하면?",
+   "emotion": "worried",
+   "src": "base"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "es": "Dann fragst du einfach nach. Ich bleibe in deiner Nähe.",
+   "ko": "그럼 그냥 다시 물어봐. 내가 근처에 있을게.",
+   "emotion": "gentle",
+   "src": "base"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "es": "Okay. Oh Himmel, da setzt sich schon jemand an Tisch sieben!",
+   "ko": "알았어. 맙소사, 벌써 누가 칠 번 테이블에 앉아!",
+   "emotion": "flustered",
+   "src": "base"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "es": "Schau doch mal genau hin. Den kennst du.",
+   "ko": "잘 좀 봐 봐. 네가 아는 사람이야.",
+   "emotion": "teasing",
+   "src": "base"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "es": "Das ist ja Jonas! Hast du ihm etwa Bescheid gesagt?",
+   "ko": "요나스잖아! 설마 네가 알려 준 거야?",
+   "emotion": "surprised",
+   "src": "base"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "es": "Vielleicht. Er wollte unbedingt dein erster Gast sein.",
+   "ko": "아마도. 꼭 네 첫 손님이 되고 싶대.",
+   "emotion": "amused",
+   "src": "base"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "es": "Wie süß. Und ich weiß sogar schon, was er nimmt.",
+   "ko": "귀엽네. 게다가 난 걔가 뭘 시킬지도 벌써 알아.",
+   "emotion": "shy",
+   "src": "base"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "es": "Na, was denn?",
+   "ko": "그래, 뭔데?",
+   "emotion": "teasing",
+   "src": "base"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "es": "Eine Brezel und ein Glas Apfelschorle, wie immer. Ich geh dann mal!",
+   "ko": "브레첼 하나랑 사과 탄산 주스 한 잔, 늘 그렇듯이. 그럼 나 간다!",
+   "emotion": "cheerful",
+   "src": "base"
+  }
+ ],
+ "written_by": "c"
+}

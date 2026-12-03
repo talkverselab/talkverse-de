@@ -1,0 +1,133 @@
+{
+ "id": "l2_n21",
+ "level": "L2",
+ "form": "긴 채팅·대화",
+ "title": "더 신난 레나",
+ "scene": "Lena 가 소개해 준 사람과 만난 뒤, Lena 가 채팅으로 결과를 묻는다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "Lena"
+ },
+ "register": "casual",
+ "twist": 10,
+ "dictation": [
+  5,
+  8
+ ],
+ "expressions": [
+  {
+   "de": "Ganz nett",
+   "easy": "gut, aber nicht super",
+   "ko": "꽤 괜찮았어"
+  },
+  {
+   "de": "Und weiter?",
+   "easy": "Was ist dann passiert?",
+   "ko": "그리고? 그다음은?"
+  },
+  {
+   "de": "Wir sehen uns am Freitag wieder",
+   "easy": "Am Freitag treffen wir uns noch einmal",
+   "ko": "금요일에 또 만나"
+  },
+  {
+   "de": "An deiner Stelle",
+   "easy": "Wenn ich du wäre",
+   "ko": "내가 너라면"
+  }
+ ],
+ "words": [
+  "Stelle",
+  "Quatsch",
+  "Schiff",
+  "nimm",
+  "verdienen",
+  "wenigstens",
+  "töten",
+  "Stimme",
+  "wolltest"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "es": "Und? Wie war es? Ich warte seit zwei Stunden!",
+   "ko": "그래서? 어땠어? 나 두 시간째 기다리고 있어!",
+   "emotion": "excited",
+   "src": "base"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "es": "Ganz nett. Wir waren auf einem Schiff essen, mitten auf dem Fluss.",
+   "ko": "꽤 괜찮았어. 강 한가운데 배에서 밥 먹었어.",
+   "emotion": "neutral",
+   "src": "base"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "es": "Nur nett? Du wolltest doch unbedingt jemanden kennenlernen!",
+   "ko": "그냥 괜찮았다고? 누구 꼭 만나고 싶다며!",
+   "emotion": "tsukkomi",
+   "src": "base"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "es": "Na ja. Die Stimme war schön. Und wir haben viel gelacht.",
+   "ko": "뭐. 목소리가 좋더라. 그리고 많이 웃었어.",
+   "emotion": "shy",
+   "src": "base"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "es": "Und weiter? Was habt ihr geredet? Seht ihr euch wieder?",
+   "ko": "그리고? 무슨 얘기 했어? 또 만나?",
+   "emotion": "excited",
+   "src": "base"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "es": "Lena, du fragst mehr als meine Mutter.",
+   "ko": "레나, 너 우리 엄마보다 더 물어본다.",
+   "emotion": "amused",
+   "src": "base"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "es": "Quatsch! Ich hab euch vorgestellt, ich hab wenigstens ein paar Infos verdient.",
+   "ko": "무슨! 내가 소개해 줬으니까 최소한 정보 몇 개는 받을 자격 있지.",
+   "emotion": "tsukkomi",
+   "src": "base"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "es": "Okay, okay. Wir sehen uns am Freitag wieder.",
+   "ko": "알았어, 알았어. 금요일에 또 만나.",
+   "emotion": "shy",
+   "src": "base"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "es": "Ja! An deiner Stelle würde ich jetzt gleich schreiben. Nimm das Handy!",
+   "ko": "좋았어! 나라면 지금 바로 문자 보낸다. 휴대폰 들어!",
+   "emotion": "excited",
+   "src": "base"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "es": "Warum bist du aufgeregter als ich? Das ist mein Date!",
+   "ko": "왜 네가 나보다 더 신났어? 내 데이트거든!",
+   "emotion": "amused",
+   "src": "base"
+  }
+ ],
+ "written_by": "c"
+}

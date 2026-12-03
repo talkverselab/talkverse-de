@@ -152,7 +152,7 @@ if not CONFIRMED:
     out.append('<p class="note"><b>확정 전입니다.</b> 구간이 정해지면 위쪽 두 표의 편 수와 낱말 수가 그 구간으로 다시 계산됩니다. 앱의 구간·단원은 바꾸지 않았습니다.</p>')
 out.append('<section><h2>레벨의 뜻과 회화 목표</h2><div class="tw"><table><thead><tr><th>레벨</th><th style="text-align:left">뜻</th><th style="text-align:left">형식</th><th>지금 있는 것</th><th style="text-align:left">새로 쓰는 회화 / 목표</th><th style="text-align:left">음성</th></tr></thead><tbody>'
            + ''.join(drow(l) for l in LV) + '</tbody></table></div>'
-           f'<p class="mut" style="margin-top:10px">옛 회화 {len(EP)}편은 장면(여행·생활·연애 등)을 먼저 정하고 쓴 것이라 대부분 L4에 두었습니다. 그중 쓸 만한 편만 L1~L3에 남겼습니다. 낱말의 90% 이상을 알고 그 레벨 밖 낱말이 4종류 이하이면서, 그 레벨 구간의 낱말을 L2는 3종류 이상, L3는 4종류 이상 쓰는 편입니다. L1~L3의 나머지는 절벽구간 낱말에 맞춰 새로 씁니다. 「새로 쓰는 회화 / 목표」는 절벽구간 낱말에 맞춰 새로 쓴 편 수와 목표 편 수입니다. 목표 편 수(L1 40 · L2 30 · L3 40)는 기준일 뿐이라 조금 적거나 많아도 됩니다. 새 회화는 밑글 {sum(ncnt.values())}편을 다 썼고, 그중 {sum(nfin.values())}편을 바꿔쓰기 모델의 문장으로 확정했습니다(나머지는 차례를 기다리는 중). 아직 앱에는 넣지 않았습니다. L4를 다섯 주제로 나누는 일은 남아 있습니다.</p></section>')
+           f'<p class="mut" style="margin-top:10px">옛 회화 {len(EP)}편은 장면(여행·생활·연애 등)을 먼저 정하고 쓴 것이라 대부분 L4에 두었습니다. 그중 쓸 만한 편만 L1~L3에 남겼습니다. 낱말의 90% 이상을 알고 그 레벨 밖 낱말이 4종류 이하이면서, 그 레벨 구간의 낱말을 L2는 3종류 이상, L3는 4종류 이상 쓰는 편입니다. L1~L3의 나머지는 절벽구간 낱말에 맞춰 새로 씁니다. 「새로 쓰는 회화 / 목표」는 절벽구간 낱말에 맞춰 새로 쓴 편 수와 목표 편 수입니다. 목표 편 수(L1 40 · L2 30 · L3 40)는 기준일 뿐이라 조금 적거나 많아도 됩니다. 새 회화 {sum(ncnt.values())}편은 모두 본문을 확정했습니다. 아직 앱에는 넣지 않았습니다. L4를 다섯 주제로 나누는 일은 남아 있습니다.</p></section>')
 # 구간별로 가르치는 낱말이 회화·문장에 얼마나 나왔나(L0 문장 + 옛 회화 + 새 회화 어디에든)
 _tl = sum(WS[l]['learn'] for l in LV); _ta = sum(WS[l]['any'] for l in LV)
 cover = ('<h2 style="margin-top:22px">구간별 낱말이 회화·문장에 나온 정도</h2><div class="tw"><table><thead><tr><th>구간</th><th>낱말 수(가르치는 낱말)</th><th>회화·문장에 나온 수</th><th style="text-align:left">%</th></tr></thead><tbody>'
@@ -170,11 +170,14 @@ DD = ROOT / 'data/drafts/dialogue'
 def _cnt(sub, ext):
     return collections.Counter('L' + p.name[1] for p in (DD / sub).glob(f'l[123]_n*.{ext}'))
 dbase, dpara, dfin = _cnt('json', 'json'), _cnt('para_raw', 'json'), _cnt('final', 'json')
-rrows = f'<tr><th><span class="dot c0"></span>L0</th><td>문장 {l0n}개</td><td>—</td><td class="tx">검수 없이 게시(사용자 12-02)</td><td>{l0n}</td></tr>'
-rrows += ''.join(f'<tr><th><span class="dot {col[l]}"></span>{l}</th><td class="m">{meter(dbase[l], GOAL[l][2], col[l])}</td><td>{dpara[l]}</td><td>{dfin[l]}</td><td>0</td></tr>' for l in ('L1', 'L2', 'L3'))
-out.append('<section><h2>새 회화 검수 진행</h2><div class="tw"><table><thead><tr><th>레벨</th><th style="text-align:left">밑글을 쓴 편 / 목표</th><th>바꿔쓰기 모델을 거친 편</th><th>검수 모델이 확정한 편</th><th>앱에 넣은 편</th></tr></thead><tbody>'
+rrows = f'<tr><th><span class="dot c0"></span>L0</th><td>문장 {l0n}개</td><td class="tx">검수 없이 게시(사용자 12-02)</td><td>{l0n}</td></tr>'
+dcg = collections.Counter()
+for p in (DD / 'final').glob('l[123]_n*.json'):
+    dcg['L' + p.name[1]] += any(t.get('src') != 'base' for t in json.load(open(p, encoding='utf-8'))['turns'])
+rrows += ''.join(f'<tr><th><span class="dot {col[l]}"></span>{l}</th><td class="m">{meter(dfin[l], GOAL[l][2], col[l])}</td><td>{dcg[l]}</td><td>0</td></tr>' for l in ('L1', 'L2', 'L3'))
+out.append('<section><h2>새 회화 확정 진행</h2><div class="tw"><table><thead><tr><th>레벨</th><th style="text-align:left">밑글 확정 / 목표</th><th>그중 바꿔쓰기 모델을 거친 편</th><th>앱에 넣은 편</th></tr></thead><tbody>'
            + rrows + '</tbody></table></div>'
-           f'<p class="mut" style="margin-top:10px">새 회화는 밑글을 먼저 쓰고, 바꿔쓰기 모델이 줄마다 두 가지로 바꿔 쓴 뒤, 검수 모델이 줄마다 하나를 골라 확정합니다. 밑글 {sum(dbase.values())}편은 다 썼고 {sum(dfin.values())}편을 확정했습니다. 나머지 {sum(dbase.values()) - sum(dfin.values())}편은 바꿔쓰기 모델 차례(전 언어 가운데 12번째)를 기다립니다. 확정한 편도 아직 앱에는 넣지 않았습니다.</p></section>')
+           f'<p class="mut" style="margin-top:10px">새 회화는 밑글을 쓰고 한 번 더 읽어 어색한 줄만 고친 뒤 그대로 본문으로 확정합니다(12월 3일부터 바꿔쓰기 모델은 쓰지 않음). {sum(dfin.values())}편을 모두 확정했고, 그중 {sum(dcg.values())}편은 그 전에 바꿔쓰기 모델을 거친 편입니다. 아직 앱에는 넣지 않았습니다.</p></section>')
 
 def _art():
     """서버의 낱말 그림·장면 컷 목록에서 수를 센다. 못 받으면 지난번에 센 값을 쓴다."""

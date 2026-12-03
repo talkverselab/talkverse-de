@@ -1,0 +1,175 @@
+{
+ "id": "l3_n11",
+ "level": "L3",
+ "form": "장면 회화",
+ "title": "바람 빠진 바퀴",
+ "scene": "문 닫힌 자전거 가게 앞, Lena 의 자전거 바퀴에 바람이 빠졌다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "Lena"
+ },
+ "register": "casual",
+ "twist": 10,
+ "dictation": [
+  6,
+  14
+ ],
+ "expressions": [
+  {
+   "de": "So ein Mist!",
+   "easy": "Das ist sehr ärgerlich.",
+   "ko": "아, 진짜 짜증 나!"
+  },
+  {
+   "de": "Lass mich kurz nachdenken",
+   "easy": "Ich brauche einen Moment zum Überlegen",
+   "ko": "잠깐 생각 좀 해 볼게"
+  },
+  {
+   "de": "Echt jetzt?",
+   "easy": "Ist das wirklich wahr?",
+   "ko": "진짜?"
+  },
+  {
+   "de": "das ging ja schnell",
+   "easy": "Das war in kurzer Zeit fertig",
+   "ko": "금방 됐네"
+  },
+  {
+   "de": "Gern geschehen",
+   "easy": "Bitte, das habe ich gern gemacht",
+   "ko": "천만에"
+  }
+ ],
+ "words": [
+  "nachdenken",
+  "Baum",
+  "neben",
+  "Tasche",
+  "Zeug",
+  "Keller",
+  "aufpassen",
+  "mitbringen",
+  "geschehen",
+  "Fenster",
+  "Dienst",
+  "hol",
+  "Prost",
+  "Sorry"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "es": "So ein Mist! Der Laden hat zu, und mein Reifen ist platt.",
+   "ko": "아, 진짜! 가게는 닫았고 내 바퀴는 바람이 빠졌어.",
+   "emotion": "annoyed",
+   "src": "base"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "es": "Oh nein. Was ist denn passiert?",
+   "ko": "저런. 무슨 일이 있었는데?",
+   "emotion": "worried",
+   "src": "base"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "es": "Ich hab nicht aufgepasst und bin über Glas gefahren.",
+   "ko": "조심을 안 해서 유리 조각 위로 지나갔어.",
+   "emotion": "annoyed",
+   "src": "base"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "es": "Im Fenster hängt ein Zettel: Heute geschlossen.",
+   "ko": "창문에 쪽지가 붙어 있네. 오늘 휴무래.",
+   "emotion": "neutral",
+   "src": "base"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "es": "Na super. Und ich hab in zwanzig Minuten Dienst in der Bibliothek.",
+   "ko": "잘됐네, 진짜. 나 이십 분 뒤에 도서관 근무인데.",
+   "emotion": "worried",
+   "src": "base"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "es": "Lass mich kurz nachdenken. Hast du Flickzeug dabei?",
+   "ko": "잠깐 생각 좀 해 볼게. 펑크 수리 도구 갖고 있어?",
+   "emotion": "neutral",
+   "src": "base"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "es": "Ja, in der Tasche. Aber ich hab das Zeug noch nie benutzt.",
+   "ko": "응, 가방에 있어. 근데 그거 한 번도 써 본 적 없어.",
+   "emotion": "flustered",
+   "src": "base"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "es": "Du? Du fährst doch jeden Tag Fahrrad!",
+   "ko": "네가? 너 매일 자전거 타잖아!",
+   "emotion": "surprised",
+   "src": "base"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "es": "Sorry, sonst macht das immer mein Bruder.",
+   "ko": "미안, 보통은 항상 우리 오빠가 해 줘.",
+   "emotion": "shy",
+   "src": "base"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "es": "Dann hol es mal raus. Ich hab das früher oft gemacht.",
+   "ko": "그럼 꺼내 봐. 나 예전에 그거 자주 했어.",
+   "emotion": "cheerful",
+   "src": "base"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "es": "Echt jetzt? Du kannst Reifen flicken?",
+   "ko": "진짜? 너 펑크 때울 줄 알아?",
+   "emotion": "surprised",
+   "src": "base"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "es": "Klar. Stell das Rad neben den Baum und halt es fest.",
+   "ko": "그럼. 자전거를 나무 옆에 세우고 꽉 잡아.",
+   "emotion": "cheerful",
+   "src": "base"
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "es": "Wow, das ging ja schnell. Ich bin echt beeindruckt.",
+   "ko": "와, 진짜 금방 했네. 나 정말 감탄했어.",
+   "emotion": "excited",
+   "src": "base"
+  },
+  {
+   "num": 14,
+   "speaker": "A",
+   "es": "Gern geschehen. Dafür bringst du mir morgen einen Kaffee mit.",
+   "ko": "천만에. 대신 내일 나한테 커피 한 잔 사 와.",
+   "emotion": "teasing",
+   "src": "base"
+  }
+ ],
+ "written_by": "c"
+}

@@ -1,0 +1,170 @@
+{
+ "id": "l3_n20",
+ "level": "L3",
+ "form": "장면 회화",
+ "title": "빈 병의 값",
+ "scene": "슈퍼 입구의 빈 병 반환 기계 앞에 Mia 와 무거운 가방을 들고 섰다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "Mia"
+ },
+ "register": "casual",
+ "twist": 12,
+ "dictation": [
+  4,
+  11
+ ],
+ "expressions": [
+  {
+   "de": "Kein Stress",
+   "easy": "Bleib ruhig, es gibt keinen Grund zur Eile",
+   "ko": "스트레스 받지 마"
+  },
+  {
+   "de": "ein voller Erfolg",
+   "easy": "Das hat sehr gut funktioniert",
+   "ko": "대성공이야"
+  },
+  {
+   "de": "nicht schlecht",
+   "easy": "Das ist ziemlich gut",
+   "ko": "나쁘지 않네"
+  },
+  {
+   "de": "Sag ich doch",
+   "easy": "Genau das habe ich gemeint",
+   "ko": "내 말이 그거야"
+  }
+ ],
+ "words": [
+  "Stress",
+  "Handyklingel",
+  "Möglichkeit",
+  "Weihnachten",
+  "Sicherheit",
+  "besorgen",
+  "romantisch",
+  "hassen",
+  "Winter",
+  "vorsichtig",
+  "zeig",
+  "bellen",
+  "Erfolg",
+  "treten"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "es": "Mia, die Tasche ist so schwer. Wie viele Flaschen hast du gesammelt?",
+   "ko": "미아, 가방이 너무 무거워. 병을 몇 개나 모은 거야?",
+   "emotion": "annoyed",
+   "src": "base"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "es": "Alle seit Weihnachten. Komm, ich zeig dir, wie der Automat funktioniert.",
+   "ko": "크리스마스 때부터 전부. 이리 와, 기계 쓰는 법 보여 줄게.",
+   "emotion": "cheerful",
+   "src": "base"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "es": "Ich hasse dieses Ding. Bei mir kommt die Flasche immer wieder raus.",
+   "ko": "난 이 기계 정말 싫어. 내가 넣으면 병이 맨날 도로 나와.",
+   "emotion": "annoyed",
+   "src": "base"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "es": "Kein Stress. Du musst sie vorsichtig reinlegen, mit dem Boden zuerst.",
+   "ko": "스트레스 받지 마. 조심해서 넣어야 해, 바닥 쪽부터.",
+   "emotion": "gentle",
+   "src": "base"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "es": "So? Oh, er nimmt sie!",
+   "ko": "이렇게? 오, 받아 준다!",
+   "emotion": "surprised",
+   "src": "base"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "es": "Siehst du, ein voller Erfolg. Jetzt die nächsten vierzig.",
+   "ko": "봤지, 대성공이야. 이제 나머지 마흔 개.",
+   "emotion": "teasing",
+   "src": "base"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "es": "Vierzig? Hinter uns warten schon Leute.",
+   "ko": "마흔 개? 우리 뒤에 벌써 사람들이 기다려.",
+   "emotion": "worried",
+   "src": "base"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "es": "Die haben Zeit. Mach einfach weiter!",
+   "ko": "저 사람들은 시간 많아. 그냥 계속해!",
+   "emotion": "amused",
+   "src": "base"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "es": "Fertig! Jetzt drücke ich den grünen Knopf, oder?",
+   "ko": "다 했다! 이제 초록 단추 누르는 거지?",
+   "emotion": "cheerful",
+   "src": "base"
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "es": "Genau. Schau mal: zehn Euro fünfundzwanzig!",
+   "ko": "맞아. 봐 봐, 십 유로 이십오 센트야!",
+   "emotion": "excited",
+   "src": "base"
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "es": "Wow, nicht schlecht. Was besorgen wir davon?",
+   "ko": "와, 나쁘지 않네. 이걸로 뭐 살까?",
+   "emotion": "excited",
+   "src": "base"
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "es": "Ich hätte da eine Möglichkeit: zwei Eis, mitten im Winter.",
+   "ko": "나한테 한 가지 방법이 있어. 한겨울에 아이스크림 두 개.",
+   "emotion": "teasing",
+   "src": "base"
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "es": "Eis im Winter? Das ist verrückt, aber irgendwie auch romantisch.",
+   "ko": "겨울에 아이스크림? 미쳤다, 근데 왠지 낭만적이기도 해.",
+   "emotion": "shy",
+   "src": "base"
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "es": "Sag ich doch. Und vom Rest kaufen wir neue Flaschen.",
+   "ko": "내 말이 그거야. 그리고 남은 돈으로 새 병을 사는 거지.",
+   "emotion": "teasing",
+   "src": "base"
+  }
+ ],
+ "written_by": "c"
+}

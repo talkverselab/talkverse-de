@@ -1,0 +1,119 @@
+{
+ "id": "l1_n07",
+ "level": "L1",
+ "form": "짧은 채팅",
+ "title": "지각한 레나",
+ "scene": "오 분 늦는다고 문자를 보냈더니 늘 정시에 오던 Lena 가 오늘은 더 늦는다고 한다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "Lena"
+ },
+ "register": "casual",
+ "twist": 4,
+ "dictation": [
+  1,
+  7
+ ],
+ "expressions": [
+  {
+   "de": "Kein Ding",
+   "easy": "Das ist nicht schlimm",
+   "ko": "괜찮아"
+  },
+  {
+   "de": "zu spät",
+   "easy": "nicht pünktlich",
+   "ko": "늦은"
+  },
+  {
+   "de": "Wie lange brauchst du",
+   "easy": "Wie viel Zeit ist noch nötig",
+   "ko": "얼마나 걸려"
+  },
+  {
+   "de": "Klar warte ich",
+   "easy": "Natürlich bleibe ich hier",
+   "ko": "당연히 기다리지"
+  },
+  {
+   "de": "Sehr witzig",
+   "easy": "Das finde ich gar nicht lustig",
+   "ko": "참 재밌네"
+  }
+ ],
+ "words": [
+  "bringen",
+  "Leben",
+  "klein",
+  "ob",
+  "verstehen",
+  "warten"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "es": "Lena, sorry! Ich komme fünf Minuten später.",
+   "ko": "레나, 미안! 오 분 늦을 거야.",
+   "emotion": "worried",
+   "src": "base"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "es": "Kein Ding. Ich hab auch ein kleines Problem.",
+   "ko": "괜찮아. 나도 작은 문제가 있어.",
+   "emotion": "flustered",
+   "src": "base"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "es": "Du? Du bist doch nie zu spät!",
+   "ko": "네가? 넌 절대 안 늦잖아!",
+   "emotion": "surprised",
+   "src": "base"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "es": "Mein Rad hat einen Platten. Zum ersten Mal im Leben!",
+   "ko": "자전거 바퀴에 펑크가 났어. 살면서 처음이야!",
+   "emotion": "annoyed",
+   "src": "base"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "es": "Verstehe. Wie lange brauchst du denn?",
+   "ko": "그렇구나. 얼마나 걸려?",
+   "emotion": "neutral",
+   "src": "base"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "es": "Zwanzig Minuten. Ich weiß nicht, ob du warten willst.",
+   "ko": "이십 분. 네가 기다려 줄지 모르겠다.",
+   "emotion": "shy",
+   "src": "base"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "es": "Klar warte ich. Das muss ich sehen!",
+   "ko": "당연히 기다리지. 그건 꼭 봐야겠어!",
+   "emotion": "teasing",
+   "src": "base"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "es": "Sehr witzig. Ich bring dir einen Kaffee mit.",
+   "ko": "참 재밌네. 커피 하나 사 갈게.",
+   "emotion": "tsukkomi",
+   "src": "base"
+  }
+ ],
+ "written_by": "c"
+}

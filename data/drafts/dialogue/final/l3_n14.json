@@ -1,0 +1,175 @@
+{
+ "id": "l3_n14",
+ "level": "L3",
+ "form": "장면 회화",
+ "title": "그 낱말이 뭐더라",
+ "scene": "병원 진료실에서 아픈 곳의 이름을 몰라 몸짓으로 설명한다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "의사"
+ },
+ "register": "polite",
+ "twist": 7,
+ "dictation": [
+  4,
+  11
+ ],
+ "expressions": [
+  {
+   "de": "Was führt Sie zu mir?",
+   "easy": "Warum kommen Sie heute zu mir?",
+   "ko": "어디가 불편해서 오셨어요?"
+  },
+  {
+   "de": "ich kenne das Wort nicht",
+   "easy": "Ich weiß nicht, wie das heißt",
+   "ko": "그 낱말을 모르겠어요"
+  },
+  {
+   "de": "Tut es weh, wenn ich hier drücke?",
+   "easy": "Haben Sie Schmerzen, wenn ich hier fest anfasse?",
+   "ko": "여기 누르면 아파요?"
+  },
+  {
+   "de": "Auf den ersten Blick",
+   "easy": "wenn man es nur kurz ansieht",
+   "ko": "얼핏 봐서는"
+  },
+  {
+   "de": "Zum Glück!",
+   "easy": "Wie gut, da bin ich froh.",
+   "ko": "다행이다!"
+  }
+ ],
+ "words": [
+  "Finger",
+  "Farbe",
+  "dahin",
+  "offenbar",
+  "bestehen",
+  "Ruf",
+  "stolz",
+  "Wind",
+  "Punkt",
+  "Angebot",
+  "operieren",
+  "Eins",
+  "Blick",
+  "überprüfen"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "es": "Guten Tag. Was führt Sie zu mir?",
+   "ko": "안녕하세요. 어디가 불편해서 오셨어요?",
+   "emotion": "polite",
+   "src": "base"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "es": "Guten Tag, Frau Doktor. Ich habe seit gestern Schmerzen, hier.",
+   "ko": "안녕하세요, 선생님. 어제부터 여기가 아파요.",
+   "emotion": "worried",
+   "src": "base"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "es": "Am Arm? Zeigen Sie bitte mit dem Finger genau auf den Punkt.",
+   "ko": "팔이요? 손가락으로 그 지점을 정확히 짚어 보세요.",
+   "emotion": "gentle",
+   "src": "base"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "es": "Nicht direkt am Arm. Hier, wo man ihn beugt, ich kenne das Wort nicht.",
+   "ko": "딱 팔은 아니고요. 여기, 팔을 굽히는 데요, 낱말을 모르겠어요.",
+   "emotion": "flustered",
+   "src": "base"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "es": "Meinen Sie das Handgelenk?",
+   "ko": "손목 말씀이세요?",
+   "emotion": "neutral",
+   "src": "base"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "es": "Nein, höher. Das Ding in der Mitte, das beim Tennis wehtut.",
+   "ko": "아니요, 더 위요. 가운데 있는 거, 테니스 칠 때 아픈 데요.",
+   "emotion": "flustered",
+   "src": "base"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "es": "Ach, der Ellbogen! Das haben Sie wunderbar erklärt.",
+   "ko": "아, 팔꿈치요! 아주 훌륭하게 설명하셨어요.",
+   "emotion": "amused",
+   "src": "base"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "es": "Ellbogen, genau! Das Wort vergesse ich jetzt nie mehr.",
+   "ko": "팔꿈치, 맞아요! 이 낱말은 이제 절대 안 잊겠어요.",
+   "emotion": "cheerful",
+   "src": "base"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "es": "Ich überprüfe das kurz. Die Farbe ist normal, aber er ist etwas dick.",
+   "ko": "잠깐 확인해 볼게요. 색은 정상인데 조금 부었네요.",
+   "emotion": "neutral",
+   "src": "base"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "es": "Ich bin gestern bei dem starken Wind vom Fahrrad gefallen.",
+   "ko": "어제 바람이 세게 불 때 자전거에서 넘어졌어요.",
+   "emotion": "sad",
+   "src": "base"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "es": "Offenbar genau auf den Ellbogen. Tut es weh, wenn ich hier drücke?",
+   "ko": "딱 팔꿈치로 떨어지셨나 보네요. 여기 누르면 아파요?",
+   "emotion": "gentle",
+   "src": "base"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "es": "Au, ja! Müssen Sie etwa operieren?",
+   "ko": "아야, 네! 설마 수술해야 하나요?",
+   "emotion": "worried",
+   "src": "base"
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "es": "Aber nein. Auf den ersten Blick ist nichts gebrochen, Sie brauchen nur Ruhe.",
+   "ko": "아니에요. 얼핏 봐서는 부러진 데는 없고, 쉬기만 하면 돼요.",
+   "emotion": "gentle",
+   "src": "base"
+  },
+  {
+   "num": 14,
+   "speaker": "A",
+   "es": "Zum Glück! Dann bin ich jetzt stolz auf mein neues Wort und meinen Ellbogen.",
+   "ko": "다행이다! 그럼 이제 새로 배운 낱말도 제 팔꿈치도 자랑스럽네요.",
+   "emotion": "amused",
+   "src": "base"
+  }
+ ],
+ "written_by": "c"
+}

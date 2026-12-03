@@ -1,0 +1,170 @@
+{
+ "id": "l3_n06",
+ "level": "L3",
+ "form": "장면 회화",
+ "title": "가장 센 약",
+ "scene": "약국에서 감기약을 사려는데 약사가 뜻밖의 처방을 한다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "약사"
+ },
+ "register": "polite",
+ "twist": 7,
+ "dictation": [
+  4,
+  7
+ ],
+ "expressions": [
+  {
+   "de": "Was kann ich für Sie tun?",
+   "easy": "Wie kann ich Ihnen helfen?",
+   "ko": "뭘 도와드릴까요?"
+  },
+  {
+   "de": "der Hals tut weh",
+   "easy": "Ich habe Schmerzen im Hals",
+   "ko": "목이 아파요"
+  },
+  {
+   "de": "Ehrlich gesagt",
+   "easy": "Ich sage Ihnen die Wahrheit",
+   "ko": "솔직히 말하면"
+  },
+  {
+   "de": "falls es schlimmer wird",
+   "easy": "wenn es Ihnen schlechter geht",
+   "ko": "더 심해지면"
+  }
+ ],
+ "words": [
+  "Überraschung",
+  "trennen",
+  "Gedanke",
+  "dank",
+  "spannungsvoll",
+  "moin",
+  "ruhige",
+  "hierher",
+  "Rede",
+  "Film",
+  "vermutlich",
+  "heut",
+  "handeln",
+  "Alibi"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "es": "Moin! Was kann ich für Sie tun?",
+   "ko": "안녕하세요! 뭘 도와드릴까요?",
+   "emotion": "cheerful",
+   "src": "base"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "es": "Moin. Ich bin seit gestern erkältet und hätte gern das stärkste Mittel.",
+   "ko": "안녕하세요. 어제부터 감기에 걸려서요, 제일 센 약으로 주세요.",
+   "emotion": "sad",
+   "src": "base"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "es": "Oh je. Haben Sie Fieber oder nur Husten und Schnupfen?",
+   "ko": "저런. 열이 있나요, 아니면 기침이랑 콧물만 있나요?",
+   "emotion": "worried",
+   "src": "base"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "es": "Kein Fieber. Aber die Nase läuft, und der Hals tut weh.",
+   "ko": "열은 없어요. 근데 콧물이 나고 목이 아파요.",
+   "emotion": "neutral",
+   "src": "base"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "es": "Dann ist es vermutlich nur eine normale Erkältung.",
+   "ko": "그럼 아마 그냥 보통 감기일 거예요.",
+   "emotion": "gentle",
+   "src": "base"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "es": "Und was nehme ich da am besten? Ich muss morgen fit sein.",
+   "ko": "그럼 뭘 먹는 게 제일 좋을까요? 내일은 멀쩡해야 하거든요.",
+   "emotion": "worried",
+   "src": "base"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "es": "Ehrlich gesagt: Tee mit Honig und heute früh ins Bett.",
+   "ko": "솔직히 말씀드리면, 꿀 넣은 차 마시고 오늘 일찍 주무세요.",
+   "emotion": "gentle",
+   "src": "base"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "es": "Keine Tabletten? Das ist ja eine Überraschung.",
+   "ko": "알약은 없어요? 이건 좀 놀랍네요.",
+   "emotion": "surprised",
+   "src": "base"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "es": "Die brauchen Sie nicht. Ihr Körper schafft das allein, wenn Sie sich ausruhen.",
+   "ko": "필요 없어요. 푹 쉬시면 몸이 알아서 이겨 내요.",
+   "emotion": "gentle",
+   "src": "base"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "es": "Und ich dachte, Sie wollen mir etwas verkaufen.",
+   "ko": "저는 뭔가 파시려는 줄 알았는데요.",
+   "emotion": "amused",
+   "src": "base"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "es": "Kein schlechter Gedanke, aber Schlaf ist die beste Medizin.",
+   "ko": "나쁜 생각은 아니지만, 잠이 제일 좋은 약이에요.",
+   "emotion": "amused",
+   "src": "base"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "es": "Na gut. Darf ich wenigstens einen Film schauen?",
+   "ko": "알겠어요. 영화 한 편 정도는 봐도 되죠?",
+   "emotion": "teasing",
+   "src": "base"
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "es": "Einen ruhigen, ja. Und kommen Sie wieder hierher, falls es schlimmer wird.",
+   "ko": "잔잔한 걸로요. 그리고 더 심해지면 다시 이리로 오세요.",
+   "emotion": "gentle",
+   "src": "base"
+  },
+  {
+   "num": 14,
+   "speaker": "A",
+   "es": "Mache ich. Vielen Dank für den ehrlichen Rat!",
+   "ko": "그럴게요. 솔직한 조언 정말 감사합니다!",
+   "emotion": "cheerful",
+   "src": "base"
+  }
+ ],
+ "written_by": "c"
+}

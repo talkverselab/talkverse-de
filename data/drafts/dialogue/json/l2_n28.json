@@ -82,7 +82,7 @@
   {
    "num": 5,
    "speaker": "A",
-   "es": "Ja. Mein Professor hat mich bis abends im Seminar behalten.",
+   "es": "Ja. Mein Professor hat mich bis abends im Seminar festgehalten.",
    "ko": "응. 교수님이 저녁까지 세미나에 붙잡아 두셨거든.",
    "emotion": "sad"
   },
@@ -132,7 +132,7 @@
    "num": 12,
    "speaker": "B",
    "es": "Sauer? Ich bin froh! Tag hunderteins klingt eh viel besser.",
-   "ko": "화? 난 다행인걸! 백일 일째가 어차피 훨씬 멋지게 들려.",
+   "ko": "화? 난 다행인걸! 백한 번째 날이 어차피 훨씬 멋지게 들려.",
    "emotion": "teasing"
   }
  ],

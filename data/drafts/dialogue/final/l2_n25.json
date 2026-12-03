@@ -1,0 +1,133 @@
+{
+ "id": "l2_n25",
+ "level": "L2",
+ "form": "긴 채팅·대화",
+ "title": "연습이 아니었어",
+ "scene": "쉬는 시간의 Mia 에게 좋아한다는 말을 독일어로 연습하게 도와 달라고 한다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "Mia"
+ },
+ "register": "casual",
+ "twist": 8,
+ "dictation": [
+  3,
+  5
+ ],
+ "expressions": [
+  {
+   "de": "Leg los!",
+   "easy": "Fang jetzt an!",
+   "ko": "시작해 봐!"
+  },
+  {
+   "de": "War das richtig?",
+   "easy": "Habe ich das ohne Fehler gesagt?",
+   "ko": "맞게 했어?"
+  },
+  {
+   "de": "Ich mag dich sehr",
+   "easy": "Du bist mir sehr wichtig",
+   "ko": "나 너 많이 좋아해"
+  },
+  {
+   "de": "ganz in der Nähe",
+   "easy": "nicht weit weg von hier",
+   "ko": "아주 가까이에"
+  }
+ ],
+ "words": [
+  "Leiche",
+  "fangen",
+  "überall",
+  "weiß",
+  "Tier",
+  "sowieso",
+  "mitnehmen",
+  "Teil",
+  "irgendwo"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "es": "Mia, hilfst du mir kurz? Ich übe einen schwierigen Satz.",
+   "ko": "미아, 잠깐 도와줄래? 어려운 문장 하나 연습 중이야.",
+   "emotion": "shy",
+   "src": "base"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "es": "Klar, ich hab sowieso gerade Pause. Leg los!",
+   "ko": "그럼, 어차피 지금 쉬는 시간이야. 해 봐!",
+   "emotion": "cheerful",
+   "src": "base"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "es": "Okay. Ich mag dich sehr. War das richtig?",
+   "ko": "좋아. 나 너 많이 좋아해. 맞게 했어?",
+   "emotion": "stiff",
+   "src": "base"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "es": "Fast. Der erste Teil war zu leise. Gleich noch einmal!",
+   "ko": "거의. 앞부분이 너무 작았어. 바로 한 번 더!",
+   "emotion": "teasing",
+   "src": "base"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "es": "Ich mag dich sehr. Ich denke überall an dich.",
+   "ko": "나 너 많이 좋아해. 어딜 가나 네 생각이 나.",
+   "emotion": "shy",
+   "src": "base"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "es": "Sehr gut! Wem willst du das denn sagen?",
+   "ko": "아주 좋아! 근데 그거 누구한테 말하려고?",
+   "emotion": "teasing",
+   "src": "base"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "es": "Jemandem mit Pause. Irgendwo ganz in der Nähe.",
+   "ko": "지금 쉬는 시간인 어떤 사람한테. 아주 가까운 데 있어.",
+   "emotion": "shy",
+   "src": "base"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "es": "Moment. Du bist ganz weiß im Gesicht. Das war keine Übung?",
+   "ko": "잠깐. 너 얼굴이 하얗게 질렸어. 그거 연습 아니었어?",
+   "emotion": "surprised",
+   "src": "base"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "es": "Nein. Ich weiß nur nicht, wie ich es anders sagen soll.",
+   "ko": "응. 달리 어떻게 말해야 할지 몰라서.",
+   "emotion": "flustered",
+   "src": "base"
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "es": "Dann nimm mich heute Abend mit zum Essen. Wir üben dort weiter.",
+   "ko": "그럼 오늘 저녁 먹으러 갈 때 나 데려가. 거기서 계속 연습하자.",
+   "emotion": "shy",
+   "src": "base"
+  }
+ ],
+ "written_by": "c"
+}

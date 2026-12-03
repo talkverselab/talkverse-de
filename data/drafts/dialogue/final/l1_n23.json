@@ -1,0 +1,119 @@
+{
+ "id": "l1_n23",
+ "level": "L1",
+ "form": "짧은 채팅",
+ "title": "점수보다 먼저",
+ "scene": "Lena 가 시험 잘 봤냐고 묻자 학습자는 점수보다 고맙다는 말을 먼저 한다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "Lena"
+ },
+ "register": "casual",
+ "twist": 2,
+ "dictation": [
+  3,
+  7
+ ],
+ "expressions": [
+  {
+   "de": "Erst mal",
+   "easy": "Zuerst, vor allem anderen",
+   "ko": "우선"
+  },
+  {
+   "de": "Das ist lieb",
+   "easy": "Das ist sehr nett von dir",
+   "ko": "다정하네"
+  },
+  {
+   "de": "jetzt sag schon",
+   "easy": "Bitte erzähl es endlich",
+   "ko": "이제 빨리 말해"
+  },
+  {
+   "de": "Ich hab es gewusst",
+   "easy": "Für mich war das schon klar",
+   "ko": "그럴 줄 알았어"
+  },
+  {
+   "de": "Ich lade dich ein",
+   "easy": "Ich bezahle für dich",
+   "ko": "내가 살게"
+  }
+ ],
+ "words": [
+  "toll",
+  "Nee",
+  "lieb",
+  "rufen",
+  "dort",
+  "hoch"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "es": "Und? Wie war die Prüfung?",
+   "ko": "그래서? 시험 어땠어?",
+   "emotion": "excited",
+   "src": "base"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "es": "Erst mal: Danke, Lena. Ohne dich geht das nicht.",
+   "ko": "우선 고마워, 레나. 너 없이는 안 됐을 거야.",
+   "emotion": "gentle",
+   "src": "base"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "es": "Das ist lieb. Aber jetzt sag schon!",
+   "ko": "다정하네. 근데 이제 빨리 말해!",
+   "emotion": "shy",
+   "src": "base"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "es": "Rate mal. Hoch oder niedrig?",
+   "ko": "맞혀 봐. 높을까 낮을까?",
+   "emotion": "teasing",
+   "src": "base"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "es": "Nee, ich rate nicht. Die Zahl, bitte!",
+   "ko": "아니, 안 맞혀. 숫자로 말해!",
+   "emotion": "tsukkomi",
+   "src": "base"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "es": "Neunzig Punkte! Ich habe dort laut Ja gerufen.",
+   "ko": "구십 점! 나 거기서 크게 좋았어 하고 소리쳤어.",
+   "emotion": "excited",
+   "src": "base"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "es": "Toll! Ich hab es gewusst.",
+   "ko": "대단해! 그럴 줄 알았어.",
+   "emotion": "cheerful",
+   "src": "base"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "es": "Ich lade dich ein. Du wählst das Eis.",
+   "ko": "내가 살게. 아이스크림은 네가 골라.",
+   "emotion": "cheerful",
+   "src": "base"
+  }
+ ],
+ "written_by": "c"
+}

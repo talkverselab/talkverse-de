@@ -1,0 +1,175 @@
+{
+ "id": "l3_n27",
+ "level": "L3",
+ "form": "장면 회화",
+ "title": "소포와 사과 케이크",
+ "scene": "이웃 Frau Becker 가 {name} 이 대신 받아 둔 소포를 찾으러 문 앞에 왔다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "Frau Becker"
+ },
+ "register": "polite",
+ "twist": 13,
+ "dictation": [
+  8,
+  11
+ ],
+ "expressions": [
+  {
+   "de": "Was ist denn da drin?",
+   "easy": "Was liegt in dem Paket?",
+   "ko": "안에 뭐가 들었어요?"
+  },
+  {
+   "de": "Das würden Sie tun?",
+   "easy": "Wollen Sie mir wirklich helfen?",
+   "ko": "그래 주시겠어요?"
+  },
+  {
+   "de": "Das wäre doch nicht nötig gewesen",
+   "easy": "Sie mussten mir nichts schenken.",
+   "ko": "안 그러셔도 되는데요"
+  },
+  {
+   "de": "das bleibt mein Geheimnis",
+   "easy": "Das sage ich niemandem.",
+   "ko": "그건 비밀이에요"
+  },
+  {
+   "de": "das ist mir eine Ehre",
+   "easy": "Ich freue mich sehr über die Einladung.",
+   "ko": "영광이에요"
+  }
+ ],
+ "words": [
+  "Wunsch",
+  "Koffer",
+  "Meinst",
+  "Tat",
+  "Hintergrund",
+  "Jubel",
+  "Ehre",
+  "Video",
+  "Beruf",
+  "Maschine",
+  "Geheimnis",
+  "enden",
+  "Medikament",
+  "wütend"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "es": "Guten Abend! Ich habe gehört, Sie haben mein Paket angenommen.",
+   "ko": "안녕하세요! 제 소포를 받아 주셨다고 들었어요.",
+   "emotion": "polite",
+   "src": "base"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "es": "Guten Abend, Frau Becker. Ja, einen Moment, es steht hier im Flur.",
+   "ko": "안녕하세요, 베커 부인. 네, 잠시만요, 여기 현관에 있어요.",
+   "emotion": "cheerful",
+   "src": "base"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "es": "Das ist wirklich nett. Der Bote wartet ja nie, das macht mich jedes Mal wütend.",
+   "ko": "정말 고마워요. 배달원이 기다려 주질 않아서 매번 화가 나요.",
+   "emotion": "annoyed",
+   "src": "base"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "es": "Das kenne ich. Vorsicht, es ist schwer wie ein Koffer. Was ist denn da drin?",
+   "ko": "저도 알아요. 조심하세요, 여행 가방만큼 무거워요. 안에 뭐가 들었어요?",
+   "emotion": "amused",
+   "src": "base"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "es": "Eine Maschine, mit der man Nudeln machen kann. Das war ein alter Wunsch von mir.",
+   "ko": "국수 만드는 기계예요. 오래전부터 갖고 싶었거든요.",
+   "emotion": "shy",
+   "src": "base"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "es": "Wie schön! Soll ich Ihnen das Paket nach oben tragen?",
+   "ko": "멋지네요! 소포를 위층까지 들어다 드릴까요?",
+   "emotion": "gentle",
+   "src": "base"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "es": "Das würden Sie tun? Dann habe ich aber auch etwas für Sie.",
+   "ko": "그래 주시겠어요? 그럼 저도 드릴 게 있어요.",
+   "emotion": "surprised",
+   "src": "base"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "es": "Für mich? Das wäre doch nicht nötig gewesen.",
+   "ko": "저한테요? 안 그러셔도 되는데요.",
+   "emotion": "flustered",
+   "src": "base"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "es": "Doch, doch. Ein Stück Apfelkuchen, heute Nachmittag gebacken.",
+   "ko": "아니에요. 사과 케이크 한 조각이에요, 오늘 오후에 구웠어요.",
+   "emotion": "cheerful",
+   "src": "base"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "es": "Der riecht ja wunderbar. Verraten Sie mir das Rezept?",
+   "ko": "냄새가 정말 좋네요. 만드는 법 알려 주실래요?",
+   "emotion": "excited",
+   "src": "base"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "es": "Nein, das bleibt mein Geheimnis. Aber ich habe eine bessere Idee.",
+   "ko": "아니요, 그건 제 비밀이에요. 대신 더 좋은 생각이 있어요.",
+   "emotion": "teasing",
+   "src": "base"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "es": "Ach ja? Was meinen Sie?",
+   "ko": "그래요? 어떤 건데요?",
+   "emotion": "amused",
+   "src": "base"
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "es": "Kommen Sie am Sonntag zum Essen. Dann probieren wir die neue Maschine zusammen aus.",
+   "ko": "일요일에 식사하러 오세요. 새 기계를 같이 써 봐요.",
+   "emotion": "gentle",
+   "src": "base"
+  },
+  {
+   "num": 14,
+   "speaker": "A",
+   "es": "Sehr gern, das ist mir eine Ehre! Ich bringe dann den Nachtisch mit.",
+   "ko": "좋죠, 영광이에요! 그럼 디저트는 제가 가져갈게요.",
+   "emotion": "cheerful",
+   "src": "base"
+  }
+ ],
+ "written_by": "c"
+}

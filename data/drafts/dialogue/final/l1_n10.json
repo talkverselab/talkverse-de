@@ -1,0 +1,114 @@
+{
+ "id": "l1_n10",
+ "level": "L1",
+ "form": "짧은 채팅",
+ "title": "문 앞의 두 사람",
+ "scene": "열쇠를 두고 나와 문 앞에서 Felix 에게 문자를 보냈는데, Felix 도 열쇠 없이 막 도착한다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "Felix"
+ },
+ "register": "casual",
+ "twist": 4,
+ "dictation": [
+  3,
+  8
+ ],
+ "expressions": [
+  {
+   "de": "Schon wieder?",
+   "easy": "Ist das noch einmal passiert?",
+   "ko": "또?"
+  },
+  {
+   "de": "Ich gerade auch",
+   "easy": "Bei mir ist es in diesem Moment genauso",
+   "ko": "나도 지금 그래"
+  },
+  {
+   "de": "Und jetzt?",
+   "easy": "Was machen wir nun?",
+   "ko": "이제 어떡해?"
+  },
+  {
+   "de": "Ich rufe sie an",
+   "easy": "Ich telefoniere mit ihr",
+   "ko": "내가 전화할게"
+  }
+ ],
+ "words": [
+  "sonst",
+  "vieler",
+  "gerade",
+  "seit",
+  "Mama",
+  "letzter"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "es": "Felix, bist du zu Hause? Ich hab keinen Schlüssel.",
+   "ko": "펠릭스, 집이야? 나 열쇠가 없어.",
+   "emotion": "worried",
+   "src": "base"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "es": "Schon wieder? Das war doch erst letzte Woche!",
+   "ko": "또? 지난주에도 그랬잖아!",
+   "emotion": "tsukkomi",
+   "src": "base"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "es": "Ich weiß. Ich stehe seit zehn Minuten vor der Tür.",
+   "ko": "알아. 십 분째 문 앞에 서 있어.",
+   "emotion": "sad",
+   "src": "base"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "es": "Ich gerade auch. Schau mal nach links.",
+   "ko": "나도 지금 그래. 왼쪽 좀 봐.",
+   "emotion": "amused",
+   "src": "base"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "es": "Was machst du denn hier draußen?",
+   "ko": "너 여기 밖에서 뭐 해?",
+   "emotion": "surprised",
+   "src": "base"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "es": "Mein Schlüssel liegt auch drinnen. Zu viele Sachen im Kopf.",
+   "ko": "내 열쇠도 안에 있어. 머릿속에 일이 너무 많아서.",
+   "emotion": "flustered",
+   "src": "base"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "es": "Super. Und jetzt? Sonst hat niemand einen.",
+   "ko": "잘됐네. 이제 어떡해? 다른 사람은 아무도 열쇠가 없잖아.",
+   "emotion": "annoyed",
+   "src": "base"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "es": "Doch, meine Mama. Ich rufe sie an.",
+   "ko": "있어, 우리 엄마. 내가 전화할게.",
+   "emotion": "gentle",
+   "src": "base"
+  }
+ ],
+ "written_by": "c"
+}

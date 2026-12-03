@@ -1,0 +1,119 @@
+{
+ "id": "l1_n09",
+ "level": "L1",
+ "form": "짧은 채팅",
+ "title": "맨 앞자리",
+ "scene": "Mia 가 오늘 밤 밴드 공연에 오라고 하는데, 사람이 많다던 공연장에 이미 자리가 맡아져 있다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "Mia"
+ },
+ "register": "casual",
+ "twist": 7,
+ "dictation": [
+  2,
+  5
+ ],
+ "expressions": [
+  {
+   "de": "Kommst du?",
+   "easy": "Bist du auch dabei?",
+   "ko": "올 거지?"
+  },
+  {
+   "de": "Eigentlich muss ich lernen",
+   "easy": "Mein Plan war, heute zu lernen",
+   "ko": "사실 공부해야 해"
+  },
+  {
+   "de": "Oh Gott",
+   "easy": "Das ist ja schlimm",
+   "ko": "세상에"
+  },
+  {
+   "de": "Wer denn?",
+   "easy": "Welche Person war das?",
+   "ko": "누가?"
+  },
+  {
+   "de": "ich freu mich riesig",
+   "easy": "Ich bin sehr, sehr froh",
+   "ko": "나 엄청 기뻐"
+  }
+ ],
+ "words": [
+  "durch",
+  "lachen",
+  "Gott",
+  "jemand",
+  "Mensch",
+  "eigentlich"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "es": "Wir spielen heute Abend! Kommst du?",
+   "ko": "우리 오늘 밤에 공연해! 올 거지?",
+   "emotion": "excited",
+   "src": "base"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "es": "Eigentlich muss ich lernen. Sind viele Menschen da?",
+   "ko": "사실 공부해야 하는데. 사람 많이 와?",
+   "emotion": "worried",
+   "src": "base"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "es": "Ja, total voll. Du kommst kaum durch die Tür.",
+   "ko": "응, 꽉 찼어. 문으로 들어오기도 힘들걸.",
+   "emotion": "cheerful",
+   "src": "base"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "es": "Oh Gott. Dann sehe ich dich ja gar nicht.",
+   "ko": "세상에. 그럼 널 아예 못 보겠네.",
+   "emotion": "sad",
+   "src": "base"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "es": "Doch. Jemand hat dir einen Platz reserviert.",
+   "ko": "아니야. 누가 네 자리를 맡아 놨어.",
+   "emotion": "teasing",
+   "src": "base"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "es": "Wer denn?",
+   "ko": "누가?",
+   "emotion": "surprised",
+   "src": "base"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "es": "Ich! Erste Reihe, direkt vor dem Schlagzeug.",
+   "ko": "나! 맨 앞줄, 드럼 바로 앞이야.",
+   "emotion": "cheerful",
+   "src": "base"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "es": "Mensch, Mia! Lach nicht, aber ich freu mich riesig.",
+   "ko": "와, 미아! 웃지 마, 나 엄청 기뻐.",
+   "emotion": "shy",
+   "src": "base"
+  }
+ ],
+ "written_by": "c"
+}

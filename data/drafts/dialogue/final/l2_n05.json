@@ -1,0 +1,149 @@
+{
+ "id": "l2_n05",
+ "level": "L2",
+ "form": "긴 채팅·대화",
+ "title": "똑같은 선물",
+ "scene": "공원 벤치에서 Jonas 에게 선물을 건네려다 망설인다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "Jonas"
+ },
+ "register": "casual",
+ "twist": 8,
+ "dictation": [
+  1,
+  5
+ ],
+ "expressions": [
+  {
+   "de": "Ist der Platz hier noch frei?",
+   "easy": "Darf ich hier sitzen?",
+   "ko": "여기 자리 비었어?"
+  },
+  {
+   "de": "Für dich immer",
+   "easy": "Für dich habe ich immer Platz und Zeit",
+   "ko": "너한테는 언제나"
+  },
+  {
+   "de": "ich hab was für dich",
+   "easy": "ich möchte dir etwas schenken",
+   "ko": "너한테 줄 게 있어"
+  },
+  {
+   "de": "bringt mich um",
+   "easy": "ist dann sehr böse auf mich",
+   "ko": "날 가만 안 둘 거야"
+  }
+ ],
+ "words": [
+  "Platz",
+  "Job",
+  "bevor",
+  "fühlen",
+  "runter",
+  "atmen",
+  "umbringen",
+  "verkaufen",
+  "Chance"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "es": "Ist der Platz hier noch frei?",
+   "ko": "여기 자리 비었어?",
+   "emotion": "teasing",
+   "src": "base"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "es": "Für dich immer. Setz dich.",
+   "ko": "너한테는 언제나. 앉아.",
+   "emotion": "gentle",
+   "src": "base"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "es": "Danke. Wie war dein erster Tag im neuen Job?",
+   "ko": "고마워. 새 직장 첫날 어땠어?",
+   "emotion": "cheerful",
+   "src": "base"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "es": "Gut. Ich musste erst mal atmen, bevor ich reingegangen bin.",
+   "ko": "좋았어. 들어가기 전에 일단 숨부터 골랐어.",
+   "emotion": "neutral",
+   "src": "base"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "es": "So fühl ich mich gerade auch. Ähm, ich hab was für dich.",
+   "ko": "나도 지금 딱 그 기분이야. 저기, 너 주려고 가져온 게 있어.",
+   "emotion": "shy",
+   "src": "base"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "es": "Komisch. Ich hab auch was dabei. Für dich.",
+   "ko": "신기하네. 나도 가져온 게 있어. 너 주려고.",
+   "emotion": "shy",
+   "src": "base"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "es": "Echt? Okay, wir machen beide gleichzeitig auf. Eins, zwei, drei!",
+   "ko": "진짜? 좋아, 둘이 동시에 열자. 하나, 둘, 셋!",
+   "emotion": "excited",
+   "src": "base"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "es": "Ein Schlüsselanhänger mit Brezel. Den hab ich dir auch gekauft!",
+   "ko": "브레첼 열쇠고리네. 나도 너한테 이거 샀는데!",
+   "emotion": "surprised",
+   "src": "base"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "es": "Nein! Den verkaufen sie doch nur am Stand die Straße runter!",
+   "ko": "말도 안 돼! 이거 저 아래 가판대에서만 파는 건데!",
+   "emotion": "amused",
+   "src": "base"
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "es": "Da war ich heute Mittag. Wir haben uns knapp verpasst.",
+   "ko": "오늘 점심에 거기 갔었어. 아슬아슬하게 엇갈렸네.",
+   "emotion": "amused",
+   "src": "base"
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "es": "Lena bringt mich um, wenn sie das hört. Sie hat ihn ausgesucht.",
+   "ko": "레나가 들으면 날 가만 안 둘걸. 걔가 골라 준 거거든.",
+   "emotion": "amused",
+   "src": "base"
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "es": "Ich rede mit ihr. Mit einer Brezel hab ich vielleicht eine Chance.",
+   "ko": "내가 얘기할게. 브레첼 하나 들고 가면 봐줄지도 몰라.",
+   "emotion": "gentle",
+   "src": "base"
+  }
+ ],
+ "written_by": "c"
+}

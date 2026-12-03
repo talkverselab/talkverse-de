@@ -1,0 +1,133 @@
+{
+ "id": "l2_n10",
+ "level": "L2",
+ "form": "긴 채팅·대화",
+ "title": "문 뒤의 선물",
+ "scene": "생일 아침, Mia 가 문자를 보낸다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "Mia"
+ },
+ "register": "casual",
+ "twist": 6,
+ "dictation": [
+  4,
+  10
+ ],
+ "expressions": [
+  {
+   "de": "Schon gut",
+   "easy": "Das ist kein Problem für mich",
+   "ko": "괜찮아"
+  },
+  {
+   "de": "Schau mal!",
+   "easy": "Sieh dir das bitte an!",
+   "ko": "봐 봐!"
+  },
+  {
+   "de": "Ich komme!",
+   "easy": "Ich bin gleich bei dir!",
+   "ko": "지금 가!"
+  },
+  {
+   "de": "seit Langem",
+   "easy": "seit einer langen Zeit",
+   "ko": "오랜만에"
+  }
+ ],
+ "words": [
+  "Firma",
+  "Bild",
+  "glücklich",
+  "Schau",
+  "Dame",
+  "zwar",
+  "ziemlich",
+  "Leid",
+  "hinter"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "es": "Guten Morgen, Geburtstagskind! Bist du schon wach?",
+   "ko": "좋은 아침, 생일 주인공! 일어났어?",
+   "emotion": "cheerful",
+   "src": "base"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "es": "Kaum. Ich muss heute zwar nicht in die Firma, aber ich bin müde.",
+   "ko": "겨우. 오늘 회사는 안 가도 되는데 피곤해.",
+   "emotion": "neutral",
+   "src": "base"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "es": "Tut mir so leid, dass ich nicht bei dir sein kann.",
+   "ko": "옆에 못 있어 줘서 정말 미안해.",
+   "emotion": "sad",
+   "src": "base"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "es": "Schon gut. Du musst ja arbeiten. Ich bin trotzdem glücklich.",
+   "ko": "괜찮아. 너 일해야 하잖아. 그래도 난 행복해.",
+   "emotion": "gentle",
+   "src": "base"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "es": "Ich hab dir ein Bild geschickt. Schau mal!",
+   "ko": "사진 하나 보냈어. 봐 봐!",
+   "emotion": "excited",
+   "src": "base"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "es": "Das ist eine Tür. Moment, das ist ja meine Tür!",
+   "ko": "문이네. 잠깐, 이거 우리 집 문이잖아!",
+   "emotion": "surprised",
+   "src": "base"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "es": "Ziemlich gut erkannt. Und wer steht wohl hinter der Tür?",
+   "ko": "꽤 잘 알아봤네. 그럼 문 뒤에 누가 서 있을까?",
+   "emotion": "teasing",
+   "src": "base"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "es": "Nein! Du bist hier? Ich bin noch im Schlafanzug!",
+   "ko": "말도 안 돼! 너 여기 왔어? 나 아직 잠옷인데!",
+   "emotion": "flustered",
+   "src": "base"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "es": "Egal. Eine Dame mit Kuchen lässt man nicht warten.",
+   "ko": "상관없어. 케이크 든 숙녀를 기다리게 하면 안 되지.",
+   "emotion": "teasing",
+   "src": "base"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "es": "Ich komme! Das ist der beste Morgen seit Langem.",
+   "ko": "지금 나가! 오랜만에 최고의 아침이야.",
+   "emotion": "excited",
+   "src": "base"
+  }
+ ],
+ "written_by": "c"
+}

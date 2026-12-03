@@ -1,0 +1,191 @@
+{
+ "id": "l3_n22",
+ "level": "L3",
+ "form": "장면 회화",
+ "title": "거꾸로 든 설명서",
+ "scene": "캠핑장에 막 도착한 {name} 과 Jonas 가 처음으로 텐트를 친다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "Jonas"
+ },
+ "register": "casual",
+ "twist": 10,
+ "dictation": [
+  9,
+  14
+ ],
+ "expressions": [
+  {
+   "de": "da wären wir",
+   "easy": "Wir sind angekommen.",
+   "ko": "다 왔다"
+  },
+  {
+   "de": "Irgendwas stimmt hier nicht",
+   "easy": "Hier ist etwas falsch.",
+   "ko": "뭔가 이상해"
+  },
+  {
+   "de": "falsch herum",
+   "easy": "mit der falschen Seite nach oben",
+   "ko": "거꾸로"
+  },
+  {
+   "de": "noch mal von vorne",
+   "easy": "noch einmal vom Anfang",
+   "ko": "처음부터 다시"
+  },
+  {
+   "de": "Bist du jetzt sauer?",
+   "easy": "Bist du jetzt böse auf mich?",
+   "ko": "화났어?"
+  }
+ ],
+ "words": [
+  "Wahnsinn",
+  "stehlen",
+  "sauber",
+  "Kleid",
+  "jawohl",
+  "sauer",
+  "unglaublich",
+  "lasst",
+  "Verhältnis",
+  "verdammt",
+  "vorbereiten",
+  "Fahrt",
+  "Dorf",
+  "zumindest"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "es": "So, da wären wir. Der Platz ist doch schön, oder?",
+   "ko": "자, 다 왔다. 자리 괜찮지?",
+   "emotion": "cheerful",
+   "src": "base"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "es": "Wahnsinn, und so sauber! Aber nach der langen Fahrt bin ich echt müde.",
+   "ko": "대박, 진짜 깨끗하다! 근데 오래 타고 왔더니 완전 피곤해.",
+   "emotion": "excited",
+   "src": "base"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "es": "Erst das Zelt, dann das Essen. Gib mir mal die Anleitung.",
+   "ko": "텐트 먼저, 밥은 그다음. 설명서 좀 줘 봐.",
+   "emotion": "neutral",
+   "src": "base"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "es": "Hier. Hast du so ein Zelt schon mal aufgebaut?",
+   "ko": "여기. 이런 텐트 쳐 본 적 있어?",
+   "emotion": "neutral",
+   "src": "base"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "es": "Nee. Aber ich hab mich vorbereitet. Ich hab ein Video geguckt.",
+   "ko": "아니. 그래도 준비는 했어. 영상 하나 봤거든.",
+   "emotion": "stiff",
+   "src": "base"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "es": "Na dann. Wohin kommt diese lange Stange?",
+   "ko": "그렇다면야. 이 긴 막대는 어디에 끼워?",
+   "emotion": "teasing",
+   "src": "base"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "es": "Oben quer drüber. Glaub ich jedenfalls.",
+   "ko": "위에 가로로 걸쳐. 아마 그럴걸.",
+   "emotion": "flustered",
+   "src": "base"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "es": "Jonas, das sieht nicht aus wie ein Zelt. Das sieht aus wie ein Kleid.",
+   "ko": "요나스, 이거 텐트 같지가 않아. 원피스 같아.",
+   "emotion": "amused",
+   "src": "base"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "es": "Verdammt. Irgendwas stimmt hier nicht.",
+   "ko": "젠장. 뭔가 이상한데.",
+   "emotion": "annoyed",
+   "src": "base"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "es": "Lass mich mal schauen. Moment, du hältst die Anleitung ja falsch herum!",
+   "ko": "나 좀 보자. 잠깐, 너 설명서를 거꾸로 들고 있잖아!",
+   "emotion": "surprised",
+   "src": "base"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "es": "Oh. Deshalb war der Eingang auf dem Bild oben.",
+   "ko": "아. 그래서 그림에서 입구가 위에 있었구나.",
+   "emotion": "shy",
+   "src": "base"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "es": "Unglaublich! Und ich hab dir die ganze Zeit geglaubt.",
+   "ko": "말도 안 돼! 난 여태 네 말만 믿었는데.",
+   "emotion": "tsukkomi",
+   "src": "base"
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "es": "Bist du jetzt sauer?",
+   "ko": "화났어?",
+   "emotion": "worried",
+   "src": "base"
+  },
+  {
+   "num": 14,
+   "speaker": "A",
+   "es": "Quatsch. Wir drehen das Blatt um und fangen noch mal von vorne an.",
+   "ko": "무슨 소리야. 종이 돌려서 처음부터 다시 하자.",
+   "emotion": "gentle",
+   "src": "base"
+  },
+  {
+   "num": 15,
+   "speaker": "B",
+   "es": "Jawohl. Und danach gibt's Brezeln, die hab ich im Dorf gekauft.",
+   "ko": "알겠습니다. 끝나면 브레첼 먹자, 마을에서 사 왔어.",
+   "emotion": "cheerful",
+   "src": "base"
+  },
+  {
+   "num": 16,
+   "speaker": "A",
+   "es": "Na, zumindest das Essen klappt bei dir immer.",
+   "ko": "그래, 적어도 먹는 건 네가 늘 확실하지.",
+   "emotion": "teasing",
+   "src": "base"
+  }
+ ],
+ "written_by": "c"
+}

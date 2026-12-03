@@ -1,0 +1,159 @@
+{
+ "id": "l3_n26",
+ "level": "L3",
+ "form": "장면 회화",
+ "title": "한밤의 토스트",
+ "scene": "한밤중 셰어하우스에서 화재경보기가 울려 {name} 이 Felix 를 깨운다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "Felix"
+ },
+ "register": "casual",
+ "twist": 6,
+ "dictation": [
+  4,
+  8
+ ],
+ "expressions": [
+  {
+   "de": "Was ist das für ein",
+   "easy": "Welche Art von Sache ist das?",
+   "ko": "이건 무슨 ~야?"
+  },
+  {
+   "de": "bleib ruhig",
+   "easy": "Hab keine Panik.",
+   "ko": "진정해"
+  },
+  {
+   "de": "mitten in der Nacht",
+   "easy": "sehr spät, wenn alle schlafen",
+   "ko": "한밤중에"
+  },
+  {
+   "de": "Das passiert mir echt selten",
+   "easy": "Das mache ich fast nie.",
+   "ko": "나 이런 일 거의 없어"
+  },
+  {
+   "de": "endlich Ruhe",
+   "easy": "Jetzt ist es wieder still.",
+   "ko": "드디어 조용하다"
+  }
+ ],
+ "words": [
+  "Ton",
+  "rüber",
+  "selbstverständlich",
+  "nem",
+  "Rolle",
+  "Vertrag",
+  "Droge",
+  "verlangen",
+  "Teufel",
+  "Setz",
+  "selten",
+  "wovon",
+  "Taxi",
+  "Radio"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "es": "Felix! Wach auf! Was ist das für ein schrecklicher Ton?",
+   "ko": "펠릭스! 일어나! 이 끔찍한 소리 뭐야?",
+   "emotion": "shout",
+   "src": "base"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "es": "Ich bin wach. Das ist der Rauchmelder, glaub ich.",
+   "ko": "깨어 있어. 화재경보기인 것 같아.",
+   "emotion": "flustered",
+   "src": "base"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "es": "Brennt es? Sollen wir rüber zu den Nachbarn laufen?",
+   "ko": "불났어? 옆집으로 건너가야 해?",
+   "emotion": "worried",
+   "src": "base"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "es": "Nein, nein, bleib ruhig. Es brennt nichts, es ist nur ein bisschen Rauch.",
+   "ko": "아니, 아니, 진정해. 불은 안 났어, 연기가 좀 난 것뿐이야.",
+   "emotion": "stiff",
+   "src": "base"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "es": "Ein bisschen Rauch? Wovon denn, mitten in der Nacht?",
+   "ko": "연기가 좀? 뭐 때문에, 이 한밤중에?",
+   "emotion": "tsukkomi",
+   "src": "base"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "es": "Na ja. Ich hatte Hunger und wollte mir schnell einen Toast machen.",
+   "ko": "그게. 배가 고파서 토스트 하나만 얼른 구우려고 했어.",
+   "emotion": "shy",
+   "src": "base"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "es": "Was zum Teufel? Der ist ja komplett schwarz!",
+   "ko": "이게 대체 뭐야? 완전히 새까맣잖아!",
+   "emotion": "surprised",
+   "src": "base"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "es": "Ich hab mich kurz hingesetzt und bin eingeschlafen. Das passiert mir echt selten.",
+   "ko": "잠깐 앉았다가 잠들어 버렸어. 나 이런 일 진짜 드물어.",
+   "emotion": "flustered",
+   "src": "base"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "es": "Mach das Fenster auf, ich drück den Knopf. So, endlich Ruhe.",
+   "ko": "창문 열어, 내가 버튼 누를게. 자, 드디어 조용하네.",
+   "emotion": "annoyed",
+   "src": "base"
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "es": "Danke. Morgen entschuldige ich mich selbstverständlich im ganzen Haus.",
+   "ko": "고마워. 내일 당연히 건물 사람들한테 다 사과할게.",
+   "emotion": "polite",
+   "src": "base"
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "es": "Gute Idee. Und schreib bitte eine neue Regel an den Kühlschrank.",
+   "ko": "좋은 생각이야. 그리고 냉장고에 새 규칙 하나 써 붙여.",
+   "emotion": "teasing",
+   "src": "base"
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "es": "Kein Toast nach Mitternacht. Die Regel hab ich verdient.",
+   "ko": "자정 넘으면 토스트 금지. 그 규칙은 내가 자초했네.",
+   "emotion": "amused",
+   "src": "base"
+  }
+ ],
+ "written_by": "c"
+}

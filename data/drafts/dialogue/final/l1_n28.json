@@ -1,0 +1,119 @@
+{
+ "id": "l1_n28",
+ "level": "L1",
+ "form": "짧은 채팅",
+ "title": "다음 커피로 갚아",
+ "scene": "Mia 가 일하는 카페에 돈 없이 앉아 버린 학습자가 대신 내 달라고 문자한다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "Mia"
+ },
+ "register": "casual",
+ "twist": 8,
+ "dictation": [
+  5,
+  8
+ ],
+ "expressions": [
+  {
+   "de": "Schon gemacht",
+   "easy": "Das ist bereits erledigt",
+   "ko": "벌써 했어"
+  },
+  {
+   "de": "weiß Bescheid",
+   "easy": "ist schon informiert",
+   "ko": "알고 있어"
+  },
+  {
+   "de": "Ich geb's dir bald zurück",
+   "easy": "Du bekommst das Geld in kurzer Zeit wieder",
+   "ko": "곧 갚을게"
+  },
+  {
+   "de": "das machen wir anders",
+   "easy": "Ich habe eine andere Idee",
+   "ko": "우린 다르게 하자"
+  },
+  {
+   "de": "geht auf dich",
+   "easy": "du bezahlst",
+   "ko": "네가 사"
+  }
+ ],
+ "words": [
+  "bald",
+  "anders",
+  "nächster",
+  "schlafen",
+  "damals",
+  "fast"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "es": "Mia, ich sitze in deinem Café. Ohne Geld!",
+   "ko": "미아, 나 너희 카페에 앉아 있어. 돈 없이!",
+   "emotion": "flustered",
+   "src": "base"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "es": "Schläfst du noch? Fast wie damals im Kino!",
+   "ko": "아직 자는 거야? 그때 영화관이랑 거의 똑같네!",
+   "emotion": "teasing",
+   "src": "base"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "es": "Ich weiß. Kannst du bitte für mich zahlen?",
+   "ko": "알아. 나 대신 좀 내 줄 수 있어?",
+   "emotion": "shy",
+   "src": "base"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "es": "Schon gemacht. Mein Kollege weiß Bescheid.",
+   "ko": "벌써 했어. 내 동료한테 말해 놨어.",
+   "emotion": "cheerful",
+   "src": "base"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "es": "Danke! Ich geb's dir bald zurück.",
+   "ko": "고마워! 곧 갚을게.",
+   "emotion": "cheerful",
+   "src": "base"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "es": "Nee, das machen wir anders.",
+   "ko": "아니, 우린 다르게 하자.",
+   "emotion": "teasing",
+   "src": "base"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "es": "Wie denn?",
+   "ko": "어떻게?",
+   "emotion": "surprised",
+   "src": "base"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "es": "Der nächste Kaffee geht auf dich. Mit mir zusammen!",
+   "ko": "다음 커피는 네가 사. 나랑 같이!",
+   "emotion": "shy",
+   "src": "base"
+  }
+ ],
+ "written_by": "c"
+}

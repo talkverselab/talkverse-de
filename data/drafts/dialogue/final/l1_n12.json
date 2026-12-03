@@ -1,0 +1,114 @@
+{
+ "id": "l1_n12",
+ "level": "L1",
+ "form": "짧은 채팅",
+ "title": "새 머리 한마디",
+ "scene": "Mia 가 짧게 자른 머리 사진을 보내고 답을 재촉하는데, 고민 끝에 보낸 한마디가 딱 맞는다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "Mia"
+ },
+ "register": "casual",
+ "twist": 6,
+ "dictation": [
+  4,
+  7
+ ],
+ "expressions": [
+  {
+   "de": "wie findest du",
+   "easy": "Was denkst du über",
+   "ko": "어때"
+  },
+  {
+   "de": "Ist es so schlimm?",
+   "easy": "Sieht es wirklich nicht gut aus?",
+   "ko": "그렇게 별로야?"
+  },
+  {
+   "de": "das richtige Wort finden",
+   "easy": "genau sagen, was ich meine",
+   "ko": "딱 맞는 말을 찾다"
+  },
+  {
+   "de": "Genau das wollte ich hören",
+   "easy": "Auf diesen Satz habe ich gewartet",
+   "ko": "바로 그 말이 듣고 싶었어"
+  }
+ ],
+ "words": [
+  "lange",
+  "möchten",
+  "laufen",
+  "Leute",
+  "dafür",
+  "kurz"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "es": "Na, wie findest du meine neuen Haare?",
+   "ko": "자, 내 새 머리 어때?",
+   "emotion": "excited",
+   "src": "base"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "es": "Oh! So kurz! Das ist ja ganz neu.",
+   "ko": "오! 엄청 짧네! 완전히 새롭다.",
+   "emotion": "surprised",
+   "src": "base"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "es": "Du schreibst aber lange. Ist es so schlimm?",
+   "ko": "너 답이 오래 걸리네. 그렇게 별로야?",
+   "emotion": "worried",
+   "src": "base"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "es": "Nein! Ich möchte nur das richtige Wort finden.",
+   "ko": "아니야! 딱 맞는 말을 찾고 싶어서 그래.",
+   "emotion": "flustered",
+   "src": "base"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "es": "Die Leute im Café haben nur komisch geguckt.",
+   "ko": "카페 사람들은 그냥 이상하게 쳐다봤어.",
+   "emotion": "sad",
+   "src": "base"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "es": "Mein Wort dafür ist: Mia. Das bist einfach du.",
+   "ko": "내가 찾은 말은 미아야. 그냥 딱 너야.",
+   "emotion": "gentle",
+   "src": "base"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "es": "Genau das wollte ich hören! Danke, {name}.",
+   "ko": "바로 그 말이 듣고 싶었어! 고마워, {name}.",
+   "emotion": "shy",
+   "src": "base"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "es": "Lauf damit ruhig stolz durch die Stadt!",
+   "ko": "그 머리로 당당하게 시내를 걸어 다녀!",
+   "emotion": "cheerful",
+   "src": "base"
+  }
+ ],
+ "written_by": "c"
+}
