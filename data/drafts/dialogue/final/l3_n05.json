@@ -1,0 +1,225 @@
+{
+ "id": "l3_n05",
+ "level": "L3",
+ "form": "장면 회화",
+ "title": "말 놓을까요",
+ "scene": "작은 카페에서 아르바이트 첫날, 사장 Herr Wagner 에게 일을 배운다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "Herr Wagner"
+ },
+ "register": "polite",
+ "words": [
+  "während",
+  "Zeuge",
+  "Beziehung",
+  "hättest",
+  "Lust",
+  "streiten",
+  "aufhören",
+  "miteinander",
+  "ewig",
+  "schenken",
+  "werfen",
+  "ciao",
+  "schwarz",
+  "Beweis"
+ ],
+ "twist": 11,
+ "dictation": [
+  6,
+  11
+ ],
+ "expressions": [
+  {
+   "de": "ich habe richtig Lust",
+   "easy": "Ich freue mich und will das gern machen",
+   "ko": "정말 하고 싶어요"
+  },
+  {
+   "de": "Könnten Sie mir noch die Kaffeemaschine zeigen?",
+   "easy": "Bitte zeigen Sie mir auch die Kaffeemaschine.",
+   "ko": "커피 기계도 보여 주실 수 있나요?"
+  },
+  {
+   "de": "Im Gegenteil!",
+   "easy": "Nein, es ist genau anders.",
+   "ko": "정반대예요!"
+  },
+  {
+   "de": "Wir duzen uns hier alle",
+   "easy": "Hier sagen alle du zueinander",
+   "ko": "여기선 다들 말 놓아요"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "es": "Guten Morgen, {name}! Sind Sie bereit für den ersten Arbeitstag?",
+   "ko": "좋은 아침이에요, {name}! 첫 출근 날 준비됐어요?",
+   "emotion": "polite",
+   "src": "g1",
+   "base": "Guten Morgen, {name}! Sind Sie bereit für Ihren ersten Tag?",
+   "alts": [
+    "Hallo, {name}! Starten wir direkt mit Ihrem ersten Tag?"
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "es": "Guten Morgen, Herr Wagner. Ja, ich freue mich, ich habe richtig Lust.",
+   "ko": "안녕하세요, 바그너 씨. 네, 기대돼요, 정말 의욕이 넘쳐요.",
+   "emotion": "cheerful",
+   "src": "g1e",
+   "base": "Guten Morgen, Herr Wagner. Ja, ich habe richtig Lust.",
+   "alts": [
+    "Morgen, Herr Wagner. Ja, ich bin schon sehr gespannt."
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "es": "Gut. Erstmal die Kasse: Die Schublade darf während des Kassierens nie offen stehen.",
+   "ko": "좋아요. 먼저 계산대인데, 계산하는 동안 서랍이 절대 열려 있으면 안 돼요.",
+   "emotion": "stiff",
+   "src": "g2",
+   "base": "Sehr gut. Zuerst die Kasse: Während Sie kassieren, bleibt die Schublade nie offen.",
+   "alts": [
+    "Super. Zuerst die Kasse: Lassen Sie die Schublade beim Kassieren bitte immer zu."
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "es": "Verstanden. Und wo soll ich die alten Kassenzettel hinwerfen?",
+   "ko": "알겠습니다. 그리고 지난 영수증은 어디에 버리면 되나요?",
+   "emotion": "polite",
+   "src": "g2",
+   "base": "Verstanden. Und wohin werfe ich die alten Kassenzettel?",
+   "alts": [
+    "Alles klar. Und wo kommen die alten Belege hin?"
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "es": "Da in den schwarzen Eimer. Den Kaffee für die Kollegen machen Sie bitte auch.",
+   "ko": "저기 검은 통에요. 동료들 커피도 만들어 주세요.",
+   "emotion": "neutral",
+   "src": "g2",
+   "base": "In den schwarzen Eimer dort. Den Kaffee für die Kollegen kochen Sie bitte auch.",
+   "alts": [
+    "In die schwarze Tonne da. Und bitte kochen Sie auch den Kaffee für alle."
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "es": "Mach ich. Könnten Sie mir noch die Kaffeemaschine zeigen?",
+   "ko": "그럴게요. 커피 기계도 좀 보여 주실 수 있나요?",
+   "emotion": "polite",
+   "src": "g2e",
+   "base": "Mache ich. Könnten Sie mir noch die Kaffeemaschine zeigen?",
+   "alts": [
+    "Geht klar. Können Sie mir bitte noch zeigen, wie die Kaffeemaschine funktioniert?"
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "es": "Gerne. Nur hier drücken und abwarten, die Maschine braucht leider ewig.",
+   "ko": "그럼요. 여기만 누르고 기다리면 돼요, 아쉽지만 이 기계가 한참 걸려요.",
+   "emotion": "amused",
+   "src": "g2",
+   "base": "Gern. Einfach hier drücken und warten, die Maschine braucht nämlich ewig.",
+   "alts": [
+    "Klar. Einfach hier drücken und warten, die Maschine ist nämlich total langsam."
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "es": "Kein Thema. Und wann hören wir heute auf?",
+   "ko": "문제없어요. 그런데 오늘은 몇 시에 끝나나요?",
+   "emotion": "polite",
+   "src": "g2e",
+   "base": "Kein Problem. Und wann hören wir heute auf?",
+   "alts": [
+    "Alles klar. Und wann haben wir heute Feierabend?"
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "es": "Um sechs Uhr. Ach, eine Sache ist mir noch wichtig.",
+   "ko": "여섯 시요. 아, 저한테 중요한 게 하나 더 있어요.",
+   "emotion": "stiff",
+   "src": "g1",
+   "base": "Um sechs. Ach, und noch etwas, das ist mir wichtig.",
+   "alts": [
+    "Um sechs. Oh, und noch ein wichtiger Punkt."
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "es": "Oh. Habe ich bereits einen Fehler gemacht?",
+   "ko": "아. 제가 벌써 실수를 했나요?",
+   "emotion": "worried",
+   "src": "g1",
+   "base": "Oh. Habe ich schon etwas falsch gemacht?",
+   "alts": [
+    "Huch. Ist schon etwas schiefgelaufen?"
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "es": "Ganz im Gegenteil! Wir duzen uns hier alle miteinander, ich bin Thomas.",
+   "ko": "완전히 정반대예요! 여기선 다들 서로 말 놓아요, 난 토마스야.",
+   "emotion": "cheerful",
+   "src": "g1e",
+   "base": "Im Gegenteil! Wir duzen uns hier alle miteinander, ich bin Thomas.",
+   "alts": [
+    "Überhaupt nicht! Wir duzen uns hier im Team, ich heiße Thomas."
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "es": "Oh, gerne! Dann ... hättest du vielleicht auch einen Kaffee für mich, Thomas?",
+   "ko": "아, 좋아요! 그럼… 토마스, 혹시 나도 커피 한 잔 줄 수 있어?",
+   "emotion": "shy",
+   "src": "g1",
+   "base": "Oh, gern! Dann … hättest du vielleicht auch einen Kaffee für mich, Thomas?",
+   "alts": [
+    "Ach, okay! Dann ... würdest du mir vielleicht auch einen Kaffee machen, Thomas?"
+   ]
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "es": "Klar doch. Den ersten schenke ich dir sogar.",
+   "ko": "당연하지. 첫 잔은 내가 그냥 줄게.",
+   "emotion": "gentle",
+   "src": "g1e",
+   "base": "Na klar. Den ersten schenke ich dir sogar.",
+   "alts": [
+    "Na logisch. Den ersten Kaffee spendiere ich dir."
+   ]
+  },
+  {
+   "num": 14,
+   "speaker": "A",
+   "es": "Danke, Thomas! Das ist noch etwas ungewohnt, aber schön.",
+   "ko": "고마워, 토마스! 아직 좀 낯설지만 좋네.",
+   "emotion": "amused",
+   "src": "g1",
+   "base": "Danke, Thomas! Das fühlt sich noch komisch an, aber gut.",
+   "alts": [
+    "Vielen Dank, Thomas! Es fühlt sich noch komisch an, aber es ist gut."
+   ]
+  }
+ ]
+}

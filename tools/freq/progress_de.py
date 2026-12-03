@@ -100,10 +100,17 @@ def classify(T):
 
 for x in EP: x['cliff'] = classify(x['toks'])
 cnt = collections.Counter(x['cliff'] for x in EP)
+# 새 회화(레벨에 맞춰 새로 쓴 편) — 저장본(final)이 있으면 그것, 없으면 밑글(json). 레벨은 쓴 그대로.
+NEW = []
+for f in sorted(glob.glob(str(ROOT / 'data/drafts/dialogue/json/*.json'))):
+    g = Path(f.replace('/json/', '/final/')); d = json.load(open(g if g.exists() else f, encoding='utf-8'))
+    names = {x.lower() for s_ in d['speakers'].values() for x in re.findall(r'[A-Za-zÄÖÜäöüß]+', s_)} - {'frau', 'herr'}
+    NEW.append({'id': d['id'], 'cliff': d['level'], 'final': g.exists(), 'toks': [w for t in d['turns'] for w in toks(t['es'], names)]})
+ncnt = collections.Counter(x['cliff'] for x in NEW); nfin = collections.Counter(x['cliff'] for x in NEW if x['final'])
 S = json.load(open(ROOT / 'assets/data/sentences/de_l0_sentences.json', encoding='utf-8'))
 l0n = sum(len(s['sentences']) for s in S['sets'])
 l0seen = {w for s in S['sets'] for x in s['sentences'] for w in toks(x['de']) if w}
-seen = {l: {w for x in EP if x['cliff'] == l for w in x['toks'] if w} for l in LV}
+seen = {l: {w for x in EP + NEW if x['cliff'] == l for w in x['toks'] if w} for l in LV}
 allseen = l0seen.union(*seen.values()); cum = set(l0seen); WS = {}
 for l in LV:
     cum |= seen[l]; L = learn[l]
@@ -111,7 +118,7 @@ for l in LV:
 # 새 회화에 넣을 낱말(레벨마다 아직 못 만난 학습 낱말, 순위순) — tools/dialogue_prompts.py 가 읽는다
 _c = set(l0seen); TODO = {}
 for l in LV:
-    _c |= seen[l]
+    _c |= {w for x in EP if x['cliff'] == l for w in x['toks'] if w}
     if l in ('L1', 'L2', 'L3'): TODO[l] = [{'w': w, 'rank': rank[w], 'ko': app.get(w.lower(), ('', ''))[1]} for w in learn[l] if w not in _c]
 json.dump(TODO, open(ROOT / 'data/freq/words_todo_de.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=0)
 alltok = [w for x in EP for w in x['toks']]
@@ -124,8 +131,8 @@ meter = lambda a, b, c: f'<div class="mt"><span class="{c}" style="width:{min(10
 def drow(l):
     g = GOAL[l]
     if l == 'L0': return f'<tr><th><span class="dot {col[l]}"></span>L0</th><td class="tx">{g[0]}</td><td class="tx">{g[1]}</td><td>문장 {l0n}개</td><td class="m">—</td><td class="tx">기기 음성으로 읽음</td></tr>'
-    goal = meter(0, g[2], col[l]) if g[2] else '—'
-    return f'<tr><th><span class="dot {col[l]}"></span>{l}</th><td class="tx">{g[0]}</td><td class="tx">{g[1]}</td><td>{cnt[l]}편<span class="sub">옛 {cnt[l]} · 새 0</span></td><td class="m">{goal}</td><td class="tx">기기 음성으로 읽음</td></tr>'
+    goal = meter(ncnt[l], g[2], col[l]) if g[2] else '—'
+    return f'<tr><th><span class="dot {col[l]}"></span>{l}</th><td class="tx">{g[0]}</td><td class="tx">{g[1]}</td><td>{cnt[l] + ncnt[l]}편<span class="sub">옛 {cnt[l]} · 새 {ncnt[l]}(젬마 확정 {nfin[l]})</span></td><td class="m">{goal}</td><td class="tx">기기 음성으로 읽음</td></tr>'
 
 
 def plan(l):
@@ -135,7 +142,7 @@ def plan(l):
 
 
 def wrow(l):
-    w = WS[l]; c = col[l]; now = f'문장 {l0n}개' if l == 'L0' else f'{cnt[l]}편'
+    w = WS[l]; c = col[l]; now = f'문장 {l0n}개' if l == 'L0' else f'{cnt[l] + ncnt[l]}편'
     if l == 'L4':
         return f'<tr><th><span class="dot {c}"></span>L4</th><td>{now}</td><td>{plan(l)}</td><td>{n(w["learn"])}</td><td>{w["ex"]}</td><td>—</td><td class="m"><span class="mv">{w["upto"]}개 · 목표 없음</span></td><td>—</td><td class="m">{meter(w["any"], w["learn"], c)}</td></tr>'
     goal = round(w['learn'] * PCT / 100)

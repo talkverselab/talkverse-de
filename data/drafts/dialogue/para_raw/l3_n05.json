@@ -1,0 +1,62 @@
+{
+ "id": "l3_n05",
+ "model": "gemma4:31b-it-qat",
+ "para": {
+  "1": [
+   "Guten Morgen, {name}! Sind Sie bereit für den ersten Arbeitstag?",
+   "Hallo, {name}! Starten wir direkt mit Ihrem ersten Tag?"
+  ],
+  "2": [
+   "Guten Morgen, Herr Wagner. Ja, ich freue mich sehr.",
+   "Morgen, Herr Wagner. Ja, ich bin schon sehr gespannt."
+  ],
+  "3": [
+   "Super. Zuerst die Kasse: Lassen Sie die Schublade beim Kassieren bitte immer zu.",
+   "Gut. Erstmal die Kasse: Die Schublade darf während des Kassierens nie offen stehen."
+  ],
+  "4": [
+   "Alles klar. Und wo kommen die alten Belege hin?",
+   "Verstanden. Und wo soll ich die alten Kassenzettel hinwerfen?"
+  ],
+  "5": [
+   "In die schwarze Tonne da. Und bitte kochen Sie auch den Kaffee für alle.",
+   "Da in den schwarzen Eimer. Den Kaffee für die Kollegen machen Sie bitte auch."
+  ],
+  "6": [
+   "Geht klar. Können Sie mir bitte noch zeigen, wie die Kaffeemaschine funktioniert?",
+   "Mach ich. Würden Sie mir noch kurz die Kaffeemaschine erklären?"
+  ],
+  "7": [
+   "Klar. Einfach hier drücken und warten, die Maschine ist nämlich total langsam.",
+   "Gerne. Nur hier drücken und abwarten, die Maschine braucht leider ewig."
+  ],
+  "8": [
+   "Alles klar. Und wann haben wir heute Feierabend?",
+   "Kein Thema. Und wann ist heute Schluss?"
+  ],
+  "9": [
+   "Um sechs Uhr. Ach, eine Sache ist mir noch wichtig.",
+   "Um sechs. Oh, und noch ein wichtiger Punkt."
+  ],
+  "10": [
+   "Oh. Habe ich bereits einen Fehler gemacht?",
+   "Huch. Ist schon etwas schiefgelaufen?"
+  ],
+  "11": [
+   "Ganz im Gegenteil! Wir sind hier alle per Du, ich bin Thomas.",
+   "Überhaupt nicht! Wir duzen uns hier im Team, ich heiße Thomas."
+  ],
+  "12": [
+   "Oh, gerne! Dann ... hättest du vielleicht auch einen Kaffee für mich, Thomas?",
+   "Ach, okay! Dann ... würdest du mir vielleicht auch einen Kaffee machen, Thomas?"
+  ],
+  "13": [
+   "Klar doch. Den ersten gebe ich dir sogar geschenkt.",
+   "Na logisch. Den ersten Kaffee spendiere ich dir."
+  ],
+  "14": [
+   "Danke, Thomas! Das ist noch etwas ungewohnt, aber schön.",
+   "Vielen Dank, Thomas! Es fühlt sich noch komisch an, aber es ist gut."
+  ]
+ }
+}

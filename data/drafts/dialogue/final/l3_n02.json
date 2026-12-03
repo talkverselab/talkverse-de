@@ -1,0 +1,225 @@
+{
+ "id": "l3_n02",
+ "level": "L3",
+ "form": "장면 회화",
+ "title": "요거트 통의 범인",
+ "scene": "셰어하우스 부엌에서 Felix 가 분리수거 규칙을 알려 준다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "Felix"
+ },
+ "register": "casual",
+ "words": [
+  "Beispiel",
+  "hart",
+  "böse",
+  "jedenfalls",
+  "drehen",
+  "dumm",
+  "Mark",
+  "perfekt",
+  "Geburtstag",
+  "See",
+  "Onkel",
+  "interessieren",
+  "Küche",
+  "vermissen"
+ ],
+ "twist": 11,
+ "dictation": [
+  3,
+  12
+ ],
+ "expressions": [
+  {
+   "de": "Zum Beispiel",
+   "easy": "Ich zeige es an einer Sache",
+   "ko": "예를 들면"
+  },
+  {
+   "de": "Moment mal",
+   "easy": "Warte bitte kurz",
+   "ko": "잠깐만"
+  },
+  {
+   "de": "das war ich",
+   "easy": "Ich habe das gemacht",
+   "ko": "내가 그랬어"
+  },
+  {
+   "de": "Niemand ist perfekt",
+   "easy": "Jeder macht manchmal Fehler",
+   "ko": "완벽한 사람은 없어"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "es": "{name}, hast du kurz Zeit? Ich erklär dir mal, wie das mit dem Müll in der Küche läuft.",
+   "ko": "{name}, 잠깐 시간 돼? 부엌 쓰레기를 어떻게 하는지 좀 설명해 줄게.",
+   "emotion": "cheerful",
+   "src": "g2",
+   "base": "{name}, hast du kurz Zeit? Ich erklär dir mal unser Müllsystem in der Küche.",
+   "alts": [
+    "{name}, hast du kurz einen Moment? Ich zeig dir, wie wir hier den Müll trennen."
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "es": "Klar. Man hat mir gesagt, dass du da sehr hart bist.",
+   "ko": "그럼. 너 그 부분은 아주 엄격하다고 들었어.",
+   "emotion": "teasing",
+   "src": "g1e",
+   "base": "Klar. Ich hab gehört, du bist da ziemlich hart.",
+   "alts": [
+    "Gerne. Ich hab gehört, du achtest da extrem genau darauf."
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "es": "Nicht hart, nur gründlich. Zum Beispiel: Plastik kommt in Gelb, Papier in Blau.",
+   "ko": "엄격한 게 아니라 꼼꼼한 거야. 예를 들면 플라스틱은 노랑, 종이는 파랑에 넣어.",
+   "emotion": "stiff",
+   "src": "g2e",
+   "base": "Nicht hart, nur genau. Zum Beispiel: Gelb ist für Plastik, Blau für Papier.",
+   "alts": [
+    "Nicht streng, sondern ordentlich. Gelber Sack ist Plastik, blaue Tonne ist Papier."
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "es": "Und das Glas hier? Kommt der Deckel mit rein oder nicht?",
+   "ko": "그럼 이 유리병은? 뚜껑도 같이 넣어, 아니야?",
+   "emotion": "neutral",
+   "src": "g1",
+   "base": "Und das Glas hier? Mit Deckel oder ohne?",
+   "alts": [
+    "Was ist mit dem Glas? Soll der Deckel dranbleiben oder weg?"
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "es": "Ohne! Den Deckel drehst du ab und wirfst ihn in den gelben Sack.",
+   "ko": "빼고! 뚜껑은 돌려서 빼고 노란 봉투에 버려.",
+   "emotion": "stiff",
+   "src": "g2e",
+   "base": "Ohne! Den Deckel drehst du ab, der kommt in den gelben Sack.",
+   "alts": [
+    "Weg damit! Den Deckel nimmst du ab, der gehört in den gelben Sack."
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "es": "Alles klar. Und wo kommt der Biomüll hin?",
+   "ko": "알았어. 그럼 음식물 쓰레기는 어디에 버려?",
+   "emotion": "neutral",
+   "src": "g1",
+   "base": "Okay. Und was ist mit dem Biomüll?",
+   "alts": [
+    "Okay. Und wie machen wir das mit dem Biomüll?"
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "es": "Der gehört in den braunen Eimer. Aber bitte keine Plastiktüten, das ist echt wichtig.",
+   "ko": "그건 갈색 통에 넣어. 근데 비닐봉지는 안 돼, 그게 진짜 중요해.",
+   "emotion": "stiff",
+   "src": "g1",
+   "base": "Der kommt in den braunen Eimer. Aber bitte ohne Plastiktüte, das ist ganz wichtig.",
+   "alts": [
+    "Den wirfst du in den braunen Eimer. Aber wichtig: bitte ohne Plastiktüte."
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "es": "Moment mal. Warum liegt denn ein Joghurtbecher im Papiermüll?",
+   "ko": "잠깐만. 왜 요거트 통이 종이 쓰레기에 들어 있어?",
+   "emotion": "surprised",
+   "src": "g2e",
+   "base": "Moment mal. Wer hat denn den Joghurtbecher ins Papier geworfen?",
+   "alts": [
+    "Warte mal. Wer hat denn diesen Joghurtbecher ins Papier geworfen?"
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "es": "Zeig her! Das war sicher … oh je.",
+   "ko": "이리 줘 봐! 그건 분명히… 아, 이런.",
+   "emotion": "surprised",
+   "src": "g2",
+   "base": "Zeig mal! Das war bestimmt … oh nein.",
+   "alts": [
+    "Lass mich sehen! Das war bestimmt … ach Mist."
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "es": "Erdbeerjoghurt. Den mag hier doch nur einer, richtig?",
+   "ko": "딸기 요거트네. 이거 좋아하는 사람 여기 한 명뿐이잖아, 맞지?",
+   "emotion": "teasing",
+   "src": "g2e",
+   "base": "Erdbeerjoghurt. Den isst hier doch nur einer, oder?",
+   "alts": [
+    "Erdbeere. Den isst hier doch nur eine Person, oder?"
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "es": "Na gut, das war ich. Wie dumm, ich war gestern einfach total müde.",
+   "ko": "그래, 내가 그랬어. 바보 같이, 어제 그냥 완전 피곤했어.",
+   "emotion": "flustered",
+   "src": "g1e",
+   "base": "Okay, das war ich. Wie dumm, ich war gestern einfach zu müde.",
+   "alts": [
+    "Okay, ich war's. Wie doof, ich war gestern einfach viel zu müde."
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "es": "Kein Problem, ich bin dir nicht böse. Niemand ist perfekt.",
+   "ko": "괜찮아, 화 안 났어. 완벽한 사람은 없잖아.",
+   "emotion": "gentle",
+   "src": "g1e",
+   "base": "Keine Sorge, ich bin dir nicht böse. Niemand ist perfekt.",
+   "alts": [
+    "Schon gut, ist nicht schlimm. Niemand ist perfekt."
+   ]
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "es": "Das passiert mir jedenfalls nie wieder. Interessiert dich der Rest überhaupt noch?",
+   "ko": "어쨌든 다시는 안 그럴게. 나머지 설명, 아직 궁금하긴 해?",
+   "emotion": "shy",
+   "src": "g2e",
+   "base": "Jedenfalls passiert mir das nie wieder. Interessiert dich der Rest überhaupt noch?",
+   "alts": [
+    "Auf jeden Fall passiert mir das nicht noch mal. Willst du den Rest noch wissen?"
+   ]
+  },
+  {
+   "num": 14,
+   "speaker": "A",
+   "es": "Klar. Jetzt hör ich dir erst recht zu, Herr Müllprofi.",
+   "ko": "그럼. 이제 오히려 더 열심히 들을게, 쓰레기 박사님.",
+   "emotion": "amused",
+   "src": "g2",
+   "base": "Na klar. Jetzt hör ich dir sogar noch genauer zu, Herr Müllprofi.",
+   "alts": [
+    "Na logisch. Jetzt passe ich sogar noch besser auf, Herr Müllprofi."
+   ]
+  }
+ ]
+}

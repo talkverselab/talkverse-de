@@ -1,0 +1,21 @@
+1 A: Verzeihung, auf der Tafel steht alles in Rot. Fährt mein Zug nach Leipzig nicht mehr? / 실례합니다, 전광판이 전부 빨간색인데요. 라이프치히 가는 제 기차 이제 안 가나요? / worried / g2 / x o
+2 B: Leider nein. Der Zug fällt heute aus. / 아쉽지만 안 갑니다. 그 열차는 오늘 취소됐어요. / polite / g2e / o o
+3 A: Mist! Ich muss heute unbedingt nach Leipzig, ich bin dort zu Besuch. / 이런! 오늘 꼭 라이프치히에 가야 해요, 거기 놀러 가거든요. / worried / g2e / o o
+4 B: Dagegen kann ich leider nichts machen. Aber in einer Stunde gibt es den nächsten. / 그건 저도 어쩔 수가 없네요. 그래도 한 시간 뒤에 다음 열차가 있어요. / polite / g1e / o o
+5 A: Ist mein Ticket dann auch gültig, obwohl es ein anderer Zug ist? / 다른 기차인데도 제 표가 유효한가요? / worried / g1e / o o
+6 B: Ja, das klappt. Sie können einfach einsteigen. / 네, 됩니다. 그냥 타시면 돼요. / gentle / g1e / o o
+7 A: Da bin ich aber froh. Welches Gleis ist das denn? / 정말 다행이네요. 몇 번 승강장이에요? / cheerful / g2e / o o
+8 B: Gleis sieben, ganz nah, direkt hier vorne. Er wird aber bestimmt voll sein. / 칠 번 승강장이에요, 바로 이 앞이라 아주 가까워요. 다만 분명 붐빌 거예요. / neutral / g1e / o o
+9 A: Kein Problem, ich kann auch stehen. / 괜찮아요, 서서 가도 돼요. / cheerful / g1e / o o
+10 B: Ach übrigens, die Dame da hat mich gerade genau dasselbe gefragt. / 아, 그런데 저기 계신 분도 방금 똑같은 걸 물어보셨어요. / amused / g2 / o o
+11 A: Wer? Das ist ja meine Freundin Lena! / 누구요? 어, 제 친구 레나잖아요! / surprised / g2 / o o
+12 B: Das ist ja lustig. Dann haben Sie ja unterwegs ein gutes Gespräch. / 그거 참 재밌네요. 그럼 가는 길에 얘기 상대는 있으시겠어요. / amused / g2e / o o
+13 A: Stimmt. Dann ist das Warten jetzt nicht mehr so schlimm. / 맞아요. 그럼 이제 기다리는 것도 별로 안 힘들겠어요. / cheerful / g1 / o o
+14 B: Na dann, gute Fahrt Ihnen beiden! / 그럼 두 분 다 잘 다녀오세요! / cheerful / g2 / o o
+표현: Der Zug fällt heute aus = Der Zug fährt heute nicht / 그 열차는 오늘 취소됐어요
+표현: Dagegen kann ich leider nichts machen = Ich kann das nicht ändern / 그건 저도 어쩔 수 없어요
+표현: das klappt = Das geht, das funktioniert / 됩니다
+표현: Da bin ich aber froh = Das macht mich sehr glücklich / 정말 다행이에요
+표현: Kein Problem = Das ist nicht schlimm / 괜찮아요
+받아쓰기: 4, 5
+반전: 11

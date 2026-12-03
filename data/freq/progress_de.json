@@ -87,29 +87,29 @@
    "total": 329,
    "learn": 321,
    "ex": 8,
-   "upto": 99,
-   "any": 220
+   "upto": 290,
+   "any": 306
   },
   "L2": {
    "total": 321,
    "learn": 309,
    "ex": 12,
-   "upto": 14,
-   "any": 101
+   "upto": 244,
+   "any": 266
   },
   "L3": {
    "total": 724,
    "learn": 706,
    "ex": 18,
-   "upto": 27,
-   "any": 118
+   "upto": 401,
+   "any": 415
   },
   "L4": {
    "total": 1060,
    "learn": 1041,
    "ex": 19,
-   "upto": 81,
-   "any": 81
+   "upto": 201,
+   "any": 201
   }
  }
 }

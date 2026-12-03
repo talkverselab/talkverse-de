@@ -1,0 +1,62 @@
+{
+ "id": "l3_n02",
+ "model": "gemma4:31b-it-qat",
+ "para": {
+  "1": [
+   "{name}, hast du kurz einen Moment? Ich zeig dir, wie wir hier den Müll trennen.",
+   "{name}, hast du kurz Zeit? Ich erklär dir mal, wie das mit dem Müll in der Küche läuft."
+  ],
+  "2": [
+   "Klar. Man hat mir gesagt, dass du da sehr streng bist.",
+   "Gerne. Ich hab gehört, du achtest da extrem genau darauf."
+  ],
+  "3": [
+   "Nicht streng, sondern ordentlich. Gelber Sack ist Plastik, blaue Tonne ist Papier.",
+   "Nicht hart, nur gründlich. Plastik kommt in Gelb, Papier in Blau."
+  ],
+  "4": [
+   "Und das Glas hier? Kommt der Deckel mit rein oder nicht?",
+   "Was ist mit dem Glas? Soll der Deckel dranbleiben oder weg?"
+  ],
+  "5": [
+   "Weg damit! Den Deckel nimmst du ab, der gehört in den gelben Sack.",
+   "Ohne! Den Deckel schraubst du ab und wirfst ihn in den gelben Sack."
+  ],
+  "6": [
+   "Alles klar. Und wo kommt der Biomüll hin?",
+   "Okay. Und wie machen wir das mit dem Biomüll?"
+  ],
+  "7": [
+   "Der gehört in den braunen Eimer. Aber bitte keine Plastiktüten, das ist echt wichtig.",
+   "Den wirfst du in den braunen Eimer. Aber wichtig: bitte ohne Plastiktüte."
+  ],
+  "8": [
+   "Warte mal. Wer hat denn diesen Joghurtbecher ins Papier geworfen?",
+   "Moment. Warum liegt denn ein Joghurtbecher im Papiermüll?"
+  ],
+  "9": [
+   "Lass mich sehen! Das war bestimmt … ach Mist.",
+   "Zeig her! Das war sicher … oh je."
+  ],
+  "10": [
+   "Erdbeere. Den isst hier doch nur eine Person, oder?",
+   "Erdbeeryoghurt. Den mag hier doch nur einer, richtig?"
+  ],
+  "11": [
+   "Na gut, das war ich. Blöd, ich war gestern einfach total k.o.",
+   "Okay, ich war's. Wie doof, ich war gestern einfach viel zu müde."
+  ],
+  "12": [
+   "Kein Problem, ich bin dir nicht böse. Man macht halt Fehler.",
+   "Schon gut, ist nicht schlimm. Niemand ist perfekt."
+  ],
+  "13": [
+   "Auf jeden Fall passiert mir das nicht noch mal. Willst du den Rest noch wissen?",
+   "Das passiert mir nie wieder. Interessiert dich der Rest überhaupt noch?"
+  ],
+  "14": [
+   "Na logisch. Jetzt passe ich sogar noch besser auf, Herr Müllprofi.",
+   "Klar. Jetzt hör ich dir erst recht zu, Herr Müllprofi."
+  ]
+ }
+}

@@ -1,0 +1,18 @@
+1 B: Da bist du ja endlich! Ich warte schon seit acht Uhr und hab dir einen Platz gesichert. / 이제야 왔네! 나 여덟 시부터 기다리면서 네 자리 맡아 놨어. / annoyed / g1e / o o
+2 A: Danke, du bist echt ein Traum. Ich habe fast gar nicht geschlafen. / 고마워, 넌 진짜 최고야. 나 거의 한숨도 못 잤어. / sad / g1e / o o
+3 B: Geh ans Fenster, da ist das Licht besser. / 창가로 가, 거기가 더 밝아. / neutral / g1 / o o
+4 A: Bist du bereit für morgen? Ich hab ständig Panik, dass ich alles vergesse. / 넌 내일 준비 됐어? 난 다 까먹을까 봐 계속 겁나. / worried / g2 / o o
+5 B: Für morgen? Was ist denn da los? / 내일? 내일 무슨 일 있는데? / surprised / g2 / o o
+6 A: Na, die Prüfung! Warum sonst sitzen wir denn hier? / 시험이지! 아니면 우리가 왜 여기 앉아 있겠어? / tsukkomi / g2 / o o
+7 B: {name}, die Prüfung ist erst nächste Woche. Schau mal in den Plan. / {name}, 시험은 다음 주에나 있어. 일정표 좀 봐. / amused / g1e / o o
+8 A: Im Ernst? Ich hab die komplette Nacht gelernt! / 진짜야? 나 밤을 꼬박 새워 공부했는데! / shout / g2 / o o
+9 B: Tja. Dann hast du jetzt halt einen Vorsprung von einer Woche. / 뭐, 그럼 넌 이제 일주일 앞서가는 거네. / teasing / g2 / o o
+10 A: Und weshalb bist du dann schon seit acht Uhr da? / 그럼 너는 왜 여덟 시부터 와 있는 건데? / tsukkomi / g2 / o o
+11 B: Ich lerne immer früh. Bleib einfach hier, wir lernen gemeinsam weiter. / 난 원래 일찍 공부해. 그냥 여기 있어, 같이 계속 공부하자. / gentle / g1e / o x
+12 A: Gute Entscheidung. Aber erst hole ich mir einen Kaffee, egal wie er schmeckt. / 좋은 결정이야. 근데 먼저 커피부터 가져올게, 맛이 어떻든. / amused / g1e / o o
+표현: Da bist du ja endlich! = Du kommst spät, ich habe gewartet. / 이제야 왔네!
+표현: Im Ernst? = Ist das wirklich wahr? / 진짜야?
+표현: Schau mal in den Plan = Sieh bitte im Plan nach / 일정표 좀 봐
+표현: Gute Entscheidung = Das ist eine gute Idee / 좋은 결정이야
+받아쓰기: 4, 7
+반전: 7

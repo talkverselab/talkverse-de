@@ -1,0 +1,20 @@
+1 B: {name}, hast du kurz Zeit? Ich erklär dir mal, wie das mit dem Müll in der Küche läuft. / {name}, 잠깐 시간 돼? 부엌 쓰레기를 어떻게 하는지 좀 설명해 줄게. / cheerful / g2 / o o
+2 A: Klar. Man hat mir gesagt, dass du da sehr hart bist. / 그럼. 너 그 부분은 아주 엄격하다고 들었어. / teasing / g1e / o o
+3 B: Nicht hart, nur gründlich. Zum Beispiel: Plastik kommt in Gelb, Papier in Blau. / 엄격한 게 아니라 꼼꼼한 거야. 예를 들면 플라스틱은 노랑, 종이는 파랑에 넣어. / stiff / g2e / o o
+4 A: Und das Glas hier? Kommt der Deckel mit rein oder nicht? / 그럼 이 유리병은? 뚜껑도 같이 넣어, 아니야? / neutral / g1 / o o
+5 B: Ohne! Den Deckel drehst du ab und wirfst ihn in den gelben Sack. / 빼고! 뚜껑은 돌려서 빼고 노란 봉투에 버려. / stiff / g2e / o o
+6 A: Alles klar. Und wo kommt der Biomüll hin? / 알았어. 그럼 음식물 쓰레기는 어디에 버려? / neutral / g1 / o o
+7 B: Der gehört in den braunen Eimer. Aber bitte keine Plastiktüten, das ist echt wichtig. / 그건 갈색 통에 넣어. 근데 비닐봉지는 안 돼, 그게 진짜 중요해. / stiff / g1 / o o
+8 A: Moment mal. Warum liegt denn ein Joghurtbecher im Papiermüll? / 잠깐만. 왜 요거트 통이 종이 쓰레기에 들어 있어? / surprised / g2e / o o
+9 B: Zeig her! Das war sicher … oh je. / 이리 줘 봐! 그건 분명히… 아, 이런. / surprised / g2 / o o
+10 A: Erdbeerjoghurt. Den mag hier doch nur einer, richtig? / 딸기 요거트네. 이거 좋아하는 사람 여기 한 명뿐이잖아, 맞지? / teasing / g2e / o o
+11 B: Na gut, das war ich. Wie dumm, ich war gestern einfach total müde. / 그래, 내가 그랬어. 바보 같이, 어제 그냥 완전 피곤했어. / flustered / g1e / o o
+12 A: Kein Problem, ich bin dir nicht böse. Niemand ist perfekt. / 괜찮아, 화 안 났어. 완벽한 사람은 없잖아. / gentle / g1e / o o
+13 B: Das passiert mir jedenfalls nie wieder. Interessiert dich der Rest überhaupt noch? / 어쨌든 다시는 안 그럴게. 나머지 설명, 아직 궁금하긴 해? / shy / g2e / o o
+14 A: Klar. Jetzt hör ich dir erst recht zu, Herr Müllprofi. / 그럼. 이제 오히려 더 열심히 들을게, 쓰레기 박사님. / amused / g2 / o o
+표현: Zum Beispiel = Ich zeige es an einer Sache / 예를 들면
+표현: Moment mal = Warte bitte kurz / 잠깐만
+표현: das war ich = Ich habe das gemacht / 내가 그랬어
+표현: Niemand ist perfekt = Jeder macht manchmal Fehler / 완벽한 사람은 없어
+받아쓰기: 3, 12
+반전: 11

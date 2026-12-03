@@ -1,0 +1,62 @@
+{
+ "id": "l3_n03",
+ "model": "gemma4:31b-it-qat",
+ "para": {
+  "1": [
+   "Entschuldigung, die Anzeige ist komplett rot. Fährt mein Zug nach Leipzig aus?",
+   "Verzeihung, auf der Tafel steht alles in Rot. Fährt mein Zug nach Leipzig nicht mehr?"
+  ],
+  "2": [
+   "Nein, leider nicht. Der Zug fährt heute nicht.",
+   "Leider nein. Dieser Zug fällt heute aus."
+  ],
+  "3": [
+   "Oh nein! Ich muss heute unbedingt dort sein, ich besuche jemanden.",
+   "Mist! Ich muss heute unbedingt nach Leipzig, ich habe dort einen Besuch."
+  ],
+  "4": [
+   "Da kann ich leider nichts ändern. Aber in einer Stunde gibt es den nächsten.",
+   "Da kann ich leider nicht helfen. Aber in einer Stunde fährt der nächste Zug."
+  ],
+  "5": [
+   "Ist mein Ticket dann auch gültig, auch wenn es ein anderer Zug ist?",
+   "Kann ich mein Ticket auch im anderen Zug benutzen?"
+  ],
+  "6": [
+   "Ja, das geht. Sie können einfach zusteigen.",
+   "Ja, das ist kein Problem. Steigen Sie einfach ein."
+  ],
+  "7": [
+   "Das ist ja gut. Von welchem Gleis fährt er ab?",
+   "Da bin ich beruhigt. Welches Gleis ist das denn?"
+  ],
+  "8": [
+   "Gleis sieben, ganz in der Nähe, direkt hier vorne. Er wird aber bestimmt voll sein.",
+   "Gleis sieben, gleich hier vorne. Aber der Zug wird sicher sehr voll sein."
+  ],
+  "9": [
+   "Kein Ding, ich kann auch stehen.",
+   "Macht nichts, ich stehe auch gerne."
+  ],
+  "10": [
+   "Übrigens, die Frau neben Ihnen hat mich gerade genau das Gleiche gefragt.",
+   "Ach übrigens, die Dame da hat mich gerade genau dasselbe gefragt."
+  ],
+  "11": [
+   "Welche Dame? Das ist aber meine Freundin Lena!",
+   "Wer? Das ist ja meine Freundin Lena!"
+  ],
+  "12": [
+   "Na, das ist ja ein Zufall. Dann haben Sie ja nette Gesellschaft im Zug.",
+   "Das ist ja lustig. Dann können Sie sich ja unterwegs unterhalten."
+  ],
+  "13": [
+   "Stimmt. Dann ist das Warten jetzt nicht mehr so schlimm.",
+   "Da haben Sie recht. Jetzt ist die Wartezeit gar nicht so schlimm."
+  ],
+  "14": [
+   "Dann wünsche ich Ihnen beiden eine gute Reise!",
+   "Na dann, gute Fahrt Ihnen beiden!"
+  ]
+ }
+}

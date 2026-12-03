@@ -1,0 +1,62 @@
+{
+ "id": "l3_n01",
+ "model": "gemma4:31b-it-qat",
+ "para": {
+  "1": [
+   "Guten Morgen! Heute ist es aber wirklich kalt, nicht wahr?",
+   "Morgen! Ganz schön frostig draußen heute, oder?"
+  ],
+  "2": [
+   "Guten Morgen! Stimmt, und ich habe großen Hunger auf Frühstück.",
+   "Morgen! Ja, und ich muss unbedingt etwas frühstücken."
+  ],
+  "3": [
+   "Da sind Sie genau richtig. Was möchten Sie bestellen?",
+   "Dann sind Sie bei uns richtig. Was kann ich Ihnen geben?"
+  ],
+  "4": [
+   "Welche Brötchensorten haben Sie denn im Angebot?",
+   "Welche verschiedenen Brötchen gibt es denn heute?"
+  ],
+  "5": [
+   "Hier bitte: Mohn, Sesam und Körner. Die Körnerbrötchen sind sehr gesund.",
+   "Schauen Sie: Wir haben Mohn, Sesam und Körner. Die Körner sind besonders gesund."
+  ],
+  "6": [
+   "Zwei Königsbrötchen bitte, das wäre nett.",
+   "Ich nehme bitte zwei Königsbrötchen."
+  ],
+  "7": [
+   "Königsbrötchen? Oh, Sie meinen bestimmt die Kaiserbrötchen hier!",
+   "Königsbrötchen? Ach, Sie meinen sicher diese Kaiserbrötchen!"
+  ],
+  "8": [
+   "Richtig, die sehen lecker aus. Wie viel kosten die?",
+   "Genau, die sehen gut aus. Was kosten die Brötchen?"
+  ],
+  "9": [
+   "Ein Stück kostet fünfzig Cent, also insgesamt ein Euro. Probieren Sie mal!",
+   "Fünfzig Cent pro Stück, also ein Euro. Probieren Sie doch direkt eines!"
+  ],
+  "10": [
+   "Mmh, schmeckt gut! Eigentlich wollte ich aber Körnerbrötchen.",
+   "Mmh, lecker! Ich wollte eigentlich lieber Körnerbrötchen."
+  ],
+  "11": [
+   "Wirklich? Sie sagten König, deshalb dachte ich an Kaiser.",
+   "Echt? Weil Sie König sagten, habe ich an Kaiser gedacht."
+  ],
+  "12": [
+   "Mein Fehler! Aber die gebe ich jetzt auf keinen Fall wieder her.",
+   "Da habe ich mich vertan! Aber die behalte ich jetzt auf jeden Fall."
+  ],
+  "13": [
+   "Glauben Sie mir: Ich esse die selbst jeden Morgen.",
+   "Vertrauen Sie mir: Die esse ich persönlich auch jeden Morgen."
+  ],
+  "14": [
+   "Dann komme ich morgen wieder für zwei Königsbrötchen!",
+   "Dann bin ich morgen wieder da, für zwei Königsbrötchen!"
+  ]
+ }
+}

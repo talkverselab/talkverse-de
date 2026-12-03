@@ -1,0 +1,20 @@
+1 B: Guten Morgen, {name}! Sind Sie bereit für den ersten Arbeitstag? / 좋은 아침이에요, {name}! 첫 출근 날 준비됐어요? / polite / g1 / o o
+2 A: Guten Morgen, Herr Wagner. Ja, ich freue mich, ich habe richtig Lust. / 안녕하세요, 바그너 씨. 네, 기대돼요, 정말 의욕이 넘쳐요. / cheerful / g1e / o o
+3 B: Gut. Erstmal die Kasse: Die Schublade darf während des Kassierens nie offen stehen. / 좋아요. 먼저 계산대인데, 계산하는 동안 서랍이 절대 열려 있으면 안 돼요. / stiff / g2 / o o
+4 A: Verstanden. Und wo soll ich die alten Kassenzettel hinwerfen? / 알겠습니다. 그리고 지난 영수증은 어디에 버리면 되나요? / polite / g2 / o o
+5 B: Da in den schwarzen Eimer. Den Kaffee für die Kollegen machen Sie bitte auch. / 저기 검은 통에요. 동료들 커피도 만들어 주세요. / neutral / g2 / o o
+6 A: Mach ich. Könnten Sie mir noch die Kaffeemaschine zeigen? / 그럴게요. 커피 기계도 좀 보여 주실 수 있나요? / polite / g2e / o o
+7 B: Gerne. Nur hier drücken und abwarten, die Maschine braucht leider ewig. / 그럼요. 여기만 누르고 기다리면 돼요, 아쉽지만 이 기계가 한참 걸려요. / amused / g2 / o o
+8 A: Kein Thema. Und wann hören wir heute auf? / 문제없어요. 그런데 오늘은 몇 시에 끝나나요? / polite / g2e / o o
+9 B: Um sechs Uhr. Ach, eine Sache ist mir noch wichtig. / 여섯 시요. 아, 저한테 중요한 게 하나 더 있어요. / stiff / g1 / o o
+10 A: Oh. Habe ich bereits einen Fehler gemacht? / 아. 제가 벌써 실수를 했나요? / worried / g1 / o o
+11 B: Ganz im Gegenteil! Wir duzen uns hier alle miteinander, ich bin Thomas. / 완전히 정반대예요! 여기선 다들 서로 말 놓아요, 난 토마스야. / cheerful / g1e / o o
+12 A: Oh, gerne! Dann ... hättest du vielleicht auch einen Kaffee für mich, Thomas? / 아, 좋아요! 그럼… 토마스, 혹시 나도 커피 한 잔 줄 수 있어? / shy / g1 / o o
+13 B: Klar doch. Den ersten schenke ich dir sogar. / 당연하지. 첫 잔은 내가 그냥 줄게. / gentle / g1e / o o
+14 A: Danke, Thomas! Das ist noch etwas ungewohnt, aber schön. / 고마워, 토마스! 아직 좀 낯설지만 좋네. / amused / g1 / o o
+표현: ich habe richtig Lust = Ich freue mich und will das gern machen / 정말 하고 싶어요
+표현: Könnten Sie mir noch die Kaffeemaschine zeigen? = Bitte zeigen Sie mir auch die Kaffeemaschine. / 커피 기계도 보여 주실 수 있나요?
+표현: Im Gegenteil! = Nein, es ist genau anders. / 정반대예요!
+표현: Wir duzen uns hier alle = Hier sagen alle du zueinander / 여기선 다들 말 놓아요
+받아쓰기: 6, 11
+반전: 11

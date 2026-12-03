@@ -1,0 +1,54 @@
+{
+ "id": "l3_n04",
+ "model": "gemma4:31b-it-qat",
+ "para": {
+  "1": [
+   "Da bist du ja! Ich warte schon seit acht Uhr und hab dir einen Platz gesichert.",
+   "Endlich bist du da! Ich bin seit acht hier und hab dir den Platz freigehalten."
+  ],
+  "2": [
+   "Danke, du bist echt super. Ich habe fast gar nicht geschlafen.",
+   "Danke, du rettest mich. Ich hab kaum ein Auge zugetan."
+  ],
+  "3": [
+   "Geh ans Fenster, da ist das Licht besser.",
+   "Setz dich lieber ans Fenster, da ist es heller."
+  ],
+  "4": [
+   "Bist du schon fertig für morgen? Ich hab Angst, dass ich was vergesse.",
+   "Bist du bereit für morgen? Ich hab ständig Panik, dass ich alles vergesse."
+  ],
+  "5": [
+   "Morgen? Was passiert denn morgen?",
+   "Für morgen? Was ist denn da los?"
+  ],
+  "6": [
+   "Die Prüfung, natürlich! Deswegen sind wir doch hier.",
+   "Na, die Prüfung! Warum sonst sitzen wir denn hier?"
+  ],
+  "7": [
+   "{name}, die Prüfung ist erst nächste Woche. Guck mal in den Plan.",
+   "{name}, die Prüfung ist erst in einer Woche. Schau mal nach."
+  ],
+  "8": [
+   "Echt jetzt? Ich hab die ganze Nacht gebüffelt!",
+   "Im Ernst? Ich hab die komplette Nacht gelernt!"
+  ],
+  "9": [
+   "Na ja. Dann bist du jetzt eben eine Woche früher dran.",
+   "Tja. Dann hast du jetzt halt einen Vorsprung von einer Woche."
+  ],
+  "10": [
+   "Und warum bist du dann schon so früh hier?",
+   "Und weshalb bist du dann schon seit acht Uhr da?"
+  ],
+  "11": [
+   "Ich lerne immer zeitig. Bleib einfach hier, wir lernen gemeinsam weiter.",
+   "Ich fange immer früh an. Bleib ruhig, wir machen zusammen weiter."
+  ],
+  "12": [
+   "Gute Idee. Aber erst hole ich mir einen Kaffee, egal wie er schmeckt.",
+   "Einverstanden. Aber zuerst brauche ich einen Kaffee, egal wie der hier ist."
+  ]
+ }
+}

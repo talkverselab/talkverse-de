@@ -16,11 +16,15 @@ LV = {'L1': 'A1–A2, kurze Chatnachrichten, höchstens zehn Wörter', 'L2': 'A2
 
 def ask(d):
     lines = '\n'.join(f'{t["num"]} {d["speakers"][t["speaker"]]}: {t["es"]}' for t in d['turns'])
+    keep = '; '.join(f'„{x["de"]}“' for x in d['expressions'])
     reg = 'Sie (höflich)' if d['register'] == 'polite' else 'du (locker)'
     p = (f'Hier ist ein kurzer deutscher Dialog aus einer Sprachlern-App. Niveau: {LV[d["level"]]}. Anrede: {reg}.\n\n{lines}\n\n'
          'Schreibe zu JEDER Zeile zwei andere Formulierungen (Paraphrasen), die in dieser Situation dasselbe bedeuten und die eine Person in Deutschland wirklich so sagen würde.\n'
          'Regeln: gleiche Bedeutung, gleiche Anrede (du bleibt du, Sie bleibt Sie), gleiches Niveau und ungefähr gleiche Länge, natürliche gesprochene Sprache, korrekte Grammatik und Rechtschreibung, '
          'nur Deutsch. Der Platzhalter {name} bleibt genau so stehen. Die zwei Paraphrasen sollen sich vom Original und voneinander unterscheiden.\n'
+         + (f'Wichtig: Diese festen Ausdrücke sollen wörtlich erhalten bleiben, wo sie im Original stehen: {keep}. '
+            f'Diese Lernwörter (Grundform) sollen ebenfalls in ihrer Zeile bleiben und NICHT durch Synonyme ersetzt werden: {", ".join(d["words"])}. Ändere den Rest des Satzes.\n' if keep else '')
+         + 'Keine Umgangssprache, die schwerer ist als das Original (kein „k.o.“, „Kein Ding“).\n'
          'Antworte NUR mit JSON in dieser Form, ohne Erklärung: {"1": ["…", "…"], "2": ["…", "…"], …} — ein Eintrag pro Zeilennummer.')
     body = json.dumps({'model': 'gemma4:31b-it-qat', 'stream': False, 'think': False, 'options': {'temperature': 0.7, 'num_ctx': 4096},
                        'messages': [{'role': 'user', 'content': p}]}).encode()
