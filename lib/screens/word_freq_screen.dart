@@ -96,7 +96,7 @@ class _WordFreqScreenState extends State<WordFreqScreen> {
     final q = _query.trim().toLowerCase();
     final shown = pool.where((w) {
       if (!_inChip(w, _filter)) return false;
-      return q.isEmpty || w.word.toLowerCase().contains(q) || w.ko.contains(q) || w.reading.contains(q);
+      return q.isEmpty || w.word.toLowerCase().contains(q) || w.ko.contains(q) || tr(w.ko).toLowerCase().contains(q) || w.reading.contains(q);
     }).toList();
     // 단원은 단계 안에서 20어씩 — 단계가 바뀌면 새 단원(한 단원에 두 단계가 섞이지 않게).
     final units = <List<_Word>>[];

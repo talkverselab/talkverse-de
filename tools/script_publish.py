@@ -3,6 +3,9 @@
 
 대상: 회화 편 `assets/data/dialogues/R0~R5/**.json` · 문법 · 화면 문구 번역 묶음 `assets/data/i18n/<코드>.json`(tools/i18n/pack_ui.py 가 만든다).
 앱 안 기준표 `assets/data/script_rev.json`(rev·파일별 sha1 앞 12자리)과 지금 파일을 견주어 바뀐 것만 올린다.
+학습 자료 뜻풀이 번역 묶음 `build/i18n_content/<코드>.json`(tools/i18n/pack_content.py 가 만든다)도 같이 올린다 — 언어마다 커서
+원고 목록(index.json)·rev 에는 넣지 않고 `script/de/i18n_content/` 에 따로 두며, 앱은 고른 언어 것만 받는다(ScriptSync.refreshContent).
+올린 판은 `data/i18n/content_rev.json`({코드: sha})에 적는다(커밋할 것).
 
   python3 tools/script_publish.py             # 무엇이 바뀌었는지만 본다(아무것도 안 올림)
   python3 tools/script_publish.py --publish   # 턴 번호 잠금 검사 → 바뀐 파일을 R2 에 → index.json → 기준표 rev+1 (기준표는 커밋할 것)
@@ -45,6 +48,38 @@ def put(rel, src):
         sys.exit(f'올리기 실패 {rel}\n{r.stdout[-400:]}{r.stderr[-400:]}')
 
 
+CONTENT = ROOT / 'build/i18n_content'
+CONTENT_REV = ROOT / 'data/i18n/content_rev.json'
+
+
+def content_changes():
+    """뜻풀이 번역 묶음 — (지금 {코드: sha}, 바뀌거나 새로 생긴 코드). 묶음을 만든 적이 없으면 둘 다 빈 것."""
+    now = {}
+    for p in sorted(CONTENT.glob('*.json')):
+        if p.name == 'index.json': continue
+        b = p.read_bytes()
+        json.loads(b)
+        now[p.stem] = hashlib.sha1(b).hexdigest()[:12]
+    old = json.loads(CONTENT_REV.read_text(encoding='utf-8')) if CONTENT_REV.exists() else {}
+    return now, sorted(c for c in now if old.get(c) != now[c]), old
+
+
+def publish_content(now, chg, old):
+    for c in chg:
+        if re.search(r'\b(Grok|Claude|Gemini)\b', (CONTENT / f'{c}.json').read_text(encoding='utf-8')):
+            sys.exit(f'AI 이름이 남은 뜻풀이 묶음: {c}')
+    for c in chg:
+        put(f'i18n_content/{c}.json', CONTENT / f'{c}.json')
+        print(f'  올림 i18n_content/{c}.json')
+    merged = {**old, **now}  # 이번에 묶지 않은 언어는 서버에 있는 판 그대로
+    with tempfile.NamedTemporaryFile('w', suffix='.json', delete=False, encoding='utf-8') as f:
+        json.dump(merged, f, ensure_ascii=False, sort_keys=True)
+    put('i18n_content/index.json', f.name)  # 묶음을 다 올린 뒤에 목록
+    Path(f.name).unlink()
+    CONTENT_REV.write_text(json.dumps(merged, ensure_ascii=False, indent=0, sort_keys=True) + '\n', encoding='utf-8')
+    print(f'뜻풀이 묶음 {len(chg)}개 올림 — data/i18n/content_rev.json 을 커밋할 것')
+
+
 def put_index(rev, files):
     with tempfile.NamedTemporaryFile('w', suffix='.json', delete=False, encoding='utf-8') as f:
         json.dump({'rev': rev, 'files': files}, f, ensure_ascii=False, sort_keys=True)
@@ -76,7 +111,15 @@ def main():
         for p in ps:
             print(f'  {tag} {p}')
     print(f'기준 rev {base["rev"]} — 바뀜 {len(chg)} 새로 {len(add)} 빠짐 {len(rem)}')
-    if '--publish' not in sys.argv or not (chg or add or rem):
+    c_now, c_chg, c_old = content_changes()
+    for c in c_chg:
+        print(f'  뜻풀이 묶음 {"바뀜" if c in c_old else "새로"} i18n_content/{c}.json')
+    print(f'뜻풀이 묶음 {len(c_now)}개(build/i18n_content) — 올릴 것 {len(c_chg)}')
+    if '--publish' not in sys.argv:
+        return
+    if c_chg:
+        publish_content(c_now, c_chg, c_old)  # 원고 rev 와 따로 — 원고가 그대로여도 올린다
+    if not (chg or add or rem):
         return
     # 공개 원고에 작업 기록 칸·AI 이름이 남아 있으면 올리지 않는다(출처 공개 금지, uk 심사 점검 2026-11-23)
     bad = [p for p in chg + add if re.search(r'"(review|draft|grok|grok_rewrite)"\s*:|\b(Grok|Claude|Gemini)\b', (DATA / p).read_text(encoding='utf-8'))]

@@ -53,7 +53,7 @@ class _WordFlashcardScreenState extends State<WordFlashcardScreen> {
     try {
       final d = json.decode(await rootBundle.loadString(assetPath(widget.asset))) as Map<String, dynamic>;
       for (final t in (d['themes'] as List? ?? const []).whereType<Map>()) {
-        final title = '${t['emoji'] ?? ''} ${t['title'] ?? ''}'.trim();
+        final title = '${t['emoji'] ?? ''} ${tr('${t['title'] ?? ''}')}'.trim();
         _themes.add(title);
         for (final s in (t['sections'] as List? ?? const []).whereType<Map>()) {
           for (final w in (s['words'] as List? ?? const []).whereType<Map>()) {

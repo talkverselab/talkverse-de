@@ -9,6 +9,8 @@ import 'prefs.dart';
 /// 처음 켤 때 고르고 프로필에서 바꾼다. 원문은 한국어이고, 번역 묶음 `i18n/<코드>.json` 이
 /// 「한국어 문장 → 그 언어 문장」 표다. 묶음은 서버 원고(ScriptSync)로도 받아 빌드 없이 고칠 수 있다.
 /// 묶음에 없는 문장은 한국어 그대로 나온다. 이 앱이 가르치는 독일어는 목록에 없다(대신 베트남어).
+/// 학습 자료의 한국어 뜻풀이(회화 뜻·낱말 뜻·문법 설명)는 따로 묶은 `i18n_content/<코드>.json` 을
+/// 고른 언어 것만 서버에서 받아 같은 표에 얹는다([ScriptSync.refreshContent]) — 화면은 [tr] 로 찾는다.
 class UiLang {
   UiLang._();
 
@@ -92,37 +94,61 @@ class UiLang {
     notifier.value = c;
   }
 
-  static Future<void> _load() async {
+  static Future<void> _load({bool fetch = true}) async {
     _memo.clear();
     _s = const {};
     _t = const [];
-    if (code == 'ko') return;
+    final c = code;
+    if (c == 'ko') return;
+    // 화면 문구 묶음(앱 안 + 서버 원고) → 그 위에 학습 자료 뜻풀이 묶음(기기에 받아 둔 것, 고른 언어 것만)
+    String? ui, content;
     try {
-      useBundle(await ScriptSync.instance.load('i18n/$code.json'));
+      ui = await ScriptSync.instance.load('i18n/$c.json');
     } catch (_) {/* 묶음이 없으면 한국어 그대로 */}
+    content = await ScriptSync.instance.loadContent(c);
+    if (c != code) return; // 읽는 사이에 언어를 바꿨다
+    useBundle(ui ?? '{}', content: content);
+    if (fetch) _fetchContent(c).ignore();
+  }
+
+  /// 뜻풀이 묶음을 서버에서 확인해 새것이면 받아 둔다 — 지금 고른 언어 것이면 바로 표에 얹어 다음에 그리는 화면부터 쓴다.
+  static Future<void> _fetchContent(String c) async {
+    try {
+      if (await ScriptSync.instance.refreshContent(c) && c == code) await _load(fetch: false);
+    } catch (_) {/* 없거나 끊기면 다음에 */}
   }
 
   /// 번역 묶음 글 `{"s": {한국어: 번역}, "t": [[한국어 틀, 번역 틀]]}` 을 지금 표로 쓴다.
+  /// [content] = 학습 자료 뜻풀이 묶음(같은 형식) — 화면 문구에 없는 키만 얹는다(화면 문구가 이긴다). 깨졌으면 버린다.
   @visibleForTesting
-  static void useBundle(String text) {
+  static void useBundle(String text, {String? content}) {
     final s = <String, String>{};
     final t = <(RegExp, String)>[];
-    final j = json.decode(text) as Map<String, dynamic>;
-    (j['s'] as Map<String, dynamic>? ?? const {}).forEach((k, v) {
-      if (v is String && v.isNotEmpty) s[k] = v;
-    });
-    for (final e in (j['t'] as List? ?? const [])) {
-      final ko = e[0] as String, tr = e[1] as String;
-      if (tr.isEmpty) continue;
-      // 「$n편 남음」처럼 이미 값이 채워져 오는 문장용: 「{0}편 남음」 → ^(.+?)편 남음$
-      final parts = ko.split(RegExp(r'\{\d+\}'));
-      final order = RegExp(r'\{(\d+)\}').allMatches(ko).map((m) => m[1]!).toList();
-      final re = RegExp('^${parts.map(RegExp.escape).join('(.+?)')}\$', dotAll: true);
-      var out = tr;
-      for (var i = 0; i < order.length; i++) {
-        out = out.replaceAll('{${order[i]}}', '\u0001$i\u0002');
+    void add(String text) {
+      final j = json.decode(text) as Map<String, dynamic>;
+      (j['s'] as Map<String, dynamic>? ?? const {}).forEach((k, v) {
+        if (v is String && v.isNotEmpty) s.putIfAbsent(k, () => v);
+      });
+      for (final e in (j['t'] as List? ?? const [])) {
+        final ko = e[0] as String, tr = e[1] as String;
+        if (tr.isEmpty) continue;
+        // 「$n편 남음」처럼 이미 값이 채워져 오는 문장용: 「{0}편 남음」 → ^(.+?)편 남음$
+        final parts = ko.split(RegExp(r'\{\d+\}'));
+        final order = RegExp(r'\{(\d+)\}').allMatches(ko).map((m) => m[1]!).toList();
+        final re = RegExp('^${parts.map(RegExp.escape).join('(.+?)')}\$', dotAll: true);
+        var out = tr;
+        for (var i = 0; i < order.length; i++) {
+          out = out.replaceAll('{${order[i]}}', '\u0001$i\u0002');
+        }
+        t.add((re, out));
       }
-      t.add((re, out));
+    }
+
+    add(text);
+    if (content != null) {
+      try {
+        add(content);
+      } catch (_) {}
     }
     _memo.clear();
     _s = s;
@@ -131,12 +157,12 @@ class UiLang {
 
   /// 시험용 — 저장·묶음 없이 언어만 바꾼다.
   @visibleForTesting
-  static void debugSet(String c, {String? bundle}) {
+  static void debugSet(String c, {String? bundle, String? content}) {
     code = c;
     _memo.clear();
     _s = const {};
     _t = const [];
-    if (bundle != null) useBundle(bundle);
+    if (bundle != null || content != null) useBundle(bundle ?? '{}', content: content);
   }
 
   /// 한국어 문장을 고른 화면 언어로. 표에 없으면 그대로.

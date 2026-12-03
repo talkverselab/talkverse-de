@@ -172,12 +172,55 @@ class ScriptSync {
     }
   }
 
-  Future<String?> _get(String url) async {
+  /// 학습 자료 뜻풀이 번역 묶음(고른 화면 언어 것만) — 언어마다 커서(수천~수만 문장) 원고 목록(index.json)에 넣지 않고 따로 둔다.
+  /// 서버 `<root>/i18n_content/index.json` = `{"en": "<sha1 앞 12자리>", …}`, 묶음 `<root>/i18n_content/<코드>.json?v=<sha>`
+  /// (만드는 도구 `tools/i18n/pack_content.py`, 올리는 도구 `tools/script_publish.py`).
+  /// 기기에는 `<저장 폴더>/i18n_content/<코드>.json` 과 그 sha — 원고 rev 와 상관없이 남는다(새 빌드를 깔아도 지우지 않는다).
+  Future<Directory> _contentDir() async => Directory('${_testDir?.path ?? await dataDir()}/i18n_content');
+
+  /// 기기에 받아 둔 뜻풀이 묶음(없으면 null). 네트워크 없음.
+  Future<String?> loadContent(String code) async {
+    try {
+      final f = File('${(await _contentDir()).path}/$code.json');
+      return await f.exists() ? await f.readAsString() : null;
+    } catch (_) {
+      return null;
+    }
+  }
+
+  /// 서버의 뜻풀이 묶음이 기기 것과 다르면 받는다. 새로 받았으면 true(다시 읽을 것). 없거나 끊기면 false — 다음에.
+  Future<bool> refreshContent(String code) async {
+    if (!RegExp(r'^[A-Za-z-]+$').hasMatch(code)) return false;
+    try {
+      final body = await (_fetch ?? _get)('$root/i18n_content/index.json');
+      if (body == null) return false;
+      final sha = (json.decode(body) as Map<String, dynamic>)[code];
+      if (sha is! String || sha.isEmpty) return false;
+      final dir = await _contentDir();
+      final f = File('${dir.path}/$code.json'), mark = File('${dir.path}/$code.sha');
+      if (await f.exists() && await mark.exists() && await mark.readAsString() == sha) return false;
+      final url = '$root/i18n_content/$code.json?v=$sha';
+      final text = _fetch != null ? await _fetch!(url) : await _get(url, const Duration(seconds: 40));
+      if (text == null || !sha1.convert(utf8.encode(text)).toString().startsWith(sha)) return false;
+      json.decode(text); // 깨진 것은 쓰지 않는다
+      await dir.create(recursive: true);
+      final tmp = File('${f.path}.tmp');
+      await tmp.writeAsString(text, flush: true);
+      await tmp.rename(f.path);
+      await mark.writeAsString(sha, flush: true);
+      return true;
+    } catch (e) {
+      debugPrint('ScriptSync: 받기 실패 $e'); // 뜻풀이 묶음
+      return false;
+    }
+  }
+
+  Future<String?> _get(String url, [Duration wait = const Duration(seconds: 12)]) async {
     final client = HttpClient()..connectionTimeout = const Duration(seconds: 8);
     try {
       final req = await client.getUrl(Uri.parse(url));
       req.headers.set(HttpHeaders.userAgentHeader, 'talkverse-de/0.1');
-      final res = await req.close().timeout(const Duration(seconds: 12));
+      final res = await req.close().timeout(wait);
       if (res.statusCode != 200) return null;
       return await res.transform(utf8.decoder).join();
     } finally {

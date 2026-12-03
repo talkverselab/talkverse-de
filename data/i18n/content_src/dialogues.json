@@ -1,0 +1,5022 @@
+[
+{
+"ko": "뭐라고?"
+},
+{
+"ko": "Mia 의 드럼 연습실. 소리가 너무 커서 서로 말이 안 들린다"
+},
+{
+"ko": "오 맨! 어땠어?",
+"de": "Oh Mann! Wie war's?"
+},
+{
+"ko": "드럼 멈추고 흥분해서 짧게 묻기",
+"de": "Oh Mann! Wie war's?"
+},
+{
+"ko": "정말 좋아!",
+"de": "Super gut!"
+},
+{
+"ko": "좋았다고 짧게 칭찬",
+"de": "Super gut!"
+},
+{
+"ko": "다시 치기 시작하며 안 들려 크게",
+"de": "Wie bitte?"
+},
+{
+"ko": "최고!",
+"de": "Super!"
+},
+{
+"ko": "최고라고 크게 외침",
+"de": "Super!"
+},
+{
+"ko": "진짜?",
+"de": "Echt?"
+},
+{
+"ko": "멈추자 목소리만 크게 울려 웃김",
+"de": "Echt?"
+},
+{
+"ko": "어... 좋아.",
+"de": "Äh... gut."
+},
+{
+"ko": "머쓱해서 작게 다시 말함",
+"de": "Äh... gut."
+},
+{
+"ko": "좋아, 고마워!"
+},
+{
+"ko": "파티에서 Lena 가 이름을 묻는데, 학습자는 안부 인사로 알아듣는다"
+},
+{
+"ko": "안녕! 레나야. 이름이 뭐야?",
+"de": "Hey! Lena hier. Wie heißt du?"
+},
+{
+"ko": "파티에서 바로 이름 묻기, 짧고 직접적으로",
+"de": "Hey! Lena hier. Wie heißt du?"
+},
+{
+"ko": "좋아, 고마워! 최고야!",
+"de": "Gut, danke! Super!"
+},
+{
+"ko": "이름을 안부 인사로 잘못 듣고 대답한 실수",
+"de": "Gut, danke! Super!"
+},
+{
+"ko": "하하! 아니, 네 이름이라고!",
+"de": "Haha! Nein, dein Name!"
+},
+{
+"ko": "웃으며 바로 정정, 웃음 킥",
+"de": "Haha! Nein, dein Name!"
+},
+{
+"ko": "아 그렇구나! {name}이야.",
+"de": "Ach so! {name} hier."
+},
+{
+"ko": "깨닫고 짧게 이름 말하기",
+"de": "Ach so! {name} hier."
+},
+{
+"ko": "안녕 {name}! 잘 지내?",
+"de": "Hallo {name}! Wie geht's?"
+},
+{
+"ko": "이름 알고 진짜 안부, 살짝 놀리며",
+"de": "Hallo {name}! Wie geht's?"
+},
+{
+"ko": "좋아, 고마워! 이제 알겠어.",
+"de": "Gut, danke! Jetzt klar."
+},
+{
+"ko": "이번엔 맞게 대답하며 웃기",
+"de": "Gut, danke! Jetzt klar."
+},
+{
+"ko": "조심해!"
+},
+{
+"ko": "골목에서 Lena 의 자전거와 부딪힐 뻔한 학습자. 사과하고 보니 같은 건물에 산다"
+},
+{
+"ko": "미안!",
+"de": "Tut mir leid!"
+},
+{
+"ko": "급정거하며 바로 사과",
+"de": "Tut mir leid!"
+},
+{
+"ko": "괜찮아? 너는 괜찮아?",
+"de": "Alles gut? Du okay?"
+},
+{
+"ko": "괜찮다고 하며 상대 확인",
+"de": "Alles gut? Du okay?"
+},
+{
+"ko": "문제없어. 자전거 괜찮아.",
+"de": "Kein Problem. Fahrrad okay."
+},
+{
+"ko": "자기도 괜찮다며 자전거 가리킴",
+"de": "Kein Problem. Fahrrad okay."
+},
+{
+"ko": "어디로?",
+"de": "Wohin?"
+},
+{
+"ko": "어디 가는지 짧게 묻기",
+"de": "Wohin?"
+},
+{
+"ko": "집에. 여기!",
+"de": "Nach Hause. Hier!"
+},
+{
+"ko": "옆 건물 가리키며 놀림",
+"de": "Nach Hause. Hier!"
+},
+{
+"ko": "진짜? 나도 여기 살아!",
+"de": "Echt? Ich wohne hier!"
+},
+{
+"ko": "같은 건물임을 알고 놀라 웃음",
+"de": "Echt? Ich wohne hier!"
+},
+{
+"ko": "반만 줄게"
+},
+{
+"ko": "공원 벤치. 말수 적은 Jonas 가 브레첼을 꺼낸다"
+},
+{
+"ko": "응? 배고파?",
+"de": "Na? Hunger?"
+},
+{
+"ko": "한 단어로 배고프냐고 묻기",
+"de": "Na? Hunger?"
+},
+{
+"ko": "응! 나도!",
+"de": "Ja! Ich auch!"
+},
+{
+"ko": "배고프다고 짧게 답",
+"de": "Ja! Ich auch!"
+},
+{
+"ko": "여기. 반.",
+"de": "Hier. Halb."
+},
+{
+"ko": "브레첼 반으로 쪼개 내밈",
+"de": "Hier. Halb."
+},
+{
+"ko": "맛있어!",
+"de": "Lecker!"
+},
+{
+"ko": "먹기도 전에 맛있다고 말해버림",
+"de": "Lecker!"
+},
+{
+"ko": "아직 안 먹었다고 짧게 찌름",
+"de": "Noch nicht."
+},
+{
+"ko": "진짜 맛있어!",
+"de": "Echt lecker!"
+},
+{
+"ko": "먹어 보고 다시 말함",
+"de": "Echt lecker!"
+},
+{
+"ko": "안녕, 또 안녕"
+},
+{
+"ko": "카페 앞에서 Lena 와 헤어지는데 둘이 같은 방향으로 걷는다"
+},
+{
+"ko": "안녕하고 손 흔들기",
+"de": "Tschüss!"
+},
+{
+"ko": "또 봐!",
+"de": "Bis dann!"
+},
+{
+"ko": "오 맨! 너도?",
+"de": "Oh Mann! Du auch?"
+},
+{
+"ko": "같은 쪽으로 걷자 너도 이쪽이냐고",
+"de": "Oh Mann! Du auch?"
+},
+{
+"ko": "응, 나도!",
+"de": "Ja, ich auch!"
+},
+{
+"ko": "나도 이쪽이라고 함",
+"de": "Ja, ich auch!"
+},
+{
+"ko": "또 안녕하고 웃음",
+"de": "Tschüss!"
+},
+{
+"ko": "진짜, 안녕!",
+"de": "Echt, tschüss!"
+},
+{
+"ko": "진짜 안녕하며 둘 다 웃음",
+"de": "Echt, tschüss!"
+},
+{
+"ko": "오늘이야?"
+},
+{
+"ko": "Lena 가 케이크를 들고 있다. 학습자는 오늘이 Lena 생일인 줄 몰랐다"
+},
+{
+"ko": "오, 케이크!",
+"de": "Oh, Kuchen!"
+},
+{
+"ko": "케이크 보고 맛있겠다",
+"de": "Oh, Kuchen!"
+},
+{
+"ko": "너도 먹으라고 내밈",
+"de": "Hier, für dich!"
+},
+{
+"ko": "진짜야? 오늘 뭐야?",
+"de": "Echt jetzt? Was ist heute?"
+},
+{
+"ko": "무슨 날이냐고 묻기",
+"de": "Echt jetzt? Was ist heute?"
+},
+{
+"ko": "오늘 내 생일.",
+"de": "Heute mein Geburtstag."
+},
+{
+"ko": "오늘 자기 생일이라고",
+"de": "Heute mein Geburtstag."
+},
+{
+"ko": "창피해! 생일 축하해!",
+"de": "Das ist mir peinlich! Alles Gute!"
+},
+{
+"ko": "놀라며 축하하고 미안함",
+"de": "Das ist mir peinlich! Alles Gute!"
+},
+{
+"ko": "고마워! 여기.",
+"de": "Danke! Hier."
+},
+{
+"ko": "고맙다며 첫 조각 내밈",
+"de": "Danke! Hier."
+},
+{
+"ko": "열쇠가 두 개"
+},
+{
+"ko": "WG 이사 첫날. 룸메이트 Felix 가 열쇠를 건넨다"
+},
+{
+"ko": "안녕! 환영해!",
+"de": "Hallo! Willkommen!"
+},
+{
+"ko": "환영하며 인사",
+"de": "Hallo! Willkommen!"
+},
+{
+"ko": "안녕! 고마워!",
+"de": "Hallo! Danke!"
+},
+{
+"ko": "고맙다며 인사",
+"de": "Hallo! Danke!"
+},
+{
+"ko": "열쇠. 위, 아래.",
+"de": "Schlüssel. Oben, unten."
+},
+{
+"ko": "열쇠 두 개 주며 짧게",
+"de": "Schlüssel. Oben, unten."
+},
+{
+"ko": "안 맞아!",
+"de": "Passt nicht!"
+},
+{
+"ko": "위 열쇠로 아래 문 열려다 실패",
+"de": "Passt nicht!"
+},
+{
+"ko": "위! 자전거용.",
+"de": "Oben! Fürs Fahrrad."
+},
+{
+"ko": "위 열쇠라고, 자전거 창고라고",
+"de": "Oben! Fürs Fahrrad."
+},
+{
+"ko": "알겠어!",
+"de": "Alles klar!"
+},
+{
+"ko": "아 그렇구나 하고 웃음",
+"de": "Alles klar!"
+},
+{
+"ko": "여보세요?"
+},
+{
+"ko": "저녁. 학습자에게 Felix 의 전화가 오는데, Felix 는 바로 옆방에 있다"
+},
+{
+"ko": "전화로 짧게",
+"de": "Hallo?"
+},
+{
+"ko": "여보세요. 무슨 일?",
+"de": "Hallo. Was?"
+},
+{
+"ko": "짧게 되묻기",
+"de": "Hallo. Was?"
+},
+{
+"ko": "wo 포함",
+"de": "Wo bist du?"
+},
+{
+"ko": "방에.",
+"de": "Im Zimmer."
+},
+{
+"ko": "짧게",
+"de": "Im Zimmer."
+},
+{
+"ko": "옆방이야. 밥 다 됐어.",
+"de": "Nebenan. Essen fertig."
+},
+{
+"ko": "그냥 부르지.",
+"de": "Ruf doch."
+},
+{
+"ko": "웃으며 찌름",
+"de": "Ruf doch."
+},
+{
+"ko": "지금… 꽤 좋아"
+},
+{
+"ko": "길에서 Mia 가 먼저 인사하더니, 「지금」 한마디만 남기고 도망친다"
+},
+{
+"ko": "안녕! 잘 지내?",
+"de": "Hey du! Wie geht's?"
+},
+{
+"ko": "길에서 먼저 다가가 가볍게 인사, 장난기 있게",
+"de": "Hey du! Wie geht's?"
+},
+{
+"ko": "좋아, 고마워! 너는?",
+"de": "Gut, danke! Und du?"
+},
+{
+"ko": "자연스럽게 되묻기",
+"de": "Gut, danke! Und du?"
+},
+{
+"ko": "나는… 지금 꽤 좋아.",
+"de": "Mir … jetzt ganz gut."
+},
+{
+"ko": "너를 보고 갑자기 수줍어지며 감정 터짐",
+"de": "Mir … jetzt ganz gut."
+},
+{
+"ko": "지금? 진짜?",
+"de": "Jetzt? Echt?"
+},
+{
+"ko": "뜻밖의 말에 놀라 되묻기",
+"de": "Jetzt? Echt?"
+},
+{
+"ko": "뭐… 안녕!",
+"de": "Na ja … Tschüss!"
+},
+{
+"ko": "당황해서 도망치듯 짧게 인사",
+"de": "Na ja … Tschüss!"
+},
+{
+"ko": "미아? 잠깐만!",
+"de": "Mia? Moment mal!"
+},
+{
+"ko": "붙잡으려다 놀라며",
+"de": "Mia? Moment mal!"
+},
+{
+"ko": "내일 봐?"
+},
+{
+"ko": "카페 앞. Mia 가 윙크하며 인사하는데 학습자는 뒤의 누군가에게 한 말인 줄 안다"
+},
+{
+"ko": "내일 봐!",
+"de": "Bis morgen!"
+},
+{
+"ko": "윙크하며 먼저 내일 보자고",
+"de": "Bis morgen!"
+},
+{
+"ko": "누구?",
+"de": "Wer?"
+},
+{
+"ko": "뒤를 돌아보며 누구한테 하는 말이냐고",
+"de": "Wer?"
+},
+{
+"ko": "너!",
+"de": "Du!"
+},
+{
+"ko": "너한테, 하고 웃음",
+"de": "Du!"
+},
+{
+"ko": "진짜? 나?",
+"de": "Wirklich? Ich?"
+},
+{
+"ko": "나? 하고 되묻기",
+"de": "Wirklich? Ich?"
+},
+{
+"ko": "응, 너. 귀여워.",
+"de": "Ja, du. Süß."
+},
+{
+"ko": "그래 너, 내일 또 와 하고 손 흔듦",
+"de": "Ja, du. Süß."
+},
+{
+"ko": "응, 내일 봐!",
+"de": "Ja, bis morgen!"
+},
+{
+"ko": "응, 내일 보자고 대답",
+"de": "Ja, bis morgen!"
+},
+{
+"ko": "같이 쓸래?"
+},
+{
+"ko": "갑자기 비. 우산이 없는 학습자 옆에 Mia 가 우산을 펴고 다가온다"
+},
+{
+"ko": "오, 비!",
+"de": "Oh, Regen!"
+},
+{
+"ko": "비 온다고 짧게 놀람",
+"de": "Oh, Regen!"
+},
+{
+"ko": "다행이다! 이리 와!",
+"de": "Zum Glück! Komm schon!"
+},
+{
+"ko": "우산 펴며 다가와 이리 오라고",
+"de": "Zum Glück! Komm schon!"
+},
+{
+"ko": "좋아. 고마워.",
+"de": "Gerne. Danke."
+},
+{
+"ko": "고맙다며 우산 밑으로",
+"de": "Gerne. Danke."
+},
+{
+"ko": "작은 우산.",
+"de": "Kleiner Schirm."
+},
+{
+"ko": "우산이 작다며 웃음",
+"de": "Kleiner Schirm."
+},
+{
+"ko": "더 가까이. 안 젖게.",
+"de": "Näher. Nicht nass."
+},
+{
+"ko": "조금 더 붙으라고, 안 젖는다고",
+"de": "Näher. Nicht nass."
+},
+{
+"ko": "응. 좋아.",
+"de": "Ja. Schön."
+},
+{
+"ko": "응, 좋다고 작게 대답",
+"de": "Ja. Schön."
+},
+{
+"ko": "잘 자 ♥"
+},
+{
+"ko": "밤 채팅. Mia 가 하트와 함께 잘 자라고 보내는데 학습자가 고맙다고만 답한다"
+},
+{
+"ko": "하트와 함께",
+"de": "Gute Nacht ♥"
+},
+{
+"ko": "고마워.",
+"de": "Danke."
+},
+{
+"ko": "고맙다고만",
+"de": "Danke."
+},
+{
+"ko": "고마워?",
+"de": "Danke?"
+},
+{
+"ko": "놀라며 되묻기",
+"de": "Danke?"
+},
+{
+"ko": "너도. 잘 자.",
+"de": "Auch. Schlaf gut."
+},
+{
+"ko": "당황해서 고침",
+"de": "Auch. Schlaf gut."
+},
+{
+"ko": "귀여워.",
+"de": "Süß."
+},
+{
+"ko": "teasing하게",
+"de": "Süß."
+},
+{
+"ko": "하트 보내며",
+"de": "Gute Nacht ♥"
+},
+{
+"ko": "여기 비었어?"
+},
+{
+"ko": "어학원 첫날. 학습자가 빈자리를 묻자 Mia 가 가방을 치운다"
+},
+{
+"ko": "안녕. 비었어?",
+"de": "Hallo. Frei?"
+},
+{
+"ko": "여기 자리 비었냐고 묻기",
+"de": "Hallo. Frei?"
+},
+{
+"ko": "아니.",
+"de": "Nein."
+},
+{
+"ko": "원래 안 비었다고",
+"de": "Nein."
+},
+{
+"ko": "오, 미안.",
+"de": "Oh, sorry."
+},
+{
+"ko": "아 미안, 하고 돌아섬",
+"de": "Oh, sorry."
+},
+{
+"ko": "가방 치우며 너한테는 비었다고",
+"de": "Klar. Für dich."
+},
+{
+"ko": "고마워. 나 새로.",
+"de": "Danke. Ich neu."
+},
+{
+"ko": "고맙다며 앉고 자기도 새로 왔다고",
+"de": "Danke. Ich neu."
+},
+{
+"ko": "나도! 좋아.",
+"de": "Ich auch! Cool."
+},
+{
+"ko": "자기도 새로 왔다며 좋다고",
+"de": "Ich auch! Cool."
+},
+{
+"ko": "여기야!"
+},
+{
+"ko": "기차역. 학습자가 Jonas 를 마중 나왔는데 모르는 사람에게 먼저 손을 흔든다"
+},
+{
+"ko": "안녕! 여기!",
+"de": "Hallo! Hier!"
+},
+{
+"ko": "손을 흔들며 여기라고 외침",
+"de": "Hallo! Hier!"
+},
+{
+"ko": "응? 여기.",
+"de": "Na? Hier."
+},
+{
+"ko": "뒤에서 나 여기 있다고 짧게",
+"de": "Na? Hier."
+},
+{
+"ko": "창피해!",
+"de": "Das ist mir peinlich!"
+},
+{
+"ko": "놀라서 돌아보며",
+"de": "Das ist mir peinlich!"
+},
+{
+"ko": "키 큰. 나.",
+"de": "Groß. Ich."
+},
+{
+"ko": "키 큰 사람이 자기라고 한마디",
+"de": "Groß. Ich."
+},
+{
+"ko": "드디어 왔어!",
+"de": "Endlich da!"
+},
+{
+"ko": "드디어 왔다고 반가워",
+"de": "Endlich da!"
+},
+{
+"ko": "배고프다고만 말함",
+"de": "Hunger."
+},
+{
+"ko": "재킷 두고 왔어"
+},
+{
+"ko": "Mia 의 공연 다음 날. 재킷을 찾으러 갔다가 어젯밤 얘기를 듣는다"
+},
+{
+"ko": "나 재킷 두고 왔어.",
+"de": "Ich habe meine Jacke vergessen."
+},
+{
+"ko": "당황하며 시작",
+"de": "Ich habe meine Jacke vergessen."
+},
+{
+"ko": "여기 있어. 어제 완전 좋았어!",
+"de": "Die liegt hier. Gestern war super!"
+},
+{
+"ko": "밝게",
+"de": "Die liegt hier. Gestern war super!"
+},
+{
+"ko": "진짜? 공연 좋았어?",
+"de": "Echt jetzt? Das Konzert war gut?"
+},
+{
+"ko": "놀림",
+"de": "Doch! Du hast getanzt. Sehr wild."
+},
+{
+"ko": "내가? 그거 더 이상 기억 안 나.",
+"de": "Ich? Das weiß ich nicht mehr."
+},
+{
+"ko": "진짜? 그게 나였어?",
+"de": "Echt jetzt? Das war ich?"
+},
+{
+"ko": "응. 그리고 너 웃었어. 아주 크게.",
+"de": "Ja. Und dann hast du gelacht. Sehr laut."
+},
+{
+"ko": "슈페츨레 수업"
+},
+{
+"ko": "Felix 가 남부 독일 국수를 만든다. 학습자가 돕겠다고 나선다"
+},
+{
+"ko": "도와줄 수 있어? 기꺼이!",
+"de": "Kann ich helfen? Gerne!"
+},
+{
+"ko": "도와줄 수 있냐고 묻기",
+"de": "Kann ich helfen? Gerne!"
+},
+{
+"ko": "반죽을 저어야 한다고",
+"de": "Du musst den Teig rühren."
+},
+{
+"ko": "얼마나?",
+"de": "Wie lange?"
+},
+{
+"ko": "얼마나 저어야 하냐고",
+"de": "Wie lange?"
+},
+{
+"ko": "오래. 팔이 아파.",
+"de": "Lange. Der Arm tut weh."
+},
+{
+"ko": "팔이 아플 때까지라고",
+"de": "Lange. Der Arm tut weh."
+},
+{
+"ko": "전부 물에 넣었어!",
+"de": "Ich tue alles ins Wasser!"
+},
+{
+"ko": "물에 반죽을 통째로 넣어 버림",
+"de": "Ich tue alles ins Wasser!"
+},
+{
+"ko": "잠깐! 전부 말고!",
+"de": "Moment mal! Nicht alles!"
+},
+{
+"ko": "조금씩 넣어야 한다고 외침",
+"de": "Moment mal! Nicht alles!"
+},
+{
+"ko": "한 덩어리!",
+"de": "Ein Klumpen!"
+},
+{
+"ko": "한 덩어리 국수가 됐다며 웃음",
+"de": "Ein Klumpen!"
+},
+{
+"ko": "그래도 맛있겠다.",
+"de": "Lecker trotzdem."
+},
+{
+"ko": "그래도 맛은 있겠다고",
+"de": "Lecker trotzdem."
+},
+{
+"ko": "데어? 디? 다스?"
+},
+{
+"ko": "공원에서 독일어 실력을 뽐내려다 관사를 전부 틀리는 학습자와 하나하나 고쳐 주는 Lena"
+},
+{
+"ko": "레나, 들어 봐! 이 음악 최고야!",
+"de": "Lena, hör mal! Der Musik ist super!"
+},
+{
+"ko": "공원에서 실력 자랑하다 관사부터 틀리기",
+"de": "Lena, hör mal! Der Musik ist super!"
+},
+{
+"ko": "디 무지크야. 데어 말고. 들려?",
+"de": "Die Musik. Nicht der. Hörst du?"
+},
+{
+"ko": "바로 정정하며 확인",
+"de": "Die Musik. Nicht der. Hörst du?"
+},
+{
+"ko": "고치고 또 다른 관사 틀리기",
+"de": "Okay. Die Musik ist gut. Und die Mann singt!"
+},
+{
+"ko": "데어 만! 아이고 참…",
+"de": "Der Mann! Oh Mann …"
+},
+{
+"ko": "말장난으로 한숨 쉬며",
+"de": "Der Mann! Oh Mann …"
+},
+{
+"ko": "아이고? 데어 만, 디 무지크… 그럼 여자는 다스?",
+"de": "Oh Mann? Der Mann, die Musik … und das Frau?"
+},
+{
+"ko": "더 헷갈려서 물어보기",
+"de": "Oh Mann? Der Mann, die Musik … und das Frau?"
+},
+{
+"ko": "디 프라우! 있잖아, 너 일부러 그러지?",
+"de": "Die Frau! Sag mal, machst du das extra?"
+},
+{
+"ko": "놀리듯 물어보기",
+"de": "Die Frau! Sag mal, machst du das extra?"
+},
+{
+"ko": "아니, 일부러 아니야! 이게 내 독일어야.",
+"de": "Nein, ich mache das nicht extra! Das ist mein Deutsch."
+},
+{
+"ko": "당황해서 변명",
+"de": "Nein, ich mache das nicht extra! Das ist mein Deutsch."
+},
+{
+"ko": "마지막에 슬쩍 놀리며",
+"de": "Ach so. Dann ist dein Deutsch ein Witz."
+},
+{
+"ko": "하나만 달랬지!"
+},
+{
+"ko": "공원 벤치에서 브레첼을 먹는 Jonas. 하나만 달라고 했더니 봉투째 나온다"
+},
+{
+"ko": "안녕 요나스! 여기서 뭐 해?",
+"de": "Hallo Jonas! Was machst du hier?"
+},
+{
+"ko": "공원 벤치에서 먼저 인사하기",
+"de": "Hallo Jonas! Was machst du hier?"
+},
+{
+"ko": "먹어. 넌?",
+"de": "Ich esse. Und du?"
+},
+{
+"ko": "말수 적게 짧게 대답",
+"de": "Ich esse. Und du?"
+},
+{
+"ko": "뭐, 그냥. 거기 뭐 먹는데?",
+"de": "Na ja, nichts. Was isst du da?"
+},
+{
+"ko": "궁금해서 물어보기",
+"de": "Na ja, nichts. Was isst du da?"
+},
+{
+"ko": "브레첼. 너도 하나 줄까?",
+"de": "Eine Brezel. Willst du auch eine?"
+},
+{
+"ko": "다정하게 하나 제안",
+"de": "Eine Brezel. Willst du auch eine?"
+},
+{
+"ko": "응, 줘. 근데 딱 하나만!",
+"de": "Ja, bitte. Aber nur eine!"
+},
+{
+"ko": "하나만 달라고 강조",
+"de": "Ja, bitte. Aber nur eine!"
+},
+{
+"ko": "하나는 너, 하나는 나, 하나는 너…",
+"de": "Eine für dich, eine für mich, eine für dich …"
+},
+{
+"ko": "하나 달라는데 계속 주기 시작",
+"de": "Eine für dich, eine für mich, eine für dich …"
+},
+{
+"ko": "아 진짜! 주고 또 주고… 요나스, 하나만!",
+"de": "Oh Mann! Er gibt und gibt … Jonas, nur eine!"
+},
+{
+"ko": "당황해서 말리기",
+"de": "Oh Mann! Er gibt und gibt … Jonas, nur eine!"
+},
+{
+"ko": "알고도 다 주는 다정함",
+"de": "Ich weiß. Du willst eine, ich gebe alle."
+},
+{
+"ko": "나도 집 앞이야!"
+},
+{
+"ko": "약속 시간에 칼같은 Lena 의 전화. 학습자는 벌써 도착했다고 둘러대는데…"
+},
+{
+"ko": "안녕 레나! 지금 어디야?",
+"de": "Hallo Lena! Wo bist du jetzt?"
+},
+{
+"ko": "약속 시간에 먼저 위치 물어보기",
+"de": "Hallo Lena! Wo bist du jetzt?"
+},
+{
+"ko": "자전거 타는 중. 너는? 벌써 미아네야?",
+"de": "Auf dem Fahrrad. Und du? Schon bei Mia?"
+},
+{
+"ko": "칼같이 도착 확인하며",
+"de": "Auf dem Fahrrad. Und du? Schon bei Mia?"
+},
+{
+"ko": "당연하지! 벌써 미아네 와 있어.",
+"de": "Na klar! Ich bin schon bei Mia."
+},
+{
+"ko": "둘러대며 거짓말로 대답",
+"de": "Na klar! Ich bin schon bei Mia."
+},
+{
+"ko": "진짜? 있잖아… 나 지금 너네 집 앞인데.",
+"de": "Echt? Sag mal … ich bin vor deinem Haus."
+},
+{
+"ko": "집 앞이라고 밝혀 거짓말 들통",
+"de": "Echt? Sag mal … ich bin vor deinem Haus."
+},
+{
+"ko": "우리 집 앞? …아 그래. 나도!",
+"de": "Vor meinem Haus? … Ach so. Ich auch!"
+},
+{
+"ko": "당황해서 급히 맞장구",
+"de": "Vor meinem Haus? … Ach so. Ich auch!"
+},
+{
+"ko": "그래, 퍽이나. 침대 속이겠지?",
+"de": "Ja, klar. Im Bett, oder?"
+},
+{
+"ko": "바로 눈치채고 놀리기",
+"de": "Ja, klar. Im Bett, oder?"
+},
+{
+"ko": "아니, 아니! 바로 나갈게. 너랑 같이!",
+"de": "Nein, nein! Ich komme gleich. Mit dir!"
+},
+{
+"ko": "변명하며 나가겠다고",
+"de": "Nein, nein! Ich komme gleich. Mit dir!"
+},
+{
+"ko": "좋아. 그리고 음악 좀 꺼.",
+"de": "Gut. Und mach mal die Musik aus."
+},
+{
+"ko": "다 알고 있다는 듯 마지막 한 마디",
+"de": "Gut. Und mach mal die Musik aus."
+},
+{
+"ko": "한 판 더"
+},
+{
+"ko": "Jonas 집에서 게임. 말수 적은 Jonas 가 계속 이긴다"
+},
+{
+"ko": "한 판 더 할 거냐고 묻기",
+"de": "Noch eine Runde? Komm schon!"
+},
+{
+"ko": "응.",
+"de": "Ja."
+},
+{
+"ko": "좋다고 한 단어로 답",
+"de": "Ja."
+},
+{
+"ko": "이번엔 내가 이겨!",
+"de": "Ich gewinne diesmal!"
+},
+{
+"ko": "이번엔 내가 이긴다고 큰소리침",
+"de": "Ich gewinne diesmal!"
+},
+{
+"ko": "또 이겼어. 한 판 더?",
+"de": "Wieder gewonnen. Noch mal?"
+},
+{
+"ko": "또 이기고 한 판 더냐고",
+"de": "Wieder gewonnen. Noch mal?"
+},
+{
+"ko": "그만! 어떻게 매번 이겨?",
+"de": "Hör auf! Wie gewinnst du immer?"
+},
+{
+"ko": "어떻게 매번 이기냐고",
+"de": "Hör auf! Wie gewinnst du immer?"
+},
+{
+"ko": "네 컨트롤러가 꺼져 있었어.",
+"de": "Dein Controller war aus."
+},
+{
+"ko": "처음부터 꺼져 있었다고",
+"de": "Dein Controller war aus."
+},
+{
+"ko": "오 맨! 나 혼자 눌렀어?",
+"de": "Oh Mann! Ich habe allein gedrückt?"
+},
+{
+"ko": "현재완료로 나 혼자 계속 눌렀냐고 놀람",
+"de": "Oh Mann! Ich habe allein gedrückt?"
+},
+{
+"ko": "이제 켜. 제대로 하자.",
+"de": "Jetzt an. Richtig spielen."
+},
+{
+"ko": "켜 주며 이제 진짜 한 판이라고",
+"de": "Jetzt an. Richtig spielen."
+},
+{
+"ko": "공은 어디로"
+},
+{
+"ko": "마당에서 Jonas 와 공차기. 학습자가 찬 공이 Felix 방 창문 쪽으로 날아간다"
+},
+{
+"ko": "공 줘!",
+"de": "Gib mir den Ball!"
+},
+{
+"ko": "Jonas에게 공을 달라고",
+"de": "Gib mir den Ball!"
+},
+{
+"ko": "여기.",
+"de": "Hier."
+},
+{
+"ko": "공을 줌",
+"de": "Hier."
+},
+{
+"ko": "세게 찰게!",
+"de": "Ich schieße stark!"
+},
+{
+"ko": "세게 찬다고 큰소리침",
+"de": "Ich schieße stark!"
+},
+{
+"ko": "오 맨! 위로!",
+"de": "Oh Mann! Oben!"
+},
+{
+"ko": "공이 위로 간다고 짧게",
+"de": "Oh Mann! Oben!"
+},
+{
+"ko": "이거 네 거야?",
+"de": "Ist das deiner?"
+},
+{
+"ko": "창문에서 공 들고 네 거냐고",
+"de": "Ist das deiner?"
+},
+{
+"ko": "젠장! 창문 괜찮아?",
+"de": "Mist! Fenster okay?"
+},
+{
+"ko": "창문 괜찮냐고",
+"de": "Mist! Fenster okay?"
+},
+{
+"ko": "창문 괜찮아. 커피 쏟아졌어.",
+"de": "Fenster okay. Kaffee kaputt."
+},
+{
+"ko": "창문은 괜찮고 커피가 쏟아졌다고",
+"de": "Fenster okay. Kaffee kaputt."
+},
+{
+"ko": "걱정 마. 내가 커피 살게.",
+"de": "Keine Sorge. Ich kaufe Kaffee."
+},
+{
+"ko": "내가 커피 산다고 한 마디",
+"de": "Keine Sorge. Ich kaufe Kaffee."
+},
+{
+"ko": "소금 좀 줄래?"
+},
+{
+"ko": "셰어하우스 부엌. 파스타를 만들다 Felix 에게 이것저것 건네 달라고 한다"
+},
+{
+"ko": "펠릭스, 소금 좀 줄래?",
+"de": "Felix, gibst du mir mal das Salz?"
+},
+{
+"ko": "부엌에서 파스타 만들다 소금 부탁",
+"de": "Felix, gibst du mir mal das Salz?"
+},
+{
+"ko": "응, 여기. 뭐 만들어?",
+"de": "Klar, hier. Was machst du denn?"
+},
+{
+"ko": "바로 주며 궁금해서 물어보기",
+"de": "Klar, hier. Was machst du denn?"
+},
+{
+"ko": "파스타. 너도 먹을래?",
+"de": "Nudeln. Willst du auch?"
+},
+{
+"ko": "나눠 먹자고 제안",
+"de": "Nudeln. Willst du auch?"
+},
+{
+"ko": "응, 좋아! 나도 좀 해 줘.",
+"de": "Ja, gerne! Mach mir auch was."
+},
+{
+"ko": "기쁘게 부탁하기",
+"de": "Ja, gerne! Mach mir auch was."
+},
+{
+"ko": "알았어. 그것도 좀 줘.",
+"de": "Okay. Gib mir noch das da, bitte."
+},
+{
+"ko": "다음 재료 가리키며",
+"de": "Okay. Gib mir noch das da, bitte."
+},
+{
+"ko": "이거? 이건 내 차인데.",
+"de": "Das hier? Das ist mein Tee."
+},
+{
+"ko": "차를 잘못 집어 주는 실수",
+"de": "Das hier? Das ist mein Tee."
+},
+{
+"ko": "아니, 그거 말고! 거기 물.",
+"de": "Nein, nicht das! Das Wasser da."
+},
+{
+"ko": "당황해서 바로 정정",
+"de": "Nein, nicht das! Das Wasser da."
+},
+{
+"ko": "아 그거, 여기. 대신 내 건 많이 해 줘, 알았지?",
+"de": "Ach so, hier. Aber mir machst du viel, ja?"
+},
+{
+"ko": "물 주며 장난스럽게 부탁",
+"de": "Ach so, hier. Aber mir machst du viel, ja?"
+},
+{
+"ko": "분홍 셔츠"
+},
+{
+"ko": "빨래를 꺼낸 Felix. 학습자가 빨간 양말을 흰 빨래와 같이 돌렸다"
+},
+{
+"ko": "셔츠가 분홍색이야!",
+"de": "Das Hemd ist rosa!"
+},
+{
+"ko": "분홍색이 된 셔츠를 들고 나옴",
+"de": "Das Hemd ist rosa!"
+},
+{
+"ko": "셔츠 예뻐!",
+"de": "Das Hemd ist schön!"
+},
+{
+"ko": "예쁜 셔츠라고 칭찬",
+"de": "Das Hemd ist schön!"
+},
+{
+"ko": "원래 흰색이었어.",
+"de": "Es war weiß."
+},
+{
+"ko": "원래 흰색이었다고",
+"de": "Es war weiß."
+},
+{
+"ko": "누가 빨았어?",
+"de": "Wer hat gewaschen?"
+},
+{
+"ko": "누가 빨았냐고",
+"de": "Wer hat gewaschen?"
+},
+{
+"ko": "네가 빨았어. 양말이 빨갛고.",
+"de": "Du hast gewaschen. Die Socke ist rot."
+},
+{
+"ko": "현재완료로 네가 빨았다고, 빨간 양말과 같이 넣었다고",
+"de": "Du hast gewaschen. Die Socke ist rot."
+},
+{
+"ko": "젠장! 깜빡했어.",
+"de": "Mist! Ich hab's vergessen."
+},
+{
+"ko": "미안하다며 양말을 찾음",
+"de": "Mist! Ich hab's vergessen."
+},
+{
+"ko": "흰색은 따로. 규칙표에 적혀 있어.",
+"de": "Weiß extra. Steht auf der Liste."
+},
+{
+"ko": "규칙표에 흰색은 따로라고",
+"de": "Weiß extra. Steht auf der Liste."
+},
+{
+"ko": "분홍 잘 어울려. 괜찮아!",
+"de": "Rosa passt dir. Macht nichts!"
+},
+{
+"ko": "분홍도 잘 어울린다고 웃으며 넘김",
+"de": "Rosa passt dir. Macht nichts!"
+},
+{
+"ko": "열쇠 어디 있어?"
+},
+{
+"ko": "현관 앞. 학습자가 열쇠가 없다며 Lena 에게 전화한다"
+},
+{
+"ko": "모르겠어. 열쇠가 없어!",
+"de": "Keine Ahnung. Kein Schlüssel!"
+},
+{
+"ko": "열쇠가 없다고",
+"de": "Keine Ahnung. Kein Schlüssel!"
+},
+{
+"ko": "가방은 봤어?",
+"de": "Hast du die Tasche gesehen?"
+},
+{
+"ko": "가방은 봤냐고",
+"de": "Hast du die Tasche gesehen?"
+},
+{
+"ko": "가방 다 찾았어.",
+"de": "Ich habe die Tasche gesucht. Alles."
+},
+{
+"ko": "가방도 다 찾아봤다고 (현재완료)",
+"de": "Ich habe die Tasche gesucht. Alles."
+},
+{
+"ko": "주머니는?",
+"de": "Und die Hosentasche?"
+},
+{
+"ko": "주머니는? 하고 묻기",
+"de": "Und die Hosentasche?"
+},
+{
+"ko": "거기에도 없어.",
+"de": "Auch nicht."
+},
+{
+"ko": "주머니에도 없다고",
+"de": "Auch nicht."
+},
+{
+"ko": "잠깐. 손에 든 게 뭐야?",
+"de": "Warte mal. Was hast du in der Hand?"
+},
+{
+"ko": "영상 통화 켜고 손에 든 게 뭐냐고",
+"de": "Warte mal. Was hast du in der Hand?"
+},
+{
+"ko": "열쇠! 다행이다!",
+"de": "Der Schlüssel! Zum Glück!"
+},
+{
+"ko": "손에 열쇠가 있다는 걸 알고 놀람",
+"de": "Der Schlüssel! Zum Glück!"
+},
+{
+"ko": "계속 갖고 있었잖아!",
+"de": "Du hast ihn die ganze Zeit!"
+},
+{
+"ko": "열쇠 안 갖고 왔다고 웃음",
+"de": "Du hast ihn die ganze Zeit!"
+},
+{
+"ko": "나는 나를 좋아해"
+},
+{
+"ko": "Mia 가 먼저 애인 있냐고 묻는데, 학습자는 친구 얘기로 알아듣고 고백은 대명사부터 꼬인다"
+},
+{
+"ko": "있잖아, {name}… 너 애인 있어?",
+"de": "Sag mal, {name} … hast du einen Freund?"
+},
+{
+"ko": "먼저 다가가 수줍게 물어보기",
+"de": "Sag mal, {name} … hast du einen Freund?"
+},
+{
+"ko": "애인을 친구로 잘못 듣고 대답",
+"de": "Einen Freund? Nein, ich habe keinen. Leider."
+},
+{
+"ko": "없어? 진짜? …잘됐다.",
+"de": "Keinen? Echt? … Das ist gut."
+},
+{
+"ko": "놀랐다가 기쁘게",
+"de": "Keinen? Echt? … Das ist gut."
+},
+{
+"ko": "잘됐다고? 나 여기 아무도 없어. 나 혼자야.",
+"de": "Gut? Ich habe hier keinen. Nur mich."
+},
+{
+"ko": "약간 짜증 나며 강조",
+"de": "Gut? Ich habe hier keinen. Nur mich."
+},
+{
+"ko": "아니. 이제 너한텐… 나도 있잖아.",
+"de": "Nein. Jetzt hast du auch … mich."
+},
+{
+"ko": "심쿵하게 다가서기",
+"de": "Nein. Jetzt hast du auch … mich."
+},
+{
+"ko": "오! 그럼… 나는 나를 좋아해!",
+"de": "Oh! Dann … mag ich mich!"
+},
+{
+"ko": "고백하려다 대명사 실수",
+"de": "Oh! Dann … mag ich mich!"
+},
+{
+"ko": "너가 너를 좋아한다고? 그래… 그럼 나는?",
+"de": "Du magst dich? Okay … und mich?"
+},
+{
+"ko": "놀리며 정정 유도",
+"de": "Du magst dich? Okay … und mich?"
+},
+{
+"ko": "너! 너 좋아한다고! …아 진짜.",
+"de": "Dich! Ich mag dich! … Oh Mann."
+},
+{
+"ko": "바로 고치며 당황",
+"de": "Dich! Ich mag dich! … Oh Mann."
+},
+{
+"ko": "지금 아니면 끝"
+},
+{
+"ko": "Mia 가 먼저 같이 가자는데, 학습자는 핑계를 대다 말문이 막힌다"
+},
+{
+"ko": "헤이, {name}! 나 요나스네 가. 같이 갈래?",
+"de": "Hey, {name}! Ich gehe zu Jonas. Kommst du mit?"
+},
+{
+"ko": "먼저 다가가 같이 가자고",
+"de": "Hey, {name}! Ich gehe zu Jonas. Kommst du mit?"
+},
+{
+"ko": "핑계 대며 거절",
+"de": "Jetzt? Ich kann nicht. Ich muss noch was machen."
+},
+{
+"ko": "뭘 해야 하는데? 말해 봐.",
+"de": "Was musst du denn machen? Sag mal."
+},
+{
+"ko": "장난스럽게 캐묻기",
+"de": "Was musst du denn machen? Sag mal."
+},
+{
+"ko": "말 막혀서 미루기",
+"de": "Na ja … keine Ahnung. Ruf mich später an?"
+},
+{
+"ko": "이따? 아니. 지금 아니면 끝이야.",
+"de": "Später? Nein. Jetzt oder nie."
+},
+{
+"ko": "단호하게 밀어붙이기",
+"de": "Später? Nein. Jetzt oder nie."
+},
+{
+"ko": "지금 아니면 끝? 진짜? 요나스네가?",
+"de": "Jetzt oder nie? Echt? Bei Jonas?"
+},
+{
+"ko": "놀라서 확인",
+"de": "Jetzt oder nie? Echt? Bei Jonas?"
+},
+{
+"ko": "감정 터뜨리며 심쿵",
+"de": "Jonas ist mir egal. Ich will … mit dir."
+},
+{
+"ko": "나랑? …잠깐만. 나 갈래!",
+"de": "Mit mir? … Warte mal. Ich komme mit!"
+},
+{
+"ko": "당황하다 바로 수락",
+"de": "Mit mir? … Warte mal. Ich komme mit!"
+},
+{
+"ko": "드럼 스틱"
+},
+{
+"ko": "공연 뒤 Mia 가 학습자에게 작은 선물을 준다"
+},
+{
+"ko": "너 주려고.",
+"de": "Für dich."
+},
+{
+"ko": "너 주려고 가져왔다며 뭔가를 내밈",
+"de": "Für dich."
+},
+{
+"ko": "진짜? 귀여워!",
+"de": "Wirklich? Süß!"
+},
+{
+"ko": "선물이냐고 묻기",
+"de": "Wirklich? Süß!"
+},
+{
+"ko": "스틱 하나.",
+"de": "Ein Stick."
+},
+{
+"ko": "드럼 스틱 하나라고",
+"de": "Ein Stick."
+},
+{
+"ko": "나는 드럼이 없는데, 하고 웃음",
+"de": "Ich habe kein Schlagzeug!"
+},
+{
+"ko": "나는 하나 있어.",
+"de": "Ich habe einen."
+},
+{
+"ko": "하나는 자기가 갖고 있다고",
+"de": "Ich habe einen."
+},
+{
+"ko": "하나는 네 거 하나는 내 거 — 다음 공연에도 오라는 뜻",
+"de": "Einer für dich. Einer für mich. Komm wieder."
+},
+{
+"ko": "꼭 가지고 다닐게.",
+"de": "Ich behalte ihn. Immer."
+},
+{
+"ko": "그럼 꼭 가지고 다니겠다고",
+"de": "Ich behalte ihn. Immer."
+},
+{
+"ko": "잃어버리면 안 돼! 잘 자.",
+"de": "Nicht verlieren! Schlaf gut."
+},
+{
+"ko": "잃어버리면 안 된다고 다짐받음",
+"de": "Nicht verlieren! Schlaf gut."
+},
+{
+"ko": "나 찍어 줄래?"
+},
+{
+"ko": "강가. Mia 가 사진을 부탁하는데 원하는 건 둘이 같이 찍는 사진"
+},
+{
+"ko": "강가에서 자연스럽게 부탁하는 구어체",
+"de": "Hey, nimmst du mal ein Foto von mir?"
+},
+{
+"ko": "그래, 휴대폰 잠깐 줘.",
+"de": "Klar, gib mir mal dein Handy."
+},
+{
+"ko": "바로 받아서 찍으려는 짧은 반응",
+"de": "Klar, gib mir mal dein Handy."
+},
+{
+"ko": "자, 웃어! 그리고… 끝.",
+"de": "Okay, lächeln! Und… fertig."
+},
+{
+"ko": "찍으면서 웃으라고 하는 일상 지시",
+"de": "Okay, lächeln! Und… fertig."
+},
+{
+"ko": "음, 아니. 진짜 이상하게 나왔어.",
+"de": "Hmm, nee. Das sieht echt komisch aus."
+},
+{
+"ko": "사진 보고 고개 젓는 장난기 있는 반응",
+"de": "Hmm, nee. Das sieht echt komisch aus."
+},
+{
+"ko": "사실은 너랑 같이 찍고 싶었어.",
+"de": "Ich will eigentlich ein Foto mit dir."
+},
+{
+"ko": "원하는 게 둘이 사진임을 shy하게 밝힘, mit dir 사용",
+"de": "Ich will eigentlich ein Foto mit dir."
+},
+{
+"ko": "나랑? 진짜?",
+"de": "Mit mir? Echt jetzt?"
+},
+{
+"ko": "예상 못 한 말에 놀라서 되묻는 한 줄",
+"de": "Mit mir? Echt jetzt?"
+},
+{
+"ko": "응… 여기로 와. 내가 휴대폰 들 게.",
+"de": "Ja… komm mal her. Ich halte das Handy."
+},
+{
+"ko": "먼저 다가가 옆에 서라고 하는 심쿵 라인",
+"de": "Ja… komm mal her. Ich halte das Handy."
+},
+{
+"ko": "이번엔 웃자. 너도, 응?",
+"de": "Diesmal lächeln. Du auch, okay?"
+},
+{
+"ko": "둘 다 웃으라는 다정한 말",
+"de": "Diesmal lächeln. Du auch, okay?"
+},
+{
+"ko": "그 소녀는 다스"
+},
+{
+"ko": "Lena 가 학습자의 관사 시험을 봐 준다"
+},
+{
+"ko": "자, der Tisch. 관사는 뭐야?",
+"de": "Okay, der Tisch. Welcher Artikel?"
+},
+{
+"ko": "시험 시작을 직설적으로 짧게",
+"de": "Okay, der Tisch. Welcher Artikel?"
+},
+{
+"ko": "데어. 그건 알지.",
+"de": "Der. Das weiß ich."
+},
+{
+"ko": "자신 있게 바로 맞히는 짧은 답",
+"de": "Der. Das weiß ich."
+},
+{
+"ko": "그럼 램프는?",
+"de": "Und die Lampe?"
+},
+{
+"ko": "다음 문제로 바로 넘어가는 구어",
+"de": "Und die Lampe?"
+},
+{
+"ko": "디! 디 램프.",
+"de": "Die! Die Lampe."
+},
+{
+"ko": "맞히고 흥분하는 한 줄",
+"de": "Die! Die Lampe."
+},
+{
+"ko": "그럼 그 소녀는?",
+"de": "Und das Mädchen?"
+},
+{
+"ko": "장난스럽게 물어봄",
+"de": "Und das Mädchen?"
+},
+{
+"ko": "디. 완전 당연하지.",
+"de": "Die. Ganz klar."
+},
+{
+"ko": "자신만만하게 die라고 답함",
+"de": "Die. Ganz klar."
+},
+{
+"ko": "아니, 다스. 독일어가 원래 그래.",
+"de": "Nee, das. Deutsch ist halt so."
+},
+{
+"ko": "정답 공개하며 웃는 반응, das 사용",
+"de": "Nee, das. Deutsch ist halt so."
+},
+{
+"ko": "독일어 진짜 너무해. 적어 둘게.",
+"de": "Deutsch ist echt gemein. Ich schreib das auf."
+},
+{
+"ko": "어이없어 웃으며 받아 적는 츠코미",
+"de": "Deutsch ist echt gemein. Ich schreib das auf."
+},
+{
+"ko": "네, 네, 네"
+},
+{
+"ko": "베를린 빵집. 브레첼 하나만 사러 왔는데 「Ja, bitte」밖에 말을 못 한다"
+},
+{
+"ko": "뭘 드릴까요?",
+"de": "Was darf’s sein?"
+},
+{
+"ko": "주어 없는 가게 표현으로 자연스럽게",
+"de": "Was darf’s sein?"
+},
+{
+"ko": "브레첼 하나만 주세요.",
+"de": "Eine Brezel, bitte."
+},
+{
+"ko": "최소한으로 주문",
+"de": "Eine Brezel, bitte."
+},
+{
+"ko": "버터 바를까요?",
+"de": "Mit Butter?"
+},
+{
+"ko": "추가 옵션 제안",
+"de": "Mit Butter?"
+},
+{
+"ko": "뭐라고요? 네, 좋아요.",
+"de": "Wie bitte? Ja, gerne."
+},
+{
+"ko": "못 알아듣고 그냥 수락",
+"de": "Wie bitte? Ja, gerne."
+},
+{
+"ko": "커피도 드릴까요?",
+"de": "Noch einen Kaffee?"
+},
+{
+"ko": "또 권유",
+"de": "Noch einen Kaffee?"
+},
+{
+"ko": "네, 좋아요.",
+"de": "Ja, gerne."
+},
+{
+"ko": "또 반사적으로 동의",
+"de": "Ja, gerne."
+},
+{
+"ko": "케이크 한 조각까지요. 십이 유로입니다.",
+"de": "Und ein Stück Kuchen. Zwölf Euro, bitte."
+},
+{
+"ko": "금액 크게 올림",
+"de": "Und ein Stück Kuchen. Zwölf Euro, bitte."
+},
+{
+"ko": "십이 유로요? 잔돈은 됐어요.",
+"de": "Zwölf Euro? Stimmt so."
+},
+{
+"ko": "놀라 되묻고 결국 수락, 웃음",
+"de": "Zwölf Euro? Stimmt so."
+},
+{
+"ko": "여기서 내려!"
+},
+{
+"ko": "Lena 와 전철. Lena 휴대폰 배터리가 나가 학습자가 길을 안내한다"
+},
+{
+"ko": "내 휴대폰 꺼졌어. 배터리 다 됐어.",
+"de": "Mein Handy ist aus. Der Akku ist leer."
+},
+{
+"ko": "걱정 마. 잠깐만, 내가 길 알아.",
+"de": "Keine Sorge. Warte mal, ich kenn den Weg."
+},
+{
+"ko": "언제 내려? 말해 봐.",
+"de": "Wann aussteigen? Sag mal."
+},
+{
+"ko": "분리동사 자연스럽게 넣어",
+"de": "Wann aussteigen? Sag mal."
+},
+{
+"ko": "지금 내려! 빨리, 여기!",
+"de": "Jetzt aussteigen! Schnell, hier!"
+},
+{
+"ko": "짧은 명령으로",
+"de": "Jetzt aussteigen! Schnell, hier!"
+},
+{
+"ko": "이건 틀린 역이야! 진짜?",
+"de": "Das ist die falsche Station! Echt?"
+},
+{
+"ko": "놀라움 키워",
+"de": "Das ist die falsche Station! Echt?"
+},
+{
+"ko": "맞아, 한 정거장 일찍. 타야 해?",
+"de": "Genau, eine Station zu früh. Einsteigen?"
+},
+{
+"ko": "Genau와 einsteigen 넣어 당황스럽게",
+"de": "Genau, eine Station zu früh. Einsteigen?"
+},
+{
+"ko": "그럼 걷자. 내 자전거보다 느려.",
+"de": "Dann laufen. Langsamer als mein Fahrrad."
+},
+{
+"ko": "투덜대며",
+"de": "Dann laufen. Langsamer als mein Fahrrad."
+},
+{
+"ko": "걷는 것도 좋아. 하하.",
+"de": "Laufen ist auch gut. Haha."
+},
+{
+"ko": "귀리 우유요"
+},
+{
+"ko": "Mia 가 일하는 카페가 문을 닫은 뒤, 학습자에게 우유 거품 내는 법을 가르친다"
+},
+{
+"ko": "뭐, 오늘은 네가 거품 만들어.",
+"de": "Na ja, heute machst du den Schaum."
+},
+{
+"ko": "장난스럽게",
+"de": "Na ja, heute machst du den Schaum."
+},
+{
+"ko": "어떻게 해? 우유 넣어?",
+"de": "Wie machen? Milch rein?"
+},
+{
+"ko": "걱정하며 짧게",
+"de": "Wie machen? Milch rein?"
+},
+{
+"ko": "우유 넣어. 버튼 눌러. 너무 뜨겁지 않게.",
+"de": "Milch rein. Knopf drücken. Nicht zu heiß."
+},
+{
+"ko": "어! 거품이 넘쳐!",
+"de": "Oh! Der Schaum läuft über!"
+},
+{
+"ko": "놀라움으로",
+"de": "Oh! Der Schaum läuft über!"
+},
+{
+"ko": "멈춰! 거품 너무 많아!",
+"de": "Stopp! Zu viel Schaum!"
+},
+{
+"ko": "외치는 감정으로",
+"de": "Stopp! Zu viel Schaum!"
+},
+{
+"ko": "가득! 카운터가 온통 거품이야. 하하.",
+"de": "Voll! Der Tresen ist nur Schaum. Haha."
+},
+{
+"ko": "웃으며",
+"de": "Voll! Der Tresen ist nur Schaum. Haha."
+},
+{
+"ko": "그래도 맛봐야지. 음.",
+"de": "Trotzdem probieren. Mmm."
+},
+{
+"ko": "한 모금 마셔 보며",
+"de": "Trotzdem probieren. Mmm."
+},
+{
+"ko": "맛있어! 다음엔 네가 컵에 넣어 봐.",
+"de": "Lecker! Nächstes Mal du in den Becher."
+},
+{
+"ko": "부드럽게",
+"de": "Lecker! Nächstes Mal du in den Becher."
+},
+{
+"ko": "다섯 번 읽었어"
+},
+{
+"ko": "Mia 의 밴드 공연 날. 공연 뒤 학습자가 보낸 메시지가 한참 읽씹된다"
+},
+{
+"ko": "어때? 오늘 밤에 나 공연해. 올래? 🥁",
+"de": "Na? Heute Abend spiele ich. Kommst du? 🥁"
+},
+{
+"ko": "공연 날 먼저 초청하기",
+"de": "Na? Heute Abend spiele ich. Kommst du? 🥁"
+},
+{
+"ko": "당연하지! 어디서, 몇 시에?",
+"de": "Klar! Wo und wann?"
+},
+{
+"ko": "바로 수락하며 장소 시간 묻기",
+"de": "Klar! Wo und wann?"
+},
+{
+"ko": "9시. 나 금방 찾을 거야, 엄청 시끄럽거든 😜",
+"de": "Um neun. Du hörst mich, ich bin sehr laut 😜"
+},
+{
+"ko": "장난스럽게 위치 힌트",
+"de": "Um neun. Du hörst mich, ich bin sehr laut 😜"
+},
+{
+"ko": "미아, 너 완전 최고였어! 나 지금 아무것도 안 들려 😂",
+"de": "Mia, du warst mega! Ich höre jetzt nichts mehr 😂"
+},
+{
+"ko": "공연 후 칭찬하며 귀 안 들린다고",
+"de": "Mia, du warst mega! Ich höre jetzt nichts mehr 😂"
+},
+{
+"ko": "진짜로. 나 너만 보였어.",
+"de": "Ehrlich. Ich hab nur dich gesehen."
+},
+{
+"ko": "수줍게 고백 같은 말, 읽씹 시작",
+"de": "Ehrlich. Ich hab nur dich gesehen."
+},
+{
+"ko": "답 없어서 걱정하며 재촉",
+"de": "Mia? 👀"
+},
+{
+"ko": "알았어… 잘 자 🙃",
+"de": "Okay … schlaf gut 🙃"
+},
+{
+"ko": "포기하고 인사",
+"de": "Okay … schlaf gut 🙃"
+},
+{
+"ko": "아 망했어, 내 손! 폰도 못 들겠어.",
+"de": "Mist, meine Hand! Ich kann nicht mal das Handy halten."
+},
+{
+"ko": "드럼 치고 손 아파서 답 못 함",
+"de": "Mist, meine Hand! Ich kann nicht mal das Handy halten."
+},
+{
+"ko": "근데 읽긴 했어. 다섯 번 🙈",
+"de": "Aber ich hab's gelesen. Fünf Mal 🙈"
+},
+{
+"ko": "여러 번 읽었다고 밝히며 수줍",
+"de": "Aber ich hab's gelesen. Fünf Mal 🙈"
+},
+{
+"ko": "다섯 번?",
+"de": "Fünf Mal?"
+},
+{
+"ko": "놀라서 되묻기",
+"de": "Fünf Mal?"
+},
+{
+"ko": "그리고 다음엔 맨 앞에 서. 그럼 나도 너 보이잖아 😉",
+"de": "Und dann stehst du ganz vorne. Dann seh ich dich auch 😉"
+},
+{
+"ko": "장난스럽게 다음 약속",
+"de": "Und dann stehst du ganz vorne. Dann seh ich dich auch 😉"
+},
+{
+"ko": "표가 두 장"
+},
+{
+"ko": "Mia 가 밴드 공연 표 얘기를 꺼낸다"
+},
+{
+"ko": "토요일에 뭐 해?",
+"de": "Was machst du am Samstag?"
+},
+{
+"ko": "빈 칸을 R2 채팅체로",
+"de": "Was machst du am Samstag?"
+},
+{
+"ko": "글쎄. 아직 없어.",
+"de": "Mal sehen. Noch nichts."
+},
+{
+"ko": "대박! 콘서트 표 샀어.",
+"de": "Mega! Hab Karten fürs Konzert."
+},
+{
+"ko": "Mega와 단어 넣어 신나게",
+"de": "Mega! Hab Karten fürs Konzert."
+},
+{
+"ko": "멋지다. 재밌게 봐.",
+"de": "Cool. Viel Spaß dann."
+},
+{
+"ko": "부러운 반응으로",
+"de": "Cool. Viel Spaß dann."
+},
+{
+"ko": "그게 반응이 아니야.",
+"de": "Das ist nicht die Reaktion."
+},
+{
+"ko": "짜증 나게",
+"de": "Das ist nicht die Reaktion."
+},
+{
+"ko": "표 두 장이야. 당연히 너도?",
+"de": "Zwei Karten. Na klar für dich?"
+},
+{
+"ko": "수줍게",
+"de": "Zwei Karten. Na klar für dich?"
+},
+{
+"ko": "누구랑 가?",
+"de": "Mit wem gehst du?"
+},
+{
+"ko": "쓰쿠코미로",
+"de": "Hab doch gefragt: Kommst du mit?"
+},
+{
+"ko": "응, 나도 갈게!",
+"de": "Ja, ich komm mit!"
+},
+{
+"ko": "mitkommen 넣어 신나게",
+"de": "Ja, ich komm mit!"
+},
+{
+"ko": "100번 버스는 양방향"
+},
+{
+"ko": "카페에서 기다리는 Lena 와의 채팅. 버스가 늦더니 반대 방향으로 간다"
+},
+{
+"ko": "레나, 미안! 버스가 정말 늦어 🙈",
+"de": "Lena, sorry! Der Bus ist richtig spät 🙈"
+},
+{
+"ko": "구어체와 당황감을 초안보다 강화",
+"de": "Lena, sorry! Der Bus ist richtig spät 🙈"
+},
+{
+"ko": "얼마나 더? 나 벌써 카페에 앉아 기다리고 있어 😤",
+"de": "Wie lange denn? Ich sitz schon im Café und warte 😤"
+},
+{
+"ko": "레나의 정시 성격으로 짜증을 세게 표현",
+"de": "Wie lange denn? Ich sitz schon im Café und warte 😤"
+},
+{
+"ko": "십 분, 앱이 그래.",
+"de": "Zehn Minuten, sagt die App."
+},
+{
+"ko": "앱 정보를 간단하게",
+"de": "Zehn Minuten, sagt die App."
+},
+{
+"ko": "알았어. 네 커피 먼저 시켜 둘게.",
+"de": "Okay. Ich bestell dir schon mal einen Kaffee."
+},
+{
+"ko": "배려를 자연스러운 구어로",
+"de": "Okay. Ich bestell dir schon mal einen Kaffee."
+},
+{
+"ko": "잠깐만! 버스가 갑자기 반대로 가 😳",
+"de": "Warte mal! Der Bus fährt plötzlich zurück 😳"
+},
+{
+"ko": "트위스트에서 갑작스러운 혼돈 추가",
+"de": "Warte mal! Der Bus fährt plötzlich zurück 😳"
+},
+{
+"ko": "반대로?! 어떤 버스 탔어?",
+"de": "Zurück?! Welchen Bus hast du genommen?"
+},
+{
+"ko": "놀라움과 질책을 믹스",
+"de": "Zurück?! Welchen Bus hast du genommen?"
+},
+{
+"ko": "백 번. 그거 맞아?",
+"de": "Die Hundert. Ist das richtig?"
+},
+{
+"ko": "걱정스럽게 확인",
+"de": "Die Hundert. Ist das richtig?"
+},
+{
+"ko": "백 번은 양방향으로 다 다녀, 맞지? 😂",
+"de": "Die Hundert fährt in beide Richtungen, ne? 😂"
+},
+{
+"ko": "사실을 털어놓음",
+"de": "Die Hundert fährt in beide Richtungen, ne? 😂"
+},
+{
+"ko": "아 진짜. 지금 내릴게.",
+"de": "Oh Mann. Ich steig jetzt aus."
+},
+{
+"ko": "포기와 당황",
+"de": "Oh Mann. Ich steig jetzt aus."
+},
+{
+"ko": "좋아. 네 커피 식어. 내가 마실게 😇",
+"de": "Gut. Dein Kaffee wird kalt. Ich trink ihn jetzt 😇"
+},
+{
+"ko": "장난과 놀림 강화",
+"de": "Gut. Dein Kaffee wird kalt. Ich trink ihn jetzt 😇"
+},
+{
+"ko": "레나! 말도 안 돼!",
+"de": "Lena! Das gibt's doch nicht!"
+},
+{
+"ko": "외침으로 강하게 반응",
+"de": "Lena! Das gibt's doch nicht!"
+},
+{
+"ko": "그럴 거야. 앞으로 시간 맞춰 와. 그럼 커피도 줄 거야 ☕",
+"de": "Doch. Komm ab jetzt pünktlich. Dann kriegst du Kaffee ☕"
+},
+{
+"ko": "직설적인 장난으로",
+"de": "Doch. Komm ab jetzt pünktlich. Dann kriegst du Kaffee ☕"
+},
+{
+"ko": "보낼 데를 잘못"
+},
+{
+"ko": "학습자가 Lena 생일 선물 얘기를 Jonas 에게 보낸다는 게 Lena 에게 보낸다"
+},
+{
+"ko": "물음표 하나로 놀라움 표현해"
+},
+{
+"ko": "아 진짜! 잘못 보냈어! 창피해.",
+"de": "Oh Mann! Falsch geschickt! Das ist mir peinlich."
+},
+{
+"ko": "당황스럽게",
+"de": "Oh Mann! Falsch geschickt! Das ist mir peinlich."
+},
+{
+"ko": "무슨 선물이야?",
+"de": "Was für ein Geschenk?"
+},
+{
+"ko": "장난스럽게 물어보게",
+"de": "Was für ein Geschenk?"
+},
+{
+"ko": "아무것도 아니야. 상관없어.",
+"de": "Nichts. Egal."
+},
+{
+"ko": "둘러대며",
+"de": "Nichts. Egal."
+},
+{
+"ko": "다 읽었어. 자전거 벨.",
+"de": "Hab alles gelesen. Fahrradklingel."
+},
+{
+"ko": "웃으며 폭로하게",
+"de": "Hab alles gelesen. Fahrradklingel."
+},
+{
+"ko": "깜짝 선물이었는데. 이제 망했어.",
+"de": "War Überraschung. Jetzt ruiniert."
+},
+{
+"ko": "슬프게",
+"de": "War Überraschung. Jetzt ruiniert."
+},
+{
+"ko": "알겠어, 놀란 척할게. 약속.",
+"de": "Ok, ich tu überrascht. Versprochen."
+},
+{
+"ko": "고마워. 이건 비밀이야.",
+"de": "Danke. Das bleibt Geheimnis."
+},
+{
+"ko": "깜짝 파티 단톡"
+},
+{
+"ko": "Jonas 깜짝 생일 파티 단톡방. 그런데 Jonas 가 이 방에 들어와 있다"
+},
+{
+"ko": "있잖아, 토요일 파티. 깜짝이야.",
+"de": "Sag mal, Samstag Party. Überraschung."
+},
+{
+"ko": "신나게",
+"de": "Sag mal, Samstag Party. Überraschung."
+},
+{
+"ko": "내가 케이크 살게.",
+"de": "Ich kauf den Kuchen."
+},
+{
+"ko": "밝게 제안하며",
+"de": "Ich kauf den Kuchen."
+},
+{
+"ko": "쉿, 요나스가 모르게.",
+"de": "Pssst, dass Jonas nichts weiß."
+},
+{
+"ko": "단호하게",
+"de": "Pssst, dass Jonas nichts weiß."
+},
+{
+"ko": "당연하지. 비밀이야.",
+"de": "Na klar. Geheimnis."
+},
+{
+"ko": "짧게 동의하며",
+"de": "Na klar. Geheimnis."
+},
+{
+"ko": "초콜릿 케이크가 좋아.",
+"de": "Schoko-Kuchen passt gut."
+},
+{
+"ko": "즐겁게 제안하며",
+"de": "Schoko-Kuchen passt gut."
+},
+{
+"ko": "딸기가 더 좋아.",
+"de": "Erdbeere besser."
+},
+{
+"ko": "한 단어로 끼어들게",
+"de": "Erdbeere besser."
+},
+{
+"ko": "진짜? 왜 여기 있어?",
+"de": "Ernsthaft? Warum bist du hier?"
+},
+{
+"ko": "놀라며",
+"de": "Ernsthaft? Warum bist du hier?"
+},
+{
+"ko": "그럴 리가 없어. 요나스 휴대폰으로 만든 그룹이야.",
+"de": "Das gibt's doch nicht. Gruppe von Jonas Handy."
+},
+{
+"ko": "놀란 척할게.",
+"de": "Tu überrascht."
+},
+{
+"ko": "짧게 웃으며",
+"de": "Tu überrascht."
+},
+{
+"ko": "그럼 딸기 케이크로. 하하.",
+"de": "Dann Erdbeer-Kuchen. Haha."
+},
+{
+"ko": "병 하나에 25센트"
+},
+{
+"ko": "셰어하우스 채팅. 쓰레기통이 꽉 차서 병을 버리려는데 Felix 가 말린다 — 보증금(Pfand) 병이다"
+},
+{
+"ko": "펠릭스, 쓰레기통 꽉 찼어. 병 어디다 버려? 🍾",
+"de": "Felix, Müll ist voll. Wohin mit den Flaschen? 🍾"
+},
+{
+"ko": "구어체로 상황 설명 강화",
+"de": "Felix, Müll ist voll. Wohin mit den Flaschen? 🍾"
+},
+{
+"ko": "멈춰! 쓰레기통 말고. 그거 보증금 병이야 😱",
+"de": "Halt! Nicht in den Müll. Die sind Pfand 😱"
+},
+{
+"ko": "분리수거 규칙을 직설적으로 강조",
+"de": "Halt! Nicht in den Müll. Die sind Pfand 😱"
+},
+{
+"ko": "보증금? 그게 무슨 뜻이야?",
+"de": "Pfand? Was ist das denn?"
+},
+{
+"ko": "놀라움으로 질문",
+"de": "Pfand? Was ist das denn?"
+},
+{
+"ko": "슈퍼에 가져가면 병마다 돈을 돌려받아.",
+"de": "Du bringst sie zum Supermarkt. Pro Flasche gibt's Geld zurück."
+},
+{
+"ko": "설명을 간단하게",
+"de": "Du bringst sie zum Supermarkt. Pro Flasche gibt's Geld zurück."
+},
+{
+"ko": "진짜? 얼마나?",
+"de": "Echt? Wie viel denn?"
+},
+{
+"ko": "흥분하며 확인",
+"de": "Echt? Wie viel denn?"
+},
+{
+"ko": "이십오 센트. 잠깐 세어 볼게.",
+"de": "Fünfundzwanzig Cent. Ich zähl mal … warte."
+},
+{
+"ko": "친절하게 계산 시작",
+"de": "Fünfundzwanzig Cent. Ich zähl mal … warte."
+},
+{
+"ko": "마흔여덟 병! 십이 유로야 🤑",
+"de": "Achtundvierzig Flaschen! Das sind zwölf Euro 🤑"
+},
+{
+"ko": "트위스트에서 금액 놀라움 강화",
+"de": "Achtundvierzig Flaschen! Das sind zwölf Euro 🤑"
+},
+{
+"ko": "십이 유로?! 몇 달째 여기 있었던 거야?",
+"de": "Zwölf Euro?! Und die liegen hier seit Monaten?"
+},
+{
+"ko": "놀라움 크게",
+"de": "Zwölf Euro?! Und die liegen hier seit Monaten?"
+},
+{
+"ko": "응. 너 주려고 모은 거야. 우리 집 온 거 환영해 😇",
+"de": "Ja. Die sind für dich. Willkommen in der WG 😇"
+},
+{
+"ko": "다정하게 선물로",
+"de": "Ja. Die sind für dich. Willkommen in der WG 😇"
+},
+{
+"ko": "펠릭스, 너 최고야!",
+"de": "Felix, du bist der Beste!"
+},
+{
+"ko": "기쁨 표현",
+"de": "Felix, du bist der Beste!"
+},
+{
+"ko": "대신 네가 가져가야 해. 규칙 일번 😏",
+"de": "Aber du bringst sie weg. Regel Nummer eins 😏"
+},
+{
+"ko": "규칙을 장난스럽게 상기",
+"de": "Aber du bringst sie weg. Regel Nummer eins 😏"
+},
+{
+"ko": "장 볼 목록"
+},
+{
+"ko": "Felix 가 장 보러 간 학습자에게 목록을 하나씩 늘려 보낸다"
+},
+{
+"ko": "야, 나 지금 장 보고 있어. 더 필요한 거 있어?",
+"de": "Hey, ich bin grad einkaufen. Brauchst du noch was?"
+},
+{
+"ko": "슈퍼 채팅 시작을 구어체 grad로 자연스럽게",
+"de": "Hey, ich bin grad einkaufen. Brauchst du noch was?"
+},
+{
+"ko": "우유만 부탁.",
+"de": "Nur Milch bitte."
+},
+{
+"ko": "최소 요청을 짧게 직접적으로",
+"de": "Nur Milch bitte."
+},
+{
+"ko": "아, 그리고 빵도.",
+"de": "Ach, und Brot noch."
+},
+{
+"ko": "덧붙이는 말투로 자연 연결",
+"de": "Ach, und Brot noch."
+},
+{
+"ko": "우유랑 빵, 알겠어.",
+"de": "Milch und Brot, alles klar."
+},
+{
+"ko": "확인하면서 Alles klar 그대로 삽입",
+"de": "Milch und Brot, alles klar."
+},
+{
+"ko": "치즈, 사과, 휴지까지!",
+"de": "Käse, Äpfel und Klopapier auch noch!"
+},
+{
+"ko": "연달아 항목을 흥분해서 쏟아냄",
+"de": "Käse, Äpfel und Klopapier auch noch!"
+},
+{
+"ko": "목록이 진짜 길어지네.",
+"de": "Die Liste wird echt lang, ne?"
+},
+{
+"ko": "투덜대며 길어짐을 지적",
+"de": "Die Liste wird echt lang, ne?"
+},
+{
+"ko": "어, 오늘 친구 열 명이 놀러 온대...",
+"de": "Äh, heute kommen zehn Freunde zu Besuch..."
+},
+{
+"ko": "반전 고백을 당황한 채팅으로",
+"de": "Äh, heute kommen zehn Freunde zu Besuch..."
+},
+{
+"ko": "에이, 왜 이제야 말하는데?",
+"de": "Ach komm, warum sagst du das jetzt erst?"
+},
+{
+"ko": "Ach komm 그대로 넣고 따짐",
+"de": "Ach komm, warum sagst du das jetzt erst?"
+},
+{
+"ko": "네가 안 된다고 할까 봐 그랬어.",
+"de": "Weil ich Angst hatte, dass du Nein sagst."
+},
+{
+"ko": "weil·dass로 이유 설명하며 걱정",
+"de": "Weil ich Angst hatte, dass du Nein sagst."
+},
+{
+"ko": "오케이, 그럼 카트 하나 더 가져올게. 할 수 있어!",
+"de": "Ok, dann hol ich noch nen Wagen. Geht klar!"
+},
+{
+"ko": "웃으며 대응하고 Geht klar 삽입",
+"de": "Ok, dann hol ich noch nen Wagen. Geht klar!"
+},
+{
+"ko": "너랑 나"
+},
+{
+"ko": "밤 채팅. 학습자가 Mia 에게 내일 만나자고 하는데 커피도 아이스크림도 퇴짜"
+},
+{
+"ko": "안녕 미아! 내일 시간 있어? 😊",
+"de": "Hey Mia! Hast du morgen Zeit? 😊"
+},
+{
+"ko": "가볍게 시작",
+"de": "Hey Mia! Hast du morgen Zeit? 😊"
+},
+{
+"ko": "음, 왜? 😏",
+"de": "Hm, warum? 😏"
+},
+{
+"ko": "장난스럽게 반문",
+"de": "Hm, warum? 😏"
+},
+{
+"ko": "커피 마실래? 나랑?",
+"de": "Kaffee trinken? Mit mir?"
+},
+{
+"ko": "수줍게 제안",
+"de": "Kaffee trinken? Mit mir?"
+},
+{
+"ko": "커피? 나 매일 커피 만드는 사람인데 😂",
+"de": "Kaffee? Ich mach doch jeden Tag Kaffee 😂"
+},
+{
+"ko": "바리스타 성격을 살려 놀림",
+"de": "Kaffee? Ich mach doch jeden Tag Kaffee 😂"
+},
+{
+"ko": "오케이, 그럼 커피 말고. 아이스크림은?",
+"de": "Okay, dann kein Kaffee. Ein Eis?"
+},
+{
+"ko": "당황하며 대안",
+"de": "Okay, dann kein Kaffee. Ein Eis?"
+},
+{
+"ko": "아이스크림? 이 날씨에? 진심이야? 🥶",
+"de": "Ein Eis? Bei dem Wetter? Echt jetzt? 🥶"
+},
+{
+"ko": "질책하듯 놀림",
+"de": "Ein Eis? Bei dem Wetter? Echt jetzt? 🥶"
+},
+{
+"ko": "알았어, 알았어. 커피도 아이스크림도 말고. 그냥 나랑 너?",
+"de": "Okay, okay. Kein Kaffee, kein Eis. Nur ich und du?"
+},
+{
+"ko": "수줍게 본질로",
+"de": "Okay, okay. Kein Kaffee, kein Eis. Nur ich und du?"
+},
+{
+"ko": "그거 귀엽다. 나 너 보고 싶어 💕",
+"de": "Das ist süß. Ich will dich sehen 💕"
+},
+{
+"ko": "여성이 먼저 다가가는 심쿵",
+"de": "Das ist süß. Ich will dich sehen 💕"
+},
+{
+"ko": "근데 \"너랑 나\"라고 해야지. 자기부터 말하면 당나귀래 😜",
+"de": "Aber: du und ich. Der Esel nennt sich immer zuerst 😜"
+},
+{
+"ko": "장난스러운 정정",
+"de": "Aber: du und ich. Der Esel nennt sich immer zuerst 😜"
+},
+{
+"ko": "오케이… 너랑 나. 내일?",
+"de": "Okay … du und ich. Morgen?"
+},
+{
+"ko": "고쳐서 다시 제안",
+"de": "Okay … du und ich. Morgen?"
+},
+{
+"ko": "내일 일 끝나고. 그리고 커피는 네가 사 😘",
+"de": "Morgen nach der Arbeit. Und der Kaffee geht auf dich 😘"
+},
+{
+"ko": "수락하며 장난",
+"de": "Morgen nach der Arbeit. Und der Kaffee geht auf dich 😘"
+},
+{
+"ko": "마지막 손님"
+},
+{
+"ko": "문 닫기 직전의 카페. 매일 끝까지 남는 학습자에게 Mia 가 먼저 말을 건다"
+},
+{
+"ko": "나 곧 닫아. 너 아직 있어?",
+"de": "Ich mach gleich zu. Du bist immer noch hier?"
+},
+{
+"ko": "혼자 일하며 놀리듯 말 검",
+"de": "Ich mach gleich zu. Du bist immer noch hier?"
+},
+{
+"ko": "나 독일어 공부해. 커피가 맛있어서.",
+"de": "Ich lern Deutsch. Der Kaffee ist gut."
+},
+{
+"ko": "둘러대며 변명",
+"de": "Ich lern Deutsch. Der Kaffee ist gut."
+},
+{
+"ko": "네 커피 두 시간째 비어 있어.",
+"de": "Dein Kaffee ist seit zwei Stunden leer."
+},
+{
+"ko": "빈 잔 짚으며 놀림",
+"de": "Dein Kaffee ist seit zwei Stunden leer."
+},
+{
+"ko": "진짜? 나 그냥 천천히 마셔.",
+"de": "Echt? Ich trink halt langsam."
+},
+{
+"ko": "놀라다 천천히라고 얼버무림",
+"de": "Echt? Ich trink halt langsam."
+},
+{
+"ko": "그리고 네 책은 아직도 같은 쪽이야.",
+"de": "Und dein Buch ist immer noch auf derselben Seite."
+},
+{
+"ko": "같은 쪽 또 짚음",
+"de": "Und dein Buch ist immer noch auf derselben Seite."
+},
+{
+"ko": "음, 여기선 공부 못 해.",
+"de": "Na ja, hier kann ich nicht lernen."
+},
+{
+"ko": "인정하고 말 돌림",
+"de": "Na ja, hier kann ich nicht lernen."
+},
+{
+"ko": "음악이 너무 시끄러워서?",
+"de": "Ist die Musik zu laut?"
+},
+{
+"ko": "다정하게 이유 물음",
+"de": "Ist die Musik zu laut?"
+},
+{
+"ko": "아니, 그냥...",
+"de": "Nein, einfach..."
+},
+{
+"ko": "말 흐리며 수줍음",
+"de": "Nein, einfach..."
+},
+{
+"ko": "말해 봐, 그냥 뭐?",
+"de": "Sag mal, einfach was?"
+},
+{
+"ko": "재촉하며 놀림",
+"de": "Sag mal, einfach was?"
+},
+{
+"ko": "됐어. 내일 봐.",
+"de": "Egal. Bis morgen."
+},
+{
+"ko": "일어서며 도망",
+"de": "Egal. Bis morgen."
+},
+{
+"ko": "잠깐만. 너 알아, 내가 왜 매일 이렇게 천천히 닫는지?",
+"de": "Warte mal. Weißt du, warum ich jeden Tag so langsam zumache?"
+},
+{
+"ko": "붙잡으며 자기도 기다렸다고 털어놓음",
+"de": "Warte mal. Weißt du, warum ich jeden Tag so langsam zumache?"
+},
+{
+"ko": "그럼... 커피 한 잔 더?",
+"de": "Dann... noch einen Kaffee?"
+},
+{
+"ko": "다시 앉으며 수줍게",
+"de": "Dann... noch einen Kaffee?"
+},
+{
+"ko": "카페인 탓이야"
+},
+{
+"ko": "새벽 한 시, 잠 못 든 Mia 가 먼저 메시지를 보낸다"
+},
+{
+"ko": "안녕, 벌써 자? 🌙",
+"de": "Hey, schläfst du schon? 🌙"
+},
+{
+"ko": "새벽 메시지 시작",
+"de": "Hey, schläfst du schon? 🌙"
+},
+{
+"ko": "아니. 너도 안 자?",
+"de": "Nee. Du auch nicht?"
+},
+{
+"ko": "가볍게 맞장구",
+"de": "Nee. Du auch nicht?"
+},
+{
+"ko": "오늘 커피를 너무 마셨어. 매일 만드는 거니까 😅",
+"de": "Zu viel Kaffee heute. Ich mach ihn ja jeden Tag 😅"
+},
+{
+"ko": "바리스타 핑계로 구어체",
+"de": "Zu viel Kaffee heute. Ich mach ihn ja jeden Tag 😅"
+},
+{
+"ko": "하하. 근데 왜 지금 나한테 연락했어? 😏",
+"de": "Haha. Und warum schreibst du mir jetzt? 😏"
+},
+{
+"ko": "몰라. 그냥 네가 있으니까 🤷‍♀️",
+"de": "Keine Ahnung. Du bist halt einfach da 🤷‍♀️"
+},
+{
+"ko": "얼버무리며 다가감",
+"de": "Keine Ahnung. Du bist halt einfach da 🤷‍♀️"
+},
+{
+"ko": "아 그래? 그냥 내가 있어서?",
+"de": "Ach so. Nur weil ich da bin?"
+},
+{
+"ko": "weil로 확인",
+"de": "Ach so. Nur weil ich da bin?"
+},
+{
+"ko": "아니. 사실은… 맨날 네 생각만 해.",
+"de": "Nein. Eigentlich … ich denke immer an dich."
+},
+{
+"ko": "트위스트 심쿵으로 여성이 먼저 다가감",
+"de": "Nein. Eigentlich … ich denke immer an dich."
+},
+{
+"ko": "아 이런. 너무 솔직했지? 🫣",
+"de": "Oh Mann. Das war zu ehrlich, oder? 🫣"
+},
+{
+"ko": "당황하며 후회",
+"de": "Oh Mann. Das war zu ehrlich, oder? 🫣"
+},
+{
+"ko": "아니. 딱 좋았어.",
+"de": "Nee. Das war genau richtig."
+},
+{
+"ko": "부드럽게 받음",
+"de": "Nee. Das war genau richtig."
+},
+{
+"ko": "나도야. 꽤 오래전부터.",
+"de": "Ich auch. Schon lange."
+},
+{
+"ko": "심쿵 답",
+"de": "Ich auch. Schon lange."
+},
+{
+"ko": "오케이. 이제 진짜 잠 다 잤다 😳",
+"de": "Okay. Jetzt kann ich gar nicht mehr schlafen 😳"
+},
+{
+"ko": "더 못 잠",
+"de": "Okay. Jetzt kann ich gar nicht mehr schlafen 😳"
+},
+{
+"ko": "내일 아침. 커피는 우리 가게에서. 내가 쏠게 😘",
+"de": "Morgen früh. Kaffee bei mir. Geht auf mich 😘"
+},
+{
+"ko": "약속 제안",
+"de": "Morgen früh. Kaffee bei mir. Geht auf mich 😘"
+},
+{
+"ko": "보고 싶다는 말"
+},
+{
+"ko": "Mia 가 짧은 음성 메시지 대신 글로 보낸 한마디를 학습자가 다르게 읽는다"
+},
+{
+"ko": "오늘 바빴어?",
+"de": "Warst du heute beschäftigt?"
+},
+{
+"ko": "하루 종일 일했어. 시간 없었어.",
+"de": "Hab den ganzen Tag gearbeitet. Keine Zeit."
+},
+{
+"ko": "현재완료로",
+"de": "Hab den ganzen Tag gearbeitet. Keine Zeit."
+},
+{
+"ko": "카페에서 문만 봤어.",
+"de": "Hab im Café die Tür angeschaut."
+},
+{
+"ko": "손님 기다린 거야?",
+"de": "Auf Kunden gewartet?"
+},
+{
+"ko": "짧게 물어보며",
+"de": "Auf Kunden gewartet?"
+},
+{
+"ko": "손님 말고. 사실은...",
+"de": "Nicht Kunden. Eigentlich..."
+},
+{
+"ko": "말을 흐리며",
+"de": "Nicht Kunden. Eigentlich..."
+},
+{
+"ko": "네가 안 와서 보고 싶었어.",
+"de": "Hab dich vermisst. Du warst nicht da."
+},
+{
+"ko": "나를? 나도.",
+"de": "Mich? Ich auch."
+},
+{
+"ko": "다른 사람이 들어오면 실망해.",
+"de": "Wenn jemand anders kommt, bin ich enttäuscht."
+},
+{
+"ko": "지금 뭐 해?"
+},
+{
+"ko": "Mia 가 지금 뭐 하냐고 묻고, 학습자가 보낸 사진에 Mia 가 이미 찍혀 있다"
+},
+{
+"ko": "야, 지금 뭐 해?",
+"de": "Hey, was machst du gerade?"
+},
+{
+"ko": "장난스럽게 지금 뭐 하냐고 물어봄",
+"de": "Hey, was machst du gerade?"
+},
+{
+"ko": "나 카페에서 책 읽고 있어.",
+"de": "Ich sitz im Café und les ein Buch."
+},
+{
+"ko": "카페에서 책 읽는다고 짧게 답함",
+"de": "Ich sitz im Café und les ein Buch."
+},
+{
+"ko": "사진 좀 보내!",
+"de": "Schick mal ein Foto!"
+},
+{
+"ko": "사진 보내 달라고 밝게 요청",
+"de": "Schick mal ein Foto!"
+},
+{
+"ko": "여기, 커피랑 책.",
+"de": "Hier, Kaffee und Buch."
+},
+{
+"ko": "커피와 책 사진을 보냈다고 밝게 알림",
+"de": "Hier, Kaffee und Buch."
+},
+{
+"ko": "뒤에 줌 좀 해 봐.",
+"de": "Zoom mal hinter dich."
+},
+{
+"ko": "사진 뒤쪽을 확대해 보라고 재미있게",
+"de": "Zoom mal hinter dich."
+},
+{
+"ko": "헐, 뒤에 있는 거 너야?",
+"de": "Krass, bist du das hinter mir?"
+},
+{
+"ko": "뒤에 앉은 사람이 Mia인 걸 알아채고 놀람, Krass 삽입",
+"de": "Krass, bist du das hinter mir?"
+},
+{
+"ko": "그만, 돌아보면 재미없어.",
+"de": "Hör auf, wenn du dich umdrehst, ist der Spaß weg."
+},
+{
+"ko": "돌아보면 안 된다고 장난치며 wenn 사용, Hör auf 삽입",
+"de": "Hör auf, wenn du dich umdrehst, ist der Spaß weg."
+},
+{
+"ko": "진짜? 나 이미 돌아봤어.",
+"de": "Ehrlich? Ich hab mich schon umgedreht."
+},
+{
+"ko": "이미 돌아봤다고 당황하며 Ehrlich? 삽입",
+"de": "Ehrlich? Ich hab mich schon umgedreht."
+},
+{
+"ko": "나 손 흔들고 있어.",
+"de": "Ich winke dir zu."
+},
+{
+"ko": "손을 흔든다고 수줍게 보냄",
+"de": "Ich winke dir zu."
+},
+{
+"ko": "그럼 커피 한 잔 더 시킬게.",
+"de": "Dann bestell ich noch einen Kaffee."
+},
+{
+"ko": "커피 한 잔 더 시키겠다고 다정하게",
+"de": "Dann bestell ich noch einen Kaffee."
+},
+{
+"ko": "숙제 오늘까지"
+},
+{
+"ko": "밤 11시. Lena 가 독일어 수업 숙제를 했냐고 묻는다"
+},
+{
+"ko": "숙제 다 했어?",
+"de": "Hast du die Hausaufgabe fertig?"
+},
+{
+"ko": "밤 11시에 바로 묻는 직설 채팅",
+"de": "Hast du die Hausaufgabe fertig?"
+},
+{
+"ko": "그거 다음 주잖아.",
+"de": "Die ist doch nächste Woche."
+},
+{
+"ko": "착각하고 답하는 중립 말",
+"de": "Die ist doch nächste Woche."
+},
+{
+"ko": "짧게 부정하는 걱정 섞인 한 줄",
+"de": "Nee."
+},
+{
+"ko": "그럼 언제?",
+"de": "Wann dann?"
+},
+{
+"ko": "당황하며 묻는 말",
+"de": "Wann dann?"
+},
+{
+"ko": "내일 아침.",
+"de": "Morgen früh."
+},
+{
+"ko": "장난스럽게 밝히는 반전",
+"de": "Morgen früh."
+},
+{
+"ko": "아직 아무것도 안 썼어!",
+"de": "Hab noch nichts geschrieben!"
+},
+{
+"ko": "현재완료로 놀라는 반응",
+"de": "Hab noch nichts geschrieben!"
+},
+{
+"ko": "주제는 ‘내 하루’야.",
+"de": "Thema ist „mein Tag“."
+},
+{
+"ko": "다정하게 알려 주는 말",
+"de": "Thema ist „mein Tag“."
+},
+{
+"ko": "내 하루 쓰기. 알겠어.",
+"de": "Mein Tag schreiben. Okay."
+},
+{
+"ko": "확인하는 짧은 답",
+"de": "Mein Tag schreiben. Okay."
+},
+{
+"ko": "써: 오늘은 숙제를 잊어버린 날.",
+"de": "Schreib: Heute hab ich die Hausaufgabe vergessen."
+},
+{
+"ko": "웃으며 제안하는 한 줄",
+"de": "Schreib: Heute hab ich die Hausaufgabe vergessen."
+},
+{
+"ko": "그건 쉽네, 사실이니까.",
+"de": "Das ist leicht, weil es stimmt."
+},
+{
+"ko": "weil로 웃으며 받아들이는 말",
+"de": "Das ist leicht, weil es stimmt."
+},
+{
+"ko": "함부르크 주말"
+},
+{
+"ko": "Jonas 와 주말 여행 계획. Jonas 는 계속 한 단어로만 답한다"
+},
+{
+"ko": "주말에 함부르크 가는데 너도 올래?",
+"de": "Wochenende nach Hamburg, kommst du mit?"
+},
+{
+"ko": "여행 계획을 신나게 제안",
+"de": "Wochenende nach Hamburg, kommst du mit?"
+},
+{
+"ko": "좋은 생각.",
+"de": "Gute Idee."
+},
+{
+"ko": "한 단어로 긍정, Gute Idee 그대로",
+"de": "Gute Idee."
+},
+{
+"ko": "기차 토요일 아침은 어때?",
+"de": "Zug Samstag früh, wie klingt das?"
+},
+{
+"ko": "기차 시간을 밝게 물어봄",
+"de": "Zug Samstag früh, wie klingt das?"
+},
+{
+"ko": "괜찮아.",
+"de": "Passt."
+},
+{
+"ko": "또 한 단어로 동의, Passt 그대로",
+"de": "Passt."
+},
+{
+"ko": "호텔은 싼 데가 좋아.",
+"de": "Hotel günstig ist besser."
+},
+{
+"ko": "호텔 조건을 짧게 말함",
+"de": "Hotel günstig ist besser."
+},
+{
+"ko": "다시 한 단어로만 답함",
+"de": "Ok."
+},
+{
+"ko": "그래서? 다른 말은 없어?",
+"de": "Na und? Sagst du sonst nichts?"
+},
+{
+"ko": "말이 없는 걸 짜증내며 Na und? 삽입",
+"de": "Na und? Sagst du sonst nichts?"
+},
+{
+"ko": "생선 빵: 가게 하나, 둘, 셋, 다 맛있어!",
+"de": "Fischbrötchen: Laden eins, zwei, drei, alle geil!"
+},
+{
+"ko": "갑자기 긴 메시지로 가게 목록을 흥분해서 보냄",
+"de": "Fischbrötchen: Laden eins, zwei, drei, alle geil!"
+},
+{
+"ko": "먹는 거면 갑자기 말이 많네?",
+"de": "Bei Essen redest du plötzlich viel, ne?"
+},
+{
+"ko": "음식 얘기엔 말이 많다고 웃으며 지적",
+"de": "Bei Essen redest du plötzlich viel, ne?"
+},
+{
+"ko": "시간 되면 다 보고 싶어.",
+"de": "Wenn Zeit ist, will ich alle sehen."
+},
+{
+"ko": "시간 되면 다 보고 싶다고 wenn으로 밝게",
+"de": "Wenn Zeit ist, will ich alle sehen."
+},
+{
+"ko": "너희 둘, 내일 뭐 해?"
+},
+{
+"ko": "파티에 초대했더니 Lena 와 Jonas 가 수상하게 거절한다"
+},
+{
+"ko": "야, 내일 저녁 내 집에서 파티야. 너희 둘 와?",
+"de": "Hey, morgen Abend Party bei mir. Kommt ihr beide?"
+},
+{
+"ko": "자연스럽게 초대",
+"de": "Hey, morgen Abend Party bei mir. Kommt ihr beide?"
+},
+{
+"ko": "미안, 안 돼. 이미 계획 있어.",
+"de": "Leider nicht. Ich hab schon Pläne."
+},
+{
+"ko": "직설적으로 짧게 거절",
+"de": "Leider nicht. Ich hab schon Pläne."
+},
+{
+"ko": "완전 멋질 거야! 친구들 많고 음악도 좋아. 그치?",
+"de": "Wird richtig geil! Viele Freunde, gute Musik. Oder?"
+},
+{
+"ko": "흥분해서 설득하며",
+"de": "Wird richtig geil! Viele Freunde, gute Musik. Oder?"
+},
+{
+"ko": "음, 나 자전거 고쳐야 해.",
+"de": "Na ja, ich muss mein Fahrrad reparieren."
+},
+{
+"ko": "어색한 변명",
+"de": "Na ja, ich muss mein Fahrrad reparieren."
+},
+{
+"ko": "저녁에? 말이 안 되잖아!",
+"de": "Am Abend? Das macht doch keinen Sinn!"
+},
+{
+"ko": "의심하며 놀람",
+"de": "Am Abend? Das macht doch keinen Sinn!"
+},
+{
+"ko": "나도 안 돼. 미안.",
+"de": "Ich auch nicht. Leider."
+},
+{
+"ko": "말수 적게 짧게 거절",
+"de": "Ich auch nicht. Leider."
+},
+{
+"ko": "맞아. 우리... 아, 각자 할 일 있어.",
+"de": "Genau. Wir haben... äh, jeder eigene Sachen."
+},
+{
+"ko": "말실수로 당황",
+"de": "Genau. Wir haben... äh, jeder eigene Sachen."
+},
+{
+"ko": "너희 둘 동시에? 완전 수상해!",
+"de": "Ihr beide gleichzeitig? Das ist total verdächtig!"
+},
+{
+"ko": "이상한 점 지적",
+"de": "Ihr beide gleichzeitig? Das ist total verdächtig!"
+},
+{
+"ko": "상관없어. 우리 안 가.",
+"de": "Egal. Wir kommen nicht."
+},
+{
+"ko": "짧게 잘라 말함",
+"de": "Egal. Wir kommen nicht."
+},
+{
+"ko": "알겠어, 아쉽다. 너희 꼭 같이 하고 싶었는데.",
+"de": "Okay, schade. Ich wollte euch unbedingt dabeihaben."
+},
+{
+"ko": "실망 표현",
+"de": "Okay, schade. Ich wollte euch unbedingt dabeihaben."
+},
+{
+"ko": "정말 미안해.",
+"de": "Tut mir wirklich leid."
+},
+{
+"ko": "부드럽게 사과",
+"de": "Tut mir wirklich leid."
+},
+{
+"ko": "알겠어, 우리 사귀어. 내일 데이트야.",
+"de": "Okay, wir sind ein Paar. Morgen Date."
+},
+{
+"ko": "관계 공개",
+"de": "Okay, wir sind ein Paar. Morgen Date."
+},
+{
+"ko": "진짜? 너희 둘이 사귀어? 언제부터?",
+"de": "Echt? Ihr zwei zusammen? Seit wann?"
+},
+{
+"ko": "이 주 됐어. 응.",
+"de": "Seit zwei Wochen. Ja."
+},
+{
+"ko": "조용히 확인",
+"de": "Seit zwei Wochen. Ja."
+},
+{
+"ko": "대박이네! 너희 축하해!",
+"de": "Das ist ja mega! Herzlichen Glückwunsch an euch!"
+},
+{
+"ko": "기쁨으로 축하",
+"de": "Das ist ja mega! Herzlichen Glückwunsch an euch!"
+},
+{
+"ko": "고마워. 파티는 빠질게.",
+"de": "Danke. Die Party lassen wir aber aus."
+},
+{
+"ko": "일요일의 유리병"
+},
+{
+"ko": "일요일 아침, 룸메이트 Felix 의 규칙표대로 유리병을 버리다가 이웃 Frau Becker 에게 걸린다"
+},
+{
+"ko": "실례합니다, 일요일에 유리병 버리는 건 금지예요!",
+"de": "Entschuldigung, aber Glas wegwerfen am Sonntag ist verboten!"
+},
+{
+"ko": "이웃이 규칙 위반을 지적하며 시작",
+"de": "Entschuldigung, aber Glas wegwerfen am Sonntag ist verboten!"
+},
+{
+"ko": "죄송합니다. 몰랐어요.",
+"de": "Tut mir leid. Ich wusste das nicht."
+},
+{
+"ko": "짧게 사과",
+"de": "Tut mir leid. Ich wusste das nicht."
+},
+{
+"ko": "병은 색깔별로 분리해야 해요!",
+"de": "Die Flaschen müssen nach Farbe getrennt sein!"
+},
+{
+"ko": "더 짜증내며 규칙 강조",
+"de": "Die Flaschen müssen nach Farbe getrennt sein!"
+},
+{
+"ko": "제 룸메이트가 그걸 위한 표가 있어요.",
+"de": "Mein Mitbewohner hat eine Tabelle dafür."
+},
+{
+"ko": "펠릭스 규칙 언급",
+"de": "Mein Mitbewohner hat eine Tabelle dafür."
+},
+{
+"ko": "아, 그렇군요. 그래도 일요일에?",
+"de": "Ach so. Und trotzdem sonntags?"
+},
+{
+"ko": "이해하면서도 의문",
+"de": "Ach so. Und trotzdem sonntags?"
+},
+{
+"ko": "그분이 아침 일찍은 괜찮다고 해요. 죄송해요.",
+"de": "Er sagt, früh am Morgen geht das. Entschuldigung."
+},
+{
+"ko": "정중히 설명",
+"de": "Er sagt, früh am Morgen geht das. Entschuldigung."
+},
+{
+"ko": "펠릭스요? 옆집 그 큰 청년?",
+"de": "Der Felix? Der große Junge von nebenan?"
+},
+{
+"ko": "네, 맞아요. 그분은 쓰레기 분리에 아주 엄격해요.",
+"de": "Ja, genau. Er ist sehr streng mit dem Müll."
+},
+{
+"ko": "확인",
+"de": "Ja, genau. Er ist sehr streng mit dem Müll."
+},
+{
+"ko": "잠깐! 초록 병은 초록 통에 넣어야 해!!",
+"de": "Halt! Die grüne Flasche gehört in den grünen Behälter!!"
+},
+{
+"ko": "뛰어나와 소리침",
+"de": "Halt! Die grüne Flasche gehört in den grünen Behälter!!"
+},
+{
+"ko": "놀라 소리",
+"de": "Was machen Sie denn hier?!"
+},
+{
+"ko": "규칙은 명확해요. 색깔별로 분리.",
+"de": "Die Regeln sind klar. Getrennt nach Farbe."
+},
+{
+"ko": "경직되게 주장",
+"de": "Die Regeln sind klar. Getrennt nach Farbe."
+},
+{
+"ko": "일요일 아침에 이렇게 시끄럽게? 진짜 미쳤네!",
+"de": "Am Sonntagmorgen so laut? Das ist doch verrückt!"
+},
+{
+"ko": "지적하며 한탄",
+"de": "Am Sonntagmorgen so laut? Das ist doch verrückt!"
+},
+{
+"ko": "펠릭스, 너 또 완전 오버하는구나.",
+"de": "Felix, du übertreibst mal wieder total."
+},
+{
+"ko": "웃으며 지적",
+"de": "Felix, du übertreibst mal wieder total."
+},
+{
+"ko": "죄송해요, 베커 부인. 그냥 도와주려 했어요.",
+"de": "Tut mir leid, Frau Becker. Ich wollte nur helfen."
+},
+{
+"ko": "당황하며 사과",
+"de": "Tut mir leid, Frau Becker. Ich wollte nur helfen."
+},
+{
+"ko": "분위기 풀어 제안",
+"de": "Wollen wir uns duzen? Dann ist es einfacher."
+},
+{
+"ko": "좋아요! 이해해 주셔서 감사해요.",
+"de": "Gerne! Danke fürs Verständnis."
+},
+{
+"ko": "수락하며",
+"de": "Gerne! Danke fürs Verständnis."
+},
+{
+"ko": "방 보러 왔어요"
+},
+{
+"ko": "Felix 와 함께 새 WG 방을 보러 간다. 집주인은 Sie, 방은 기대와 다르다"
+},
+{
+"ko": "정중하게",
+"de": "Guten Tag. Kommen Sie bitte rein."
+},
+{
+"ko": "안녕하세요. 방이 밝네요.",
+"de": "Guten Tag. Das Zimmer ist hell."
+},
+{
+"ko": "Sie로 인사하며",
+"de": "Guten Tag. Das Zimmer ist hell."
+},
+{
+"ko": "이 방은 창이 커요.",
+"de": "Das Zimmer hat ein großes Fenster."
+},
+{
+"ko": "밝게 소개하며",
+"de": "Das Zimmer hat ein großes Fenster."
+},
+{
+"ko": "부엌은 어디예요?",
+"de": "Wo ist die Küche?"
+},
+{
+"ko": "부엌은 같이 써요.",
+"de": "Die Küche nutzen wir zusammen."
+},
+{
+"ko": "wir·Sie 넣어 정중하게",
+"de": "Die Küche nutzen wir zusammen."
+},
+{
+"ko": "월세는 얼마예요?",
+"de": "Wie hoch ist die Miete?"
+},
+{
+"ko": "정중하게 물어보며",
+"de": "Wie hoch ist die Miete?"
+},
+{
+"ko": "어! 발코니에 거위 두 마리!",
+"de": "Oh! Zwei Gänse auf dem Balkon!"
+},
+{
+"ko": "뭐, 이웃 거위가 매일 와요.",
+"de": "Na ja, die Nachbarsgänse kommen jeden Tag."
+},
+{
+"ko": "담담하게",
+"de": "Na ja, die Nachbarsgänse kommen jeden Tag."
+},
+{
+"ko": "분리수거 규칙에 거위도 있어요?",
+"de": "Stehen Gänse in den Müllregeln?"
+},
+{
+"ko": "거위가 작은 방보다 커. 하하.",
+"de": "Die Gänse sind größer als das kleine Zimmer. Haha."
+},
+{
+"ko": "사실은 그래서 월세가 싸요.",
+"de": "Eigentlich ist die Miete deshalb billiger."
+},
+{
+"ko": "그럼 이 방으로 할게요.",
+"de": "Dann nehmen wir das Zimmer."
+},
+{
+"ko": "밝게 결정하며",
+"de": "Dann nehmen wir das Zimmer."
+},
+{
+"ko": "계산은 누가"
+},
+{
+"ko": "Mia 와 첫 식당 데이트. 웨이터는 Sie 로 말하고, 계산할 때 둘이 서로 내겠다고 한다"
+},
+{
+"ko": "무엇을 드시겠습니까?",
+"de": "Was möchten Sie bestellen?"
+},
+{
+"ko": "웨이터가 Sie로 정중히 주문 물음",
+"de": "Was möchten Sie bestellen?"
+},
+{
+"ko": "파스타로 부탁드려요.",
+"de": "Ich hätte gern die Pasta, bitte."
+},
+{
+"ko": "Sie로 파스타 주문",
+"de": "Ich hätte gern die Pasta, bitte."
+},
+{
+"ko": "나도 같은 걸로.",
+"de": "Ich nehm das Gleiche."
+},
+{
+"ko": "같은 걸로 하겠다고 밝게",
+"de": "Ich nehm das Gleiche."
+},
+{
+"ko": "오늘 왜 이렇게 긴장해?",
+"de": "Warum bist du heute so nervös?"
+},
+{
+"ko": "긴장한 이유 장난스럽게 물음",
+"de": "Warum bist du heute so nervös?"
+},
+{
+"ko": "첫 데이트라서 그래.",
+"de": "Weil es unser erstes Date ist."
+},
+{
+"ko": "첫 데이트라고 수줍게 인정",
+"de": "Weil es unser erstes Date ist."
+},
+{
+"ko": "데이트라고 말한 건 처음이네.",
+"de": "Date hast du zum ersten Mal gesagt."
+},
+{
+"ko": "데이트라고 한 게 처음이라고 수줍게",
+"de": "Date hast du zum ersten Mal gesagt."
+},
+{
+"ko": "같이 내실까요, 따로 내실까요?",
+"de": "Zusammen oder getrennt?"
+},
+{
+"ko": "계산 방식 물으며 표현 그대로",
+"de": "Zusammen oder getrennt?"
+},
+{
+"ko": "내가 낼게.",
+"de": "Ich zahl die Rechnung."
+},
+{
+"ko": "내가 내겠다고 신나게",
+"de": "Ich zahl die Rechnung."
+},
+{
+"ko": "절대 안 돼. 나 이미 냈어.",
+"de": "Auf keinen Fall. Ich hab schon gezahlt."
+},
+{
+"ko": "이미 계산했다고 장난치며 Auf keinen Fall 삽입",
+"de": "Auf keinen Fall. Ich hab schon gezahlt."
+},
+{
+"ko": "언제 냈어?",
+"de": "Wann denn?"
+},
+{
+"ko": "언제 냈냐고 놀람",
+"de": "Wann denn?"
+},
+{
+"ko": "화장실 가는 척하고 냈어. 팁은 됐고, 다음엔 네가.",
+"de": "Als ich auf Toilette war. Stimmt so, nächstes Mal du."
+},
+{
+"ko": "화장실 핑계로 냈다고 하고 다음엔 네가 내라고 수줍게, Stimmt so 삽입",
+"de": "Als ich auf Toilette war. Stimmt so, nächstes Mal du."
+},
+{
+"ko": "그럼 다음 데이트 약속이네.",
+"de": "Dann ist das nächste Date fest."
+},
+{
+"ko": "다음 데이트라고 웃으며 다정하게",
+"de": "Dann ist das nächste Date fest."
+},
+{
+"ko": "둘이 먹을 열두 개"
+},
+{
+"ko": "Jonas 와 빵집에서 브레첼 두 개를 주문하려다 「zwölf」라고 말해 버린다"
+},
+{
+"ko": "안녕하세요! 무엇을 드릴까요?",
+"de": "Guten Tag! Was darf ich Ihnen bringen?"
+},
+{
+"ko": "가게 인사로 시작",
+"de": "Guten Tag! Was darf ich Ihnen bringen?"
+},
+{
+"ko": "안녕하세요, 저희 프레첼 주문하고 싶어요.",
+"de": "Hallo, wir möchten gerne Brezeln."
+},
+{
+"ko": "주문 시작",
+"de": "Hallo, wir möchten gerne Brezeln."
+},
+{
+"ko": "두 개. 큰 걸로.",
+"de": "Zwei. Die großen."
+},
+{
+"ko": "짧게 말함",
+"de": "Zwei. Die großen."
+},
+{
+"ko": "네, 맞아요. 프레첼 두 개 주세요.",
+"de": "Ja, genau. Zwei Brezeln bitte."
+},
+{
+"ko": "정중히 확인",
+"de": "Ja, genau. Zwei Brezeln bitte."
+},
+{
+"ko": "네. 같이 계산할까요, 따로요?",
+"de": "Gerne. Zusammen oder getrennt?"
+},
+{
+"ko": "열두 개! 아, 두 개요.",
+"de": "Zwölf! Äh, ich meine zwei."
+},
+{
+"ko": "숫자 착각",
+"de": "Zwölf! Äh, ich meine zwei."
+},
+{
+"ko": "열두 개요? 프레첼이 엄청 많네요!",
+"de": "Zwölf? Das sind aber viele Brezeln!"
+},
+{
+"ko": "밝게 반응",
+"de": "Zwölf? Das sind aber viele Brezeln!"
+},
+{
+"ko": "아니요, 두 개요. 죄송해요, 말실수했어요.",
+"de": "Nein, zwei. Tut mir leid, ich habe mich versprochen."
+},
+{
+"ko": "정정",
+"de": "Nein, zwei. Tut mir leid, ich habe mich versprochen."
+},
+{
+"ko": "나 혼자 열두 개. 괜찮아.",
+"de": "Zwölf für mich. Klingt gut."
+},
+{
+"ko": "장난치며",
+"de": "Zwölf für mich. Klingt gut."
+},
+{
+"ko": "너 한 번에 열두 개 먹지도 않아!",
+"de": "Du isst doch nicht zwölf auf einmal!"
+},
+{
+"ko": "지적",
+"de": "Du isst doch nicht zwölf auf einmal!"
+},
+{
+"ko": "오늘은 그럴지도.",
+"de": "Heute vielleicht."
+},
+{
+"ko": "그럼 두 개요. 현금인가요, 카드인가요?",
+"de": "Also zwei. Bar oder mit Karte?"
+},
+{
+"ko": "결제 질문",
+"de": "Also zwei. Bar oder mit Karte?"
+},
+{
+"ko": "요나스가 낼 거지, 응?",
+"de": "Jonas zahlt das, oder?"
+},
+{
+"ko": "놀리며",
+"de": "Jonas zahlt das, oder?"
+},
+{
+"ko": "같이 계산할까요, 따로요?",
+"de": "Zusammen oder getrennt?"
+},
+{
+"ko": "다시 확인",
+"de": "Zusammen oder getrennt?"
+},
+{
+"ko": "같이요. 고마워요.",
+"de": "Zusammen. Danke."
+},
+{
+"ko": "병이 안 들어가요"
+},
+{
+"ko": "슈퍼마켓 빈 병 반환기 앞. 기계가 병을 계속 뱉어 내고 직원과 Lena 가 끼어든다"
+},
+{
+"ko": "빈 병 반환기가 안 돼.",
+"de": "Der Pfandautomat funktioniert nicht."
+},
+{
+"ko": "라벨을 위로 넣어 봐.",
+"de": "Versuch das Etikett nach oben."
+},
+{
+"ko": "담담하게 조언하며",
+"de": "Versuch das Etikett nach oben."
+},
+{
+"ko": "그래도 다시 나와.",
+"de": "Kommt trotzdem wieder raus."
+},
+{
+"ko": "저기요, 도와드릴까요?",
+"de": "Entschuldigung, kann ich Ihnen helfen?"
+},
+{
+"ko": "Sie로 정중하게",
+"de": "Entschuldigung, kann ich Ihnen helfen?"
+},
+{
+"ko": "이 병이 안 들어가요.",
+"de": "Diese Flasche geht nicht rein."
+},
+{
+"ko": "Sie로 설명하며",
+"de": "Diese Flasche geht nicht rein."
+},
+{
+"ko": "이 병은 여기서 산 게 아니에요.",
+"de": "Die Flasche ist nicht von hier."
+},
+{
+"ko": "우리 집 병은 다 여기서 산 거야.",
+"de": "Alle unsere Flaschen sind von hier."
+},
+{
+"ko": "wir 넣어 끼어들며",
+"de": "Alle unsere Flaschen sind von hier."
+},
+{
+"ko": "그럴 리가 없어. 기계가 꽉 찼어요.",
+"de": "Das gibt's doch nicht. Der Automat ist voll."
+},
+{
+"ko": "우리가 비우는 동안 병이 우르르 쏟아져요.",
+"de": "Die Flaschen fallen alle raus, während wir leeren."
+},
+{
+"ko": "다 같이 주워 담아. 하하.",
+"de": "Wir sammeln sie alle ein. Haha."
+},
+{
+"ko": "영수증을 손으로 써 드릴게요.",
+"de": "Ich schreibe den Bon für die Kasse."
+},
+{
+"ko": "다행히 오늘 커피값 벌었어.",
+"de": "Zum Glück Kaffeegeld verdient."
+},
+{
+"ko": "약국에서"
+},
+{
+"ko": "약국. 목이 아픈 학습자가 증상을 설명하다 단어를 헷갈린다"
+},
+{
+"ko": "안녕하세요, 무엇을 도와드릴까요?",
+"de": "Guten Tag, wie kann ich Ihnen helfen?"
+},
+{
+"ko": "약사가 Sie로 인사하며 도움 물음, Guten Tag 삽입",
+"de": "Guten Tag, wie kann ich Ihnen helfen?"
+},
+{
+"ko": "목이 아파요.",
+"de": "Ich habe Halsschmerzen."
+},
+{
+"ko": "목이 아프다고 슬프게",
+"de": "Ich habe Halsschmerzen."
+},
+{
+"ko": "언제부터 아프셨나요?",
+"de": "Seit wann haben Sie die Schmerzen?"
+},
+{
+"ko": "언제부터인지 정중히 물음",
+"de": "Seit wann haben Sie die Schmerzen?"
+},
+{
+"ko": "어제부터요.",
+"de": "Seit gestern."
+},
+{
+"ko": "어제부터라고 현재완료 느낌으로 슬프게",
+"de": "Seit gestern."
+},
+{
+"ko": "열도 있으신가요?",
+"de": "Haben Sie auch Fieber?"
+},
+{
+"ko": "열 있는지 물음",
+"de": "Haben Sie auch Fieber?"
+},
+{
+"ko": "아니요, 그런데 아침에 조금 높았어요.",
+"de": "Nein, aber morgens war es etwas höher."
+},
+{
+"ko": "열은 없고 아침에 조금 높았다고",
+"de": "Nein, aber morgens war es etwas höher."
+},
+{
+"ko": "배가 아파요... 아니, 목이요.",
+"de": "Mein Bauch tut weh... nein, mein Hals."
+},
+{
+"ko": "배와 목을 섞어 당황하며 말함",
+"de": "Mein Bauch tut weh... nein, mein Hals."
+},
+{
+"ko": "네? 배요, 목이요?",
+"de": "Wie bitte? Bauch oder Hals?"
+},
+{
+"ko": "배인지 목인지 되물으며 Wie bitte? 삽입",
+"de": "Wie bitte? Bauch oder Hals?"
+},
+{
+"ko": "목이요, 여기요. 다시 한 번: 목 아픔.",
+"de": "Der Hals, hier. Noch einmal, bitte: Halsschmerzen."
+},
+{
+"ko": "목을 가리키며 고치고 Noch einmal, bitte 삽입",
+"de": "Der Hals, hier. Noch einmal, bitte: Halsschmerzen."
+},
+{
+"ko": "사탕형 약을 하루 두 번 드시고 따뜻한 차를 드세요.",
+"de": "Nehmen Sie die Tablette zweimal am Tag und trinken Sie warmen Tee."
+},
+{
+"ko": "하루 두 번 약과 따뜻한 차 권함",
+"de": "Nehmen Sie die Tablette zweimal am Tag und trinken Sie warmen Tee."
+},
+{
+"ko": "처방전이 필요한가요?",
+"de": "Brauche ich ein Rezept?"
+},
+{
+"ko": "처방전 필요한지 정중히 물음",
+"de": "Brauche ich ein Rezept?"
+},
+{
+"ko": "아니요, 필요 없어요. 빨리 나으세요!",
+"de": "Nein, das brauchen Sie nicht. Gute Besserung!"
+},
+{
+"ko": "필요 없다며 빨리 나으라고 다정히",
+"de": "Nein, das brauchen Sie nicht. Gute Besserung!"
+},
+{
+"ko": "정확하게 늦어"
+},
+{
+"ko": "Lena 와 자전거를 싣고 기차에 탔는데, 검표원이 승차권을 보더니 문제가 하나가 아니라고 한다"
+},
+{
+"ko": "안녕하세요! 승차권 보여 주세요.",
+"de": "Guten Tag! Die Fahrkarten bitte."
+},
+{
+"ko": "검표 시작",
+"de": "Guten Tag! Die Fahrkarten bitte."
+},
+{
+"ko": "여기요. 저희 베를린으로 가요.",
+"de": "Hier, bitte. Wir fahren nach Berlin."
+},
+{
+"ko": "정중히 제시",
+"de": "Hier, bitte. Wir fahren nach Berlin."
+},
+{
+"ko": "자전거는 추가 표가 필요해요.",
+"de": "Das Fahrrad braucht eine Extra-Karte."
+},
+{
+"ko": "경직되게 지적",
+"de": "Das Fahrrad braucht eine Extra-Karte."
+},
+{
+"ko": "우리 정시야. 그거면 되지, 응?",
+"de": "Wir sind pünktlich. Das reicht doch, oder?"
+},
+{
+"ko": "직설적으로 밝게",
+"de": "Wir sind pünktlich. Das reicht doch, oder?"
+},
+{
+"ko": "아니요. 그리고 표는 한 명만 가능해요.",
+"de": "Nein. Und die Karte ist nur für eine Person."
+},
+{
+"ko": "아 망, 저희 그걸 몰랐어요.",
+"de": "Oh Mann, wir haben das nicht gewusst."
+},
+{
+"ko": "당황",
+"de": "Oh Mann, wir haben das nicht gewusst."
+},
+{
+"ko": "자전거도 잘못된 칸에 있어요.",
+"de": "Das Fahrrad steht auch im falschen Wagen."
+},
+{
+"ko": "추가 문제",
+"de": "Das Fahrrad steht auch im falschen Wagen."
+},
+{
+"ko": "근데 우리 정확히 정시에 도착했어!",
+"de": "Aber wir sind genau pünktlich angekommen!"
+},
+{
+"ko": "밝게 강조",
+"de": "Aber wir sind genau pünktlich angekommen!"
+},
+{
+"ko": "문제: 자전거 표 없고, 잘못된 칸, 그리고 표가 만료됐어요.",
+"de": "Probleme: keine Fahrradkarte, falscher Wagen, und die Karte ist abgelaufen."
+},
+{
+"ko": "여러 문제 지적",
+"de": "Probleme: keine Fahrradkarte, falscher Wagen, und die Karte ist abgelaufen."
+},
+{
+"ko": "아 망, 한 번에 세 가지나!",
+"de": "Oh Mann, das sind ja drei Sachen auf einmal!"
+},
+{
+"ko": "표는... 아직 유효한 줄 알았어.",
+"de": "Die Karte... ich dachte, die gilt noch."
+},
+{
+"ko": "당황하며 인정",
+"de": "Die Karte... ich dachte, die gilt noch."
+},
+{
+"ko": "다음엔 더 잘 계획하세요.",
+"de": "Nächstes Mal besser planen."
+},
+{
+"ko": "재미있게",
+"de": "Nächstes Mal besser planen."
+},
+{
+"ko": "지금 벌금 내야 해요?",
+"de": "Müssen wir jetzt Strafe zahlen?"
+},
+{
+"ko": "아니요, 이번엔 경고만 할게요. 안녕히 가세요.",
+"de": "Nein, diesmal nur eine Warnung. Guten Tag."
+},
+{
+"ko": "그래도 우린 정시로 남을 거야.",
+"de": "Wir bleiben trotzdem pünktlich."
+},
+{
+"ko": "직설적으로",
+"de": "Wir bleiben trotzdem pünktlich."
+},
+{
+"ko": "네 자전거가 항상 난리야, 레나.",
+"de": "Dein Fahrrad macht immer Chaos, Lena."
+},
+{
+"ko": "검표원"
+},
+{
+"ko": "지역 열차. 검표원이 오자 학습자가 앱 표를 못 찾는다"
+},
+{
+"ko": "표 보여 주세요.",
+"de": "Die Fahrkarte, bitte. Zeigen Sie sie."
+},
+{
+"ko": "Sie로 단호하게",
+"de": "Die Fahrkarte, bitte. Zeigen Sie sie."
+},
+{
+"ko": "잠깐만, 앱에 있어.",
+"de": "Moment mal, sie ist in der App."
+},
+{
+"ko": "앱이 로딩만 돼.",
+"de": "Die App lädt nur."
+},
+{
+"ko": "걱정하며",
+"de": "Die App lädt nur."
+},
+{
+"ko": "와이파이 켜.",
+"de": "Wlan an."
+},
+{
+"ko": "짧게 조언하며",
+"de": "Wlan an."
+},
+{
+"ko": "신분증도 보여 주실 수 있어요?",
+"de": "Können Sie auch den Ausweis zeigen?"
+},
+{
+"ko": "여기 신분증이에요. 표는 분명히 샀어요.",
+"de": "Hier ist der Ausweis. Ich hab das Ticket gekauft."
+},
+{
+"ko": "시간이 없어요. 다음 역에서 내려야 할 수도 있어요.",
+"de": "Keine Zeit. Vielleicht müssen Sie an der nächsten Station aussteigen."
+},
+{
+"ko": "내 휴대폰으로 둘 표 같이 샀어.",
+"de": "Hab beide Tickets auf meinem Handy gekauft."
+},
+{
+"ko": "둘 다 유효해요. 미안합니다.",
+"de": "Beide sind gültig. Entschuldigung."
+},
+{
+"ko": "왜 진작 말 안 했어?",
+"de": "Warum sagst du das nicht früher?"
+},
+{
+"ko": "따지며",
+"de": "Warum sagst du das nicht früher?"
+},
+{
+"ko": "네가 안 물어봤잖아.",
+"de": "Du hast nicht gefragt."
+},
+{
+"ko": "웃으며 짧게",
+"de": "Du hast nicht gefragt."
+},
+{
+"ko": "다행히 다 괜찮아요. 좋은 여행 되세요.",
+"de": "Zum Glück alles gut. Gute Reise."
+},
+{
+"ko": "시급 면접"
+},
+{
+"ko": "Mia 가 일하는 카페의 사장이 학습자를 아르바이트로 면접 본다. 사장은 Sie 로 시작한다"
+},
+{
+"ko": "안녕하세요. 앉으세요.",
+"de": "Guten Tag. Bitte setzen Sie sich."
+},
+{
+"ko": "안녕하세요. 감사합니다.",
+"de": "Guten Tag. Danke."
+},
+{
+"ko": "카페 경험이 있으신가요?",
+"de": "Haben Sie Erfahrung im Café?"
+},
+{
+"ko": "단호하게 물어보며",
+"de": "Haben Sie Erfahrung im Café?"
+},
+{
+"ko": "한 번 거품 만들어 봤어요.",
+"de": "Ich hab einmal Schaum gemacht."
+},
+{
+"ko": "현재완료로 당황스럽게",
+"de": "Ich hab einmal Schaum gemacht."
+},
+{
+"ko": "그리고 카운터를 거품으로 덮었지.",
+"de": "Und den Tresen mit Schaum bedeckt."
+},
+{
+"ko": "장난스럽게 끼어들며",
+"de": "Und den Tresen mit Schaum bedeckt."
+},
+{
+"ko": "주말에 일할 수 있으신가요?",
+"de": "Können Sie am Wochenende arbeiten?"
+},
+{
+"ko": "토요일, 일요일 다 되고 시간도 많아요.",
+"de": "Samstag, Sonntag, viele Stunden ok."
+},
+{
+"ko": "밝게 답하며",
+"de": "Samstag, Sonntag, viele Stunden ok."
+},
+{
+"ko": "언제 시작할 수 있으신가요?",
+"de": "Wann können Sie anfangen?"
+},
+{
+"ko": "내일도 돼요.",
+"de": "Morgen auch."
+},
+{
+"ko": "미아가 이미 추천해서 합격이에요.",
+"de": "Mia hat Sie schon empfohlen. Der Job ist Ihrer."
+},
+{
+"ko": "좋아요. 안녕!",
+"de": "Gerne. Hallo!"
+},
+{
+"ko": "du로 처음 인사하며",
+"de": "Gerne. Hallo!"
+},
+{
+"ko": "첫 근무는 거품 청소야.",
+"de": "Erste Schicht: Schaum putzen."
+},
+{
+"ko": "나를 떠난 적 없는 브레첼"
+},
+{
+"ko": "지하 공연장, Mia 의 밴드가 신곡을 소개하는데 노래 주인공이 옆에 서 있는 Jonas 같다"
+},
+{
+"ko": "여기 지하 공연 진짜 대박이야.",
+"de": "Das Konzert hier unten ist schon krass."
+},
+{
+"ko": "장소 분위기 시작",
+"de": "Das Konzert hier unten ist schon krass."
+},
+{
+"ko": "응. 미아가 오늘 연주해.",
+"de": "Ja. Mia spielt heute."
+},
+{
+"ko": "그녀가 소개할 새 곡 아이디어가 있어.",
+"de": "Sie hat eine neue Song-Idee, die sie vorstellen will."
+},
+{
+"ko": "관계문으로 설명",
+"de": "Sie hat eine neue Song-Idee, die sie vorstellen will."
+},
+{
+"ko": "브레첼에 관한 거 아니면 좋겠어.",
+"de": "Hoffentlich nicht über Brezeln."
+},
+{
+"ko": "안녕 얘들아! 다음 곡은 ‘떠나지 않은 브레첼’이야.",
+"de": "Hallo Leute! Der nächste Song heißt „Der Brezel, der nie wegging“."
+},
+{
+"ko": "흥분해서 소개",
+"de": "Hallo Leute! Der nächste Song heißt „Der Brezel, der nie wegging“."
+},
+{
+"ko": "잠깐, 그거 완전 요나스 같잖아!",
+"de": "Moment mal, das klingt total nach Jonas!"
+},
+{
+"ko": "몰라. 난 그냥 여기 서 있어.",
+"de": "Keine Ahnung. Ich steh nur hier."
+},
+{
+"ko": "노래 속 남자는 크고 항상 브레첼을 먹어. 귀엽지?",
+"de": "Der Typ im Song ist groß und isst immer Brezeln. Süß, oder?"
+},
+{
+"ko": "부드럽게 설명",
+"de": "Der Typ im Song ist groß und isst immer Brezeln. Süß, oder?"
+},
+{
+"ko": "그게 요나스가 아니면 난 안 믿을 거야.",
+"de": "Wenn das nicht Jonas wäre, würde ich es nicht glauben."
+},
+{
+"ko": "접속법 II로 놀림",
+"de": "Wenn das nicht Jonas wäre, würde ich es nicht glauben."
+},
+{
+"ko": "네가 바로 알아차린 거 대박이야.",
+"de": "Krass, dass du das sofort merkst."
+},
+{
+"ko": "미아, 그 노래 진짜 그에 관한 거야?!",
+"de": "Mia, ist der Song wirklich über ihn?!"
+},
+{
+"ko": "소리치며",
+"de": "Mia, ist der Song wirklich über ihn?!"
+},
+{
+"ko": "응. 그녀가 나를 위해 썼어.",
+"de": "Ja. Sie hat ihn für mich geschrieben."
+},
+{
+"ko": "완전 귀엽잖아! 너는 말을 안 하잖아!",
+"de": "Das ist ja total süß! Du sagst ja nie was!"
+},
+{
+"ko": "내가 그녀를 좋아해서. 그냥.",
+"de": "Weil ich sie mag. Einfach so."
+},
+{
+"ko": "네가 오늘 듣길 바랐어.",
+"de": "Ich wollte, dass du es heute hörst."
+},
+{
+"ko": "너희 둘 진짜 대박이다. 진짜로.",
+"de": "Ihr zwei seid ja krass. Echt jetzt."
+},
+{
+"ko": "규칙은 규칙이죠"
+},
+{
+"ko": "Felix 가 색깔별로 정리한 서류를 들고 구청에 전입 신고를 하러 갔는데 컴퓨터가 꺼진다"
+},
+{
+"ko": "안녕하세요. 전입 신고하시려는 거죠?",
+"de": "Guten Tag. Sie möchten sich anmelden?"
+},
+{
+"ko": "공식 시작",
+"de": "Guten Tag. Sie möchten sich anmelden?"
+},
+{
+"ko": "네, 부탁해요. 제 룸메이트가 서류를 가져왔어요.",
+"de": "Ja, bitte. Mein Mitbewohner hat die Unterlagen dabei."
+},
+{
+"ko": "정중히",
+"de": "Ja, bitte. Mein Mitbewohner hat die Unterlagen dabei."
+},
+{
+"ko": "필요하신 서류는 여기 앞에 있어요.",
+"de": "Die Papiere, die Sie brauchen, liegen hier vor."
+},
+{
+"ko": "관계문으로 확인",
+"de": "Die Papiere, die Sie brauchen, liegen hier vor."
+},
+{
+"ko": "전부 색깔별로 정리했어요. 초록은 계약서용.",
+"de": "Alles nach Farbe sortiert. Grün für den Vertrag."
+},
+{
+"ko": "밝게 규칙 자랑",
+"de": "Alles nach Farbe sortiert. Grün für den Vertrag."
+},
+{
+"ko": "유감이지만 이전 세입자의 신고 확인서가 없어요.",
+"de": "Leider fehlt die Meldebescheinigung vom Vormieter."
+},
+{
+"ko": "중립적으로",
+"de": "Leider fehlt die Meldebescheinigung vom Vormieter."
+},
+{
+"ko": "파란 폴더에 있어요. 맨 위에.",
+"de": "Die liegt im blauen Ordner. Ganz oben."
+},
+{
+"ko": "펠릭스, 너 또 색깔로 오버하는구나.",
+"de": "Felix, du übertreibst mit den Farben mal wieder."
+},
+{
+"ko": "잠깐... 컴퓨터가 방금 꺼졌어요.",
+"de": "Moment... der Computer ist gerade ausgegangen."
+},
+{
+"ko": "뭐?! 모든 데이터가 저장돼 있어야 하잖아요!",
+"de": "Was?! Alle Daten müssen doch gespeichert sein!"
+},
+{
+"ko": "소리침",
+"de": "Was?! Alle Daten müssen doch gespeichert sein!"
+},
+{
+"ko": "문제없어요. 다시 켤게요.",
+"de": "Kein Problem. Wir starten ihn neu."
+},
+{
+"ko": "정중히 진정",
+"de": "Kein Problem. Wir starten ihn neu."
+},
+{
+"ko": "컴퓨터가 안 꺼졌으면 벌써 끝났을 텐데.",
+"de": "Wenn der Computer nicht ausginge, wären wir schon fertig."
+},
+{
+"ko": "접속법 II로 재미있게",
+"de": "Wenn der Computer nicht ausginge, wären wir schon fertig."
+},
+{
+"ko": "다시 켜지면 신고가 처리될 거예요.",
+"de": "Die Anmeldung wird bearbeitet, sobald er wieder läuft."
+},
+{
+"ko": "수동으로 설명",
+"de": "Die Anmeldung wird bearbeitet, sobald er wieder läuft."
+},
+{
+"ko": "규칙은 규칙이죠. 색깔이 항상 도와줘요.",
+"de": "Die Regeln sind Regeln. Farben helfen immer."
+},
+{
+"ko": "짜증",
+"de": "Die Regeln sind Regeln. Farben helfen immer."
+},
+{
+"ko": "유감이지만 오늘은 더 걸려요.",
+"de": "Leider dauert es heute länger."
+},
+{
+"ko": "경직",
+"de": "Leider dauert es heute länger."
+},
+{
+"ko": "네 폴더가 컴퓨터를 충격에 빠뜨렸구나, 펠릭스.",
+"de": "Deine Ordner haben den Computer geschockt, Felix."
+},
+{
+"ko": "다음엔 색깔을 덜 가져올게.",
+"de": "Nächstes Mal nehme ich weniger Farben mit."
+},
+{
+"ko": "거의 음악"
+},
+{
+"ko": "문 닫기 직전 카페, 테이블을 두드리던 학습자에게 Mia 가 먼저 말을 건다"
+},
+{
+"ko": "있잖아, 네가 테이블에 두드리는 리듬이 거의 음악이야.",
+"de": "Sag mal, der Rhythmus, den du auf den Tisch trommelst, ist fast Musik."
+},
+{
+"ko": "아, 창피해. 누가 듣고 있는 줄 몰랐어.",
+"de": "Oh, das ist mir peinlich. Ich hab nicht gemerkt, dass jemand zuhört."
+},
+{
+"ko": "괜찮아. 난 드러머라서 그런 게 눈에 띄어.",
+"de": "Kein Stress. Ich bin Drummerin, deshalb fällt mir sowas auf."
+},
+{
+"ko": "재미있게 설명",
+"de": "Kein Stress. Ich bin Drummerin, deshalb fällt mir sowas auf."
+},
+{
+"ko": "진짜? 너 드럼 쳐?",
+"de": "Echt? Du spielst Schlagzeug?"
+},
+{
+"ko": "응. 그리고 네 비트 나쁘지 않아. 음, 거의.",
+"de": "Ja. Und dein Beat ist gar nicht schlecht. Na ja, fast."
+},
+{
+"ko": "거의? 그거 대박이네.",
+"de": "Fast? Das ist ja krass."
+},
+{
+"ko": "네가 여기 더 자주 오면 몇 가지 트릭 알려줄 텐데.",
+"de": "Wenn du öfter hier wärst, würde ich dir ein paar Tricks zeigen."
+},
+{
+"ko": "접속법 II로 제안",
+"de": "Wenn du öfter hier wärst, würde ich dir ein paar Tricks zeigen."
+},
+{
+"ko": "잠깐, 너 여기서 바리스타로 일하지, 응?",
+"de": "Moment mal, du arbeitest hier als Barista, oder?"
+},
+{
+"ko": "흥분",
+"de": "Moment mal, du arbeitest hier als Barista, oder?"
+},
+{
+"ko": "맞아. 그리고 나 곧 문 닫아. 너는 끝까지 두드리네.",
+"de": "Genau. Und ich schließe gleich. Du trommelst bis zum Schluss."
+},
+{
+"ko": "창피해. 그럼 나 갈게.",
+"de": "Das ist mir peinlich. Ich geh dann mal."
+},
+{
+"ko": "기다려. 네가 만드는 리듬이 어떤 곡을 생각나게 해.",
+"de": "Warte. Der Rhythmus, den du machst, erinnert mich an einen Song."
+},
+{
+"ko": "관계문으로",
+"de": "Warte. Der Rhythmus, den du machst, erinnert mich an einen Song."
+},
+{
+"ko": "진짜? 어떤 곡?",
+"de": "Echt? Welchen?"
+},
+{
+"ko": "내가 직접 쓴 곡. 네가 somehow 귀여워서.",
+"de": "Einen, den ich selbst geschrieben hab. Weil du irgendwie süß bist."
+},
+{
+"ko": "그거... 대박이다. 네가 그렇게 생각하는 줄 몰랐어.",
+"de": "Das ist... krass. Ich wusste nicht, dass du so denkst."
+},
+{
+"ko": "음, 이제 알겠지. 또 들러.",
+"de": "Na ja, jetzt weißt du es. Komm mal wieder vorbei."
+},
+{
+"ko": "나쁘지 않았어요"
+},
+{
+"ko": "첫 발표 뒤 상사가 「나쁘지 않았다」고만 했다. 걱정이 된 학습자가 동료 Jonas 에게 묻는다"
+},
+{
+"ko": "상사가 나쁘지 않았다고만 했어.",
+"de": "Der Chef hat nur gesagt, dass es nicht schlecht war."
+},
+{
+"ko": "걱정하며 시작",
+"de": "Der Chef hat nur gesagt, dass es nicht schlecht war."
+},
+{
+"ko": "그렇지. 그 사람은 항상 그렇게 말해.",
+"de": "Klar. Das sagt er immer."
+},
+{
+"ko": "진짜? 난 그가 발표를 싫어하는 줄 알았어.",
+"de": "Ernsthaft? Ich dachte, er hasst die Präsentation."
+},
+{
+"ko": "잠깐. 네가 한 발표는 괜찮았어.",
+"de": "Moment mal. Die Präsentation, die du gehalten hast, war okay."
+},
+{
+"ko": "관계문으로 놀람",
+"de": "Moment mal. Die Präsentation, die du gehalten hast, war okay."
+},
+{
+"ko": "근데 그는 좋은 말을 하나도 안 했어.",
+"de": "Aber er hat nichts Nettes gesagt."
+},
+{
+"ko": "몰라. 나한테도 똑같았어.",
+"de": "Keine Ahnung. Bei mir war es genauso."
+},
+{
+"ko": "그럼 난 아마 떨어진 거야.",
+"de": "Dann bin ich wohl durchgefallen."
+},
+{
+"ko": "그가 널 해고할 거면 더 말했을 거야.",
+"de": "Wenn er dich feuern würde, hätte er mehr gesagt."
+},
+{
+"ko": "진짜? 네가 보기에 좋았다고?",
+"de": "Ernsthaft? Du denkst, es war gut?"
+},
+{
+"ko": "그렇지. 그에게 나쁘지 않다는 건 좋다는 뜻이야.",
+"de": "Klar. Nicht schlecht heißt bei ihm gut."
+},
+{
+"ko": "잠깐, 진짜로?",
+"de": "Moment mal, wirklich?"
+},
+{
+"ko": "응. 그가 나중에 나한테 네 차트가 대박이었다고 했어.",
+"de": "Ja. Er hat mir später gesagt, dass deine Charts krass waren."
+},
+{
+"ko": "진짜? 왜 나한테 직접 안 말해?",
+"de": "Ernsthaft? Warum sagt er mir das nicht direkt?"
+},
+{
+"ko": "그가 원래 그래서. 왜인지는 몰라.",
+"de": "Weil er so ist. Keine Ahnung warum."
+},
+{
+"ko": "범인은 분리수거를 안 했다"
+},
+{
+"ko": "일요일 밤 셰어하우스 거실. 셋이 범죄 드라마 〈마지막 문〉을 보는데, 결정적 순간 펠릭스가 리모컨을 잡는다"
+},
+{
+"ko": "곧 살인범이 문을 여는 장면이야!",
+"de": "Gleich kommt die Szene, in der der Mörder die Tür öffnet!"
+},
+{
+"ko": "흥분해서 시작",
+"de": "Gleich kommt die Szene, in der der Mörder die Tür öffnet!"
+},
+{
+"ko": "잠깐. 일요일 저녁에 텔레비전이 너무 시끄러워.",
+"de": "Moment mal. Der Fernseher ist zu laut für Sonntagabend."
+},
+{
+"ko": "괜찮아, 우리가 줄일게. 잠깐만.",
+"de": "Schon gut, wir drehen leiser. Warte mal."
+},
+{
+"ko": "펠릭스, 너 드라마 속 형사보다 더 심해.",
+"de": "Felix, du bist schlimmer als der Detektiv in der Serie."
+},
+{
+"ko": "맞아, 그냥 보자고!",
+"de": "Genau, lass uns doch einfach gucken!"
+},
+{
+"ko": "문을 여는 그 남자 완전 수상해.",
+"de": "Der Typ, der die Tür aufmacht, ist total verdächtig."
+},
+{
+"ko": "잠깐. 배경에 노란 통이 있어. 잘못 분리됐어!",
+"de": "Warte mal. Im Hintergrund steht eine gelbe Tonne. Falsch sortiert!"
+},
+{
+"ko": "진짜로? 지금이 결정적인 순간이야!",
+"de": "Echt jetzt? Das ist der entscheidende Moment!"
+},
+{
+"ko": "소리를 줄여야 해. 이웃들이...",
+"de": "Ich muss den Ton leiser machen. Die Nachbarn..."
+},
+{
+"ko": "리모컨을 잡음",
+"de": "Ich muss den Ton leiser machen. Die Nachbarn..."
+},
+{
+"ko": "펠릭스! 지금 안 돼! 다 놓쳐!",
+"de": "Felix! Nicht jetzt! Wir verpassen alles!"
+},
+{
+"ko": "리모컨 돌려줘! 당장!",
+"de": "Gib den Remote zurück! Sofort!"
+},
+{
+"ko": "괜찮아. 근데 그 통은 진짜 잘못됐어.",
+"de": "Schon gut. Aber die Tonne war wirklich falsch."
+},
+{
+"ko": "범인이 분리를 안 했고, 너도 안 했어!",
+"de": "Der Mörder hat die Trennung nicht gemacht, und du auch nicht!"
+},
+{
+"ko": "맞아. 규칙은 어디서나 적용돼. 텔레비전에서도.",
+"de": "Genau. Regeln gelten überall. Auch im Fernsehen."
+},
+{
+"ko": "네가 제일 좋은 부분을 훔쳐 갔어, 펠릭스.",
+"de": "Du hast uns den besten Teil geklaut, Felix."
+},
+{
+"ko": "다음엔 너한테서 리모컨을 숨길 거야.",
+"de": "Nächstes Mal verstecken wir den Remote vor dir."
+},
+{
+"ko": "61번째 손님"
+},
+{
+"ko": "베를린 집 보기. Felix 와 갔더니 문 앞에 백 명, 방에서는 유리병 수거함이 보이고, 줄 선 끝에 받은 건 3월 예약 번호"
+},
+{
+"ko": "잠깐, 문 앞에 최소한 백 명은 서 있어!",
+"de": "Moment mal, da stehen ja mindestens hundert Leute vor der Tür!"
+},
+{
+"ko": "걱정 마, 우린 들어갈 거야. 그치?",
+"de": "Keine Sorge, wir kommen schon rein. Oder?"
+},
+{
+"ko": "사실 이건 엄청난 난리처럼 보여.",
+"de": "Eigentlich sieht das nach einem riesigen Chaos aus."
+},
+{
+"ko": "안녕하세요! 뒤로 줄 서 주세요.",
+"de": "Guten Tag! Bitte stellen Sie sich hinten an."
+},
+{
+"ko": "그만, 진짜로 이렇게 많은 사람들이야?",
+"de": "Hör auf, das sind wirklich so viele Menschen?"
+},
+{
+"ko": "당신은 예순한 번째예요. 3월 번호는 끝에 받으실 거예요.",
+"de": "Sie sind die einundsechzigste Person. Die Nummer für März bekommen Sie am Ende."
+},
+{
+"ko": "그만! 방에 유리병 수거함이 보이잖아!",
+"de": "Hör auf! Im Zimmer steht doch der Glascontainer!"
+},
+{
+"ko": "사실 집은 꽤 괜찮아. 그치?",
+"de": "Eigentlich ist die Wohnung ganz okay. Oder?"
+},
+{
+"ko": "중립",
+"de": "Eigentlich ist die Wohnung ganz okay. Oder?"
+},
+{
+"ko": "걱정 마세요, 그 수거함은 내일 수거돼요.",
+"de": "Keine Sorge, der Container wird morgen abgeholt."
+},
+{
+"ko": "집 보기에 완전 정리가 안 됐잖아.",
+"de": "Das ist doch total unordentlich für eine Besichtigung."
+},
+{
+"ko": "사실 위치는 최고예요. 관심 있는 사람이 많아요.",
+"de": "Eigentlich ist die Lage super. Viele Interessenten."
+},
+{
+"ko": "펠릭스, 병 얘기 그만해. 우린 이 집 원해.",
+"de": "Felix, hör auf mit den Flaschen. Wir wollen die Wohnung."
+},
+{
+"ko": "걱정 마, 더 이상 말 안 할게. 아니면 말거나.",
+"de": "Keine Sorge, ich sag nichts mehr. Oder doch."
+},
+{
+"ko": "줄 끝에 3월 번호를 받으실 거예요.",
+"de": "Am Ende der Schlange bekommen Sie die März-Nummer."
+},
+{
+"ko": "그럼 그냥 기다리자. 걱정 마, 펠릭스.",
+"de": "Dann warten wir einfach. Keine Sorge, Felix."
+},
+{
+"ko": "안녕히 가세요. 집 찾기 성공하시길.",
+"de": "Guten Tag noch. Viel Erfolg bei der Suche."
+},
+{
+"ko": "10킬로라며"
+},
+{
+"ko": "여행 사흘째 약국. 온몸이 아픈데, 레나가 말한 \"짧은 자전거 길\"의 진실이 드러난다"
+},
+{
+"ko": "안녕하세요! 무엇을 도와드릴까요?",
+"de": "Guten Tag! Was kann ich für Sie tun?"
+},
+{
+"ko": "약국 시작",
+"de": "Guten Tag! Was kann ich für Sie tun?"
+},
+{
+"ko": "온몸이 아파요. 등, 다리, 팔.",
+"de": "Mir tut alles weh. Rücken, Beine, Arme."
+},
+{
+"ko": "사실은 짧은 자전거 길이었어.",
+"de": "Eigentlich war es nur eine kurze Radtour."
+},
+{
+"ko": "유감이지만 근육통 같네요. 얼마나 타셨나요?",
+"de": "Leider klingt das nach Muskelkater. Wie weit sind Sie gefahren?"
+},
+{
+"ko": "그녀가 십 킬로라고 했어. 진짜?",
+"de": "Sie hat gesagt, zehn Kilometer. Wirklich?"
+},
+{
+"ko": "음, 십 킬로면 이렇게 심하지 않아야 해요.",
+"de": "Na ja, bei zehn Kilometern sollte es nicht so schlimm sein."
+},
+{
+"ko": "그냥 조금 더 길었어.",
+"de": "Es war halt ein bisschen länger."
+},
+{
+"ko": "에이, 얼마나 더 긴데?",
+"de": "Ach komm, wie viel länger denn?"
+},
+{
+"ko": "사실은 사십 킬로쯤. 역풍 불고.",
+"de": "Eigentlich eher vierzig Kilometer. Mit Gegenwind."
+},
+{
+"ko": "사십?! 너는 십이라고 했어!",
+"de": "Vierzig?! Du hast zehn gesagt!"
+},
+{
+"ko": "음, 나한테는 짧은 거야. 진짜로.",
+"de": "Na ja, für mich ist das kurz. Wirklich."
+},
+{
+"ko": "유감이지만 그럼 연고랑 휴식이 필요해요.",
+"de": "Leider brauchen Sie dann Salbe und Ruhe."
+},
+{
+"ko": "에이, 레나. 다음엔 진실을 말해.",
+"de": "Ach komm, Lena. Nächstes Mal sagst du die Wahrheit."
+},
+{
+"ko": "진짜로, 사흘째에 사십 킬로? 대단하네요.",
+"de": "Wirklich, vierzig Kilometer am dritten Tag? Respekt."
+},
+{
+"ko": "사실은 좋았어. 그래도.",
+"de": "Eigentlich war es schön. Trotz allem."
+},
+{
+"ko": "브레첼 때문에요"
+},
+{
+"ko": "첫 면접. 인사 담당자 앞에서 긴장했는데, 요나스가 브레첼 봉투를 들고 들어온다"
+},
+{
+"ko": "안녕하세요! 정시에 오셔서 좋네요.",
+"de": "Guten Tag! Schön, dass Sie pünktlich sind."
+},
+{
+"ko": "면접 시작",
+"de": "Guten Tag! Schön, dass Sie pünktlich sind."
+},
+{
+"ko": "안녕하세요. 제가 조금 긴장돼요.",
+"de": "Guten Tag. Ich bin ein bisschen nervös."
+},
+{
+"ko": "걱정 마세요. 편하게 할게요.",
+"de": "Keine Sorge. Wir machen das ganz entspannt."
+},
+{
+"ko": "죄송해요. 프레첼은 나중에 위한 거예요.",
+"de": "Entschuldigung. Die Brezeln sind für später."
+},
+{
+"ko": "경직되게 들어옴",
+"de": "Entschuldigung. Die Brezeln sind für später."
+},
+{
+"ko": "오, 친구분이세요? 좋아요, 근데 조용히 해 주세요.",
+"de": "Oh, ein Freund? Gerne, aber bitte leise."
+},
+{
+"ko": "저... 그 자리는 프레첼 때문에요. 아, 아니요!",
+"de": "Ich... die Stelle ist wegen der Brezeln. Äh, nein!"
+},
+{
+"ko": "그렇지. 그는 경험을 말하는 거야.",
+"de": "Na klar. Er meint die Erfahrung."
+},
+{
+"ko": "죄송해요, 카페에서 일해 보신 적 있나요?",
+"de": "Entschuldigung, haben Sie schon in einem Café gearbeitet?"
+},
+{
+"ko": "네, 좋아요. 저는 정시였고 믿을 만했어요.",
+"de": "Ja, gerne. Ich war pünktlich und zuverlässig."
+},
+{
+"ko": "진짜요? 그리고 프레첼은 관련 없고요?",
+"de": "Wirklich? Und die Brezeln haben nichts damit zu tun?"
+},
+{
+"ko": "걱정 마. 그건 나만 위한 거야.",
+"de": "Keine Sorge. Die sind nur für mich."
+},
+{
+"ko": "요나스, 너는 밖에서 기다려야 했어!",
+"de": "Jonas, du solltest draußen warten!"
+},
+{
+"ko": "죄송해요. 바로 나갈게.",
+"de": "Entschuldigung. Ich geh gleich."
+},
+{
+"ko": "걱정 마세요. 오히려 조금 재미있었어요.",
+"de": "Keine Sorge. Es war sogar ein bisschen lustig."
+},
+{
+"ko": "감사합니다! 그 자리를 기대해요.",
+"de": "Danke! Ich freue mich auf die Stelle."
+},
+{
+"ko": "그렇지. 너 할 수 있어.",
+"de": "Na klar. Du schaffst das."
+},
+{
+"ko": "L1 — 독일어 첫 만남 (초안)"
+},
+{
+"ko": "첫 인사"
+},
+{
+"ko": "언어교류 앱에서 처음 말을 건다 — 레나는 알렉스의 메시지가 번역기 같다고 의심한다"
+},
+{
+"ko": "안녕! 나는 알렉스야. 너는?",
+"de": "Hallo! Ich bin Alex. Und du?"
+},
+{
+"ko": "인사하고 이름과 상대를 묻기",
+"de": "Hallo! Ich bin Alex. Und du?"
+},
+{
+"ko": "나는 레나야. 어디서 왔어?",
+"de": "Ich bin Lena. Woher kommst du?"
+},
+{
+"ko": "이름 말하고 출신 묻는 흐름으로 씀",
+"de": "Ich bin Lena. Woher kommst du?"
+},
+{
+"ko": "나는 외국에서 왔어. 독일어를 배워.",
+"de": "Ich komme aus dem Ausland. Ich lerne Deutsch."
+},
+{
+"ko": "출신·독일어 학습을 짧게 넣음",
+"de": "Ich komme aus dem Ausland. Ich lerne Deutsch."
+},
+{
+"ko": "진짜? 네 독일어가 벌써 완전 좋아! 번역기 쓰니?",
+"de": "Echt? Dein Deutsch ist schon super! Übersetzer?"
+},
+{
+"ko": "놀리며 번역기 의심하는 톤으로",
+"de": "Echt? Dein Deutsch ist schon super! Übersetzer?"
+},
+{
+"ko": "아니야! 나는 매일 연습해.",
+"de": "Nein! Ich übe jeden Tag."
+},
+{
+"ko": "펄쩍 뛰며 매일 연습한다고 강조",
+"de": "Nein! Ich übe jeden Tag."
+},
+{
+"ko": "베를린에 살아?",
+"de": "Wohnst du in Berlin?"
+},
+{
+"ko": "시험하듯 짧게 물어봄",
+"de": "Wohnst du in Berlin?"
+},
+{
+"ko": "응, 두 달 됐어.",
+"de": "Ja, seit zwei Monaten."
+},
+{
+"ko": "두 달 사실을 간단히 확인",
+"de": "Ja, seit zwei Monaten."
+},
+{
+"ko": "그럼! 도시를 보여줘. 내가 안내할게!",
+"de": "Na klar! Zeig mir die Stadt. Ich führe dich!"
+},
+{
+"ko": "레나가 먼저 만나자고 제안",
+"de": "Na klar! Zeig mir die Stadt. Ich führe dich!"
+},
+{
+"ko": "카페에서"
+},
+{
+"ko": "처음 만나 카페에서 주문한다 — 둘 다 서로 사겠다고 고집한다"
+},
+{
+"ko": "뭐 마실 거야?",
+"de": "Was willst du trinken?"
+},
+{
+"ko": "밝게 물어봄",
+"de": "Was willst du trinken?"
+},
+{
+"ko": "커피 하나. 너는?",
+"de": "Einen Kaffee. Und du?"
+},
+{
+"ko": "주문하고 되물음",
+"de": "Einen Kaffee. Und du?"
+},
+{
+"ko": "우유 넣은 차.",
+"de": "Tee mit Milch."
+},
+{
+"ko": "짧게 답함",
+"de": "Tee mit Milch."
+},
+{
+"ko": "여기 케이크 맛있어?",
+"de": "Ist der Kuchen hier gut?"
+},
+{
+"ko": "호기심에 물어봄",
+"de": "Ist der Kuchen hier gut?"
+},
+{
+"ko": "애플케이크! 맛있어!",
+"de": "Apfelkuchen! Lecker!"
+},
+{
+"ko": "최애라며 흥분",
+"de": "Apfelkuchen! Lecker!"
+},
+{
+"ko": "그래. 케이크 한 조각 사 줄게.",
+"de": "Gerne. Ich kauf dir ein Stück."
+},
+{
+"ko": "사 주겠다고 함",
+"de": "Gerne. Ich kauf dir ein Stück."
+},
+{
+"ko": "아니, 오늘은 내가 내.",
+"de": "Nein, heute zahl ich."
+},
+{
+"ko": "장난으로 반대",
+"de": "Nein, heute zahl ich."
+},
+{
+"ko": "절대 안 돼! 오늘은 내가 내.",
+"de": "Auf keinen Fall! Heute zahl ich."
+},
+{
+"ko": "고집하며 웃음",
+"de": "Auf keinen Fall! Heute zahl ich."
+},
+{
+"ko": "길 묻기"
+},
+{
+"ko": "박물관 가는 길을 헤매다 모르는 사람인 줄 알고 물었는데 레나였다"
+},
+{
+"ko": "실례합니다, 박물관이 어디예요?",
+"de": "Entschuldigung, wo ist das Museum?"
+},
+{
+"ko": "등을 돌린 사람에게 길을 물음",
+"de": "Entschuldigung, wo ist das Museum?"
+},
+{
+"ko": "이런! 너구나!",
+"de": "Oh Mann! Du bist das!"
+},
+{
+"ko": "돌아보니 레나, 놀라며",
+"de": "Oh Mann! Du bist das!"
+},
+{
+"ko": "미안, 몰랐어.",
+"de": "Sorry, ich wusste nicht."
+},
+{
+"ko": "민망해하며 사과",
+"de": "Sorry, ich wusste nicht."
+},
+{
+"ko": "곧장 가다 왼쪽.",
+"de": "Geradeaus, dann links."
+},
+{
+"ko": "길을 알려줌",
+"de": "Geradeaus, dann links."
+},
+{
+"ko": "멀어?",
+"de": "Ist es weit?"
+},
+{
+"ko": "거리를 물어봄",
+"de": "Ist es weit?"
+},
+{
+"ko": "걸어서 5분. 18시까지.",
+"de": "Fünf Minuten zu Fuß. Bis achtzehn Uhr."
+},
+{
+"ko": "시간과 거리를 알려줌",
+"de": "Fünf Minuten zu Fuß. Bis achtzehn Uhr."
+},
+{
+"ko": "좋아! 예술을 좋아해.",
+"de": "Gerne! Ich mag Kunst."
+},
+{
+"ko": "흥분하며 동의",
+"de": "Gerne! Ich mag Kunst."
+},
+{
+"ko": "약속 잡기"
+},
+{
+"ko": "주말 약속을 잡는다 — 만날 곳을 정했는데 서로 다른 곳을 떠올린다"
+},
+{
+"ko": "토요일에 시간 있어?",
+"de": "Hast du am Samstag Zeit?"
+},
+{
+"ko": "직접적으로 시간 물어봄",
+"de": "Hast du am Samstag Zeit?"
+},
+{
+"ko": "응, 나 쉬어. 너는 뭐 하고 싶어?",
+"de": "Ja, ich hab frei. Was willst du machen?"
+},
+{
+"ko": "의사 물어봄",
+"de": "Ja, ich hab frei. Was willst du machen?"
+},
+{
+"ko": "나 영화 보고 싶어.",
+"de": "Ich will ins Kino."
+},
+{
+"ko": "직설적으로 제안",
+"de": "Ich will ins Kino."
+},
+{
+"ko": "좋은 생각. 몇 시야?",
+"de": "Gute Idee. Um wie viel Uhr?"
+},
+{
+"ko": "동의하고 시간 확인",
+"de": "Gute Idee. Um wie viel Uhr?"
+},
+{
+"ko": "일곱 시. 그다음에 먹을래?",
+"de": "Um sieben Uhr. Danach essen?"
+},
+{
+"ko": "시간 정하고 식사 제안",
+"de": "Um sieben Uhr. Danach essen?"
+},
+{
+"ko": "어디서 만나?",
+"de": "Wo treffen?"
+},
+{
+"ko": "장소 짧게 물어봄",
+"de": "Wo treffen?"
+},
+{
+"ko": "알렉산더광장 역 앞에서.",
+"de": "Vor dem Bahnhof am Alexanderplatz."
+},
+{
+"ko": "구체적 장소 말함",
+"de": "Vor dem Bahnhof am Alexanderplatz."
+},
+{
+"ko": "알았어. 출구 많아. 전화해! 그때 봐.",
+"de": "Alles klar. Viele Ausgänge. Ruf mich an! Bis dann."
+},
+{
+"ko": "걱정하다가 전화하라고 하고 끝냄",
+"de": "Alles klar. Viele Ausgänge. Ruf mich an! Bis dann."
+},
+{
+"ko": "감정 말하기"
+},
+{
+"ko": "영화를 보고 나서 마음을 전한다 — 슬픈 결말에 레나가 울었다는 걸 알렉스가 눈치챈다"
+},
+{
+"ko": "영화 정말 좋았어.",
+"de": "Der Film war echt gut."
+},
+{
+"ko": "칭찬하며 말함",
+"de": "Der Film war echt gut."
+},
+{
+"ko": "응, 근데 결말이 슬펐어.",
+"de": "Ja, aber das Ende war traurig."
+},
+{
+"ko": "슬픈 결말 언급, 괜찮은 척",
+"de": "Ja, aber das Ende war traurig."
+},
+{
+"ko": "너 울었어?",
+"de": "Hast du geweint?"
+},
+{
+"ko": "조심스레 물어봄",
+"de": "Hast du geweint?"
+},
+{
+"ko": "아니... 진짜? 조금.",
+"de": "Nein... Ehrlich? Ein bisschen."
+},
+{
+"ko": "부정하다 조금 울었다고 인정",
+"de": "Nein... Ehrlich? Ein bisschen."
+},
+{
+"ko": "너랑 보면 영화가 좋아.",
+"de": "Mit dir ist der Film nett."
+},
+{
+"ko": "수줍게 말함",
+"de": "Mit dir ist der Film nett."
+},
+{
+"ko": "나도. 너 참 다정해.",
+"de": "Ich auch. Du bist nett."
+},
+{
+"ko": "나도 동의하고 다정하다고",
+"de": "Ich auch. Du bist nett."
+},
+{
+"ko": "다음 주에 또?",
+"de": "Nächste Woche wieder?"
+},
+{
+"ko": "다음 약속 물어봄",
+"de": "Nächste Woche wieder?"
+},
+{
+"ko": "당연하지. 잘 자. 곧 봐.",
+"de": "Klar. Schlaf gut. Bis bald."
+},
+{
+"ko": "긍정하고 인사",
+"de": "Klar. Schlaf gut. Bis bald."
+}
+]

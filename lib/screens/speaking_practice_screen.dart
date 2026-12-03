@@ -516,7 +516,7 @@ class _SpeakingTestScreenState extends State<SpeakingTestScreen> {
                         color: r.pass ? AppColors.oliva : AppColors.rojo),
                     title: Text(r.turn.es, style: const TextStyle(fontWeight: FontWeight.w700)),
                     subtitle: Text(
-                        trf('{0}\n인식: {1}', [r.turn.ko ?? '', r.heard.isEmpty ? '(없음)' : r.heard]),
+                        trf('{0}\n인식: {1}', [tr(r.turn.ko ?? ''), r.heard.isEmpty ? '(없음)' : r.heard]),
                         style: const TextStyle(fontSize: 12, height: 1.4)),
                     isThreeLine: true,
                     trailing: IconButton(

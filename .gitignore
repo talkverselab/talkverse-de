@@ -84,3 +84,6 @@ android/.kotlin/
 
 # 맞춤 회화 작업 파일(초안·결과, 공개 저장소에 올리지 않음)
 data/custom_scripts/
+
+# 뜻풀이 번역 담당용 묶음 — tools/i18n/extract_content.py 가 content_src 에서 다시 만든다
+data/i18n/content_chunks/

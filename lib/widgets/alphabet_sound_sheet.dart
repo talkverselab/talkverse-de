@@ -2,6 +2,7 @@ import '../core/embed_env.dart';
 import 'dart:async';
 
 import 'package:flutter/material.dart' hide Text;
+import 'package:flutter/material.dart' as m show Text;
 import '../core/tr_text.dart';
 
 import '../core/l10n.dart';
@@ -100,7 +101,7 @@ class _AlphabetSoundSheetState extends State<AlphabetSoundSheet> {
                   child: Column(
                     crossAxisAlignment: CrossAxisAlignment.start,
                     children: [
-                      Text(u.ko, style: TextStyle(fontSize: 20, fontWeight: FontWeight.w800, color: color)),
+                      m.Text(u.ko, style: TextStyle(fontSize: 20, fontWeight: FontWeight.w800, color: color)),
                       const SizedBox(height: 4),
                       Text('IPA [${u.ipa}]',
                           style: const TextStyle(fontSize: 16, fontWeight: FontWeight.w700, color: AppColors.sumi)),
@@ -143,7 +144,7 @@ class _AlphabetSoundSheetState extends State<AlphabetSoundSheet> {
               if (_showPlaceImage) _picture('assets/images/ipa/places_of_articulation.png', 960 / 1200, place.marks, color: color),
             ],
             const SizedBox(height: 14),
-            _section(tr('🇰🇷 한국어와 비교'), Text(trf('비슷한 소리: {0}\n\n{1}', [u.korSim, u.korDiff]), style: _body), color),
+            _section(tr('🇰🇷 한국어와 비교'), Text(trf('비슷한 소리: {0}\n\n{1}', [u.korSim, tr(u.korDiff)]), style: _body), color),
             const SizedBox(height: 14),
             _section(
               tr('🔊 예시 단어'),

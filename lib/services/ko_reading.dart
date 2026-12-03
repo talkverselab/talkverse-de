@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart' hide Text;
+import 'package:flutter/material.dart' as m show Text;
 import '../core/tr_text.dart';
 import '../core/prefs.dart';
 import '../core/l10n.dart';
@@ -89,7 +90,8 @@ class KoReadingText extends StatelessWidget {
       valueListenable: KoReadingPrefs.show,
       builder: (context, on, _) {
         if (!on) return const SizedBox.shrink();
-        return Text(reading, textAlign: textAlign, style: style);
+        // 독음은 번역하지 않는다 — 뜻풀이 번역 묶음의 낱말 뜻과 글자가 같아도(예: 「이」) 그대로 보인다
+        return m.Text(reading, textAlign: textAlign, style: style);
       },
     );
   }

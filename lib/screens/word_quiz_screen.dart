@@ -129,7 +129,7 @@ class _WordQuizScreenState extends State<WordQuizScreen> {
               for (final w in _missed)
                 Padding(
                   padding: const EdgeInsets.symmetric(vertical: 2),
-                  child: Text('${quizShown(w)}  ·  ${w.ko}',
+                  child: Text('${quizShown(w)}  ·  ${tr(w.ko)}',
                       textAlign: TextAlign.center, style: const TextStyle(fontSize: 14, fontWeight: FontWeight.w700, color: AppColors.sumi)),
                 ),
             ],

@@ -138,7 +138,7 @@ class _TrapezoidPainter extends CustomPainter {
             ..color = AppColors.washi
             ..style = PaintingStyle.stroke
             ..strokeWidth = 1.5);
-      _pointLabel(canvas, size, p, '${d.ipa} ${d.label}', AppColors.beni, bold: true);
+      _pointLabel(canvas, size, p, '${d.ipa} ${tr(d.label)}', AppColors.beni, bold: true);
     }
   }
 

@@ -1,0 +1,966 @@
+[
+{
+"ko": "자주 쓰는 문장 1일차"
+},
+{
+"ko": "안녕!",
+"de": "Hallo!"
+},
+{
+"ko": "좋은 아침이에요!",
+"de": "Guten Morgen!"
+},
+{
+"ko": "안녕하세요!",
+"de": "Guten Tag!"
+},
+{
+"ko": "좋은 저녁이에요!",
+"de": "Guten Abend!"
+},
+{
+"ko": "안녕, 내일 봐!",
+"de": "Tschüss, bis morgen!"
+},
+{
+"ko": "어떻게 지내?",
+"de": "Wie geht's?"
+},
+{
+"ko": "어떻게 지내세요?",
+"de": "Wie geht es Ihnen?"
+},
+{
+"ko": "잘 지내요, 고마워요.",
+"de": "Mir geht es gut, danke."
+},
+{
+"ko": "너는?",
+"de": "Und dir?"
+},
+{
+"ko": "정말 고마워요!",
+"de": "Danke schön!"
+},
+{
+"ko": "대단히 감사합니다!",
+"de": "Vielen Dank!"
+},
+{
+"ko": "천만에요. / 여기 있어요.",
+"de": "Bitte schön."
+},
+{
+"ko": "문제없어.",
+"de": "Kein Problem."
+},
+{
+"ko": "실례합니다! / 죄송해요!",
+"de": "Entschuldigung!"
+},
+{
+"ko": "미안해.",
+"de": "Tut mir leid."
+},
+{
+"ko": "괜찮아, 별일 아니야.",
+"de": "Das macht nichts."
+},
+{
+"ko": "응, 당연하지.",
+"de": "Ja, klar."
+},
+{
+"ko": "아니요, 괜찮아요.",
+"de": "Nein, danke."
+},
+{
+"ko": "네, 부탁해요.",
+"de": "Ja, bitte."
+},
+{
+"ko": "아마도.",
+"de": "Vielleicht."
+},
+{
+"ko": "자주 쓰는 문장 2일차"
+},
+{
+"ko": "모르겠어.",
+"de": "Ich weiß nicht."
+},
+{
+"ko": "이제 기억이 안 나.",
+"de": "Ich weiß es nicht mehr."
+},
+{
+"ko": "그건 나도 몰라.",
+"de": "Das weiß ich auch nicht."
+},
+{
+"ko": "이게 뭐야?",
+"de": "Was ist das?"
+},
+{
+"ko": "저 사람 누구야?",
+"de": "Wer ist das?"
+},
+{
+"ko": "너 어디야?",
+"de": "Wo bist du?"
+},
+{
+"ko": "그 사람 지금 어디 있어?",
+"de": "Wo ist er jetzt?"
+},
+{
+"ko": "뭐 해?",
+"de": "Was machst du?"
+},
+{
+"ko": "거기서 뭐 하는 거야?",
+"de": "Was machst du da?"
+},
+{
+"ko": "무슨 일이야?",
+"de": "Was ist los?"
+},
+{
+"ko": "너 무슨 일 있어?",
+"de": "Was ist mit dir los?"
+},
+{
+"ko": "이게 무슨 짓이야?",
+"de": "Was soll das?"
+},
+{
+"ko": "뭘 원해?",
+"de": "Was willst du?"
+},
+{
+"ko": "나한테 뭘 바라는 거야?",
+"de": "Was willst du von mir?"
+},
+{
+"ko": "뭐라고 했어?",
+"de": "Was hast du gesagt?"
+},
+{
+"ko": "왜 안 돼?",
+"de": "Warum nicht?"
+},
+{
+"ko": "근데 왜?",
+"de": "Aber warum?"
+},
+{
+"ko": "응, 근데 지금은 말고.",
+"de": "Ja, aber nicht jetzt."
+},
+{
+"ko": "좋긴 한데, 나 시간이 없어.",
+"de": "Das ist schön, aber ich habe keine Zeit."
+},
+{
+"ko": "왜 그런 말을 해?",
+"de": "Warum sagst du das?"
+},
+{
+"ko": "자주 쓰는 문장 3일차"
+},
+{
+"ko": "뭐라고요?",
+"de": "Wie bitte?"
+},
+{
+"ko": "이름이 뭐야?",
+"de": "Wie heißt du?"
+},
+{
+"ko": "내 이름은 {name}(이)야.",
+"de": "Ich heiße {name}."
+},
+{
+"ko": "나는 외국에서 왔어.",
+"de": "Ich komme aus dem Ausland."
+},
+{
+"ko": "어디에서 왔어?",
+"de": "Woher kommst du?"
+},
+{
+"ko": "나 여기 있어.",
+"de": "Ich bin hier."
+},
+{
+"ko": "금방 갈게.",
+"de": "Ich bin gleich da."
+},
+{
+"ko": "나 벌써 왔어.",
+"de": "Ich bin schon da."
+},
+{
+"ko": "곧 갈게.",
+"de": "Ich komme gleich."
+},
+{
+"ko": "나도 같이 갈게.",
+"de": "Ich komme mit."
+},
+{
+"ko": "이리 좀 와 봐!",
+"de": "Komm mal her!"
+},
+{
+"ko": "자, 가자.",
+"de": "Komm, wir gehen."
+},
+{
+"ko": "나 이제 가야 해.",
+"de": "Ich muss jetzt gehen."
+},
+{
+"ko": "우리 가야 해.",
+"de": "Wir müssen gehen."
+},
+{
+"ko": "나 집에 가.",
+"de": "Ich gehe nach Hause."
+},
+{
+"ko": "갈까?",
+"de": "Gehen wir?"
+},
+{
+"ko": "어디 가?",
+"de": "Wohin gehst du?"
+},
+{
+"ko": "나 시간 없어.",
+"de": "Ich habe keine Zeit."
+},
+{
+"ko": "전혀 모르겠어.",
+"de": "Ich habe keine Ahnung."
+},
+{
+"ko": "배고파.",
+"de": "Ich habe Hunger."
+},
+{
+"ko": "자주 쓰는 문장 4일차"
+},
+{
+"ko": "내가 말했잖아.",
+"de": "Ich habe es dir doch gesagt."
+},
+{
+"ko": "그런 뜻이 아니었어.",
+"de": "Ich habe es nicht so gemeint."
+},
+{
+"ko": "시간 있어?",
+"de": "Hast du Zeit?"
+},
+{
+"ko": "그거 봤어?",
+"de": "Hast du das gesehen?"
+},
+{
+"ko": "난 그런 말 안 했어.",
+"de": "Das habe ich nicht gesagt."
+},
+{
+"ko": "그거 좋네.",
+"de": "Das ist gut."
+},
+{
+"ko": "아주 좋아.",
+"de": "Das ist sehr gut."
+},
+{
+"ko": "그건 좋지 않아.",
+"de": "Das ist nicht gut."
+},
+{
+"ko": "그거 꽤 많네.",
+"de": "Das ist ganz schön viel."
+},
+{
+"ko": "그게 그렇게 쉽지 않아.",
+"de": "Das ist nicht so einfach."
+},
+{
+"ko": "난 상관없어.",
+"de": "Das ist mir egal."
+},
+{
+"ko": "그게 전부야.",
+"de": "Das ist alles."
+},
+{
+"ko": "그럴 리가 없어!",
+"de": "Das ist doch nicht wahr!"
+},
+{
+"ko": "이쪽은 제 남편이에요.",
+"de": "Das ist mein Mann."
+},
+{
+"ko": "이쪽은 제 아내예요.",
+"de": "Das ist meine Frau."
+},
+{
+"ko": "이건 널 위한 거야.",
+"de": "Das ist für dich."
+},
+{
+"ko": "이건 내가 주는 거야.",
+"de": "Das ist von mir."
+},
+{
+"ko": "그럴 리 없어.",
+"de": "Das kann nicht sein."
+},
+{
+"ko": "난 그거 못 해.",
+"de": "Das kann ich nicht."
+},
+{
+"ko": "그렇게 말할 수는 없지.",
+"de": "Das kann man so nicht sagen."
+},
+{
+"ko": "자주 쓰는 문장 5일차"
+},
+{
+"ko": "그건 안 돼.",
+"de": "Das geht nicht."
+},
+{
+"ko": "그 정도는 괜찮아.",
+"de": "Das geht schon."
+},
+{
+"ko": "그건 내가 할게.",
+"de": "Das mache ich."
+},
+{
+"ko": "그렇게 하자.",
+"de": "Das machen wir so."
+},
+{
+"ko": "난 그러고 싶지 않아.",
+"de": "Das will ich nicht."
+},
+{
+"ko": "다시 괜찮아질 거야.",
+"de": "Das wird schon wieder."
+},
+{
+"ko": "나도 그렇게 생각해.",
+"de": "Das sehe ich auch so."
+},
+{
+"ko": "넌 항상 그렇게 말하잖아.",
+"de": "Das sagst du immer."
+},
+{
+"ko": "이제 됐어, 괜찮아.",
+"de": "Es ist schon gut."
+},
+{
+"ko": "나 몸이 안 좋아.",
+"de": "Es geht mir nicht gut."
+},
+{
+"ko": "정말 미안해요.",
+"de": "Es tut mir sehr leid."
+},
+{
+"ko": "문제가 하나 있어.",
+"de": "Es gibt ein Problem."
+},
+{
+"ko": "이제 아무것도 없어.",
+"de": "Es gibt nichts mehr."
+},
+{
+"ko": "아직 늦지 않았어.",
+"de": "Es ist noch nicht zu spät."
+},
+{
+"ko": "다 괜찮아.",
+"de": "Es ist alles in Ordnung."
+},
+{
+"ko": "다 괜찮아?",
+"de": "Alles gut?"
+},
+{
+"ko": "알겠어.",
+"de": "Alles klar."
+},
+{
+"ko": "다 괜찮은 거야?",
+"de": "Ist alles in Ordnung?"
+},
+{
+"ko": "너 진심이야?",
+"de": "Ist das dein Ernst?"
+},
+{
+"ko": "이거 나 주는 거야?",
+"de": "Ist das für mich?"
+},
+{
+"ko": "자주 쓰는 문장 6일차"
+},
+{
+"ko": "거기 누구 더 있어?",
+"de": "Ist da noch wer?"
+},
+{
+"ko": "아직 거기 있어?",
+"de": "Bist du noch da?"
+},
+{
+"ko": "확실해?",
+"de": "Bist du dir sicher?"
+},
+{
+"ko": "뮐러 씨 되세요?",
+"de": "Sind Sie Herr Müller?"
+},
+{
+"ko": "누구세요?",
+"de": "Wer sind Sie?"
+},
+{
+"ko": "잘 모르겠어, 확신이 안 서.",
+"de": "Ich bin mir nicht sicher."
+},
+{
+"ko": "나 너무 피곤해.",
+"de": "Ich bin so müde."
+},
+{
+"ko": "나도 낄게.",
+"de": "Ich bin auch dabei."
+},
+{
+"ko": "내가 네 곁에 있을게.",
+"de": "Ich bin für dich da."
+},
+{
+"ko": "더는 못 하겠어.",
+"de": "Ich kann nicht mehr."
+},
+{
+"ko": "난 그렇게 못 해.",
+"de": "Ich kann das nicht machen."
+},
+{
+"ko": "네가 안 보여.",
+"de": "Ich kann dich nicht sehen."
+},
+{
+"ko": "도와줄까?",
+"de": "Kann ich dir helfen?"
+},
+{
+"ko": "좀 봐도 돼?",
+"de": "Kann ich mal sehen?"
+},
+{
+"ko": "저 좀 도와주실 수 있어요?",
+"de": "Können Sie mir helfen?"
+},
+{
+"ko": "우리 이제 가도 돼?",
+"de": "Können wir jetzt gehen?"
+},
+{
+"ko": "다시 한 번 말해 줄래?",
+"de": "Kannst du das noch mal sagen?"
+},
+{
+"ko": "그거 나한테 줄 수 있어?",
+"de": "Kannst du mir das geben?"
+},
+{
+"ko": "집에 가고 싶어.",
+"de": "Ich will nach Hause."
+},
+{
+"ko": "그냥 이유를 알고 싶어.",
+"de": "Ich will nur wissen, warum."
+},
+{
+"ko": "자주 쓰는 문장 7일차"
+},
+{
+"ko": "알고 싶지 않아.",
+"de": "Ich will es nicht wissen."
+},
+{
+"ko": "너랑 같이 가고 싶어.",
+"de": "Ich will mit dir gehen."
+},
+{
+"ko": "같이 갈래?",
+"de": "Willst du mitkommen?"
+},
+{
+"ko": "우리 뭐 좀 할까?",
+"de": "Wollen wir was machen?"
+},
+{
+"ko": "저희는 그냥 당신과 얘기하고 싶을 뿐이에요.",
+"de": "Wir wollen nur mit Ihnen reden."
+},
+{
+"ko": "나 어떻게 해야 해?",
+"de": "Was soll ich machen?"
+},
+{
+"ko": "뭐라고 말해야 할까?",
+"de": "Was soll ich sagen?"
+},
+{
+"ko": "우리 이제 어떻게 해야 해?",
+"de": "Was sollen wir jetzt tun?"
+},
+{
+"ko": "내가 한마디 해 줄까?",
+"de": "Soll ich dir was sagen?"
+},
+{
+"ko": "뭐든 다 알려고 하지 마.",
+"de": "Du sollst nicht immer alles wissen wollen."
+},
+{
+"ko": "무엇을 도와드릴까요?",
+"de": "Was kann ich für Sie tun?"
+},
+{
+"ko": "이제 뭐 할 거야?",
+"de": "Was hast du jetzt vor?"
+},
+{
+"ko": "거기 뭐 볼 게 있다고?",
+"de": "Was gibt es denn da zu sehen?"
+},
+{
+"ko": "여기 대체 무슨 일이야?",
+"de": "Was ist denn hier los?"
+},
+{
+"ko": "누가 그렇게 말했어?",
+"de": "Wer hat das gesagt?"
+},
+{
+"ko": "누가 너한테 그걸 줬어?",
+"de": "Wer hat dir das gegeben?"
+},
+{
+"ko": "누가 또 와?",
+"de": "Wer kommt noch?"
+},
+{
+"ko": "그건 어떻게 해?",
+"de": "Wie macht man das?"
+},
+{
+"ko": "내가 그걸 어떻게 알아?",
+"de": "Wie soll ich das wissen?"
+},
+{
+"ko": "자주 쓰는 문장 8일차"
+},
+{
+"ko": "상황이 어때?",
+"de": "Wie sieht es aus?"
+},
+{
+"ko": "너 좋아 보인다.",
+"de": "Du siehst gut aus."
+},
+{
+"ko": "네 말이 맞아.",
+"de": "Du hast recht."
+},
+{
+"ko": "네 차례야.",
+"de": "Du bist dran."
+},
+{
+"ko": "너 아주 잘하고 있어.",
+"de": "Du machst das sehr gut."
+},
+{
+"ko": "나한테 말해도 돼.",
+"de": "Du kannst es mir sagen."
+},
+{
+"ko": "이제 가도 돼.",
+"de": "Du kannst jetzt gehen."
+},
+{
+"ko": "그 사람 어떤지 너도 알잖아.",
+"de": "Du weißt doch, wie er ist."
+},
+{
+"ko": "나한테 아무 말 안 해도 돼.",
+"de": "Du musst mir nichts sagen."
+},
+{
+"ko": "있잖아, 너 여기서 뭐 해?",
+"de": "Sag mal, was machst du hier?"
+},
+{
+"ko": "나한테 말해 줘, 부탁이야.",
+"de": "Sag es mir, bitte."
+},
+{
+"ko": "뭐라고 말 좀 해 봐!",
+"de": "Sag doch was!"
+},
+{
+"ko": "그것 좀 줘 봐.",
+"de": "Gib mir das mal."
+},
+{
+"ko": "시간을 조금만 더 줘.",
+"de": "Gib mir noch ein bisschen Zeit."
+},
+{
+"ko": "걱정하지 마.",
+"de": "Mach dir keine Sorgen."
+},
+{
+"ko": "얼른 해!",
+"de": "Mach schon!"
+},
+{
+"ko": "다시는 그러지 마!",
+"de": "Mach das nicht noch mal!"
+},
+{
+"ko": "이것 좀 봐!",
+"de": "Sieh mal!"
+},
+{
+"ko": "가지 마!",
+"de": "Geh nicht!"
+},
+{
+"ko": "나 좀 내버려 둬!",
+"de": "Lass mich in Ruhe!"
+},
+{
+"ko": "자주 쓰는 문장 9일차"
+},
+{
+"ko": "잠깐만!",
+"de": "Warte mal!"
+},
+{
+"ko": "잠깐만요.",
+"de": "Moment mal."
+},
+{
+"ko": "아직 아니야.",
+"de": "Noch nicht."
+},
+{
+"ko": "한 번 더 부탁해요.",
+"de": "Noch mal, bitte."
+},
+{
+"ko": "됐어, 괜찮아.",
+"de": "Schon gut."
+},
+{
+"ko": "그래, 좋아.",
+"de": "Na gut."
+},
+{
+"ko": "그래서 뭐?",
+"de": "Na und?"
+},
+{
+"ko": "아, 그렇구나!",
+"de": "Ach so!"
+},
+{
+"ko": "맞아, 바로 그거야.",
+"de": "Genau."
+},
+{
+"ko": "맞아.",
+"de": "Stimmt."
+},
+{
+"ko": "물론이지.",
+"de": "Natürlich."
+},
+{
+"ko": "아직도?",
+"de": "Immer noch?"
+},
+{
+"ko": "또야? 제발!",
+"de": "Nicht schon wieder!"
+},
+{
+"ko": "또 늦었네.",
+"de": "Wieder mal zu spät."
+},
+{
+"ko": "또 보자!",
+"de": "Wir sehen uns!"
+},
+{
+"ko": "그럼 내일 봐.",
+"de": "Wir sehen uns dann morgen."
+},
+{
+"ko": "우리가 알아서 할게.",
+"de": "Wir machen das schon."
+},
+{
+"ko": "금방 끝나.",
+"de": "Wir haben es gleich."
+},
+{
+"ko": "우리 금방 돌아올게.",
+"de": "Wir sind gleich wieder da."
+},
+{
+"ko": "한번 해 볼 수는 있지.",
+"de": "Wir können es ja mal machen."
+},
+{
+"ko": "자주 쓰는 문장 10일차"
+},
+{
+"ko": "그 여자는 여기 없어.",
+"de": "Sie ist nicht da."
+},
+{
+"ko": "그 여자 금방 다시 올 거야.",
+"de": "Sie kommt gleich wieder."
+},
+{
+"ko": "그 여자가 나한테 말해 줬어.",
+"de": "Sie hat es mir gesagt."
+},
+{
+"ko": "그 사람은 좋은 남자야.",
+"de": "Er ist ein guter Mann."
+},
+{
+"ko": "그 사람은 그런 뜻이 아니었어.",
+"de": "Er hat es nicht so gemeint."
+},
+{
+"ko": "그 사람이 널 보고 싶어 해.",
+"de": "Er will dich sehen."
+},
+{
+"ko": "그 사람이 안 보여.",
+"de": "Ich sehe ihn nicht."
+},
+{
+"ko": "내일 그 사람에게 줄게.",
+"de": "Ich gebe es ihm morgen."
+},
+{
+"ko": "그 사람들한테 말할게.",
+"de": "Ich sage es ihnen."
+},
+{
+"ko": "너희 우리랑 같이 갈래?",
+"de": "Kommt ihr mit uns?"
+},
+{
+"ko": "너희 대체 어디 있었어?",
+"de": "Wo wart ihr denn?"
+},
+{
+"ko": "너희 진심이야?",
+"de": "Ist das euer Ernst?"
+},
+{
+"ko": "너희 거기서 뭐 해?",
+"de": "Was macht ihr da?"
+},
+{
+"ko": "네가 원하면 같이 갈게.",
+"de": "Wenn du willst, komme ich mit."
+},
+{
+"ko": "가능하면 내일로 하자.",
+"de": "Wenn es geht, dann morgen."
+},
+{
+"ko": "네가 좋은 뜻으로 그러는 거 알아.",
+"de": "Ich weiß, dass du es gut meinst."
+},
+{
+"ko": "네가 여기 있는 줄 몰랐어.",
+"de": "Ich wusste nicht, dass du hier bist."
+},
+{
+"ko": "그건 좋은 생각이 아닌 것 같아.",
+"de": "Ich glaube, das ist keine gute Idee."
+},
+{
+"ko": "내가 너보다 더 많이 가졌어.",
+"de": "Ich habe mehr als du."
+},
+{
+"ko": "그 정도면 충분하고도 남아.",
+"de": "Das ist mehr als genug."
+},
+{
+"ko": "자주 쓰는 문장 11일차"
+},
+{
+"ko": "그 사람이야, 나야?",
+"de": "Er oder ich?"
+},
+{
+"ko": "설탕 넣을까, 뺄까?",
+"de": "Mit oder ohne Zucker?"
+},
+{
+"ko": "무슨 일 때문이야?",
+"de": "Um was geht es?"
+},
+{
+"ko": "너에 관한 일이야.",
+"de": "Es geht um dich."
+},
+{
+"ko": "너 먼저.",
+"de": "Nach dir."
+},
+{
+"ko": "우리 쪽은 다 괜찮아.",
+"de": "Bei uns ist alles gut."
+},
+{
+"ko": "너는 어땠어?",
+"de": "Wie war es bei dir?"
+},
+{
+"ko": "난 아내와 같이 있어.",
+"de": "Ich bin bei meiner Frau."
+},
+{
+"ko": "너 오기 전엔 아직 아무도 없었어.",
+"de": "Vor dir war noch keiner da."
+},
+{
+"ko": "어느 나라에서 오셨어요?",
+"de": "Aus welchem Land kommen Sie?"
+},
+{
+"ko": "내 탓이 아니야.",
+"de": "An mir liegt es nicht."
+},
+{
+"ko": "너는 언제나 믿을 수 있어.",
+"de": "Auf dich kann man sich immer verlassen."
+},
+{
+"ko": "사람 일은 모르는 거야.",
+"de": "Man weiß ja nie."
+},
+{
+"ko": "아, 그런 거구나.",
+"de": "So ist das also."
+},
+{
+"ko": "그럼, 나중에 봐!",
+"de": "Also dann, bis später!"
+},
+{
+"ko": "이 남자도 여기 있었어.",
+"de": "Dieser Mann war auch hier."
+},
+{
+"ko": "이 여자분 내가 알아.",
+"de": "Diese Frau kenne ich."
+},
+{
+"ko": "다들 벌써 와 있어.",
+"de": "Alle sind schon da."
+},
+{
+"ko": "그건 다들 알잖아.",
+"de": "Das wissen doch alle."
+},
+{
+"ko": "조금만 더.",
+"de": "Nur noch ein bisschen."
+},
+{
+"ko": "자주 쓰는 문장 12일차"
+},
+{
+"ko": "그냥 인사하려고 했어.",
+"de": "Ich wollte nur Hallo sagen."
+},
+{
+"ko": "내가 그 사람한테 말할게.",
+"de": "Ich werde es ihm sagen."
+},
+{
+"ko": "그건 이제 글렀어.",
+"de": "Das wird nichts mehr."
+},
+{
+"ko": "이게 대체 뭐가 되려는 거야?",
+"de": "Was wird das denn?"
+},
+{
+"ko": "사랑해.",
+"de": "Ich liebe dich."
+},
+{
+"ko": "나도 널 (사랑해).",
+"de": "Ich dich auch."
+},
+{
+"ko": "네가 잘돼서 기뻐.",
+"de": "Ich freue mich für dich."
+},
+{
+"ko": "축하해!",
+"de": "Herzlichen Glückwunsch!"
+},
+{
+"ko": "행운을 빌어!",
+"de": "Viel Glück!"
+},
+{
+"ko": "좋은 하루 보내세요!",
+"de": "Schönen Tag noch!"
+},
+{
+"ko": "만나서 반가워.",
+"de": "Schön, dich zu sehen."
+},
+{
+"ko": "잘 자!",
+"de": "Gute Nacht!"
+},
+{
+"ko": "그때 봐!",
+"de": "Bis dann!"
+}
+]

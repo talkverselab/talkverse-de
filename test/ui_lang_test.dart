@@ -5,7 +5,11 @@ import 'package:flutter/material.dart' as m;
 import 'package:flutter_test/flutter_test.dart';
 import 'package:german_universe/core/l10n.dart';
 import 'package:german_universe/core/tr_text.dart' as trt;
+import 'package:german_universe/screens/sense_course_screen.dart' show markedSpans;
 import 'package:german_universe/screens/ui_lang_select_screen.dart';
+import 'package:german_universe/services/ko_reading.dart';
+import 'package:german_universe/services/learner_prefs.dart';
+import 'package:german_universe/services/script_sync.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 void main() {
@@ -109,5 +113,93 @@ void main() {
     expect(UiLang.code, 'ja');
     expect(UiLang.chosen, isTrue);
     expect((await SharedPreferences.getInstance()).getString('de_ui_lang'), 'ja');
+  });
+
+  group('학습 자료 뜻풀이 묶음', () {
+    const ui = '{"s":{"저장":"Save","안녕!":"UI wins"}}';
+    final content = json.encode({
+      's': {'안녕!': 'Hi!', '한 판 더? 어서!': 'One more round? Come on!', '{name}, 어디야?': '{name}, where are you?', '봐, {이|1} 가방 진짜 이쁘다.': 'Look, {this|1} bag is really pretty.', '이': 'this'},
+      't': [],
+    });
+
+    test('화면 문구 묶음 위에 얹는다 — 화면 문구가 이기고, 묶음에 없는 뜻풀이는 한국어 그대로', () {
+      UiLang.debugSet('en', bundle: ui, content: content);
+      expect(tr('저장'), 'Save');
+      expect(tr('안녕!'), 'UI wins');
+      expect(tr('한 판 더? 어서!'), 'One more round? Come on!');
+      expect(tr('번역 없는 뜻풀이'), '번역 없는 뜻풀이');
+      // 뜻풀이 묶음이 깨져 있어도 화면 문구는 나온다
+      UiLang.debugSet('en', bundle: ui, content: '{깨짐');
+      expect(tr('저장'), 'Save');
+      expect(tr('한 판 더? 어서!'), '한 판 더? 어서!');
+      // 한국어 화면이면 그대로
+      UiLang.debugSet('ko');
+      expect(tr('한 판 더? 어서!'), '한 판 더? 어서!');
+    });
+
+    test('{name} 이 든 뜻풀이 — 번역을 찾은 뒤에 이름을 넣는다. 독일어 원문 칸은 건드리지 않는다', () {
+      LearnerPrefs.name.value = '';
+      LearnerPrefs.gender.value = 'female';
+      addTearDown(() => LearnerPrefs.gender.value = 'male');
+      expect(LearnerPrefs.fill('{name}, 어디야?', ko: true), 'Stella, 어디야?');
+      UiLang.debugSet('en', content: content);
+      expect(LearnerPrefs.fill('{name}, 어디야?', ko: true), 'Stella, where are you?');
+      expect(LearnerPrefs.fill('{name}, 없는 문장', ko: true), 'Stella, 없는 문장');
+      expect(LearnerPrefs.fill('{name}, wo bist du?'), 'Stella, wo bist du?');
+    });
+
+    test('언어감각 색칠 표시 {조각|번호} — 번역에서도 같은 번호 조각이 색칠된다', () {
+      UiLang.debugSet('en', content: content);
+      const base = m.TextStyle(fontSize: 14);
+      final spans = markedSpans(tr('봐, {이|1} 가방 진짜 이쁘다.'), base).cast<m.TextSpan>();
+      expect(spans.map((x) => x.text).join(), 'Look, this bag is really pretty.');
+      expect(spans.where((x) => x.style?.color != null).map((x) => x.text), ['this']);
+    });
+
+    testWidgets('뜻풀이는 Text 에서 번역되고, 한글 독음은 글자가 같아도 번역되지 않는다', (t) async {
+      UiLang.debugSet('en', content: content);
+      KoReadingPrefs.show.value = true;
+      addTearDown(() => KoReadingPrefs.show.value = false);
+      await t.pumpWidget(const m.MaterialApp(home: m.Column(children: [trt.Text('이'), KoReadingText('이'), trt.Text('한 판 더? 어서!')])));
+      expect(find.text('this'), findsOneWidget);
+      expect(find.text('이'), findsOneWidget);
+      expect(find.text('One more round? Come on!'), findsOneWidget);
+    });
+
+    test('기기에 받아 둔 묶음을 켤 때 읽는다 — 고른 언어 것만', () async {
+      final dir = Directory.systemTemp.createTempSync('ui_lang_content');
+      final keep = ScriptSync.instance;
+      addTearDown(() {
+        ScriptSync.instance = keep;
+        dir.deleteSync(recursive: true);
+      });
+      Directory('${dir.path}/i18n_content').createSync();
+      File('${dir.path}/i18n_content/ja.json').writeAsStringSync('{"s":{"한 판 더? 어서!":"もう一回？ほら！"}}');
+      ScriptSync.instance = ScriptSync.forTest(dir: dir, fetch: (_) async => null, baseline: {'rev': 1, 'files': {}});
+      SharedPreferences.setMockInitialValues({'de_migrated_v1': true, 'de_ui_lang': 'ja'});
+      await UiLang.init();
+      expect(tr('한 판 더? 어서!'), 'もう一回？ほら！');
+      expect(tr('저장'), isNot('저장')); // 앱에 실린 화면 문구 묶음도 같이
+      SharedPreferences.setMockInitialValues({'de_migrated_v1': true, 'de_ui_lang': 'en'});
+      await UiLang.init();
+      expect(tr('한 판 더? 어서!'), '한 판 더? 어서!'); // 영어 묶음은 받은 적 없음
+    });
+
+    test('번역 원본·도구가 있다 — 원본 키가 겹치지 않고, 한글 독음과 같은 글자의 키가 없다', () {
+      final seen = <String>{};
+      for (final f in Directory('data/i18n/content_src').listSync().whereType<File>()) {
+        for (final r in json.decode(f.readAsStringSync()) as List) {
+          expect(seen.add(r['ko'] as String), isTrue, reason: '${f.path} ${r['ko']}');
+        }
+      }
+      expect(seen.length, greaterThan(3000));
+      final skipped = (json.decode(File('data/i18n/content_skipped.json').readAsStringSync()) as List).cast<String>();
+      expect(seen.intersection(skipped.toSet()), isEmpty);
+      // 회화 한 편의 뜻·메모·제목·장면이 모두 원본에 있다(독음과 같아 뺀 것 제외)
+      final d = json.decode(File('assets/data/dialogues/R1/friends/r1_friends_a4.json').readAsStringSync()) as Map<String, dynamic>;
+      for (final s in [d['title'], d['scene'], for (final x in d['turns'] as List) ...[x['ko'], x['note']]]) {
+        if (s is String && RegExp('[가-힣]').hasMatch(s) && !skipped.contains(s)) expect(seen.contains(s), isTrue, reason: s);
+      }
+    });
   });
 }
