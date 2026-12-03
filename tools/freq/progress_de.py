@@ -125,7 +125,7 @@ def drow(l):
     g = GOAL[l]
     if l == 'L0': return f'<tr><th><span class="dot {col[l]}"></span>L0</th><td class="tx">{g[0]}</td><td class="tx">{g[1]}</td><td>문장 {l0n}개</td><td class="m">—</td><td class="tx">기기 음성으로 읽음</td></tr>'
     goal = meter(ncnt[l], g[2], col[l]) if g[2] else '—'
-    return f'<tr><th><span class="dot {col[l]}"></span>{l}</th><td class="tx">{g[0]}</td><td class="tx">{g[1]}</td><td>{cnt[l] + ncnt[l]}편<span class="sub">옛 {cnt[l]} · 새 {ncnt[l]}(젬마 확정 {nfin[l]})</span></td><td class="m">{goal}</td><td class="tx">기기 음성으로 읽음</td></tr>'
+    return f'<tr><th><span class="dot {col[l]}"></span>{l}</th><td class="tx">{g[0]}</td><td class="tx">{g[1]}</td><td>{cnt[l] + ncnt[l]}편<span class="sub">옛 {cnt[l]} · 새 {ncnt[l]}(확정 {nfin[l]})</span></td><td class="m">{goal}</td><td class="tx">기기 음성으로 읽음</td></tr>'
 
 
 def plan(l):
@@ -152,29 +152,99 @@ if not CONFIRMED:
     out.append('<p class="note"><b>확정 전입니다.</b> 구간이 정해지면 위쪽 두 표의 편 수와 낱말 수가 그 구간으로 다시 계산됩니다. 앱의 구간·단원은 바꾸지 않았습니다.</p>')
 out.append('<section><h2>레벨의 뜻과 회화 목표</h2><div class="tw"><table><thead><tr><th>레벨</th><th style="text-align:left">뜻</th><th style="text-align:left">형식</th><th>지금 있는 것</th><th style="text-align:left">새로 쓰는 회화 / 목표</th><th style="text-align:left">음성</th></tr></thead><tbody>'
            + ''.join(drow(l) for l in LV) + '</tbody></table></div>'
-           f'<p class="mut" style="margin-top:10px">옛 회화 {len(EP)}편은 장면(여행·생활·연애 등)을 먼저 정하고 쓴 것이라 대부분 L4에 두었습니다. 그중 쓸 만한 편만 L1~L3에 남겼습니다. 낱말의 90% 이상을 알고 그 레벨 밖 낱말이 4종류 이하이면서, 그 레벨 구간의 낱말을 L2는 3종류 이상, L3는 4종류 이상 쓰는 편입니다. L1~L3의 나머지는 절벽구간 낱말에 맞춰 새로 씁니다. 「새로 쓰는 회화 / 목표」는 절벽구간 낱말에 맞춰 새로 쓴 편 수와 목표 편 수입니다. 목표 편 수(L1 40 · L2 30 · L3 40)는 기준일 뿐이라 조금 적거나 많아도 됩니다. 새 회화는 밑글 {sum(ncnt.values())}편을 다 썼고, 그중 {sum(nfin.values())}편을 바꿔 말하기 모델의 문장으로 확정했습니다(나머지는 차례를 기다리는 중). 아직 앱에는 넣지 않았습니다. L4를 다섯 주제로 나누는 일은 남아 있습니다.</p></section>')
+           f'<p class="mut" style="margin-top:10px">옛 회화 {len(EP)}편은 장면(여행·생활·연애 등)을 먼저 정하고 쓴 것이라 대부분 L4에 두었습니다. 그중 쓸 만한 편만 L1~L3에 남겼습니다. 낱말의 90% 이상을 알고 그 레벨 밖 낱말이 4종류 이하이면서, 그 레벨 구간의 낱말을 L2는 3종류 이상, L3는 4종류 이상 쓰는 편입니다. L1~L3의 나머지는 절벽구간 낱말에 맞춰 새로 씁니다. 「새로 쓰는 회화 / 목표」는 절벽구간 낱말에 맞춰 새로 쓴 편 수와 목표 편 수입니다. 목표 편 수(L1 40 · L2 30 · L3 40)는 기준일 뿐이라 조금 적거나 많아도 됩니다. 새 회화는 밑글 {sum(ncnt.values())}편을 다 썼고, 그중 {sum(nfin.values())}편을 바꿔쓰기 모델의 문장으로 확정했습니다(나머지는 차례를 기다리는 중). 아직 앱에는 넣지 않았습니다. L4를 다섯 주제로 나누는 일은 남아 있습니다.</p></section>')
 # 구간별로 가르치는 낱말이 회화·문장에 얼마나 나왔나(L0 문장 + 옛 회화 + 새 회화 어디에든)
 _tl = sum(WS[l]['learn'] for l in LV); _ta = sum(WS[l]['any'] for l in LV)
 cover = ('<h2 style="margin-top:22px">구간별 낱말이 회화·문장에 나온 정도</h2><div class="tw"><table><thead><tr><th>구간</th><th>낱말 수(가르치는 낱말)</th><th>회화·문장에 나온 수</th><th style="text-align:left">%</th></tr></thead><tbody>'
          + ''.join(f'<tr><th><span class="dot {col[l]}"></span>{l}</th><td>{n(WS[l]["learn"])}</td><td>{n(WS[l]["any"])}</td><td class="m">{meter(WS[l]["any"], WS[l]["learn"], col[l])}</td></tr>' for l in LV)
          + f'<tr><th>모두</th><td>{n(_tl)}</td><td>{n(_ta)}</td><td class="m">{meter(_ta, _tl, "c2")}</td></tr></tbody></table></div>'
-         f'<p class="mut" style="margin-top:10px">L0 문장 {l0n}개, 옛 회화 {len(EP)}편, 새 회화 {len(NEW)}편(젬마 확정 {sum(nfin.values())}편) 가운데 어디에든 한 번이라도 나온 낱말을 셌습니다. 낱말 수는 제외 낱말을 뺀 수입니다.</p>')
+         f'<p class="mut" style="margin-top:10px">L0 문장 {l0n}개, 옛 회화 {len(EP)}편, 새 회화 {len(NEW)}편(확정 {sum(nfin.values())}편) 가운데 어디에든 한 번이라도 나온 낱말을 셌습니다. 낱말 수는 제외 낱말을 뺀 수입니다.</p>')
 out.append('<section><h2>레벨별 낱말 목표</h2><div class="tw"><table><thead><tr><th>레벨</th><th>회화 편 수(지금)</th><th>회화 편 수(예정)</th><th>학습 낱말</th><th>제외</th><th>목표(95%)</th><th style="text-align:left">그 레벨까지 배우면서 만나는 낱말 / 목표</th><th>더 넣을 낱말</th><th style="text-align:left">전체 회화 어디에든 나오는 낱말</th></tr></thead><tbody>'
            + ''.join(wrow(l) for l in LV) + '</tbody></table></div>'
            f'<p class="mut" style="margin-top:10px">「그 레벨까지 배우면서 만나는 낱말」은 이런 뜻입니다. 예를 들어 L1 줄은, L0 문장과 L1 회화를 모두 공부한 사람이 L1 낱말 {n(WS["L1"]["learn"])}개 가운데 실제로 한 번이라도 본 낱말 수입니다. 목표는 학습 낱말의 95%입니다. 「더 넣을 낱말」이 목표까지 남은 수이고, 새 회화로 채웁니다. L4는 주제별로 골라 배우는 단계라 낱말 목표를 두지 않습니다. 오른쪽 칸은 레벨과 상관없이 앱의 어느 회화나 L0 문장에든 나오는 낱말 수입니다. 학습 낱말과 제외 수는 앱 단어표와 같은 기준입니다.</p>'
            + cover + '</section>')
 
-# ── 새 회화 리뷰 진행(12-02 저녁 전 언어, 사용자 「진행률 아티팩트에 리뷰진행률도 올려 아티팩트 링크도 달아주고」) ──
-# REVIEW_PAGES 에 리뷰 아티팩트 주소를 넣으면 링크가 붙는다. 새 회화 원고는 data/drafts/new/<레벨>/*.json, 리뷰 판정은 리뷰 페이지 db 에서 셈.
-REVIEW_PAGES = []   # [(이름, 주소)]
-newd = {l: len(glob.glob(str(ROOT / f'data/drafts/new/{l}/*.json'))) for l in ('L1', 'L2', 'L3')}
-reviewed = {l: 0 for l in newd}; inapp = {l: 0 for l in newd}
-rrows = ''.join(f'<tr><th><span class="dot {col[l]}"></span>{l}</th><td class="m">{meter(newd[l], GOAL[l][2], col[l])}</td><td>{reviewed[l]}</td><td>{inapp[l]}</td></tr>' for l in newd)
-rrows = f'<tr><th><span class="dot c0"></span>L0</th><td>문장 {l0n}개</td><td class="tx">리뷰 없이 게시(사용자 12-02)</td><td>{l0n}</td></tr>' + rrows
-links = ' · '.join(f'<a href="{e(u)}">{e(t)}</a>' for t, u in REVIEW_PAGES) if REVIEW_PAGES else f'리뷰 페이지 없음 — 초안 {sum(newd.values())}편'
-out.append('<section><h2>새 회화 리뷰 진행</h2><div class="tw"><table><thead><tr><th>레벨</th><th style="text-align:left">쓴 편 수 / 목표</th><th>사용자 리뷰를 마친 편</th><th>앱에 넣은 편</th></tr></thead><tbody>'
-           + rrows + f'</tbody></table></div><p style="margin-top:10px">리뷰 페이지: {links}</p>'
-           '<p class="mut" style="margin-top:6px">L1~L3 새 회화는 절벽구간이 확정된 뒤 씁니다. 언어 세션의 Grok은 지금 멈춰 있어서, 쓰기 시작하면 Claude 초안을 먼저 리뷰 페이지에 올리고 편마다 판정·메모를 받습니다. L0 「자주 쓰는 문장」은 사용자 지시로 리뷰 없이 바로 앱에 넣었습니다.</p></section>')
+# ── 새 회화 검수 진행 · 앱 현황(12-03 uk 전달 「진행률 아티팩트 모두 업데이트」) ──
+# 공개 페이지라 도구·자료 이름은 쓰지 않는다(「바꿔쓰기 모델」「검수 모델」).
+DD = ROOT / 'data/drafts/dialogue'
+def _cnt(sub, ext):
+    return collections.Counter('L' + p.name[1] for p in (DD / sub).glob(f'l[123]_n*.{ext}'))
+dbase, dpara, dfin = _cnt('json', 'json'), _cnt('para_raw', 'json'), _cnt('final', 'json')
+rrows = f'<tr><th><span class="dot c0"></span>L0</th><td>문장 {l0n}개</td><td>—</td><td class="tx">검수 없이 게시(사용자 12-02)</td><td>{l0n}</td></tr>'
+rrows += ''.join(f'<tr><th><span class="dot {col[l]}"></span>{l}</th><td class="m">{meter(dbase[l], GOAL[l][2], col[l])}</td><td>{dpara[l]}</td><td>{dfin[l]}</td><td>0</td></tr>' for l in ('L1', 'L2', 'L3'))
+out.append('<section><h2>새 회화 검수 진행</h2><div class="tw"><table><thead><tr><th>레벨</th><th style="text-align:left">밑글을 쓴 편 / 목표</th><th>바꿔쓰기 모델을 거친 편</th><th>검수 모델이 확정한 편</th><th>앱에 넣은 편</th></tr></thead><tbody>'
+           + rrows + '</tbody></table></div>'
+           f'<p class="mut" style="margin-top:10px">새 회화는 밑글을 먼저 쓰고, 바꿔쓰기 모델이 줄마다 두 가지로 바꿔 쓴 뒤, 검수 모델이 줄마다 하나를 골라 확정합니다. 밑글 {sum(dbase.values())}편은 다 썼고 {sum(dfin.values())}편을 확정했습니다. 나머지 {sum(dbase.values()) - sum(dfin.values())}편은 바꿔쓰기 모델 차례(전 언어 가운데 12번째)를 기다립니다. 확정한 편도 아직 앱에는 넣지 않았습니다.</p></section>')
+
+def _art():
+    """서버의 낱말 그림·장면 컷 목록에서 수를 센다. 못 받으면 지난번에 센 값을 쓴다."""
+    import urllib.request
+    cache = ROOT / 'data/freq/art_count_de.json'
+    try:
+        get = lambda u: json.load(urllib.request.urlopen(urllib.request.Request(u, headers={'User-Agent': 'curl/8'}), timeout=20))
+        keys = {x['word'].lower() for x in get('https://auth.talkverse.uk/art/de/manifest')['items']}
+        sc = get('https://auth.talkverse.uk/art/de/scene/manifest')['items']
+        lv = {'R1': 'L0', 'R2': 'L0', 'R3': 'L1', 'R4': 'L2', 'R5': 'L3', 'R6': 'L4'}
+        tot, has = collections.Counter(), collections.Counter()
+        for r in csv.DictReader(open(ROOT / 'assets/data/freq/lang_de_top.csv', encoding='utf-8')):
+            if r['ex'] or r['level'] not in lv:
+                continue
+            w = r['word'].lower(); w2 = w.split(' ', 1)[-1]
+            tot[lv[r['level']]] += 1; has[lv[r['level']]] += (w in keys or w2 in keys)
+        d = {'tot': dict(tot), 'has': dict(has), 'all': len(keys), 'scene_ep': len({x['episode'] for x in sc}), 'scene_cut': len(sc)}
+        cache.write_text(json.dumps(d, ensure_ascii=False), encoding='utf-8')
+        return d
+    except Exception as ex:
+        print('그림 목록을 못 받아 지난 값을 씀:', ex, file=sys.stderr)
+        return json.loads(cache.read_text(encoding='utf-8'))
+ART = _art()
+_dl = {'R0': '왕초보', 'R1': 'L1', 'R2': 'L2', 'R3': 'L3', 'R4': 'L4', 'R5': '절벽 밖'}
+_ep = collections.Counter(); _fr = collections.Counter(); _ln = 0
+for p in glob.glob(str(ROOT / 'assets/data/dialogues/R*/*/*.json')):
+    d = json.load(open(p, encoding='utf-8')); r = Path(p).parts[-3]
+    _ep[r] += 1; _fr[r] += bool(d.get('free')); _ln += len(d.get('turns') or [])
+_pg = collections.Counter(p['tier'] for p in json.load(open(ROOT / 'tool/usage_catalog.json', encoding='utf-8'))['pages'])
+_ui = json.load(open(ROOT / 'data/i18n/ui_src.json', encoding='utf-8'))
+_uin = len(_ui['s']) + len(_ui.get('t', {}))
+_uil = len(glob.glob(str(ROOT / 'assets/data/i18n/*.json')))
+_cn = sum(len(json.load(open(p, encoding='utf-8')).get('s', json.load(open(p, encoding='utf-8')))) for p in glob.glob(str(ROOT / 'data/i18n/content_tr/en/c*.json')))
+_cl = len(glob.glob(str(ROOT / 'data/i18n/content_tr/*/')))
+frow = ''.join(f'<tr><th>{_dl[r]}</th><td>{_ep[r]}</td><td class="m">{meter(_fr[r], _ep[r], "c2")}</td></tr>' for r in sorted(_ep))
+frow += f'<tr><th>모두</th><td>{sum(_ep.values())}</td><td class="m">{meter(sum(_fr.values()), sum(_ep.values()), "c2")}</td></tr>'
+prow = ''.join(f'<tr><th><span class="dot {col[l]}"></span>{l}</th><td>{n(ART["tot"][l])}</td><td class="m">{meter(ART["has"][l], ART["tot"][l], col[l])}</td><td>{n(ART["tot"][l] - ART["has"][l])}</td></tr>' for l in LV)
+_pt, _ph = sum(ART['tot'].values()), sum(ART['has'].values())
+prow += f'<tr><th>모두</th><td>{n(_pt)}</td><td class="m">{meter(_ph, _pt, "c2")}</td><td>{n(_pt - _ph)}</td></tr>'
+T = lambda head, rows: f'<div class="tw"><table><thead><tr>{head}</tr></thead><tbody>{rows}</tbody></table></div>'
+H = lambda t: f'<h2 style="margin-top:22px">{t}</h2>'
+out.append('<h1 style="margin-top:14px">앱 현황</h1><section><h2>무료 범위와 화면 목록</h2>'
+           + T('<th>회화 단계</th><th>앱에 든 편</th><th style="text-align:left">무료로 열리는 편</th>', frow)
+           + f'<p class="mut" style="margin-top:10px">무료 범위는 L0 전부, L1 절반, L2~L4 다섯 편씩입니다. L0 「자주 쓰는 문장」 {l0n}개와 왕초보 회화는 모두 무료입니다. 절벽 밖 4편을 모두 무료로 둔 것은 임시 판단입니다. 사용 기록에 쓰는 화면 목록은 {sum(_pg.values())}개(무료 {_pg["free"]} · 유료 {_pg["pro"]})입니다.</p>'
+           + H('화면 언어')
+           + T('<th>무엇</th><th>원문 수</th><th style="text-align:left">번역을 마친 언어</th><th style="text-align:left">상태</th>',
+               f'<tr><th>화면 문구</th><td>{n(_uin)}</td><td class="m">{meter(_uil, 20, "c2")}</td><td class="tx">서버에 올림</td></tr>'
+               f'<tr><th>학습 자료 뜻풀이</th><td>{n(_cn)}</td><td class="m">{meter(_cl, 20, "c3")}</td><td class="tx">영어만 서버에 올림, 나머지 19개 언어는 대기</td></tr>')
+           + '<p class="mut" style="margin-top:10px">한국어 말고 20개 언어 가운데 화면 언어를 고를 수 있습니다. 뜻풀이는 회화 번역·낱말 뜻·L0 문장·문법 설명·언어감각·글자와 발음입니다. 번역은 모두 기계 번역이고 원어민 검수 전입니다. 번역이 없는 곳은 한국어로 나옵니다.</p>'
+           + H('음성')
+           + T('<th>무엇</th><th>줄 수</th><th>녹음 있는 줄</th><th>기기 음성으로 읽는 줄</th><th>녹음 대기</th>',
+               f'<tr><th>회화(앱에 든 {sum(_ep.values())}편)</th><td>{n(_ln)}</td><td>0</td><td>{n(_ln)}</td><td>0</td></tr>'
+               f'<tr><th>L0 자주 쓰는 문장</th><td>{l0n}</td><td>0</td><td>{l0n}</td><td>0</td></tr>'
+               f'<tr><th>낱말</th><td>{n(_pt)}</td><td>0</td><td>{n(_pt)}</td><td>0</td></tr>')
+           + '<p class="mut" style="margin-top:10px">독일어는 녹음 파일을 만들지 않고 모두 기기 음성으로 읽기로 했습니다. 그래서 녹음 대기도 없습니다.</p>'
+           + H('그림')
+           + T('<th>구간</th><th>가르치는 낱말</th><th style="text-align:left">그림 있음</th><th>그림 없음</th>', prow)
+           + f'<p class="mut" style="margin-top:10px">낱말 그림은 서버 목록 {n(ART["all"])}장을 낱말 이름으로 맞춰 셌습니다. 회화 장면 컷은 {sum(_ep.values())}편 가운데 {ART["scene_ep"]}편({ART["scene_cut"]}장)에 있습니다. L0 문장 그림은 아직 없습니다(사용자가 시작을 말할 때까지 그리지 않음). 낱말 그림 작업은 멈춰 있습니다.</p>'
+           + H('마지막 빌드와 정할 것')
+           + T('<th>무엇</th><th style="text-align:left">상태</th>',
+               '<tr><th>안드로이드</th><td class="tx">빌드 31 (11월 23일)</td></tr>'
+               '<tr><th>iOS</th><td class="tx">시험 배포 2611231205 (11월 23일)</td></tr>'
+               '<tr><th>그 뒤 고쳤지만 빌드가 안 된 것</th><td class="tx">L0 자주 쓰는 문장 · L0~L4 구간과 새 낱말 목록 · 새 무료 범위와 편 잠금 · 화면 언어 고르기 · 문장 말하기 건너뛰기 · 학습자 기본 이름</td></tr>'
+               '<tr><th>빌드를 미룬 까닭</th><td class="tx">개발 기계 디스크 여유가 30GB에 못 미침. 넘으면 안드로이드와 iOS를 함께 올림</td></tr>')
+           + '<p style="margin-top:10px"><b>사용자가 정할 것</b></p><ul style="margin:6px 0 0 18px">'
+             '<li>L3 낱말이 회화에 나온 정도가 목표(95%)에 많이 못 미칩니다. L3 보충 회화를 더 쓸지.</li>'
+             '<li>L4 회화를 다섯 주제로 나누는 방법.</li>'
+             '<li>문법 2~15단계 원고를 누가 쓸지.</li>'
+             '<li>L0 문장 그림을 언제 시작할지.</li>'
+             '<li>절벽 밖 회화 4편을 계속 무료로 둘지.</li></ul></section>')
 
 # ── ③ 구간 표 · 특징 · 고를 안 ────────────────────────────────────────────────
 out.append('<h1 style="margin-top:14px">절벽구간</h1><section><h2>구간 — L0 · L1 · L2 · L3 · L4</h2>')
