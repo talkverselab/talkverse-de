@@ -284,3 +284,10 @@ _2026-11-03 새로 씀. 앞 판(2026-10-11 메모·Zealot 확인 필요)은 이 
 - 이용권(`~/talkverse/PAYWALL_SPEC.md`): 무료 = 커리큘럼·회화 1단계, 문법 2스텝, 언어감각 1급(서버 커리큘럼 JSON rev 2 의 free·freeSteps·freeSenseLevels). 잠긴 곳은 자물쇠 → `Entitlement.gate` → 결제 화면. 가격은 스토어 값만, 못 받으면 다시 시도+닫기. 저장 `de_entitlement_v1`·`all_entitlement_v1`. 시작 때 복원 조회는 안드로이드만(86656d7, iOS 는 단추).
 - 로그인 버튼: 그대로(네 개 모두 동작, uk 확인).
 - **단독 iOS(TestFlight) 빌드는 당분간 멈춤**(uk 2026-11-23, M6 디스크 빠듯 — 출시는 통합 앱 1.0.0+15 를 uk 가 묶음). 단독은 Android CI·Zealot 만.
+
+## 2026-12-03 밤 — 메뉴 표 반영 끝, 뜻풀이 번역은 중지(토큰 부족)
+사용자가 uk 창에서 「지금 에이전트만 마무리하고 추가 작업은 중지」. 다시 시작은 사용자가 말할 때.
+- 화면 문구: uk 번역표(`~/talkverse/_shared/menu/`) 반영 끝 — `tools/i18n/apply_menu.py --write`, 마지막 커밋 458f883, MENU_DONE.tsv 기록. 서버에는 아직 안 올림.
+- 뜻풀이(새로 뽑음 6,191문장, 묶음 c1…c12): en·ja 끝(커밋됨), zh-Hant·es 는 돌던 에이전트가 끝나면 커밋. 나머지 16개(th id ms fil my km lo hi uz kk mn pt fr it nl vi) 안 함.
+- 이어 할 때: `python3 tools/i18n/extract_content.py`(묶음은 커밋 안 됨) → 언어마다 Sonnet 에이전트(동시 2개, `data/i18n/TRANSLATE_CONTENT_BRIEF.md`, `tools/i18n/num_content.py`) → check_content → pack_content → `tools/script_publish.py --publish` → 빌드·Zealot·TestFlight → TR_DONE.tsv.
+- 번역 중 발견한 독일어 원고 오류(안 고침, 옛 편): r4_culture_b1 「Der Brezel, der nie wegging」(die Brezel), r5_culture_b1 「den Remote」 두 곳(die Fernbedienung)·「Der Mörder hat die Trennung nicht gemacht」, r4_love_b1 한국어 뜻에 영어 「somehow」.
