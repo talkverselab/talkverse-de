@@ -32,7 +32,8 @@ void main() {
       svc.fetchOverride = (_) async => null;
       await svc.ensureLoaded();
       expect(svc.levels, ['1', '2', '3', '4', '5']);
-      expect(svc.levelList('1').length, 32);
+      expect(svc.stageAll('1').length, 32);
+      expect(svc.levelList('1').length, 23); // 이용권 없이는 열 수 있는 편만(R1 뒤 9편 빠짐)
       expect(svc.stageTitle('1'), '1단계');
 
       final real = svc.levelList('3').first.id;

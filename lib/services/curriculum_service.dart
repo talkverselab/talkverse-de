@@ -417,7 +417,7 @@ class CurriculumService {
   List<String> get levels {
     final p = plan;
     if (p == null) return [for (final l in kCurriculumLevels) if (DialogueService.instance.count(l) > 0) l];
-    return [for (final s in p.stages) if (levelList(s.key).isNotEmpty) s.key];
+    return [for (final s in p.stages) if (stageAll(s.key).isNotEmpty) s.key];
   }
 
   CurStage? stage(String key) => plan?.stages.where((s) => s.key == key).firstOrNull;
@@ -443,8 +443,17 @@ class CurriculumService {
   /// 앱의 회화 목록에 든 편만 본다 — 「내 맞춤 회화」로 만든 편은 여기 규칙이 아니다(그쪽 한도는 따로).
   bool dialogueLocked(Dialogue d) => !Entitlement.premium && !dialogueFree(d) && DialogueService.instance.byId(d.id) != null;
 
-  /// 코스에 넣을 수 있는 편(잠기지 않은 편) — 추천으로 채우기가 쓴다.
-  List<Dialogue> openList([String? level]) => [for (final d in levelList(level)) if (!dialogueLocked(d)) d];
+  /// 코스의 편 가운데 지금 열 수 있는 편 — 연습 목록·시험이 쓴다. 잠긴 편이 섞인 옛 코스도 열 수 있는 편만 다 연습하면 시험이 열린다.
+  List<Dialogue> courseOpen(Course c) => [
+        for (final id in c.dialogueIds)
+          if (DialogueService.instance.byId(id) case final d? when !dialogueLocked(d)) d
+      ];
+
+  /// 시험이 열렸는가 — 코스에서 지금 열 수 있는 편을 모두 연습했으면.
+  bool examReady(Course c) {
+    final open = courseOpen(c);
+    return open.isNotEmpty && open.every((d) => c.practiced.contains(d.id));
+  }
 
   int get freeSteps => plan?.freeSteps ?? 2;
   int get freeSenseLevels => plan?.freeSenseLevels ?? 5; // S5 까지 무료(전 언어 통일 2026-11-29)
@@ -492,7 +501,12 @@ class CurriculumService {
   }
 
   /// 단계의 편 — JSON 의 dialogueIds 순서, 앱에 없는 id 는 건너뜀. JSON 이 없으면 회화 레벨 그대로.
-  List<Dialogue> levelList([String? level]) {
+  /// 이용권이 없으면 잠긴 편은 뺀다 — 코스 고르기·추천·연습·시험·단계 통과가 모두 열 수 있는 편만으로 돈다(vi 와 같음, 2026-12-03).
+  /// 이용권을 사면 전부 들어온다. 단계에 든 편 전부는 [stageAll].
+  List<Dialogue> levelList([String? level]) => [for (final d in stageAll(level)) if (!dialogueLocked(d)) d];
+
+  /// 단계의 편 전부(잠긴 편 포함) — 단계 목록에 그 단계를 보일지, 잠긴 단계 타일의 편 수.
+  List<Dialogue> stageAll([String? level]) {
     final k = level ?? state.level;
     final st = k == null ? null : stage(k);
     if (plan == null || st == null) return plan == null ? DialogueService.instance.list(region: k) : const [];

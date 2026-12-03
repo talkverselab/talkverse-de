@@ -75,6 +75,9 @@ class _CurriculumScreenState extends State<CurriculumScreen> {
     return ok;
   }
 
+  /// 단계 타일의 편 수 — 들어갈 수 있는 단계는 열 수 있는 편만, 잠긴 단계는 그 단계의 편 전부.
+  List<Dialogue> _tileList(String lv) => _svc.stageFree(lv) || Entitlement.premium ? _svc.levelList(lv) : _svc.stageAll(lv);
+
   Future<void> _practice(Dialogue d) async {
     if (!await _gate([d]) || !mounted) return;
     await openFull(context, (_) => CurriculumPracticeScreen(dialogue: d));
@@ -83,8 +86,7 @@ class _CurriculumScreenState extends State<CurriculumScreen> {
 
   Future<void> _exam() async {
     final c = _st.course!;
-    final ds = [for (final id in c.dialogueIds) DialogueService.instance.byId(id)].whereType<Dialogue>().toList();
-    if (!await _gate(ds) || !mounted) return; // 무료 범위가 바뀌기 전에 시작한 코스에 잠긴 편이 들어 있을 때
+    final ds = _svc.courseOpen(c); // 열 수 있는 편만 — 잠긴 편은 시험에서 빠진다
     final per = examPerDialogue(ds.length);
     final seed = DateTime.now().millisecondsSinceEpoch;
     final qs = [for (final d in ds) ...buildQuestions(d, limit: per, pool: ds, seed: seed)]..shuffle();
@@ -179,7 +181,7 @@ class _CurriculumScreenState extends State<CurriculumScreen> {
                   Text(tr(_svc.stageTitle(lv)), style: const TextStyle(fontWeight: FontWeight.w800, color: AppColors.sumi)),
                   if (_svc.stageDesc(lv).isNotEmpty) Text(_svc.stageDesc(lv), style: const TextStyle(fontSize: 12, color: AppColors.sumiLight)),
                   Text(
-                    trf('{0}편 · 통과 {1}', [_svc.levelList(lv).length, _svc.levelList(lv).where((d) => _st.passedDialogues.contains(d.id)).length]),
+                    trf('{0}편 · 통과 {1}', [_tileList(lv).length, _tileList(lv).where((d) => _st.passedDialogues.contains(d.id)).length]),
                     style: const TextStyle(fontSize: 12, color: AppColors.muted),
                   ),
                 ]),
@@ -290,7 +292,8 @@ class _CurriculumScreenState extends State<CurriculumScreen> {
       ];
     }
     if (_picking || c == null) return _picker();
-    final ds = [for (final id in c.dialogueIds) DialogueService.instance.byId(id)].whereType<Dialogue>().toList();
+    final ds = _svc.courseOpen(c); // 잠긴 편은 연습 목록에서 뺀다
+    final ready = _svc.examReady(c);
     final lv = _st.level!;
     return [
       Row(children: [
@@ -321,9 +324,9 @@ class _CurriculumScreenState extends State<CurriculumScreen> {
         width: double.infinity,
         child: FilledButton.icon(
           style: FilledButton.styleFrom(backgroundColor: AppColors.sumi, padding: const EdgeInsets.symmetric(vertical: 12)),
-          onPressed: c.allPracticed && ds.isNotEmpty ? _exam : null,
+          onPressed: ready ? _exam : null,
           icon: const Icon(Icons.flag, size: 18),
-          label: Text(c.allPracticed ? _passText('코스 시험 보기 (80% 이상 통과)', _svc.passFor(lv)) : tr('모든 편을 연습하면 시험이 열려요')),
+          label: Text(ready ? _passText('코스 시험 보기 (80% 이상 통과)', _svc.passFor(lv)) : tr('모든 편을 연습하면 시험이 열려요')),
         ),
       ),
       if (_svc.levelDone(lv) && _svc.nextLevel(lv) != null) ...[
@@ -338,7 +341,7 @@ class _CurriculumScreenState extends State<CurriculumScreen> {
 
   List<Widget> _picker() {
     final lv = _st.level!;
-    final list = _svc.levelList(lv);
+    final list = _svc.levelList(lv); // 열 수 있는 편만(잠긴 편은 고르기에 안 나온다)
     final passed = _st.passedDialogues.toSet();
     final doneLevel = _svc.levelDone(lv);
     final next = _svc.nextLevel(lv);
@@ -370,7 +373,7 @@ class _CurriculumScreenState extends State<CurriculumScreen> {
           ),
         TextButton.icon(
           key: const ValueKey('cur-recommend'),
-          onPressed: () => setState(() => _picked.addAll(recommend(_svc.openList(lv), passed, _picked, _pickCount))),
+          onPressed: () => setState(() => _picked.addAll(recommend(list, passed, _picked, _pickCount))),
           icon: const Icon(Icons.auto_awesome, size: 16),
           label: Text(tr('추천으로 채우기')),
         ),
@@ -389,20 +392,15 @@ class _CurriculumScreenState extends State<CurriculumScreen> {
         _card(
           selected: _picked.contains(d.id),
           key: ValueKey('cur-ep-${d.id}'),
-          onTap: () async {
-            if (!await _gate([d]) || !mounted) return;
-            setState(() {
-              if (_picked.contains(d.id)) {
-                _picked.remove(d.id);
-              } else if (_picked.length < _pickCount) {
-                _picked.add(d.id);
-              }
-            });
-          },
+          onTap: () => setState(() {
+            if (_picked.contains(d.id)) {
+              _picked.remove(d.id);
+            } else if (_picked.length < _pickCount) {
+              _picked.add(d.id);
+            }
+          }),
           child: Row(children: [
-            _svc.dialogueLocked(d)
-                ? Icon(Icons.lock_outline, key: ValueKey('cur-ep-lock-${d.id}'), color: AppColors.muted)
-                : Icon(_picked.contains(d.id) ? Icons.check_box : Icons.check_box_outline_blank, color: _picked.contains(d.id) ? AppColors.beni : AppColors.muted),
+            Icon(_picked.contains(d.id) ? Icons.check_box : Icons.check_box_outline_blank, color: _picked.contains(d.id) ? AppColors.beni : AppColors.muted),
             const SizedBox(width: 8),
             Text(d.emoji, style: const TextStyle(fontSize: 20)),
             const SizedBox(width: 8),

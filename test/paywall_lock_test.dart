@@ -102,25 +102,36 @@ void main() {
       svc.fetchOverride = (_) async => null;
       await svc.ensureLoaded();
       expect(svc.stageFree('1'), isTrue); // 단계는 그대로 무료(커리큘럼 JSON 안 바꿈)
-      final stage1 = svc.levelList('1');
-      expect(stage1.length, 32); // R0 14 + R1 18
-      final locked = stage1.where(svc.dialogueLocked).toList();
+      final all = svc.stageAll('1');
+      expect(all.length, 32); // R0 14 + R1 18
+      final locked = all.where(svc.dialogueLocked).toList();
       expect(locked.length, 9);
       expect(locked.every((d) => d.region == 'R1' && !d.free), isTrue);
-      // 회화 목록의 잠금과 한 규칙
-      for (final d in stage1) {
-        expect(svc.dialogueLocked(d), !svc.dialogueFree(d), reason: d.id);
+      for (final d in all) {
+        expect(svc.dialogueLocked(d), !svc.dialogueFree(d), reason: d.id); // 회화 목록의 잠금과 한 규칙
       }
-      // 코스에 넣을 수 있는 편 = 잠기지 않은 23편, 「추천으로 채우기」도 거기서만 고른다
-      final open = svc.openList('1');
+      // 단계의 편 = 열 수 있는 23편 — 코스 고르기·추천·단계 통과가 이것만 본다
+      final open = svc.levelList('1');
       expect(open.length, 23);
+      expect(open.any(svc.dialogueLocked), isFalse);
       final rec = recommend(open, const {}, const {}, 10);
       expect(rec.length, 10);
-      expect(rec.any((id) => locked.any((d) => d.id == id)), isFalse);
+      expect(svc.levels.length, 5); // 잠긴 단계도 목록에는 남는다
+      svc.state.passedDialogues.addAll(open.map((d) => d.id));
+      expect(svc.levelDone('1'), isTrue); // 열 수 있는 편만 통과하면 단계 끝
 
-      Entitlement.debugPremium = true; // 평생 이용권
-      expect(stage1.any(svc.dialogueLocked), isFalse);
-      expect(svc.openList('1').length, 32);
+      // 잠긴 편이 섞인 옛 코스 — 열 수 있는 편만 연습하면 시험이 열린다
+      final c = Course('c1', [open.first.id, locked.first.id]);
+      expect(svc.courseOpen(c).map((d) => d.id), [open.first.id]);
+      expect(svc.examReady(c), isFalse);
+      c.practiced.add(open.first.id);
+      expect(svc.examReady(c), isTrue);
+
+      Entitlement.debugPremium = true; // 이용권 — 전부 들어온다
+      expect(svc.levelList('1').length, 32);
+      expect(svc.levelDone('1'), isFalse);
+      expect(svc.courseOpen(c).length, 2);
+      expect(svc.examReady(c), isFalse); // 새로 열린 편도 연습해야
     });
   });
 
