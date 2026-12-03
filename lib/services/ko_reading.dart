@@ -34,12 +34,13 @@ class KoReadingPrefs {
   }
 }
 
-/// 앱바용 한글독음 토글 버튼 — 모든 메뉴 공통.
+/// 앱바용 한글독음 토글 버튼 — 모든 메뉴 공통. 한국어가 아닌 화면에서는 독음을 보이지 않으므로 버튼도 없다.
 class KoReadingToggleAction extends StatelessWidget {
   const KoReadingToggleAction({super.key});
 
   @override
   Widget build(BuildContext context) {
+    if (!UiLang.showsKoReading) return const SizedBox.shrink();
     final base = IconTheme.of(context).color ??
         Theme.of(context).colorScheme.onSurface;
     return ValueListenableBuilder<bool>(
@@ -71,7 +72,7 @@ class KoReadingToggleAction extends StatelessWidget {
   }
 }
 
-/// 독음 텍스트 — 전역 설정이 꺼져 있으면 빈 위젯.
+/// 독음 텍스트 — 전역 설정이 꺼져 있거나 화면 언어가 한국어가 아니면 빈 위젯(한글을 못 읽는 사람에게 한글 독음은 뜻이 없다).
 class KoReadingText extends StatelessWidget {
   const KoReadingText(
     this.reading, {
@@ -89,7 +90,7 @@ class KoReadingText extends StatelessWidget {
     return ValueListenableBuilder<bool>(
       valueListenable: KoReadingPrefs.show,
       builder: (context, on, _) {
-        if (!on) return const SizedBox.shrink();
+        if (!on || !UiLang.showsKoReading) return const SizedBox.shrink();
         // 독음은 번역하지 않는다 — 뜻풀이 번역 묶음의 낱말 뜻과 글자가 같아도(예: 「이」) 그대로 보인다
         return m.Text(reading, textAlign: textAlign, style: style);
       },

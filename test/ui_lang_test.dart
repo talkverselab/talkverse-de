@@ -1,6 +1,7 @@
 import 'dart:convert';
 import 'dart:io';
 
+import 'package:crypto/crypto.dart';
 import 'package:flutter/material.dart' as m;
 import 'package:flutter_test/flutter_test.dart';
 import 'package:german_universe/core/l10n.dart';
@@ -156,14 +157,105 @@ void main() {
       expect(spans.where((x) => x.style?.color != null).map((x) => x.text), ['this']);
     });
 
-    testWidgets('뜻풀이는 Text 에서 번역되고, 한글 독음은 글자가 같아도 번역되지 않는다', (t) async {
+    testWidgets('뜻풀이는 Text 에서 번역되고, 한글 독음은 한국어가 아닌 화면에서 보이지 않는다(단추도)', (t) async {
       UiLang.debugSet('en', content: content);
       KoReadingPrefs.show.value = true;
       addTearDown(() => KoReadingPrefs.show.value = false);
-      await t.pumpWidget(const m.MaterialApp(home: m.Column(children: [trt.Text('이'), KoReadingText('이'), trt.Text('한 판 더? 어서!')])));
+      m.Widget app() => m.MaterialApp(
+          key: m.UniqueKey(),
+          home: m.Scaffold(
+              appBar: m.AppBar(actions: const [KoReadingToggleAction()]),
+              body: const m.Column(children: [trt.Text('이'), KoReadingText('이'), KoReadingText('구텐 탁'), trt.Text('한 판 더? 어서!')])));
+      await t.pumpWidget(app());
       expect(find.text('this'), findsOneWidget);
-      expect(find.text('이'), findsOneWidget);
+      expect(find.text('이'), findsNothing); // 독음은 번역도 되지 않고(글자가 같은 낱말 뜻 「이」→this 와 섞이지 않는다) 보이지도 않는다
+      expect(find.text('구텐 탁'), findsNothing);
+      expect(find.byType(m.IconButton), findsNothing);
       expect(find.text('One more round? Come on!'), findsOneWidget);
+      // 한국어 화면은 그대로 — 독음도 단추도 나온다
+      UiLang.debugSet('ko');
+      await t.pumpWidget(app());
+      expect(find.text('이'), findsNWidgets(2));
+      expect(find.text('구텐 탁'), findsOneWidget);
+      expect(find.byType(m.IconButton), findsOneWidget);
+      // 한국어 화면에서 독음을 꺼 두면 안 보인다(전과 같음)
+      KoReadingPrefs.show.value = false;
+      await t.pump();
+      expect(find.text('구텐 탁'), findsNothing);
+    });
+
+    test('고른 언어 뜻풀이에 없는 문장은 영어 뜻풀이로 — 화면 문구 > 고른 언어 뜻풀이 > 영어 뜻풀이 > 한국어', () {
+      const jaUi = '{"s":{"저장":"保存","안녕!":"UI"}}';
+      const jaContent = '{"s":{"한 판 더? 어서!":"もう一回？ほら！"},"t":[["{0}편 남음","残り{0}話"]]}';
+      final en = json.encode({
+        's': {'안녕!': 'Hi!', '한 판 더? 어서!': 'One more round? Come on!', '영어만 있는 뜻': 'English only', '저장': 'Save'},
+        't': [['{0}편 남음', '{0} left'], ['{0}쪽 남음', '{0} pages left']],
+      });
+      UiLang.debugSet('ja', bundle: jaUi, content: jaContent, fallback: en);
+      expect(tr('저장'), '保存');
+      expect(tr('안녕!'), 'UI');
+      expect(tr('한 판 더? 어서!'), 'もう一回？ほら！');
+      expect(tr('영어만 있는 뜻'), 'English only');
+      expect(tr('3편 남음'), '残り3話'); // 틀도 고른 언어 것이 먼저
+      expect(tr('3쪽 남음'), '3 pages left');
+      expect(tr('어디에도 없는 뜻'), '어디에도 없는 뜻');
+      // 고른 언어 뜻풀이 묶음이 아예 없거나 깨졌어도 영어 뜻풀이는 나온다
+      UiLang.debugSet('ja', bundle: jaUi, fallback: en);
+      expect(tr('한 판 더? 어서!'), 'One more round? Come on!');
+      UiLang.debugSet('ja', bundle: jaUi, content: '{깨짐', fallback: en);
+      expect(tr('영어만 있는 뜻'), 'English only');
+      expect(tr('저장'), '保存');
+      // 영어 묶음이 깨졌으면 버린다
+      UiLang.debugSet('ja', bundle: jaUi, content: jaContent, fallback: '{깨짐');
+      expect(tr('한 판 더? 어서!'), 'もう一回？ほら！');
+      expect(tr('영어만 있는 뜻'), '영어만 있는 뜻');
+    });
+
+    test('켤 때 기기의 영어 묶음도 읽고, 서버에서는 고른 언어와 영어만 받는다', () async {
+      final dir = Directory.systemTemp.createTempSync('ui_lang_fallback');
+      final keep = ScriptSync.instance;
+      addTearDown(() {
+        ScriptSync.instance = keep;
+        dir.deleteSync(recursive: true);
+      });
+      const enText = '{"s":{"한 판 더? 어서!":"One more round? Come on!","영어만 있는 뜻":"English only"}}';
+      const jaText = '{"s":{"한 판 더? 어서!":"もう一回？ほら！"}}';
+      String sha(String x) => sha1.convert(utf8.encode(x)).toString().substring(0, 12);
+      final asked = <String>[];
+      var online = false;
+      ScriptSync.instance = ScriptSync.forTest(
+          dir: dir,
+          baseline: {'rev': 1, 'files': {}},
+          fetch: (url) async {
+            if (!online) return null;
+            asked.add(url.split('/i18n_content/').last.split('?').first);
+            if (url.endsWith('/i18n_content/index.json')) return json.encode({'en': sha(enText), 'ja': sha(jaText), 'th': 'x'});
+            if (url.contains('/i18n_content/en.json')) return enText;
+            if (url.contains('/i18n_content/ja.json')) return jaText;
+            return null;
+          });
+      // 기기에 영어 묶음만 있다 → 일본어 화면에서 영어 뜻풀이가 나온다
+      Directory('${dir.path}/i18n_content').createSync();
+      File('${dir.path}/i18n_content/en.json').writeAsStringSync(enText);
+      SharedPreferences.setMockInitialValues({'de_migrated_v1': true, 'de_ui_lang': 'ja'});
+      await UiLang.init();
+      expect(tr('한 판 더? 어서!'), 'One more round? Come on!');
+      // 서버가 닿으면 고른 언어 것과 영어 것만 받아 바로 얹는다
+      File('${dir.path}/i18n_content/en.json').deleteSync();
+      online = true;
+      await UiLang.set('ja');
+      for (var i = 0; i < 50 && tr('영어만 있는 뜻') != 'English only'; i++) {
+        await Future<void>.delayed(const Duration(milliseconds: 20));
+      }
+      expect(tr('한 판 더? 어서!'), 'もう一回？ほら！');
+      expect(tr('영어만 있는 뜻'), 'English only');
+      expect(asked.toSet(), {'index.json', 'ja.json', 'en.json'});
+      // 한국어 화면은 아무것도 받지 않는다
+      asked.clear();
+      await UiLang.set('ko');
+      await Future<void>.delayed(const Duration(milliseconds: 50));
+      expect(asked, isEmpty);
+      expect(tr('한 판 더? 어서!'), '한 판 더? 어서!');
     });
 
     test('기기에 받아 둔 묶음을 켤 때 읽는다 — 고른 언어 것만', () async {

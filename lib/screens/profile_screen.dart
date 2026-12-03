@@ -93,7 +93,8 @@ class ProfileScreen extends StatelessWidget {
                   title: tr('언어 / Language'),
                   subtitle: UiLang.nameOf(UiLang.code),
                   onTap: () => Navigator.of(context, rootNavigator: true).push(MaterialPageRoute<void>(builder: (_) => const UiLangSelectScreen()))),
-              _SettingItem(
+              if (UiLang.showsKoReading) // 한국어가 아닌 화면에서는 한글 독음을 보이지 않는다
+                _SettingItem(
                   icon: Icons.subtitles_outlined,
                   title: tr('한글 독음'),
                   subtitle: on ? tr('표시 — 탭하면 숨김') : tr('숨김 — 탭하면 표시'),

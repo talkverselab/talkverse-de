@@ -10,7 +10,9 @@ import 'prefs.dart';
 /// 「한국어 문장 → 그 언어 문장」 표다. 묶음은 서버 원고(ScriptSync)로도 받아 빌드 없이 고칠 수 있다.
 /// 묶음에 없는 문장은 한국어 그대로 나온다. 이 앱이 가르치는 독일어는 목록에 없다(대신 베트남어).
 /// 학습 자료의 한국어 뜻풀이(회화 뜻·낱말 뜻·문법 설명)는 따로 묶은 `i18n_content/<코드>.json` 을
-/// 고른 언어 것만 서버에서 받아 같은 표에 얹는다([ScriptSync.refreshContent]) — 화면은 [tr] 로 찾는다.
+/// 고른 언어 것과 영어 것만 서버에서 받아 같은 표에 얹는다([ScriptSync.refreshContent]) — 화면은 [tr] 로 찾는다.
+/// 고른 언어 뜻풀이에 없는 문장은 영어 뜻풀이로, 그것도 없으면 한국어 그대로 나온다.
+/// 한국어가 아닌 화면에서는 독일어의 한글 독음을 보이지 않는다([showsKoReading]).
 class UiLang {
   UiLang._();
 
@@ -57,6 +59,9 @@ class UiLang {
   static final Map<String, String> _memo = {};
   static final _hangul = RegExp('[가-힣]');
 
+  /// 한글 독음(독일어 발음을 한글로 적은 것)을 보일 화면 언어인가 — 한국어 화면에서만. 한글을 못 읽는 사람에게는 뜻 없는 글자다.
+  static bool get showsKoReading => code == 'ko';
+
   static String nameOf(String c) => langs.firstWhere((l) => l.$1 == c, orElse: () => langs.first).$2;
 
   static Future<void> init() async {
@@ -100,28 +105,34 @@ class UiLang {
     _t = const [];
     final c = code;
     if (c == 'ko') return;
-    // 화면 문구 묶음(앱 안 + 서버 원고) → 그 위에 학습 자료 뜻풀이 묶음(기기에 받아 둔 것, 고른 언어 것만)
-    String? ui, content;
+    // 화면 문구 묶음(앱 안 + 서버 원고) → 그 위에 학습 자료 뜻풀이 묶음(기기에 받아 둔 것, 고른 언어 것 → 없는 문장은 영어 것)
+    String? ui, content, en;
     try {
       ui = await ScriptSync.instance.load('i18n/$c.json');
     } catch (_) {/* 묶음이 없으면 한국어 그대로 */}
     content = await ScriptSync.instance.loadContent(c);
+    if (c != 'en') en = await ScriptSync.instance.loadContent('en');
     if (c != code) return; // 읽는 사이에 언어를 바꿨다
-    useBundle(ui ?? '{}', content: content);
+    useBundle(ui ?? '{}', content: content, fallback: en);
     if (fetch) _fetchContent(c).ignore();
   }
 
-  /// 뜻풀이 묶음을 서버에서 확인해 새것이면 받아 둔다 — 지금 고른 언어 것이면 바로 표에 얹어 다음에 그리는 화면부터 쓴다.
+  /// 뜻풀이 묶음(고른 언어 것 + 영어 것)을 서버에서 확인해 새것이면 받아 둔다 — 아직 그 언어를 쓰고 있으면 바로 표에 얹어 다음에 그리는 화면부터 쓴다.
   static Future<void> _fetchContent(String c) async {
-    try {
-      if (await ScriptSync.instance.refreshContent(c) && c == code) await _load(fetch: false);
-    } catch (_) {/* 없거나 끊기면 다음에 */}
+    var fresh = false;
+    for (final x in {c, 'en'}) {
+      try {
+        if (await ScriptSync.instance.refreshContent(x)) fresh = true;
+      } catch (_) {/* 없거나 끊기면 다음에 */}
+    }
+    if (fresh && c == code) await _load(fetch: false);
   }
 
   /// 번역 묶음 글 `{"s": {한국어: 번역}, "t": [[한국어 틀, 번역 틀]]}` 을 지금 표로 쓴다.
   /// [content] = 학습 자료 뜻풀이 묶음(같은 형식) — 화면 문구에 없는 키만 얹는다(화면 문구가 이긴다). 깨졌으면 버린다.
+  /// [fallback] = 영어 뜻풀이 묶음 — 화면 문구에도 고른 언어 뜻풀이에도 없는 키만 얹는다.
   @visibleForTesting
-  static void useBundle(String text, {String? content}) {
+  static void useBundle(String text, {String? content, String? fallback}) {
     final s = <String, String>{};
     final t = <(RegExp, String)>[];
     void add(String text) {
@@ -145,9 +156,10 @@ class UiLang {
     }
 
     add(text);
-    if (content != null) {
+    for (final extra in [content, fallback]) {
+      if (extra == null) continue;
       try {
-        add(content);
+        add(extra);
       } catch (_) {}
     }
     _memo.clear();
@@ -157,12 +169,12 @@ class UiLang {
 
   /// 시험용 — 저장·묶음 없이 언어만 바꾼다.
   @visibleForTesting
-  static void debugSet(String c, {String? bundle, String? content}) {
+  static void debugSet(String c, {String? bundle, String? content, String? fallback}) {
     code = c;
     _memo.clear();
     _s = const {};
     _t = const [];
-    if (bundle != null || content != null) useBundle(bundle ?? '{}', content: content);
+    if (bundle != null || content != null || fallback != null) useBundle(bundle ?? '{}', content: content, fallback: fallback);
   }
 
   /// 한국어 문장을 고른 화면 언어로. 표에 없으면 그대로.
