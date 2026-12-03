@@ -1,0 +1,106 @@
+{
+ "id": "l1_n06",
+ "level": "L1",
+ "form": "짧은 채팅",
+ "title": "몰래 배우는 중",
+ "scene": "언어교류 앱에서 Mia 의 말이 너무 빨라 다시 써 달라고 하자 Mia 도 비밀을 털어놓는다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "Mia"
+ },
+ "register": "casual",
+ "twist": 7,
+ "dictation": [
+  2,
+  5
+ ],
+ "expressions": [
+  {
+   "de": "noch mal langsam",
+   "easy": "bitte ein zweites Mal und nicht so schnell",
+   "ko": "천천히 다시"
+  },
+  {
+   "de": "Ach so!",
+   "easy": "Jetzt verstehe ich es",
+   "ko": "아 그렇구나!"
+  },
+  {
+   "de": "Das passiert mir auch",
+   "easy": "Bei mir ist es genauso",
+   "ko": "나도 그래"
+  },
+  {
+   "de": "Wieso das denn?",
+   "easy": "Warum ist das so?",
+   "ko": "왜?"
+  }
+ ],
+ "dropped": [],
+ "words": [
+  "neu",
+  "Geld",
+  "beide",
+  "passieren",
+  "fahren 타다)",
+  "groß"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "es": "Ich fahr gleich zur Probe und hab kein Geld dabei!",
+   "ko": "나 곧 연습 가는데 돈을 안 갖고 왔어!",
+   "emotion": "excited"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "es": "Zu schnell, Mia! Schreib das bitte noch mal langsam.",
+   "ko": "너무 빨라, 미아! 그거 천천히 다시 써 줘.",
+   "emotion": "flustered"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "es": "Sorry! Ich fahre zur Probe. Mein Geld ist zu Hause.",
+   "ko": "미안! 나 연습하러 가. 돈은 집에 있어.",
+   "emotion": "gentle"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "es": "Ach so! Danke. Neue Wörter sind schwer für mich.",
+   "ko": "아 그렇구나! 고마워. 새 낱말이 나한테는 어려워.",
+   "emotion": "neutral"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "es": "Ich weiß. Das passiert mir auch jeden Tag.",
+   "ko": "알아. 나도 매일 그래.",
+   "emotion": "gentle"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "es": "Dir? Wieso das denn?",
+   "ko": "네가? 왜?",
+   "emotion": "surprised"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "es": "Ich lerne heimlich deine Sprache. Großes Geheimnis!",
+   "ko": "나 몰래 네 나라 말 배우고 있어. 큰 비밀이야!",
+   "emotion": "shy"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "es": "Echt? Dann sind wir beide Anfänger!",
+   "ko": "진짜? 그럼 우리 둘 다 초보네!",
+   "emotion": "amused"
+  }
+ ]
+}

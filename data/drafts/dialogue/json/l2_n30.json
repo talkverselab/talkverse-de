@@ -1,0 +1,137 @@
+{
+ "id": "l2_n30",
+ "level": "L2",
+ "form": "긴 채팅·대화",
+ "title": "표 한 장 더",
+ "scene": "새벽 첫 기차를 타러 가는 길, Mia 가 역까지 배웅을 나온다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "Mia"
+ },
+ "register": "casual",
+ "twist": 10,
+ "dictation": [
+  4,
+  6
+ ],
+ "expressions": [
+  {
+   "de": "Ich bin schnell wieder da",
+   "easy": "Ich komme bald zurück",
+   "ko": "금방 돌아올게"
+  },
+  {
+   "de": "Mach es mir nicht so schwer",
+   "easy": "Bitte mach mich nicht noch trauriger",
+   "ko": "날 더 힘들게 하지 마"
+  },
+  {
+   "de": "Du kommst mit?",
+   "easy": "Fährst du zusammen mit mir?",
+   "ko": "너도 같이 가?"
+  },
+  {
+   "de": "Ich hab frei bekommen",
+   "easy": "Ich muss in diesen Tagen nicht arbeiten",
+   "ko": "휴가 받았어"
+  }
+ ],
+ "dropped": [],
+ "words": [
+  "Fuß",
+  "tanzen",
+  "besuchen",
+  "verstecken",
+  "bring",
+  "Echt",
+  "brechen",
+  "musstn",
+  "funktionieren"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "es": "Fünf Uhr morgens. Für dich steh ich sogar so früh auf.",
+   "ko": "새벽 다섯 시. 널 위해서라면 이렇게 일찍도 일어나네.",
+   "emotion": "teasing"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "es": "Danke, dass du mich zum Bahnhof bringst. Meine Füße schlafen noch.",
+   "ko": "역까지 데려다줘서 고마워. 내 발은 아직 자고 있어.",
+   "emotion": "gentle"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "es": "Musst du wirklich drei Tage weg? Ohne mich?",
+   "ko": "진짜 사흘이나 가야 해? 나 없이?",
+   "emotion": "sad"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "es": "Ich besuche nur meine Tante. Ich bin schnell wieder da.",
+   "ko": "이모 댁에 다녀오는 것뿐이야. 금방 돌아올게.",
+   "emotion": "gentle"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "es": "Drei Tage sind lang. Wer tanzt dann mit mir in der Küche?",
+   "ko": "사흘은 길어. 그럼 누가 나랑 부엌에서 춤춰?",
+   "emotion": "sad"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "es": "Mach es mir nicht so schwer. Du brichst mir das Herz.",
+   "ko": "자꾸 그러지 마. 마음 아프잖아.",
+   "emotion": "sad"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "es": "Der Automat da funktioniert übrigens wieder. Ich hab ihn gerade getestet.",
+   "ko": "참, 저 발매기 다시 되더라. 방금 써 봤어.",
+   "emotion": "teasing"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "es": "Warum testest du den Automaten? Ich hab doch schon ein Ticket.",
+   "ko": "발매기를 왜 써 봐? 나 표 이미 있는데.",
+   "emotion": "surprised"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "es": "Du schon. Aber was verstecke ich wohl hinter meinem Rücken?",
+   "ko": "너는 있지. 근데 내가 등 뒤에 뭘 숨기고 있을까?",
+   "emotion": "teasing"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "es": "Echt? Ein zweites Ticket? Du kommst mit?",
+   "ko": "진짜? 표 한 장 더? 너도 같이 가?",
+   "emotion": "excited"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "es": "Ich hab frei bekommen. Deine Tante mag doch Musik, oder?",
+   "ko": "휴가 받았어. 너희 이모 음악 좋아하시지?",
+   "emotion": "cheerful"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "es": "Sie wird dich lieben. Komm, unser Zug fährt gleich!",
+   "ko": "널 엄청 좋아하실 거야. 가자, 우리 기차 곧 출발해!",
+   "emotion": "excited"
+  }
+ ]
+}

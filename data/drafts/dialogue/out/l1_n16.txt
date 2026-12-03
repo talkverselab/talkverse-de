@@ -1,0 +1,17 @@
+제목: 거품 속 이름
+장면: Mia 가 올린 라테 아트 사진에 댓글을 다는데, 거품 위에 적힌 이름이 학습자 이름이다.
+1 A: Wow, hast du das Bild im Kaffee gemacht? / 와, 커피에 있는 그림 네가 만든 거야? / surprised
+2 B: Mhm. Ich übe das früh am Morgen. / 응. 아침 일찍 연습해. / neutral
+3 A: Davon will ich mehr sehen! / 그거 더 보고 싶어! / excited
+4 B: Gern. Ich stelle gleich ein paar Fotos rein. / 좋아. 곧 사진 몇 장 올릴게. / cheerful
+5 A: Moment. Da steht doch ein Name im Schaum. / 잠깐. 거품에 이름이 적혀 있는데. / surprised
+6 B: Ach, hast du es gesehen? / 아, 그거 봤어? / flustered
+7 A: Da steht {name}! Das bin ja ich! / {name}라고 적혀 있네! 이거 나잖아! / excited
+8 B: Ups. Der Kaffee wartet hier auf dich. / 앗. 그 커피가 여기서 널 기다리고 있어. / shy
+표현: früh am Morgen = wenn der Tag gerade anfängt / 아침 일찍
+표현: Davon will ich mehr sehen = Zeig mir bitte noch mehr / 그거 더 보고 싶어
+표현: ein paar Fotos = einige Bilder, nicht viele / 사진 몇 장
+표현: Das bin ja ich = Oh, das ist mein Name / 이거 나잖아
+받아쓰기: 3, 4
+반전: 7
+뺀 낱말: 없음

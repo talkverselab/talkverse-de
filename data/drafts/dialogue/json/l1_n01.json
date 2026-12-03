@@ -1,0 +1,106 @@
+{
+ "id": "l1_n01",
+ "level": "L1",
+ "form": "짧은 채팅",
+ "title": "같은 건물이라고?",
+ "scene": "언어교류 앱 첫 대화에서 Lena 와 사는 곳 이야기를 하다가 주소가 같다는 걸 알게 된다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "Lena"
+ },
+ "register": "casual",
+ "twist": 5,
+ "dictation": [
+  4,
+  5
+ ],
+ "expressions": [
+  {
+   "de": "Warte mal",
+   "easy": "Einen Moment, bitte",
+   "ko": "잠깐만"
+  },
+  {
+   "de": "Ich glaub's nicht",
+   "easy": "Das kann doch nicht wahr sein",
+   "ko": "못 믿겠어"
+  },
+  {
+   "de": "Wo denn?",
+   "easy": "An welchem Ort genau?",
+   "ko": "어디?"
+  },
+  {
+   "de": "bis gleich",
+   "easy": "Wir sehen uns in ein paar Minuten",
+   "ko": "금방 봐"
+  }
+ ],
+ "dropped": [],
+ "words": [
+  "unser",
+  "denken",
+  "finden",
+  "heute",
+  "weil",
+  "anderer"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "es": "Hallo {name}! Ich bin Lena. Warum lernst du Deutsch?",
+   "ko": "안녕 {name}! 난 레나야. 독일어는 왜 배워?",
+   "emotion": "cheerful"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "es": "Weil ich jetzt hier wohne. Seit heute!",
+   "ko": "이제 여기 사니까. 오늘부터!",
+   "emotion": "excited"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "es": "Echt? Wo denn? Ich wohne in der Gartenstraße.",
+   "ko": "진짜? 어디? 난 가르텐 거리에 살아.",
+   "emotion": "neutral"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "es": "Warte mal. Gartenstraße zwölf? Da wohne ich auch!",
+   "ko": "잠깐만. 가르텐 거리 십이 번지? 나도 거기 살아!",
+   "emotion": "surprised"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "es": "Nein! Ich glaub's nicht. Das ist unser Haus!",
+   "ko": "말도 안 돼! 못 믿겠어. 거기 우리 건물이야!",
+   "emotion": "surprised"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "es": "Ich denke, wir sind Nachbarn. Wie finde ich dich?",
+   "ko": "우리 이웃인 것 같아. 널 어떻게 찾아?",
+   "emotion": "amused"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "es": "Dritter Stock. Nicht die linke, die andere Tür!",
+   "ko": "삼 층. 왼쪽 말고 다른 쪽 문!",
+   "emotion": "cheerful"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "es": "Okay, bis gleich! Ich bringe Kekse mit.",
+   "ko": "알았어, 금방 봐! 과자 들고 갈게.",
+   "emotion": "excited"
+  }
+ ]
+}

@@ -1,0 +1,137 @@
+{
+ "id": "l2_n07",
+ "level": "L2",
+ "form": "긴 채팅·대화",
+ "title": "하루 늦은 답장",
+ "scene": "답장이 하루 늦은 Mia 에게 이유를 묻는 채팅.",
+ "speakers": {
+  "A": "{name}",
+  "B": "Mia"
+ },
+ "register": "casual",
+ "twist": 8,
+ "dictation": [
+  4,
+  6
+ ],
+ "expressions": [
+  {
+   "de": "alles okay?",
+   "easy": "geht es dir gut?",
+   "ko": "괜찮아?"
+  },
+  {
+   "de": "Tut mir leid",
+   "easy": "Ich möchte mich entschuldigen",
+   "ko": "미안해"
+  },
+  {
+   "de": "Ich kann es erklären",
+   "easy": "Ich sage dir, warum es so war",
+   "ko": "내가 설명할게"
+  },
+  {
+   "de": "Das ist ja das Problem",
+   "easy": "Genau das macht es schwer",
+   "ko": "바로 그게 문제야"
+  }
+ ],
+ "dropped": [],
+ "words": [
+  "Bisschen",
+  "Ähm",
+  "warst",
+  "Wiedersehe",
+  "einzig",
+  "Spaß",
+  "draußen",
+  "erklären",
+  "traurig"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "es": "Hey Mia, alles okay? Du hast einen ganzen Tag nicht geantwortet.",
+   "ko": "미아, 괜찮아? 하루 종일 답이 없었잖아.",
+   "emotion": "worried"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "es": "Ähm, ja. Tut mir leid. Ich war viel draußen.",
+   "ko": "어, 응. 미안. 밖에 계속 있었어.",
+   "emotion": "flustered"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "es": "Draußen? Ohne Handy? Du warst doch sonst immer so schnell.",
+   "ko": "밖에? 휴대폰도 없이? 너 원래 답 엄청 빨랐잖아.",
+   "emotion": "teasing"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "es": "Okay, das Handy war nicht kaputt. Ich kann es erklären.",
+   "ko": "알았어, 휴대폰이 고장 난 건 아니야. 설명할게.",
+   "emotion": "shy"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "es": "Bist du sauer? Hat dir der Abend mit mir keinen Spaß gemacht?",
+   "ko": "화났어? 나랑 보낸 저녁이 재미없었어?",
+   "emotion": "worried"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "es": "Doch! Das ist ja das Problem. Er war zu schön.",
+   "ko": "아니, 재밌었어! 그게 문제야. 너무 좋았거든.",
+   "emotion": "flustered"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "es": "Das verstehe ich nicht. Warum ist das ein Problem?",
+   "ko": "이해가 안 돼. 그게 왜 문제야?",
+   "emotion": "surprised"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "es": "Weil ich danach ein bisschen traurig war. Du warst ja weg.",
+   "ko": "그러고 나니까 좀 슬펐거든. 네가 가 버렸으니까.",
+   "emotion": "sad"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "es": "Mia. Ich bin doch nur nach Hause gefahren.",
+   "ko": "미아. 나 그냥 집에 간 거잖아.",
+   "emotion": "gentle"
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "es": "Ich weiß. Mein einziger Gedanke war aber unser Wiedersehen.",
+   "ko": "알아. 근데 내 머릿속엔 우리 다시 만날 생각뿐이었어.",
+   "emotion": "shy"
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "es": "Dann lass uns nicht warten. Morgen nach deiner Schicht?",
+   "ko": "그럼 기다리지 말자. 내일 너 일 끝나고?",
+   "emotion": "cheerful"
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "es": "Ja! Und diesmal antworte ich in einer Sekunde.",
+   "ko": "응! 이번엔 일 초 만에 답할게.",
+   "emotion": "amused"
+  }
+ ]
+}

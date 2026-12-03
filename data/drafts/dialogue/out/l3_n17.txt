@@ -1,0 +1,24 @@
+제목: 창문을 열면
+장면: 세 놓은 방을 보러 가서 집주인의 안내를 받는다.
+1 B: Kommen Sie rein. Das ist das Zimmer, von dem ich am Telefon erzählt habe. / 들어오세요. 이게 제가 전화로 말씀드린 방이에요. / polite
+2 A: Danke. Oh, es ist ziemlich klein. / 감사합니다. 아, 꽤 작네요. / stiff
+3 B: Klein, aber fein. Hier können Sie das Bett hinstellen und dort den Schreibtisch. / 작지만 알차요. 여기에 침대를 놓고 저기에 책상을 놓으시면 돼요. / cheerful
+4 A: Und dann kann ich mich kaum noch bewegen, oder? / 그러면 저는 거의 움직이지도 못하겠는데요? / worried
+5 B: Na ja, zum Tanzen reicht es nicht. Bad und Küche teilen Sie mit zwei anderen. / 뭐, 춤추기엔 모자라죠. 욕실과 부엌은 다른 두 분과 같이 쓰세요. / amused
+6 A: Verstehe. Und wie viel kostet das Zimmer im Monat? / 그렇군요. 방세는 한 달에 얼마예요? / neutral
+7 B: Vierhundertfünfzig Euro, warm. / 사백오십 유로요, 관리비 포함해서요. / neutral
+8 A: Hm. Ehrlich gesagt weiß ich nicht, ob es das wert ist. / 음. 솔직히 그만한 값어치가 있는지 모르겠어요. / worried
+9 B: Probieren Sie mal etwas: Machen Sie bitte das Fenster auf. / 하나만 해 보세요. 창문을 열어 보시겠어요? / gentle
+10 A: Wozu denn? Oh, man sieht ja den ganzen Fluss! / 왜요? 와, 강이 통째로 보이네요! / surprised
+11 B: Und abends geht die Sonne genau dort hinter der Brücke unter. / 그리고 저녁엔 해가 딱 저 다리 뒤로 져요. / gentle
+12 A: Das ist ja unglaublich. Mir bleibt der Mund offen stehen. / 정말 믿기지가 않네요. 입이 다물어지지 않아요. / excited
+13 B: Das sagen alle. Die meisten vergessen dann, wie klein das Zimmer ist. / 다들 그러세요. 그러고 나면 대부분 방이 작다는 걸 잊어버려요. / amused
+14 A: Ich auch. Wann könnte ich einziehen? / 저도요. 언제 들어올 수 있을까요? / cheerful
+표현: Kommen Sie rein = Bitte treten Sie ein / 들어오세요
+표현: Klein, aber fein = nicht groß, aber trotzdem schön / 작지만 알차요
+표현: ob es das wert ist = ob der Preis dafür in Ordnung ist / 그만한 값어치가 있는지
+표현: Wozu denn? = Warum soll ich das machen? / 왜요? 뭐 하러요?
+표현: Wann könnte ich einziehen? = Ab wann darf ich hier wohnen? / 언제 들어올 수 있을까요?
+받아쓰기: 8, 14
+반전: 10
+뺀 낱말: Feuer, Arschloch, Richter, privat, Anruf, ermorden

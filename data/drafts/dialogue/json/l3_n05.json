@@ -1,0 +1,162 @@
+{
+ "id": "l3_n05",
+ "level": "L3",
+ "form": "장면 회화",
+ "title": "말 놓을까요",
+ "scene": "작은 카페에서 아르바이트 첫날, 사장 Herr Wagner 에게 일을 배운다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "Herr Wagner"
+ },
+ "register": "polite",
+ "twist": 11,
+ "dictation": [
+  6,
+  11
+ ],
+ "expressions": [
+  {
+   "de": "ich habe richtig Lust",
+   "easy": "Ich freue mich und will das gern machen",
+   "ko": "정말 하고 싶어요"
+  },
+  {
+   "de": "Könnten Sie mir noch die Kaffeemaschine zeigen?",
+   "easy": "Bitte zeigen Sie mir auch die Kaffeemaschine.",
+   "ko": "커피 기계도 보여 주실 수 있나요?"
+  },
+  {
+   "de": "Im Gegenteil!",
+   "easy": "Nein, es ist genau anders.",
+   "ko": "정반대예요!"
+  },
+  {
+   "de": "Wir duzen uns hier alle",
+   "easy": "Hier sagen alle du zueinander",
+   "ko": "여기선 다들 말 놓아요"
+  }
+ ],
+ "dropped": [
+  "Zeuge",
+  "Beziehung",
+  "streiten",
+  "ciao",
+  "Beweis"
+ ],
+ "words": [
+  "während",
+  "Zeuge",
+  "Beziehung",
+  "hättest",
+  "Lust",
+  "streiten",
+  "aufhören",
+  "miteinander",
+  "ewig",
+  "schenken",
+  "werfen",
+  "ciao",
+  "schwarz",
+  "Beweis"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "es": "Guten Morgen, {name}! Sind Sie bereit für Ihren ersten Tag?",
+   "ko": "좋은 아침이에요, {name}! 첫날 준비됐어요?",
+   "emotion": "polite"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "es": "Guten Morgen, Herr Wagner. Ja, ich habe richtig Lust.",
+   "ko": "안녕하세요, 바그너 씨. 네, 정말 의욕이 넘쳐요.",
+   "emotion": "cheerful"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "es": "Sehr gut. Zuerst die Kasse: Während Sie kassieren, bleibt die Schublade nie offen.",
+   "ko": "아주 좋아요. 먼저 계산대인데, 계산하는 동안 서랍을 절대 열어 두지 마세요.",
+   "emotion": "stiff"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "es": "Verstanden. Und wohin werfe ich die alten Kassenzettel?",
+   "ko": "알겠습니다. 그리고 지난 영수증은 어디에 버리나요?",
+   "emotion": "polite"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "es": "In den schwarzen Eimer dort. Den Kaffee für die Kollegen kochen Sie bitte auch.",
+   "ko": "저기 검은 통에요. 동료들 커피도 끓여 주세요.",
+   "emotion": "neutral"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "es": "Mache ich. Könnten Sie mir noch die Kaffeemaschine zeigen?",
+   "ko": "그럴게요. 커피 기계도 좀 보여 주실 수 있나요?",
+   "emotion": "polite"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "es": "Gern. Einfach hier drücken und warten, die Maschine braucht nämlich ewig.",
+   "ko": "그럼요. 여기 누르고 기다리면 돼요, 이 기계가 한참 걸리거든요.",
+   "emotion": "amused"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "es": "Kein Problem. Und wann hören wir heute auf?",
+   "ko": "문제없어요. 그런데 오늘은 몇 시에 끝나나요?",
+   "emotion": "polite"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "es": "Um sechs. Ach, und noch etwas, das ist mir wichtig.",
+   "ko": "여섯 시요. 아, 그리고 하나 더, 저한테 중요한 거예요.",
+   "emotion": "stiff"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "es": "Oh. Habe ich schon etwas falsch gemacht?",
+   "ko": "아. 제가 벌써 뭘 잘못했나요?",
+   "emotion": "worried"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "es": "Im Gegenteil! Wir duzen uns hier alle miteinander, ich bin Thomas.",
+   "ko": "정반대예요! 여기선 다들 서로 말 놓아요, 난 토마스야.",
+   "emotion": "cheerful"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "es": "Oh, gern! Dann … hättest du vielleicht auch einen Kaffee für mich, Thomas?",
+   "ko": "아, 좋아요! 그럼… 토마스, 혹시 나도 커피 한 잔 줄 수 있어?",
+   "emotion": "shy"
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "es": "Na klar. Den ersten schenke ich dir sogar.",
+   "ko": "당연하지. 첫 잔은 내가 그냥 줄게.",
+   "emotion": "gentle"
+  },
+  {
+   "num": 14,
+   "speaker": "A",
+   "es": "Danke, Thomas! Das fühlt sich noch komisch an, aber gut.",
+   "ko": "고마워, 토마스! 아직 좀 어색한데, 좋네.",
+   "emotion": "amused"
+  }
+ ]
+}

@@ -1,0 +1,111 @@
+{
+ "id": "l1_n33",
+ "level": "L1",
+ "form": "짧은 채팅",
+ "title": "같은 대답",
+ "scene": "도서관 열람실에서 떨어져 앉은 채 Jonas 와 문자로 지금 무슨 생각을 하는지 주고받는다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "Jonas"
+ },
+ "register": "casual",
+ "twist": 6,
+ "dictation": [
+  1,
+  3
+ ],
+ "expressions": [
+  {
+   "de": "Was denkst du gerade?",
+   "easy": "Was ist jetzt in deinem Kopf?",
+   "ko": "지금 무슨 생각 해?"
+  },
+  {
+   "de": "Los, sag schon",
+   "easy": "Komm, erzähl es mir endlich",
+   "ko": "자, 얼른 말해"
+  },
+  {
+   "de": "Du zuerst",
+   "easy": "Fang du an",
+   "ko": "너 먼저"
+  },
+  {
+   "de": "An dich",
+   "easy": "Ich denke an dich",
+   "ko": "네 생각"
+  },
+  {
+   "de": "Am Ende",
+   "easy": "zum Schluss, wenn es so weitergeht",
+   "ko": "그러다 결국"
+  }
+ ],
+ "dropped": [],
+ "words": [
+  "zwischen",
+  "Auge",
+  "Los",
+  "wirst",
+  "aha",
+  "Ende"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "es": "Jonas, du schaust so. Was denkst du gerade?",
+   "ko": "요나스, 그렇게 쳐다보네. 지금 무슨 생각 해?",
+   "emotion": "teasing"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "es": "Nichts. Zwischen uns sitzen zu viele Leute.",
+   "ko": "아무것도. 우리 사이에 사람이 너무 많이 앉아 있어.",
+   "emotion": "flustered"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "es": "Deshalb schreibe ich ja. Los, sag schon!",
+   "ko": "그래서 문자하는 거잖아. 자, 얼른 말해!",
+   "emotion": "cheerful"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "es": "Du zuerst. Oder beide zusammen?",
+   "ko": "너 먼저. 아니면 둘이 같이?",
+   "emotion": "shy"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "es": "Okay. Eins, zwei, drei: an dich.",
+   "ko": "좋아. 하나, 둘, 셋. 네 생각.",
+   "emotion": "shy"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "es": "An dich.",
+   "ko": "네 생각.",
+   "emotion": "shy"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "es": "Aha! Und jetzt wirst du rot. Ich sehe es!",
+   "ko": "아하! 너 지금 얼굴 빨개진다. 다 보여!",
+   "emotion": "teasing"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "es": "Schau mir nicht in die Augen. Am Ende lache ich.",
+   "ko": "내 눈 보지 마. 그러다 나 웃어 버려.",
+   "emotion": "amused"
+  }
+ ]
+}

@@ -1,0 +1,21 @@
+제목: 왜 싸웠더라
+장면: 처음으로 싸운 다음 날, Jonas 가 전화를 건다.
+1 B: Hallo. Danke, dass du rangehst. / 여보세요. 받아 줘서 고마워. / stiff
+2 A: Ich wollte dich auch gerade anrufen. Ehrlich. / 나도 막 전화하려던 참이야. 진짜로. / shy
+3 B: Ich mach den ersten Schritt. Es war mein Fehler. / 내가 먼저 다가갈게. 내 잘못이었어. / gentle
+4 A: Nein, es war genauso mein Fehler. Ich war zu laut. / 아니, 나도 똑같이 잘못했어. 내가 목소리가 너무 컸어. / sad
+5 B: Ich hab den ganzen Abend überlegt. Ich hatte sogar einen Plan. / 저녁 내내 생각했어. 계획까지 세웠어. / stiff
+6 A: Einen Plan? Jetzt meinst du es aber ernst. / 계획? 이번엔 진심이구나. / amused
+7 B: Ja. Aber eine Sache weiß ich nicht mehr. / 응. 근데 한 가지가 기억이 안 나. / flustered
+8 A: Welche Sache? / 어떤 거? / surprised
+9 B: Warum wir gestritten haben. Ging es um den Schlüssel oder das Spiel? / 우리가 왜 싸웠는지. 열쇠 때문이었나, 게임 때문이었나? / flustered
+10 A: Warte. Ich weiß es auch nicht mehr! Wirklich nicht. / 잠깐. 나도 기억 안 나! 진짜로. / amused
+11 B: Dann war es wohl nicht so wichtig. / 그럼 별로 중요한 게 아니었나 봐. / amused
+12 A: Stimmt. Komm vorbei, ich öffne dir schon mal die Tür. / 맞아. 건너와, 문 미리 열어 놓을게. / cheerful
+표현: Danke, dass du rangehst = Danke, dass du mit mir telefonierst / 전화 받아 줘서 고마워
+표현: den ersten Schritt = der Anfang, wenn man wieder gut sein will / (화해의) 첫걸음
+표현: Es war mein Fehler = Ich habe es falsch gemacht / 내 잘못이었어
+표현: Komm vorbei = Besuch mich jetzt / 건너와, 들러
+받아쓰기: 3, 12
+반전: 9
+뺀 낱말: Blut

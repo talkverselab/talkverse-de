@@ -1,0 +1,21 @@
+제목: 바로 옆집 소포
+장면: 우체국 창구에서 이사한 친구에게 소포를 부치려 한다.
+1 A: Guten Tag. Ich möchte dieses Paket verschicken. / 안녕하세요. 이 소포를 보내고 싶어요. / polite
+2 B: Gern. Ist etwas drin, das kaputtgehen kann? / 네. 안에 깨질 만한 게 들어 있나요? / polite
+3 A: Ja, eine Flasche Saft. Deshalb habe ich viel Papier drübergelegt. / 네, 주스 한 병이요. 그래서 위에 종이를 많이 덮었어요. / neutral
+4 B: Sehr gut. Darf ich die Adresse mal ansehen? / 잘하셨어요. 주소 좀 봐도 될까요? / polite
+5 A: Natürlich. Das geht an eine Freundin, die gerade umgezogen ist. / 물론이죠. 얼마 전에 이사한 친구한테 가는 거예요. / cheerful
+6 B: Gartenstraße vier? Stopp, das schicken wir lieber nicht ab. / 가르텐 거리 사 번지요? 잠깐만요, 이건 안 부치는 게 좋겠어요. / surprised
+7 A: Wieso? Habe ich etwas vergessen? / 왜요? 제가 뭘 빠뜨렸나요? / worried
+8 B: Nein. Aber die Gartenstraße vier ist zufällig das gelbe Haus direkt nebenan. / 아니요. 그런데 가르텐 거리 사 번지는 마침 바로 옆 노란 집이에요. / amused
+9 A: Wirklich? So ein Unsinn, und ich wollte dafür fünf Euro bezahlen! / 정말요? 말도 안 돼, 그걸 오 유로나 내고 보내려 했네요! / flustered
+10 B: Zu Fuß sind Sie schneller als wir. Und Sie sparen das Porto. / 걸어가시는 게 저희보다 빨라요. 우편 요금도 아끼시고요. / teasing
+11 A: Dann bringe ich es diesmal selbst vorbei. Das wird ein Spaß! / 그럼 이번에는 제가 직접 갖다 줄게요. 재밌겠는데요! / excited
+12 B: Viel Spaß dabei! Und grüßen Sie Ihre Freundin von der Post. / 잘 전해 주세요! 친구분께 우체국이 안부 전한다고 해 주시고요. / cheerful
+표현: Ich möchte dieses Paket verschicken = Ich will dieses Paket mit der Post senden / 이 소포를 보내고 싶어요
+표현: Darf ich die Adresse mal ansehen? = Kann ich kurz auf die Adresse schauen? / 주소 좀 봐도 될까요?
+표현: direkt nebenan = im Haus gleich daneben / 바로 옆에
+표현: Dann bringe ich es diesmal selbst vorbei = Dieses Mal gehe ich hin und gebe es selbst ab / 그럼 이번엔 제가 직접 갖다 줄게요
+받아쓰기: 1, 11
+반전: 8
+뺀 낱말: Tatort, Ohr, spüren, Thema

@@ -1,0 +1,106 @@
+{
+ "id": "l1_n15",
+ "level": "L1",
+ "form": "짧은 채팅",
+ "title": "벌써 맡은 자리",
+ "scene": "수업 끝나고 밥 먹자고 Lena 에게 문자했더니 Lena 는 벌써 학생 식당에 두 사람 자리를 잡아 놨다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "Lena"
+ },
+ "register": "casual",
+ "twist": 8,
+ "dictation": [
+  2,
+  5
+ ],
+ "expressions": [
+  {
+   "de": "nach dem Kurs",
+   "easy": "wenn der Unterricht zu Ende ist",
+   "ko": "수업 끝나고"
+  },
+  {
+   "de": "Gegen eins",
+   "easy": "Ungefähr um ein Uhr",
+   "ko": "한 시쯤"
+  },
+  {
+   "de": "Jetzt schon?",
+   "easy": "So früh?",
+   "ko": "벌써?"
+  },
+  {
+   "de": "Beeil dich",
+   "easy": "Komm bitte schnell",
+   "ko": "빨리 와"
+  }
+ ],
+ "dropped": [],
+ "words": [
+  "unter",
+  "suchen",
+  "erster",
+  "gestern",
+  "gegen",
+  "drei"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "es": "Lena, essen wir nach dem Kurs was?",
+   "ko": "레나, 수업 끝나고 뭐 먹을까?",
+   "emotion": "cheerful"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "es": "Klar. Gegen eins in der Mensa?",
+   "ko": "좋지. 한 시쯤 학생 식당에서?",
+   "emotion": "neutral"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "es": "Gestern habe ich da ewig einen Platz gesucht.",
+   "ko": "어제 거기서 자리 찾느라 한참 걸렸어.",
+   "emotion": "annoyed"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "es": "Heute nicht. Ich sitze schon hier.",
+   "ko": "오늘은 아니야. 나 벌써 여기 앉아 있어.",
+   "emotion": "neutral"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "es": "Jetzt schon? Es ist doch erst zwölf!",
+   "ko": "벌써? 이제 겨우 열두 시인데!",
+   "emotion": "surprised"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "es": "Ich war die Erste. Tisch drei, unter der Uhr.",
+   "ko": "내가 일 등으로 왔어. 삼 번 테이블, 시계 밑이야.",
+   "emotion": "cheerful"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "es": "Hast du etwa auch für mich einen Platz?",
+   "ko": "혹시 내 자리도 있어?",
+   "emotion": "shy"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "es": "Meine Jacke liegt drauf. Beeil dich!",
+   "ko": "내 재킷 올려놨어. 빨리 와!",
+   "emotion": "teasing"
+  }
+ ]
+}

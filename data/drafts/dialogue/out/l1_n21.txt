@@ -1,0 +1,17 @@
+제목: 선물은 시간
+장면: 아버지 생신 선물이 안 떠올라 Jonas 에게 물었더니 뜻밖의 한마디가 돌아온다.
+1 A: Mein Vater hat bald Geburtstag. Mir fällt nichts ein. / 아버지 생신이 곧이야. 아무 생각이 안 나. / worried
+2 B: Was mag er? / 뭘 좋아하셔? / neutral
+3 A: Seine Familie. Aber wir sehen uns so selten. / 가족. 근데 우린 너무 가끔 봐. / sad
+4 B: Dann schenk ihm Zeit. / 그럼 시간을 선물해. / gentle
+5 A: Zeit? Nach der Arbeit bin ich immer tot. / 시간? 나 일 끝나면 늘 녹초인데. / flustered
+6 B: Eine Stunde am Sonntag. Das schaffst du. / 일요일에 한 시간. 넌 할 수 있어. / gentle
+7 A: Stimmt. Ein langer Anruf, nur er und ich. / 맞아. 긴 통화, 아버지랑 나 둘이서만. / cheerful
+8 B: Und ich hol dir danach eine Brezel. / 그러고 나면 내가 브레첼 사다 줄게. / amused
+표현: Mir fällt nichts ein = Ich habe keine Idee / 아무 생각이 안 나
+표현: Was mag er? = Was findet er gut? / 뭘 좋아하셔?
+표현: so selten = fast nie / 너무 가끔
+표현: Das schaffst du = Du kannst das sicher / 넌 할 수 있어
+받아쓰기: 1, 6
+반전: 4
+뺀 낱말: 없음

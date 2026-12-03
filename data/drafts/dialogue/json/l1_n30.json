@@ -1,0 +1,106 @@
+{
+ "id": "l1_n30",
+ "level": "L1",
+ "form": "짧은 채팅",
+ "title": "화분의 이름",
+ "scene": "휴가를 떠나는 Felix 가 화분에 물을 부탁하는데, 화분마다 이름이 있다고 한다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "Felix"
+ },
+ "register": "casual",
+ "twist": 3,
+ "dictation": [
+  1,
+  4
+ ],
+ "expressions": [
+  {
+   "de": "Kümmerst du dich um",
+   "easy": "Passt du bitte auf … auf",
+   "ko": "~ 좀 돌봐 줄래"
+  },
+  {
+   "de": "Du machst Witze",
+   "easy": "Das meinst du nicht ernst",
+   "ko": "농담이지"
+  },
+  {
+   "de": "Wie heißen sie denn?",
+   "easy": "Welche Namen haben sie?",
+   "ko": "이름이 뭔데?"
+  },
+  {
+   "de": "Schönen Urlaub",
+   "easy": "Ich wünsche dir gute freie Tage",
+   "ko": "휴가 잘 보내"
+  }
+ ],
+ "dropped": [],
+ "words": [
+  "Junge",
+  "kümmern",
+  "Liebe",
+  "trinken",
+  "Ding",
+  "Wasser"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "es": "Morgen fahre ich weg. Kümmerst du dich um meine Pflanzen?",
+   "ko": "나 내일 떠나. 내 화분 좀 돌봐 줄래?",
+   "emotion": "polite"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "es": "Klar. Wie viel Wasser brauchen die Dinger?",
+   "ko": "그럼. 그것들은 물이 얼마나 필요해?",
+   "emotion": "neutral"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "es": "Dinger? Bitte! Die haben alle einen Namen.",
+   "ko": "그것들이라니? 좀! 다들 이름이 있거든.",
+   "emotion": "tsukkomi"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "es": "Du machst Witze. Wie heißen sie denn?",
+   "ko": "농담이지. 이름이 뭔데?",
+   "emotion": "amused"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "es": "Der große Junge am Fenster heißt Bruno.",
+   "ko": "창가의 큰 녀석은 브루노야.",
+   "emotion": "stiff"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "es": "Und was trinkt Bruno so?",
+   "ko": "그래서 브루노는 뭘 마셔?",
+   "emotion": "teasing"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "es": "Ein Glas am Montag. Und sprich mit ihm!",
+   "ko": "월요일에 한 컵. 그리고 말도 걸어 줘!",
+   "emotion": "gentle"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "es": "Mit viel Liebe. Schönen Urlaub, Papa Felix!",
+   "ko": "사랑을 듬뿍 담아서. 휴가 잘 보내, 펠릭스 아빠!",
+   "emotion": "teasing"
+  }
+ ]
+}

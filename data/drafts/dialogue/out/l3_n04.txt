@@ -1,0 +1,21 @@
+제목: 시험은 언제?
+장면: 대학 도서관, 시험 전날이라고 믿고 Lena 옆자리에 앉는다.
+1 B: Da bist du ja endlich! Ich bin seit acht Uhr hier und halte dir den Platz frei. / 이제야 왔네! 나 여덟 시부터 와서 네 자리 맡아 놓고 있었어. / annoyed
+2 A: Danke, du bist ein Traum. Ich hab kaum geschlafen. / 고마워, 넌 진짜 최고야. 나 거의 못 잤어. / sad
+3 B: Setz dich ans Fenster, da ist das Licht besser. / 창가에 앉아, 거기가 더 밝아. / neutral
+4 A: Bist du schon bereit für morgen? Ich hab ständig Angst, dass ich alles vergesse. / 넌 내일 준비 다 됐어? 난 다 까먹을까 봐 계속 불안해. / worried
+5 B: Für morgen? Was ist denn morgen? / 내일? 내일 뭐 있는데? / surprised
+6 A: Na, die Prüfung! Deshalb sitzen wir doch hier. / 시험이지! 그래서 우리가 여기 앉아 있는 거잖아. / tsukkomi
+7 B: {name}, die Prüfung ist nächste Woche. Schau mal in den Plan. / {name}, 시험은 다음 주야. 일정표 좀 봐. / amused
+8 A: Im Ernst? Ich hab die ganze Nacht gelernt! / 진짜야? 나 밤새 공부했는데! / shout
+9 B: Tja. Dann hast du jetzt eine Woche Vorsprung. / 뭐, 그럼 넌 이제 일주일 앞서가는 거네. / teasing
+10 A: Und warum bist du dann schon seit acht hier? / 그럼 너는 왜 여덟 시부터 와 있는 건데? / tsukkomi
+11 B: Ich lerne immer früh. Bleib ruhig hier, wir machen zusammen weiter. / 난 원래 일찍 공부해. 그냥 여기 있어, 같이 계속하자. / gentle
+12 A: Gute Entscheidung. Aber erst brauche ich einen Kaffee, egal wie der hier schmeckt. / 좋은 결정이야. 근데 먼저 커피부터 마실래, 여기 커피 맛이 어떻든. / amused
+표현: Da bist du ja endlich! = Du kommst spät, ich habe gewartet. / 이제야 왔네!
+표현: Im Ernst? = Ist das wirklich wahr? / 진짜야?
+표현: Schau mal in den Plan = Sieh bitte im Plan nach / 일정표 좀 봐
+표현: Gute Entscheidung = Das ist eine gute Idee / 좋은 결정이야
+받아쓰기: 4, 7
+반전: 7
+뺀 낱말: verletzen, Opa, telefonieren, Schmerz, Arsch, Hochzeit

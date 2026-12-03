@@ -1,0 +1,168 @@
+{
+ "id": "l3_n30",
+ "level": "L3",
+ "form": "장면 회화",
+ "title": "못생긴 브레첼",
+ "scene": "새벽 빵집에서 {name} 이 Jonas 를 도와 처음으로 브레첼을 빚는다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "Jonas"
+ },
+ "register": "casual",
+ "twist": 11,
+ "dictation": [
+  3,
+  8
+ ],
+ "expressions": [
+  {
+   "de": "kaum fassen",
+   "easy": "fast nicht glauben können",
+   "ko": "믿기 어렵다"
+  },
+  {
+   "de": "Man gewöhnt sich dran",
+   "easy": "Nach einiger Zeit ist es normal.",
+   "ko": "익숙해져"
+  },
+  {
+   "de": "Wenn ich das gewusst hätte",
+   "easy": "Ich habe das leider nicht gewusst.",
+   "ko": "이럴 줄 알았으면"
+  },
+  {
+   "de": "Wegwerfen gibt's bei mir nicht",
+   "easy": "Ich werfe nie etwas weg.",
+   "ko": "난 버리는 법이 없어"
+  },
+  {
+   "de": "Echt jetzt?",
+   "easy": "Ist das wirklich wahr?",
+   "ko": "진짜야?"
+  }
+ ],
+ "dropped": [
+  "Kaiser",
+  "Verzeihung",
+  "seid",
+  "bestätigen",
+  "verbringen",
+  "verhindern"
+ ],
+ "words": [
+  "hauen",
+  "wüssen",
+  "furchtbar",
+  "Feierabend",
+  "Kaiser",
+  "Verzeihung",
+  "seid",
+  "hätt",
+  "bestätigen",
+  "verbringen",
+  "warm",
+  "Applaus",
+  "verhindern",
+  "fassen"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "es": "Morgen. Schön, dass du da bist. Hier ist deine Schürze.",
+   "ko": "안녕. 와 줘서 좋다. 여기 네 앞치마.",
+   "emotion": "gentle"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "es": "Morgen, Jonas. Es ist halb vier. Ich kann es selbst kaum fassen.",
+   "ko": "안녕, 요나스. 지금 세 시 반이야. 나도 안 믿겨.",
+   "emotion": "tsukkomi"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "es": "Man gewöhnt sich dran. Fass mal den Teig an, der ist noch warm.",
+   "ko": "익숙해져. 반죽 한번 만져 봐, 아직 따뜻해.",
+   "emotion": "cheerful"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "es": "Oh, der fühlt sich gut an. Und wie macht man daraus eine Brezel?",
+   "ko": "오, 느낌 좋다. 이걸로 브레첼은 어떻게 만들어?",
+   "emotion": "excited"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "es": "Rollen, drehen, andrücken. Nicht hauen, ganz sanft.",
+   "ko": "굴리고, 꼬고, 눌러 붙여. 치지 말고, 아주 살살.",
+   "emotion": "neutral"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "es": "So? Oh nein. Meine sieht furchtbar aus, wie ein Knoten.",
+   "ko": "이렇게? 아, 안 돼. 내 건 끔찍해, 그냥 매듭 같아.",
+   "emotion": "flustered"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "es": "Hm. Ja. Die ist besonders.",
+   "ko": "음. 그래. 특별하긴 하네.",
+   "emotion": "amused"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "es": "Wenn ich das gewusst hätte, hätt ich vorher geübt.",
+   "ko": "이럴 줄 알았으면 미리 연습했을 텐데.",
+   "emotion": "sad"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "es": "Egal. Wir backen sie trotzdem mit. Wegwerfen gibt's bei mir nicht.",
+   "ko": "상관없어. 그래도 같이 굽자. 내 사전에 버리는 건 없어.",
+   "emotion": "gentle"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "es": "Jonas, schau mal! Die erste Kundin zeigt genau auf meine Brezel.",
+   "ko": "요나스, 저기 봐! 첫 손님이 딱 내 브레첼을 가리켜.",
+   "emotion": "surprised"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "es": "Sie hat gesagt, die sieht aus wie ein Herz. Verkauft.",
+   "ko": "하트처럼 생겼대. 팔렸어.",
+   "emotion": "cheerful"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "es": "Echt jetzt? Meine kaputte Brezel war als erste weg?",
+   "ko": "진짜야? 내 망가진 브레첼이 제일 먼저 나갔다고?",
+   "emotion": "excited"
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "es": "Applaus für dich. Morgen machst du zehn Stück davon.",
+   "ko": "박수 쳐 줄게. 내일은 그걸로 열 개 만들어.",
+   "emotion": "teasing"
+  },
+  {
+   "num": 14,
+   "speaker": "A",
+   "es": "Morgen? Ich dachte, nach heute hab ich für immer Feierabend.",
+   "ko": "내일? 난 오늘로 영원히 퇴근인 줄 알았는데.",
+   "emotion": "tsukkomi"
+  }
+ ]
+}

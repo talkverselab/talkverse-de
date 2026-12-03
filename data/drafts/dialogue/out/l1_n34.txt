@@ -1,0 +1,17 @@
+제목: 말없이 고친 사람
+장면: 고장 났던 욕실 문이 멀쩡해져서 Felix 에게 물었는데, 고친 사람은 따로 있었다.
+1 A: Felix, die Badtür geht wieder! Hast du das gemacht? / 펠릭스, 욕실 문이 다시 돼! 네가 고쳤어? / surprised
+2 B: Nein. Ich mache so was lieber nicht selber. / 아니. 난 그런 건 직접 안 하는 편이야. / amused
+3 A: Komisch. Kommt manchmal jemand in unsere Wohnung? / 이상하네. 가끔 우리 집에 누가 들어와? / worried
+4 B: Nur Jonas. Er war gestern kurz oben bei uns. / 요나스뿐이야. 어제 잠깐 우리 집에 올라왔었어. / neutral
+5 A: Jonas? Er hat aber kein Wort gesagt. / 요나스? 근데 한마디도 안 했잖아. / surprised
+6 B: Typisch. Er sieht was Kaputtes und repariert es einfach. / 걔답네. 고장 난 걸 보면 그냥 고쳐 놓지. / gentle
+7 A: Und ich dachte, du warst es. Falsch gedacht! / 난 너인 줄 알았는데. 잘못 생각했네! / amused
+8 B: Wir schulden ihm eine große Tüte Brezeln. / 우리 걔한테 브레첼 큰 봉지 하나 빚졌다. / cheerful
+표현: geht wieder = funktioniert jetzt wieder / 다시 돼
+표현: lieber nicht = Das mache ich nicht so gern / 안 하는 편이 좋아
+표현: kein Wort gesagt = gar nichts erzählt / 한마디도 안 했어
+표현: Falsch gedacht = Meine Idee war nicht richtig / 잘못 생각했네
+받아쓰기: 2, 5
+반전: 6
+뺀 낱말: 없음

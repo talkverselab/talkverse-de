@@ -1,0 +1,139 @@
+{
+ "id": "l2_n22",
+ "level": "L2",
+ "form": "긴 채팅·대화",
+ "title": "왜 싸웠더라",
+ "scene": "처음으로 싸운 다음 날, Jonas 가 전화를 건다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "Jonas"
+ },
+ "register": "casual",
+ "twist": 9,
+ "dictation": [
+  3,
+  12
+ ],
+ "expressions": [
+  {
+   "de": "Danke, dass du rangehst",
+   "easy": "Danke, dass du mit mir telefonierst",
+   "ko": "전화 받아 줘서 고마워"
+  },
+  {
+   "de": "den ersten Schritt",
+   "easy": "der Anfang, wenn man wieder gut sein will",
+   "ko": "(화해의) 첫걸음"
+  },
+  {
+   "de": "Es war mein Fehler",
+   "easy": "Ich habe es falsch gemacht",
+   "ko": "내 잘못이었어"
+  },
+  {
+   "de": "Komm vorbei",
+   "easy": "Besuch mich jetzt",
+   "ko": "건너와, 들러"
+  }
+ ],
+ "dropped": [
+  "Blut"
+ ],
+ "words": [
+  "Schritt",
+  "Plan",
+  "öffnen",
+  "Schlüssel",
+  "Fehler",
+  "Spiel",
+  "ernst",
+  "genauso",
+  "Blut"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "es": "Hallo. Danke, dass du rangehst.",
+   "ko": "여보세요. 받아 줘서 고마워.",
+   "emotion": "stiff"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "es": "Ich wollte dich auch gerade anrufen. Ehrlich.",
+   "ko": "나도 막 전화하려던 참이야. 진짜로.",
+   "emotion": "shy"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "es": "Ich mach den ersten Schritt. Es war mein Fehler.",
+   "ko": "내가 먼저 다가갈게. 내 잘못이었어.",
+   "emotion": "gentle"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "es": "Nein, es war genauso mein Fehler. Ich war zu laut.",
+   "ko": "아니, 나도 똑같이 잘못했어. 내가 목소리가 너무 컸어.",
+   "emotion": "sad"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "es": "Ich hab den ganzen Abend überlegt. Ich hatte sogar einen Plan.",
+   "ko": "저녁 내내 생각했어. 계획까지 세웠어.",
+   "emotion": "stiff"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "es": "Einen Plan? Jetzt meinst du es aber ernst.",
+   "ko": "계획? 이번엔 진심이구나.",
+   "emotion": "amused"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "es": "Ja. Aber eine Sache weiß ich nicht mehr.",
+   "ko": "응. 근데 한 가지가 기억이 안 나.",
+   "emotion": "flustered"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "es": "Welche Sache?",
+   "ko": "어떤 거?",
+   "emotion": "surprised"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "es": "Warum wir gestritten haben. Ging es um den Schlüssel oder das Spiel?",
+   "ko": "우리가 왜 싸웠는지. 열쇠 때문이었나, 게임 때문이었나?",
+   "emotion": "flustered"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "es": "Warte. Ich weiß es auch nicht mehr! Wirklich nicht.",
+   "ko": "잠깐. 나도 기억 안 나! 진짜로.",
+   "emotion": "amused"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "es": "Dann war es wohl nicht so wichtig.",
+   "ko": "그럼 별로 중요한 게 아니었나 봐.",
+   "emotion": "amused"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "es": "Stimmt. Komm vorbei, ich öffne dir schon mal die Tür.",
+   "ko": "맞아. 건너와, 문 미리 열어 놓을게.",
+   "emotion": "cheerful"
+  }
+ ]
+}

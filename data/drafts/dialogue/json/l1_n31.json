@@ -1,0 +1,106 @@
+{
+ "id": "l1_n31",
+ "level": "L1",
+ "form": "짧은 채팅",
+ "title": "깨워 줄게",
+ "scene": "내일 아침 기차 시간 때문에 몇 시에 일어나야 하는지 묻자 Lena 가 전화로 깨워 주겠다고 한다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "Lena"
+ },
+ "register": "casual",
+ "twist": 6,
+ "dictation": [
+  3,
+  6
+ ],
+ "expressions": [
+  {
+   "de": "Wann müssen wir morgen los?",
+   "easy": "Um wie viel Uhr gehen wir morgen aus dem Haus?",
+   "ko": "내일 언제 출발해야 해?"
+  },
+  {
+   "de": "Das ist voll früh",
+   "easy": "Das ist sehr, sehr früh",
+   "ko": "완전 이르잖아"
+  },
+  {
+   "de": "Tja",
+   "easy": "So ist es eben",
+   "ko": "뭐, 어쩔 수 없지"
+  },
+  {
+   "de": "Punkt halb sechs",
+   "easy": "genau um fünf Uhr dreißig",
+   "ko": "다섯 시 반 정각에"
+  }
+ ],
+ "dropped": [],
+ "words": [
+  "voll",
+  "ziehen",
+  "leise",
+  "Kopf",
+  "halt",
+  "anrufen"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "es": "Wann müssen wir morgen los?",
+   "ko": "우리 내일 언제 출발해야 해?",
+   "emotion": "neutral"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "es": "Der Zug fährt um sieben. Steh um halb sechs auf!",
+   "ko": "기차는 일곱 시에 떠나. 다섯 시 반에 일어나!",
+   "emotion": "stiff"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "es": "Halb sechs? Das ist voll früh!",
+   "ko": "다섯 시 반? 완전 이르잖아!",
+   "emotion": "shout"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "es": "Tja. Der Zug wartet halt nicht.",
+   "ko": "뭐. 기차는 그냥 안 기다려 주거든.",
+   "emotion": "tsukkomi"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "es": "Mein Wecker ist viel zu leise für mich.",
+   "ko": "내 알람은 나한테 너무 조용해.",
+   "emotion": "worried"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "es": "Dann rufe ich dich an. Punkt halb sechs.",
+   "ko": "그럼 내가 전화할게. 다섯 시 반 정각에.",
+   "emotion": "gentle"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "es": "Und wenn ich die Decke über den Kopf ziehe?",
+   "ko": "내가 이불을 머리 위로 뒤집어쓰면?",
+   "emotion": "teasing"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "es": "Dann rufe ich noch mal an. Und noch mal.",
+   "ko": "그럼 또 전화할 거야. 그리고 또.",
+   "emotion": "amused"
+  }
+ ]
+}

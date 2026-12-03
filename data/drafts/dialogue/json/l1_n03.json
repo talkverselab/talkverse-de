@@ -1,0 +1,106 @@
+{
+ "id": "l1_n03",
+ "level": "L1",
+ "form": "짧은 채팅",
+ "title": "브레첼 두 개",
+ "scene": "빵집에 줄 선 학습자가 Jonas 에게 뭐 사다 줄지 묻는데, 답은 내내 한마디뿐이다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "Jonas"
+ },
+ "register": "casual",
+ "twist": 8,
+ "dictation": [
+  1,
+  8
+ ],
+ "expressions": [
+  {
+   "de": "Brauchst du was?",
+   "easy": "Soll ich dir etwas kaufen?",
+   "ko": "뭐 필요해?"
+  },
+  {
+   "de": "Sonst gar nichts?",
+   "easy": "Ist das wirklich alles?",
+   "ko": "다른 건 전혀 없고?"
+  },
+  {
+   "de": "Die Schlange ist lang",
+   "easy": "Viele Leute warten vor mir",
+   "ko": "줄이 길어"
+  },
+  {
+   "de": "Schön, dass es dich gibt",
+   "easy": "Ich bin froh, dass du da bist",
+   "ko": "네가 있어서 좋아"
+  }
+ ],
+ "dropped": [],
+ "words": [
+  "Jahr",
+  "stehen",
+  "brauchen",
+  "Vater",
+  "gar",
+  "aller"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "es": "Ich stehe gerade beim Bäcker. Brauchst du was?",
+   "ko": "나 지금 빵집이야. 뭐 필요해?",
+   "emotion": "cheerful"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "es": "Brezel.",
+   "ko": "브레첼.",
+   "emotion": "neutral"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "es": "Nur eine? Sonst gar nichts?",
+   "ko": "하나만? 다른 건 전혀 없고?",
+   "emotion": "amused"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "es": "Zwei.",
+   "ko": "두 개.",
+   "emotion": "neutral"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "es": "Okay. Die Schlange ist lang, alle wollen Brot.",
+   "ko": "알았어. 줄이 길어, 다들 빵 사려고 해.",
+   "emotion": "neutral"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "es": "Bester Bäcker seit Jahren. Sagt mein Vater.",
+   "ko": "몇 년째 최고의 빵집이래. 우리 아버지 말씀.",
+   "emotion": "neutral"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "es": "Wow, zwei ganze Sätze von dir!",
+   "ko": "와, 네가 문장을 두 개나 썼네!",
+   "emotion": "teasing"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "es": "Die zweite ist für dich. Schön, dass es dich gibt.",
+   "ko": "두 번째는 네 거야. 네가 있어서 좋아.",
+   "emotion": "gentle"
+  }
+ ]
+}

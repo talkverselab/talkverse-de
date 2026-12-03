@@ -1,0 +1,25 @@
+제목: 바다냐 산이냐
+장면: 카페에서 쉬는 시간을 낸 Mia 와 {name} 이 긴 주말에 어디로 갈지 정한다.
+1 B: So, ich hab Pause. Zeig mal, was hast du für unser langes Wochenende gefunden? / 자, 나 쉬는 시간이야. 봐 봐, 긴 주말에 갈 데 뭐 찾았어? / cheerful
+2 A: Einige Sachen. Am besten gefällt mir eine kleine Hütte in den Bergen. / 몇 군데. 산속 작은 오두막이 제일 마음에 들어. / excited
+3 B: Berge? Ich dachte, wir fahren ans Meer! / 산? 난 바다 가는 줄 알았는데! / surprised
+4 A: Ans Meer? Da liegt man doch nur herum. / 바다? 거긴 누워만 있잖아. / tsukkomi
+5 B: Genau das will ich ja. Liegen, schwimmen, nichts tun. / 내가 바라는 게 딱 그거야. 눕고, 수영하고, 아무것도 안 하기. / amused
+6 A: Und ich will wandern. Beim Wandern bin ich endlich mal nicht so angespannt. / 난 걷고 싶어. 산길을 걸어야 긴장이 좀 풀리거든. / gentle
+7 B: Hm. Jetzt haben wir ein Problem. / 음. 이제 문제가 생겼네. / worried
+8 A: Na ja. Vielleicht gibt's ja eine Lösung, mit der wir beide leben können. / 글쎄. 둘 다 괜찮은 방법이 있을지도 몰라. / neutral
+9 B: Warte mal. Meine Oma stammt aus ner kleinen Stadt an einem See. / 잠깐만. 우리 할머니 고향이 호숫가 작은 도시야. / excited
+10 A: Ein See? Und was hat das mit den Bergen zu tun? / 호수? 그게 산이랑 무슨 상관이야? / neutral
+11 B: Der See liegt mitten in den Bergen. Du wanderst, ich schwimme. / 그 호수가 산 한가운데 있어. 넌 걷고, 난 수영하고. / cheerful
+12 A: Das überrascht mich jetzt. Warum sagst du das erst jetzt? / 이건 좀 놀랍네. 그걸 왜 이제야 말해? / tsukkomi
+13 B: Ist mir gerade erst eingefallen. Und das Frühstück bei Oma ist legendär. / 방금 생각났어. 그리고 할머니네 아침밥은 전설이야. / teasing
+14 A: Seltsam, plötzlich finde ich Seen total gut. / 이상하네, 갑자기 호수가 엄청 좋아졌어. / amused
+15 B: Dann ruf ich sie nachher an. Abgemacht? / 그럼 이따가 할머니한테 전화할게. 정한 거다? / cheerful
+16 A: Abgemacht. Aber einen Tag kommst du mit auf den Berg. / 정한 거야. 대신 하루는 너도 산에 같이 올라가. / teasing
+표현: Genau das will ich ja = Das ist genau mein Wunsch. / 내가 바라는 게 딱 그거야
+표현: Warte mal = Einen Moment, ich habe eine Idee. / 잠깐만
+표현: Ist mir gerade erst eingefallen = Ich habe erst jetzt daran gedacht. / 방금 생각났어
+표현: Abgemacht = So machen wir es. / 그렇게 하기로 한 거야
+받아쓰기: 3, 13
+반전: 11
+뺀 낱말: unterschreiben, Bürgermeister, Messer, Soldat

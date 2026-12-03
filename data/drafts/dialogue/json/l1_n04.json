@@ -1,0 +1,106 @@
+{
+ "id": "l1_n04",
+ "level": "L1",
+ "form": "짧은 채팅",
+ "title": "우유 도둑",
+ "scene": "룸메이트 Felix 가 냉장고 우유가 없어졌다고 따지다가 범인이 자기였다는 걸 깨닫는다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "Felix"
+ },
+ "register": "casual",
+ "twist": 5,
+ "dictation": [
+  3,
+  5
+ ],
+ "expressions": [
+  {
+   "de": "Ich nicht",
+   "easy": "Das war nicht ich",
+   "ko": "난 아니야"
+  },
+  {
+   "de": "Das ist die Regel",
+   "easy": "So haben wir es abgemacht",
+   "ko": "그게 규칙이야"
+  },
+  {
+   "de": "Stimmt",
+   "easy": "Ja, das ist richtig",
+   "ko": "맞다"
+  },
+  {
+   "de": "Erwischt",
+   "easy": "Du hast mich ertappt",
+   "ko": "들켰네"
+  }
+ ],
+ "dropped": [],
+ "words": [
+  "jeder",
+  "damit",
+  "dürfen",
+  "nehmen",
+  "bleiben",
+  "zwei"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "es": "{name}, wer hat meine Milch genommen?",
+   "ko": "{name}, 내 우유 누가 가져갔어?",
+   "emotion": "annoyed"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "es": "Ich nicht. Ich war den ganzen Tag weg.",
+   "ko": "난 아니야. 하루 종일 밖에 있었어.",
+   "emotion": "neutral"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "es": "Jeder darf nur seine Sachen nehmen. Das ist die Regel!",
+   "ko": "각자 자기 것만 가져가는 거야. 그게 규칙이잖아!",
+   "emotion": "stiff"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "es": "Und dein Kakao gestern Abend? Zwei große Tassen?",
+   "ko": "그럼 어젯밤 네 코코아는? 큰 잔으로 두 잔?",
+   "emotion": "teasing"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "es": "Oh. Stimmt. Damit war die Milch leer.",
+   "ko": "아. 맞다. 그걸로 우유가 다 떨어졌네.",
+   "emotion": "flustered"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "es": "Aha! Der Dieb bist du selbst.",
+   "ko": "아하! 도둑은 너 자신이네.",
+   "emotion": "amused"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "es": "Erwischt. Ich kaufe neue, bleib du zu Hause.",
+   "ko": "들켰네. 내가 새로 사 올게, 넌 집에 있어.",
+   "emotion": "shy"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "es": "Gut. Und bring mir bitte auch Kakao mit!",
+   "ko": "좋아. 내 코코아도 좀 사다 줘!",
+   "emotion": "cheerful"
+  }
+ ]
+}

@@ -1,0 +1,111 @@
+{
+ "id": "l1_n19",
+ "level": "L1",
+ "form": "짧은 채팅",
+ "title": "레나도 틀려",
+ "scene": "언어교류 앱에서 발음이 안 되는 낱말을 Lena 에게 털어놓자, Lena 도 못 하는 낱말이 있다고 한다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "Lena"
+ },
+ "register": "casual",
+ "twist": 6,
+ "dictation": [
+  2,
+  5
+ ],
+ "expressions": [
+  {
+   "de": "Ist er auch nicht von hier?",
+   "easy": "Kommt er auch aus einem anderen Land?",
+   "ko": "그 사람도 여기 사람이 아니야?"
+  },
+  {
+   "de": "Keine Sorge",
+   "easy": "Das ist kein Grund für Angst",
+   "ko": "걱정 마"
+  },
+  {
+   "de": "jedes Mal",
+   "easy": "immer, wenn es passiert",
+   "ko": "매번"
+  },
+  {
+   "de": "gar nicht so schlecht",
+   "easy": "eigentlich ziemlich gut",
+   "ko": "그렇게 나쁘지 않은"
+  },
+  {
+   "de": "Du auch nicht?",
+   "easy": "Bei dir geht es auch nicht?",
+   "ko": "너도 못 해?"
+  }
+ ],
+ "dropped": [],
+ "words": [
+  "Uhr",
+  "spielen",
+  "Tochter",
+  "Kollege",
+  "schlecht",
+  "kriegen"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "es": "Lena, ich kriege das Wort Eichhörnchen einfach nicht hin.",
+   "ko": "레나, 다람쥐라는 낱말이 도저히 안 돼.",
+   "emotion": "annoyed"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "es": "Keine Sorge. Mein Kollege sagt es auch immer falsch.",
+   "ko": "걱정 마. 내 동료도 늘 틀리게 말해.",
+   "emotion": "gentle"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "es": "Echt? Ist er auch nicht von hier?",
+   "ko": "진짜? 그 사람도 여기 사람이 아니야?",
+   "emotion": "surprised"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "es": "Doch. Und seine Tochter lacht jedes Mal.",
+   "ko": "여기 사람이야. 그 집 딸이 매번 웃어.",
+   "emotion": "amused"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "es": "Dann bin ich ja gar nicht so schlecht.",
+   "ko": "그럼 나 그렇게 못하는 건 아니네.",
+   "emotion": "cheerful"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "es": "Ehrlich? Ich kann Streichholzschächtelchen selbst nicht sagen.",
+   "ko": "솔직히? 나도 작은 성냥갑이라는 말은 못 해.",
+   "emotion": "shy"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "es": "Du auch nicht? Dann spielen wir heute Zungenbrecher!",
+   "ko": "너도 못 해? 그럼 오늘 발음 놀이 하자!",
+   "emotion": "teasing"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "es": "Gut. Um acht Uhr, per Sprachnachricht!",
+   "ko": "좋아. 여덟 시에, 음성 메시지로!",
+   "emotion": "cheerful"
+  }
+ ]
+}

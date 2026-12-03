@@ -1,0 +1,147 @@
+{
+ "id": "l3_n19",
+ "level": "L3",
+ "form": "장면 회화",
+ "title": "바로 옆집 소포",
+ "scene": "우체국 창구에서 이사한 친구에게 소포를 부치려 한다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "우체국 직원"
+ },
+ "register": "polite",
+ "twist": 8,
+ "dictation": [
+  1,
+  11
+ ],
+ "expressions": [
+  {
+   "de": "Ich möchte dieses Paket verschicken",
+   "easy": "Ich will dieses Paket mit der Post senden",
+   "ko": "이 소포를 보내고 싶어요"
+  },
+  {
+   "de": "Darf ich die Adresse mal ansehen?",
+   "easy": "Kann ich kurz auf die Adresse schauen?",
+   "ko": "주소 좀 봐도 될까요?"
+  },
+  {
+   "de": "direkt nebenan",
+   "easy": "im Haus gleich daneben",
+   "ko": "바로 옆에"
+  },
+  {
+   "de": "Dann bringe ich es diesmal selbst vorbei",
+   "easy": "Dieses Mal gehe ich hin und gebe es selbst ab",
+   "ko": "그럼 이번엔 제가 직접 갖다 줄게요"
+  }
+ ],
+ "dropped": [
+  "Tatort",
+  "Ohr",
+  "spüren",
+  "Thema"
+ ],
+ "words": [
+  "drüber",
+  "Tatort",
+  "zufällig",
+  "Ohr",
+  "vergiss",
+  "Unsinn",
+  "Garten",
+  "Flasche",
+  "spüren",
+  "ansehen",
+  "darfstn",
+  "Stopp",
+  "diesmal",
+  "Thema"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "es": "Guten Tag. Ich möchte dieses Paket verschicken.",
+   "ko": "안녕하세요. 이 소포를 보내고 싶어요.",
+   "emotion": "polite"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "es": "Gern. Ist etwas drin, das kaputtgehen kann?",
+   "ko": "네. 안에 깨질 만한 게 들어 있나요?",
+   "emotion": "polite"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "es": "Ja, eine Flasche Saft. Deshalb habe ich viel Papier drübergelegt.",
+   "ko": "네, 주스 한 병이요. 그래서 위에 종이를 많이 덮었어요.",
+   "emotion": "neutral"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "es": "Sehr gut. Darf ich die Adresse mal ansehen?",
+   "ko": "잘하셨어요. 주소 좀 봐도 될까요?",
+   "emotion": "polite"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "es": "Natürlich. Das geht an eine Freundin, die gerade umgezogen ist.",
+   "ko": "물론이죠. 얼마 전에 이사한 친구한테 가는 거예요.",
+   "emotion": "cheerful"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "es": "Gartenstraße vier? Stopp, das schicken wir lieber nicht ab.",
+   "ko": "가르텐 거리 사 번지요? 잠깐만요, 이건 안 부치는 게 좋겠어요.",
+   "emotion": "surprised"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "es": "Wieso? Habe ich etwas vergessen?",
+   "ko": "왜요? 제가 뭘 빠뜨렸나요?",
+   "emotion": "worried"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "es": "Nein. Aber die Gartenstraße vier ist zufällig das gelbe Haus direkt nebenan.",
+   "ko": "아니요. 그런데 가르텐 거리 사 번지는 마침 바로 옆 노란 집이에요.",
+   "emotion": "amused"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "es": "Wirklich? So ein Unsinn, und ich wollte dafür fünf Euro bezahlen!",
+   "ko": "정말요? 말도 안 돼, 그걸 오 유로나 내고 보내려 했네요!",
+   "emotion": "flustered"
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "es": "Zu Fuß sind Sie schneller als wir. Und Sie sparen das Porto.",
+   "ko": "걸어가시는 게 저희보다 빨라요. 우편 요금도 아끼시고요.",
+   "emotion": "teasing"
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "es": "Dann bringe ich es diesmal selbst vorbei. Das wird ein Spaß!",
+   "ko": "그럼 이번에는 제가 직접 갖다 줄게요. 재밌겠는데요!",
+   "emotion": "excited"
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "es": "Viel Spaß dabei! Und grüßen Sie Ihre Freundin von der Post.",
+   "ko": "잘 전해 주세요! 친구분께 우체국이 안부 전한다고 해 주시고요.",
+   "emotion": "cheerful"
+  }
+ ]
+}

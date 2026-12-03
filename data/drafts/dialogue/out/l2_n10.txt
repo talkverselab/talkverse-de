@@ -1,0 +1,19 @@
+제목: 문 뒤의 선물
+장면: 생일 아침, Mia 가 문자를 보낸다.
+1 B: Guten Morgen, Geburtstagskind! Bist du schon wach? / 좋은 아침, 생일 주인공! 일어났어? / cheerful
+2 A: Kaum. Ich muss heute zwar nicht in die Firma, aber ich bin müde. / 겨우. 오늘 회사는 안 가도 되는데 피곤해. / neutral
+3 B: Tut mir so leid, dass ich nicht bei dir sein kann. / 옆에 못 있어 줘서 정말 미안해. / sad
+4 A: Schon gut. Du musst ja arbeiten. Ich bin trotzdem glücklich. / 괜찮아. 너 일해야 하잖아. 그래도 난 행복해. / gentle
+5 B: Ich hab dir ein Bild geschickt. Schau mal! / 사진 하나 보냈어. 봐 봐! / excited
+6 A: Das ist eine Tür. Moment, das ist ja meine Tür! / 문이네. 잠깐, 이거 우리 집 문이잖아! / surprised
+7 B: Ziemlich gut erkannt. Und wer steht wohl hinter der Tür? / 꽤 잘 알아봤네. 그럼 문 뒤에 누가 서 있을까? / teasing
+8 A: Nein! Du bist hier? Ich bin noch im Schlafanzug! / 말도 안 돼! 너 여기 왔어? 나 아직 잠옷인데! / flustered
+9 B: Egal. Eine Dame mit Kuchen lässt man nicht warten. / 상관없어. 케이크 든 숙녀를 기다리게 하면 안 되지. / teasing
+10 A: Ich komme! Das ist der beste Morgen seit Langem. / 지금 나가! 오랜만에 최고의 아침이야. / excited
+표현: Schon gut = Das ist kein Problem für mich / 괜찮아
+표현: Schau mal! = Sieh dir das bitte an! / 봐 봐!
+표현: Ich komme! = Ich bin gleich bei dir! / 지금 가!
+표현: seit Langem = seit einer langen Zeit / 오랜만에
+받아쓰기: 4, 10
+반전: 6
+뺀 낱말: 없음

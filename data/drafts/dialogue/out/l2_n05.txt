@@ -1,0 +1,21 @@
+제목: 똑같은 선물
+장면: 공원 벤치에서 Jonas 에게 선물을 건네려다 망설인다.
+1 A: Ist der Platz hier noch frei? / 여기 자리 비었어? / teasing
+2 B: Für dich immer. Setz dich. / 너한테는 언제나. 앉아. / gentle
+3 A: Danke. Wie war dein erster Tag im neuen Job? / 고마워. 새 직장 첫날 어땠어? / cheerful
+4 B: Gut. Ich musste erst mal atmen, bevor ich reingegangen bin. / 좋았어. 들어가기 전에 일단 숨부터 골랐어. / neutral
+5 A: So fühl ich mich gerade auch. Ähm, ich hab was für dich. / 나도 지금 딱 그 기분이야. 저기, 너 주려고 가져온 게 있어. / shy
+6 B: Komisch. Ich hab auch was dabei. Für dich. / 신기하네. 나도 가져온 게 있어. 너 주려고. / shy
+7 A: Echt? Okay, wir machen beide gleichzeitig auf. Eins, zwei, drei! / 진짜? 좋아, 둘이 동시에 열자. 하나, 둘, 셋! / excited
+8 B: Ein Schlüsselanhänger mit Brezel. Den hab ich dir auch gekauft! / 브레첼 열쇠고리네. 나도 너한테 이거 샀는데! / surprised
+9 A: Nein! Den verkaufen sie doch nur am Stand die Straße runter! / 말도 안 돼! 이거 저 아래 가판대에서만 파는 건데! / amused
+10 B: Da war ich heute Mittag. Wir haben uns knapp verpasst. / 오늘 점심에 거기 갔었어. 아슬아슬하게 엇갈렸네. / amused
+11 A: Lena bringt mich um, wenn sie das hört. Sie hat ihn ausgesucht. / 레나가 들으면 날 가만 안 둘걸. 걔가 골라 준 거거든. / amused
+12 B: Ich rede mit ihr. Mit einer Brezel hab ich vielleicht eine Chance. / 내가 얘기할게. 브레첼 하나 들고 가면 봐줄지도 몰라. / gentle
+표현: Ist der Platz hier noch frei? = Darf ich hier sitzen? / 여기 자리 비었어?
+표현: Für dich immer = Für dich habe ich immer Platz und Zeit / 너한테는 언제나
+표현: ich hab was für dich = ich möchte dir etwas schenken / 너한테 줄 게 있어
+표현: bringt mich um = ist dann sehr böse auf mich / 날 가만 안 둘 거야
+받아쓰기: 1, 5
+반전: 8
+뺀 낱말: 없음

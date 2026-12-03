@@ -1,0 +1,24 @@
+제목: 잘못 보낸 첨부
+장면: 직장에서 {name} 이 상사 Herr Wagner 에게 아침에 한 실수를 털어놓는다.
+1 A: Herr Wagner, hätten Sie kurz Zeit? Ich muss mit Ihnen reden. / 바그너 씨, 잠깐 시간 되세요? 드릴 말씀이 있어요. / polite
+2 B: Natürlich, kommen Sie rein. Worum geht es denn? / 그럼요, 들어오세요. 무슨 일인데요? / gentle
+3 A: Ich habe heute Morgen einen Fehler gemacht, und zwar einen ziemlich großen. / 오늘 아침에 실수를 했어요. 그것도 꽤 큰 실수요. / worried
+4 B: Na, jetzt machen Sie es nicht so spannend. Was ist passiert? / 자, 뜸 들이지 말고요. 무슨 일이 있었어요? / neutral
+5 A: Ich wollte dem Kunden das Angebot schicken, das wir für Mai geplant haben. / 고객한테 우리가 오월로 계획한 제안서를 보내려고 했어요. / stiff
+6 B: Ja, und? Das war doch richtig so. / 네, 그런데요? 그건 맞게 하신 거잖아요. / neutral
+7 A: Na ja, im Anhang war kein Angebot, sondern Fotos von meiner neuen Kamera. / 그게, 첨부 파일이 제안서가 아니라 제 새 카메라로 찍은 사진이었어요. / flustered
+8 B: Fotos? Was für Fotos denn? / 사진요? 무슨 사진인데요? / surprised
+9 A: Meine Katze, die Zeitung liest. Na ja, eigentlich sitzt sie nur drauf. / 신문 읽는 우리 고양이요. 뭐, 사실은 그냥 위에 앉아 있는 거지만요. / shy
+10 B: Ich will nicht behaupten, dass das gut ist. Aber wissen Sie was? / 잘했다고는 못 하겠네요. 그런데 그거 아세요? / amused
+11 A: Nein, was denn? / 아니요, 뭔데요? / worried
+12 B: An meinem ersten Tag hab ich dem Chef meine Einkaufsliste geschickt. So ein Zufall, oder? / 저는 첫날에 사장님한테 장 볼 목록을 보냈어요. 이런 우연이 다 있죠? / teasing
+13 A: Echt? Dann bin ich ja nicht allein damit. Ich schreibe dem Kunden sofort noch mal. / 정말요? 그럼 저만 그런 게 아니네요. 고객한테 바로 다시 쓸게요. / cheerful
+14 B: Machen Sie das. Und eins noch: Die Katze würde ich gern auch mal sehen. / 그렇게 하세요. 그리고 하나 더, 그 고양이 저도 한번 보고 싶네요. / amused
+표현: Worum geht es denn? = Was ist das Thema? / 무슨 일인데요?
+표현: jetzt machen Sie es nicht so spannend = Sagen Sie es bitte gleich. / 뜸 들이지 마세요
+표현: wissen Sie was? = Ich sage Ihnen jetzt etwas Interessantes. / 그거 아세요?
+표현: Dann bin ich ja nicht allein damit = Andere haben das gleiche Problem. / 그럼 저만 그런 게 아니네요
+표현: eins noch = Ich möchte noch eine Sache sagen. / 하나만 더요
+받아쓰기: 2, 13
+반전: 12
+뺀 낱말: behandeln, studieren, Nase, Türklingel

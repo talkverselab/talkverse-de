@@ -1,0 +1,139 @@
+{
+ "id": "l2_n12",
+ "level": "L2",
+ "form": "긴 채팅·대화",
+ "title": "떨리는 드러머",
+ "scene": "밴드 연습실에서 Mia 가 드럼 치는 것을 처음으로 본다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "Mia"
+ },
+ "register": "casual",
+ "twist": 9,
+ "dictation": [
+  7,
+  12
+ ],
+ "expressions": [
+  {
+   "de": "Da bist du ja!",
+   "easy": "Schön, du bist gekommen!",
+   "ko": "왔구나!"
+  },
+  {
+   "de": "Alles klar",
+   "easy": "Okay, ich habe verstanden",
+   "ko": "알았어"
+  },
+  {
+   "de": "Ich hab kaum geschlafen",
+   "easy": "Ich habe fast gar nicht geschlafen",
+   "ko": "거의 못 잤어"
+  },
+  {
+   "de": "Zeig mir, was du kannst",
+   "easy": "Spiel jetzt so gut, wie du kannst",
+   "ko": "실력 보여 줘"
+  }
+ ],
+ "dropped": [
+  "Waffe"
+ ],
+ "words": [
+  "Schatz)",
+  "wenig",
+  "Waffe",
+  "entscheiden",
+  "am",
+  "eur",
+  "Grüß",
+  "kaum",
+  "eher"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "es": "Da bist du ja! Komm rein, das ist unser Proberaum.",
+   "ko": "왔네! 들어와, 여기가 우리 연습실이야.",
+   "emotion": "cheerful"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "es": "Wow, euer Raum ist ja riesig. Wo soll ich sitzen?",
+   "ko": "와, 너희 연습실 엄청 크다. 나 어디 앉을까?",
+   "emotion": "excited"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "es": "Am besten dort am Fenster. Da ist es ein wenig leiser.",
+   "ko": "저기 창가가 제일 좋아. 거기가 조금 덜 시끄러워.",
+   "emotion": "gentle"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "es": "Alles klar. Sind die anderen aus der Band noch nicht da?",
+   "ko": "알았어. 다른 멤버들은 아직 안 왔어?",
+   "emotion": "neutral"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "es": "Die kommen später. Ich soll dich von ihnen grüßen.",
+   "ko": "걔네는 이따 와. 너한테 안부 전해 달래.",
+   "emotion": "cheerful"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "es": "Danke. Sag mal, warum zittern deine Hände so?",
+   "ko": "고마워. 근데 너 손이 왜 그렇게 떨려?",
+   "emotion": "surprised"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "es": "Tun sie nicht! Okay, doch. Ich hab kaum geschlafen.",
+   "ko": "안 떨려! 알았어, 떨려. 나 거의 못 잤어.",
+   "emotion": "flustered"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "es": "Du? Du spielst doch jede Woche vor hundert Leuten!",
+   "ko": "네가? 매주 백 명 앞에서 치잖아!",
+   "emotion": "surprised"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "es": "Hundert Leute sind mir egal. Vor dir bin ich eher nervös.",
+   "ko": "백 명은 상관없어. 네 앞이라서 더 떨려.",
+   "emotion": "shy"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "es": "Ach, Schatz. Ich finde dich immer toll. Auch mit Fehlern.",
+   "ko": "에이, 자기야. 난 네가 언제나 멋져. 틀려도.",
+   "emotion": "gentle"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "es": "Gut. Dann entscheide du: schnell oder langsam?",
+   "ko": "좋아. 그럼 네가 정해. 빠른 거, 느린 거?",
+   "emotion": "cheerful"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "es": "Schnell! Zeig mir, was du kannst.",
+   "ko": "빠른 거! 실력 보여 줘.",
+   "emotion": "excited"
+  }
+ ]
+}

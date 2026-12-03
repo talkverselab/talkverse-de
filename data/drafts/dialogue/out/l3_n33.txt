@@ -1,0 +1,21 @@
+제목: 세탁기 속 범인
+장면: 셰어하우스 욕실에서 {name} 과 Felix 가 이상한 소리를 내는 세탁기를 살펴본다.
+1 A: Felix, die Waschmaschine macht schon wieder so ein komisches Geräusch. / 펠릭스, 세탁기가 또 이상한 소리를 내. / worried
+2 B: Ich hör's. Sie pfeift, und sobald sie schleudert, springt sie fast durchs Bad. / 들려. 삑삑거리다가 탈수만 하면 욕실을 뛰어다닐 기세야. / amused
+3 A: Ich hab schon dreimal versucht, sie neu zu starten. / 벌써 세 번이나 다시 켜 봤어. / annoyed
+4 B: Und das Ergebnis? / 결과는? / neutral
+5 A: Nichts. Nach zwei Minuten bleibt sie einfach stehen. / 소용없어. 이 분 지나면 그냥 멈춰 버려. / sad
+6 B: Okay, letzter Versuch. Ich mach mal unten die kleine Klappe auf. / 좋아, 마지막 시도야. 아래쪽 작은 덮개를 열어 볼게. / stiff
+7 A: Pass auf deinen Rücken auf. Und, siehst du was? / 허리 조심해. 어때, 뭐 보여? / gentle
+8 B: Oh ja. Hier klemmt was. Moment, das ist ja Geld! / 응. 여기 뭐가 끼었어. 잠깐, 이거 돈이잖아! / surprised
+9 A: Geld? Zähl mal. Wie viel ist es denn? / 돈? 세어 봐. 얼마야? / excited
+10 B: Vier Euro zwanzig. Und ich bin überzeugt, die sind aus deiner Jeans. / 사 유로 이십 센트. 그리고 이건 분명히 네 청바지에서 나온 거야. / teasing
+11 A: Ups. Stimmt, ich hab die Taschen nicht kontrolliert. / 앗. 맞아, 주머니를 확인 안 했어. / shy
+12 B: Neue Regel: Taschen leeren vor dem Waschen. Von dem Geld kaufen wir Eis. / 새 규칙, 빨래 전에 주머니 비우기. 이 돈으로는 아이스크림 사 먹자. / cheerful
+표현: schon wieder = noch einmal, wie vorher / 또
+표현: letzter Versuch = Wir probieren es nur noch einmal. / 마지막 시도
+표현: Pass auf deinen Rücken auf = Sei vorsichtig mit deinem Rücken. / 허리 조심해
+표현: Hier klemmt was = Hier steckt etwas fest. / 여기 뭐가 끼었어
+받아쓰기: 1, 8
+반전: 8
+뺀 낱말: Kirche, freu, Sommer, träumen

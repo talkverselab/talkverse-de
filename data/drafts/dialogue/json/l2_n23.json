@@ -1,0 +1,126 @@
+{
+ "id": "l2_n23",
+ "level": "L2",
+ "form": "긴 채팅·대화",
+ "title": "더 떨리는 쪽",
+ "scene": "Mia 의 부모님을 만나기 전날, 걱정이 되어 Mia 와 채팅한다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "Mia"
+ },
+ "register": "casual",
+ "twist": 8,
+ "dictation": [
+  4,
+  10
+ ],
+ "expressions": [
+  {
+   "de": "Ganz ruhig",
+   "easy": "Bleib ruhig, alles ist gut",
+   "ko": "진정해"
+  },
+  {
+   "de": "Sei einfach du",
+   "easy": "Du musst nichts spielen",
+   "ko": "그냥 너답게 해"
+  },
+  {
+   "de": "Im Ernst?",
+   "easy": "Ist das wirklich wahr?",
+   "ko": "진짜?"
+  },
+  {
+   "de": "ins Herz geschlossen",
+   "easy": "sie mögen dich schon sehr",
+   "ko": "마음에 쏙 들어 하다"
+  }
+ ],
+ "dropped": [
+  "hsen",
+  "brauchsen"
+ ],
+ "words": [
+  "brauch",
+  "Nachricht",
+  "all",
+  "hsen",
+  "einiger",
+  "tief",
+  "brauchsen",
+  "schließen",
+  "gute"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "es": "Mia, ich brauch deine Hilfe. Was soll ich morgen sagen?",
+   "ko": "미아, 도와줘. 내일 뭐라고 말해야 해?",
+   "emotion": "worried"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "es": "Ganz ruhig. Erst mal tief durchatmen.",
+   "ko": "진정해. 일단 숨 깊이 쉬어.",
+   "emotion": "gentle"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "es": "Ich hab einige Sätze geübt. Aber all meine Wörter sind weg!",
+   "ko": "문장 몇 개 연습했는데. 단어가 다 날아갔어!",
+   "emotion": "flustered"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "es": "Du brauchst keine perfekten Sätze. Sei einfach du.",
+   "ko": "완벽한 문장 필요 없어. 그냥 너답게 해.",
+   "emotion": "gentle"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "es": "Und wenn deine Eltern mich nicht mögen?",
+   "ko": "너희 부모님이 날 안 좋아하시면?",
+   "emotion": "worried"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "es": "Warte, ich zeig dir was. Eine Nachricht von meiner Mutter.",
+   "ko": "잠깐, 뭐 보여 줄게. 우리 엄마가 보낸 메시지야.",
+   "emotion": "amused"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "es": "Was schreibt sie? Ist es etwas Schlimmes?",
+   "ko": "뭐라고 쓰셨어? 안 좋은 거야?",
+   "emotion": "worried"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "es": "Sie fragt, ob ihr Englisch gut genug für dich ist.",
+   "ko": "자기 영어가 너랑 얘기하기에 충분한지 물어보셔.",
+   "emotion": "amused"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "es": "Im Ernst? Deine Eltern sind auch nervös?",
+   "ko": "진짜? 너희 부모님도 긴장하셔?",
+   "emotion": "surprised"
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "es": "Und wie! Glaub mir, sie haben dich schon ins Herz geschlossen.",
+   "ko": "엄청! 내 말 믿어, 벌써 널 마음에 들어 하셔.",
+   "emotion": "gentle"
+  }
+ ]
+}

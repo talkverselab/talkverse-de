@@ -1,0 +1,106 @@
+{
+ "id": "l1_n26",
+ "level": "L1",
+ "form": "짧은 채팅",
+ "title": "같이 듣자",
+ "scene": "밤 열한 시에 음악 소리가 크다고 Felix 가 문자를 보내는데, 화난 게 아니었다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "Felix"
+ },
+ "register": "casual",
+ "twist": 7,
+ "dictation": [
+  2,
+  6
+ ],
+ "expressions": [
+  {
+   "de": "Ich mach sofort leiser",
+   "easy": "Ich drehe die Musik gleich runter",
+   "ko": "바로 줄일게"
+  },
+  {
+   "de": "Bitte nicht böse sein",
+   "easy": "Sei bitte nicht wütend auf mich",
+   "ko": "화내지 마"
+  },
+  {
+   "de": "Ich dachte, du bist sauer",
+   "easy": "Ich habe geglaubt, du ärgerst dich",
+   "ko": "네가 화난 줄 알았어"
+  },
+  {
+   "de": "Komm rein",
+   "easy": "Du darfst ins Zimmer kommen",
+   "ko": "들어와"
+  }
+ ],
+ "dropped": [],
+ "words": [
+  "Bitte",
+  "eben",
+  "zeigen",
+  "verlieren",
+  "sitzen",
+  "Schwester"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "es": "{name}, es ist elf. Deine Musik ist sehr laut.",
+   "ko": "{name}, 열한 시야. 네 음악 소리가 너무 커.",
+   "emotion": "stiff"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "es": "Oh, sorry! Ich mach sofort leiser. Bitte nicht böse sein!",
+   "ko": "아, 미안! 바로 줄일게. 화내지 마!",
+   "emotion": "flustered"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "es": "Bin ich nicht. Welches Lied war das eben?",
+   "ko": "화 안 났어. 방금 그 노래 뭐야?",
+   "emotion": "neutral"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "es": "Das hat mir meine Schwester gezeigt.",
+   "ko": "내 여동생이 알려 준 노래야.",
+   "emotion": "neutral"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "es": "Es ist richtig gut. Ich sitze hier und höre mit.",
+   "ko": "진짜 좋다. 나 여기 앉아서 같이 듣고 있어.",
+   "emotion": "shy"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "es": "Echt? Ich dachte, du bist sauer.",
+   "ko": "진짜? 난 네가 화난 줄 알았어.",
+   "emotion": "surprised"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "es": "Nein. Mach die Tür auf, wir hören zusammen.",
+   "ko": "아니야. 문 열어, 같이 듣자.",
+   "emotion": "gentle"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "es": "Komm rein! Dann verlieren wir eben beide Schlaf.",
+   "ko": "들어와! 그럼 뭐 우리 둘 다 잠을 못 자는 거지.",
+   "emotion": "amused"
+  }
+ ]
+}

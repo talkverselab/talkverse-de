@@ -1,0 +1,113 @@
+{
+ "id": "l1_n37",
+ "level": "L1",
+ "form": "짧은 채팅",
+ "title": "첫 월급의 쓸모",
+ "scene": "일자리를 구했다는 소식을 Jonas 에게 알리고, 첫 월급으로 뭘 살지 말해 준다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "Jonas"
+ },
+ "register": "casual",
+ "twist": 7,
+ "dictation": [
+  3,
+  8
+ ],
+ "expressions": [
+  {
+   "de": "Rate mal",
+   "easy": "Was glaubst du, was passiert ist?",
+   "ko": "맞혀 봐"
+  },
+  {
+   "de": "Ich hab ihn",
+   "easy": "Ich habe den Job bekommen",
+   "ko": "됐어, 내가 따냈어"
+  },
+  {
+   "de": "endlich vorbei",
+   "easy": "nach langer Zeit zu Ende",
+   "ko": "드디어 끝난"
+  },
+  {
+   "de": "Darauf habe ich gewartet",
+   "easy": "Das wollte ich schon lange hören",
+   "ko": "그 소식 기다렸어"
+  },
+  {
+   "de": "Ich bin stolz auf dich",
+   "easy": "Du hast das toll gemacht",
+   "ko": "네가 자랑스러워"
+  }
+ ],
+ "dropped": [
+  "ned"
+ ],
+ "words": [
+  "klingeln 울리다)",
+  "vorbei",
+  "Telefon",
+  "eigen",
+  "ned",
+  "darauf"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "es": "Jonas! Eben hat mein Telefon geklingelt. Rate mal!",
+   "ko": "요나스! 방금 내 전화가 울렸어. 맞혀 봐!",
+   "emotion": "excited"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "es": "Der Job?",
+   "ko": "일자리?",
+   "emotion": "surprised"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "es": "Ja! Ich hab ihn! Die Suche ist endlich vorbei.",
+   "ko": "응! 됐어! 구직이 드디어 끝났어.",
+   "emotion": "excited"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "es": "Stark. Darauf habe ich gewartet.",
+   "ko": "멋지다. 그 소식 기다렸어.",
+   "emotion": "gentle"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "es": "Ich bekomme sogar einen eigenen Schreibtisch.",
+   "ko": "내 책상까지 따로 생겨.",
+   "emotion": "cheerful"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "es": "Und was kaufst du vom ersten Gehalt?",
+   "ko": "그럼 첫 월급으로 뭐 살 거야?",
+   "emotion": "neutral"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "es": "Brezeln. Eine ganze Tüte, nur für dich.",
+   "ko": "브레첼. 한 봉지 가득, 오직 널 위해서.",
+   "emotion": "gentle"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "es": "Bester Plan. Ich bin stolz auf dich.",
+   "ko": "최고의 계획이네. 네가 자랑스러워.",
+   "emotion": "shy"
+  }
+ ]
+}

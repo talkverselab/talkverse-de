@@ -1,0 +1,26 @@
+제목: 한 시간 일찍 온 손님
+장면: 친구들을 초대한 저녁, 부엌에서 Mia 와 {name} 이 음식을 준비한다.
+1 B: Okay, die Suppe kocht. Und der Salat? Wie sieht's bei dir aus? / 좋아, 수프는 끓고 있어. 샐러드는? 네 쪽은 어때? / cheerful
+2 A: Fast fertig. Aber die Zeit wird knapp, oder? / 거의 다 됐어. 근데 시간 빠듯하지 않아? / worried
+3 B: Keine Panik, wir haben noch eine ganze Stunde. Probier mal. / 당황하지 마, 아직 한 시간이나 남았어. 맛 좀 봐. / gentle
+4 A: Mmh, lecker! Wo hast du so gut kochen gelernt? / 음, 맛있다! 요리를 어디서 이렇게 배웠어? / excited
+5 B: Aus Erfahrung. Ich hab schon viele Suppen verbrannt. / 경험이지. 수프 많이 태워 봤거든. / teasing
+6 A: Das beruhigt mich. Gefällt dir der Tisch so? / 그 말 들으니 안심이다. 식탁은 이 정도면 마음에 들어? / amused
+7 B: Sehr. Nur die Küche sieht aus, als wäre hier ein Wolf durchgerannt. / 아주. 부엌만 늑대 한 마리가 휩쓸고 간 것 같네. / tsukkomi
+8 A: Das räumen wir gleich auf. Wir haben ja Zeit. / 그건 금방 치우면 돼. 시간 있잖아. / neutral
+9 B: Moment. Hat es gerade geklingelt? / 잠깐. 방금 초인종 울렸어? / surprised
+10 A: Das kann nicht sein. Es ist doch erst sechs! / 그럴 리가 없어. 이제 여섯 시인데! / worried
+11 B: Doch. Jonas steht unten, mit Blumen und einer Tüte Brezeln. / 맞아. 요나스가 아래에 서 있어, 꽃이랑 브레첼 한 봉지 들고. / flustered
+12 A: Eine Stunde zu früh! Und ich steh hier noch in der Jogginghose herum. / 한 시간이나 일찍! 난 아직 추리닝 바지 입고 서 있는데. / shout
+13 B: Typisch deutsche Pünktlichkeit, nur ein bisschen übertrieben. / 전형적인 독일식 시간 엄수네, 좀 지나치긴 하지만. / amused
+14 A: Was machen wir jetzt? Ich renne schnell ins Bad! / 이제 어떡해? 나 얼른 욕실로 뛰어갈게! / flustered
+15 B: Mach das. Ich geb ihm ein Messer, dann schneidet er das Brot. / 그렇게 해. 내가 칼을 쥐여 줄게, 빵은 걔가 썰면 돼. / cheerful
+16 A: Gute Idee. Wer zu früh kommt, muss eben mithelfen. / 좋은 생각이야. 일찍 온 사람은 거들어야지. / teasing
+표현: Wie sieht's bei dir aus? = Wie weit bist du? / 네 쪽은 어때?
+표현: die Zeit wird knapp = Wir haben nicht mehr viel Zeit. / 시간이 빠듯해
+표현: Keine Panik = Bleib ruhig, alles ist gut. / 당황하지 마
+표현: Das kann nicht sein = Das ist unmöglich. / 그럴 리가 없어
+표현: Was machen wir jetzt? = Was sollen wir jetzt tun? / 이제 어떡해?
+받아쓰기: 2, 10
+반전: 11
+뺀 낱말: begleiten, kichern, Mitarbeiter, beobachten, Grenze, Information

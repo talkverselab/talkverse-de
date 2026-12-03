@@ -1,0 +1,24 @@
+제목: 노란 스웨터
+장면: 옷가게에서 {name} 이 작은 스웨터를 큰 치수로 바꾸려는데 노란색만 남아 있다.
+1 A: Entschuldigung, ich würde gern diesen Pullover umtauschen. Er ist mir zu klein. / 저기요, 이 스웨터를 바꾸고 싶은데요. 저한테 너무 작아요. / polite
+2 B: Kein Problem. Haben Sie den Kassenzettel noch? / 그럼요. 영수증 아직 갖고 계세요? / polite
+3 A: Ja, hier. Das Papier ist leider etwas zerknittert. / 네, 여기요. 종이가 좀 구겨졌네요. / flustered
+4 B: Das macht nichts. Eine Nummer größer haben wir, aber nur noch in Gelb. / 괜찮아요. 한 치수 큰 게 있긴 한데 노란색만 남았어요. / neutral
+5 A: Gelb? Oh nein. In Gelb sehe ich schrecklich aus, das sagt meine ganze Familie. / 노란색요? 아, 안 돼요. 노란색 입으면 끔찍하대요, 가족들이 다 그래요. / worried
+6 B: Wenn Sie erlauben: Probieren Sie ihn doch einfach mal an. Die Kabinen sind hinten rechts. / 실례지만 그냥 한번 입어 보세요. 탈의실은 뒤쪽 오른편이에요. / cheerful
+7 A: Na gut, anprobieren kostet ja nichts. / 그래요, 입어 보는 데 돈 드는 건 아니니까요. / neutral
+8 B: Und? Passt er? / 어때요? 맞아요? / cheerful
+9 A: Ja, die Größe passt genau. Aber Moment mal. / 네, 치수는 딱 맞아요. 그런데 잠깐만요. / stiff
+10 B: Na, was sagt der Spiegel? / 자, 거울이 뭐래요? / teasing
+11 A: Das gibt's doch nicht. Die Farbe steht mir ja richtig gut! / 이럴 수가. 이 색 저한테 진짜 잘 어울리네요! / surprised
+12 B: Sehen Sie? Ich hatte da gleich so einen Verdacht. / 보세요. 제가 처음부터 그럴 것 같더라고요. / amused
+13 A: Dann nehme ich ihn. Bleibt der Preis gleich? / 그럼 이걸로 할게요. 가격은 그대로예요? / polite
+14 B: Ja, der Preis bleibt gleich. Viel Freude damit, und tragen Sie ihn ruhig oft! / 네, 가격은 같아요. 예쁘게 입으세요, 자주 입으셔도 돼요! / cheerful
+표현: Er ist mir zu klein = Ich brauche eine größere Größe. / 저한테 너무 작아요
+표현: Das macht nichts = Das ist kein Problem. / 괜찮아요
+표현: anprobieren kostet ja nichts = Man kann es ohne Risiko versuchen. / 입어 보는 건 공짜니까요
+표현: Das gibt's doch nicht = Das kann ich kaum glauben. / 이럴 수가
+표현: steht mir ja richtig gut = sieht an mir sehr schön aus / 나한테 정말 잘 어울린다
+받아쓰기: 1, 11
+반전: 11
+뺀 낱말: Gefahr, Ziel, Team, untersuchen, Antwort, verbieten, riechen

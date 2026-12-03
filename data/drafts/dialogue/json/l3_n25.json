@@ -1,0 +1,169 @@
+{
+ "id": "l3_n25",
+ "level": "L3",
+ "form": "장면 회화",
+ "title": "너무 예쁜 서명",
+ "scene": "은행 창구에서 {name} 이 처음으로 계좌를 만든다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "은행 직원"
+ },
+ "register": "polite",
+ "twist": 9,
+ "dictation": [
+  2,
+  12
+ ],
+ "expressions": [
+  {
+   "de": "Was kann ich für Sie tun?",
+   "easy": "Wie kann ich Ihnen helfen?",
+   "ko": "무엇을 도와드릴까요?"
+  },
+  {
+   "de": "Ich würde gern ein Konto eröffnen",
+   "easy": "Ich möchte ein neues Konto haben.",
+   "ko": "계좌를 만들고 싶어요"
+  },
+  {
+   "de": "eine Sekunde",
+   "easy": "Bitte warten Sie ganz kurz.",
+   "ko": "잠시만요"
+  },
+  {
+   "de": "Wie peinlich",
+   "easy": "Das ist mir unangenehm.",
+   "ko": "창피하네요"
+  },
+  {
+   "de": "beim zweiten Mal klappt es",
+   "easy": "Der zweite Versuch funktioniert.",
+   "ko": "두 번째에는 잘된다"
+  }
+ ],
+ "dropped": [
+  "entdecken",
+  "nachher",
+  "spinnen",
+  "flüstern",
+  "Anzeige",
+  "Freude",
+  "Schrei"
+ ],
+ "words": [
+  "aufgeben",
+  "entdecken",
+  "nachher",
+  "spinnen",
+  "flüstern",
+  "Liste",
+  "komplett",
+  "öfter",
+  "Anzeige",
+  "großartig",
+  "Sekunde",
+  "statt",
+  "Freude",
+  "Schrei"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "es": "Guten Tag! Was kann ich für Sie tun?",
+   "ko": "안녕하세요! 무엇을 도와드릴까요?",
+   "emotion": "polite"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "es": "Guten Tag. Ich würde gern ein Konto eröffnen.",
+   "ko": "안녕하세요. 계좌를 만들고 싶은데요.",
+   "emotion": "polite"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "es": "Sehr gern. Haben Sie Ihren Ausweis und die Anmeldung dabei?",
+   "ko": "네, 좋습니다. 신분증이랑 전입신고서 가져오셨어요?",
+   "emotion": "neutral"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "es": "Ja, eine Sekunde. Ich habe mir extra eine Liste gemacht.",
+   "ko": "네, 잠시만요. 일부러 목록까지 만들어 왔어요.",
+   "emotion": "cheerful"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "es": "Großartig, das ist ja alles komplett. Das würde ich gern öfter sehen.",
+   "ko": "훌륭하네요, 하나도 안 빠졌어요. 이런 분을 더 자주 봤으면 좋겠어요.",
+   "emotion": "amused"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "es": "Ich wollte einfach nicht zweimal kommen müssen.",
+   "ko": "그냥 두 번 오기 싫어서요.",
+   "emotion": "shy"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "es": "Verständlich. Dann bitte hier unten noch unterschreiben.",
+   "ko": "그럴 만하죠. 그럼 여기 아래에 서명만 해 주세요.",
+   "emotion": "polite"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "es": "So, fertig. Ich habe ganz langsam und ordentlich geschrieben.",
+   "ko": "자, 다 했어요. 아주 천천히 또박또박 썼어요.",
+   "emotion": "cheerful"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "es": "Oh. Das ist wunderschön, aber Sie haben Ihren Namen in Druckbuchstaben geschrieben.",
+   "ko": "아. 정말 예쁜데요, 이름을 정자체로 쓰셨네요.",
+   "emotion": "surprised"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "es": "Ist das falsch? Oben stand doch: Bitte in Druckbuchstaben.",
+   "ko": "틀렸나요? 위에는 정자체로 쓰라고 돼 있었는데요.",
+   "emotion": "flustered"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "es": "Oben ja. Hier unten brauche ich aber statt Druckbuchstaben Ihre richtige Unterschrift.",
+   "ko": "위에는 그렇죠. 그런데 여기 아래에는 정자체 말고 진짜 서명이 필요해요.",
+   "emotion": "gentle"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "es": "Ach so! Wie peinlich. Kann ich ein neues Formular bekommen?",
+   "ko": "아, 그렇군요! 창피하네요. 새 양식 하나 받을 수 있을까요?",
+   "emotion": "flustered"
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "es": "Natürlich. Und geben Sie nicht auf, beim zweiten Mal klappt es immer.",
+   "ko": "물론이죠. 포기하지 마세요, 두 번째에는 늘 잘되니까요.",
+   "emotion": "teasing"
+  },
+  {
+   "num": 14,
+   "speaker": "A",
+   "es": "Danke. Diesmal schreibe ich so schnell, dass es niemand lesen kann.",
+   "ko": "고맙습니다. 이번엔 아무도 못 읽게 빨리 쓸게요.",
+   "emotion": "amused"
+  }
+ ]
+}

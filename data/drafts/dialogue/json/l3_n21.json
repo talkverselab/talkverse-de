@@ -1,0 +1,166 @@
+{
+ "id": "l3_n21",
+ "level": "L3",
+ "form": "장면 회화",
+ "title": "잘못 보낸 첨부",
+ "scene": "직장에서 {name} 이 상사 Herr Wagner 에게 아침에 한 실수를 털어놓는다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "Herr Wagner"
+ },
+ "register": "polite",
+ "twist": 12,
+ "dictation": [
+  2,
+  13
+ ],
+ "expressions": [
+  {
+   "de": "Worum geht es denn?",
+   "easy": "Was ist das Thema?",
+   "ko": "무슨 일인데요?"
+  },
+  {
+   "de": "jetzt machen Sie es nicht so spannend",
+   "easy": "Sagen Sie es bitte gleich.",
+   "ko": "뜸 들이지 마세요"
+  },
+  {
+   "de": "wissen Sie was?",
+   "easy": "Ich sage Ihnen jetzt etwas Interessantes.",
+   "ko": "그거 아세요?"
+  },
+  {
+   "de": "Dann bin ich ja nicht allein damit",
+   "easy": "Andere haben das gleiche Problem.",
+   "ko": "그럼 저만 그런 게 아니네요"
+  },
+  {
+   "de": "eins noch",
+   "easy": "Ich möchte noch eine Sache sagen.",
+   "ko": "하나만 더요"
+  }
+ ],
+ "dropped": [
+  "behandeln",
+  "studieren",
+  "Nase",
+  "Türklingel"
+ ],
+ "words": [
+  "worum",
+  "behandeln",
+  "planen",
+  "Mach",
+  "behaupten",
+  "Zufall",
+  "studieren",
+  "Zeitung",
+  "Nase",
+  "Kamera",
+  "sin",
+  "redest",
+  "eins",
+  "Türklingel"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "es": "Herr Wagner, hätten Sie kurz Zeit? Ich muss mit Ihnen reden.",
+   "ko": "바그너 씨, 잠깐 시간 되세요? 드릴 말씀이 있어요.",
+   "emotion": "polite"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "es": "Natürlich, kommen Sie rein. Worum geht es denn?",
+   "ko": "그럼요, 들어오세요. 무슨 일인데요?",
+   "emotion": "gentle"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "es": "Ich habe heute Morgen einen Fehler gemacht, und zwar einen ziemlich großen.",
+   "ko": "오늘 아침에 실수를 했어요. 그것도 꽤 큰 실수요.",
+   "emotion": "worried"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "es": "Na, jetzt machen Sie es nicht so spannend. Was ist passiert?",
+   "ko": "자, 뜸 들이지 말고요. 무슨 일이 있었어요?",
+   "emotion": "neutral"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "es": "Ich wollte dem Kunden das Angebot schicken, das wir für Mai geplant haben.",
+   "ko": "고객한테 우리가 오월로 계획한 제안서를 보내려고 했어요.",
+   "emotion": "stiff"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "es": "Ja, und? Das war doch richtig so.",
+   "ko": "네, 그런데요? 그건 맞게 하신 거잖아요.",
+   "emotion": "neutral"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "es": "Na ja, im Anhang war kein Angebot, sondern Fotos von meiner neuen Kamera.",
+   "ko": "그게, 첨부 파일이 제안서가 아니라 제 새 카메라로 찍은 사진이었어요.",
+   "emotion": "flustered"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "es": "Fotos? Was für Fotos denn?",
+   "ko": "사진요? 무슨 사진인데요?",
+   "emotion": "surprised"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "es": "Meine Katze, die Zeitung liest. Na ja, eigentlich sitzt sie nur drauf.",
+   "ko": "신문 읽는 우리 고양이요. 뭐, 사실은 그냥 위에 앉아 있는 거지만요.",
+   "emotion": "shy"
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "es": "Ich will nicht behaupten, dass das gut ist. Aber wissen Sie was?",
+   "ko": "잘했다고는 못 하겠네요. 그런데 그거 아세요?",
+   "emotion": "amused"
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "es": "Nein, was denn?",
+   "ko": "아니요, 뭔데요?",
+   "emotion": "worried"
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "es": "An meinem ersten Tag hab ich dem Chef meine Einkaufsliste geschickt. So ein Zufall, oder?",
+   "ko": "저는 첫날에 사장님한테 장 볼 목록을 보냈어요. 이런 우연이 다 있죠?",
+   "emotion": "teasing"
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "es": "Echt? Dann bin ich ja nicht allein damit. Ich schreibe dem Kunden sofort noch mal.",
+   "ko": "정말요? 그럼 저만 그런 게 아니네요. 고객한테 바로 다시 쓸게요.",
+   "emotion": "cheerful"
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "es": "Machen Sie das. Und eins noch: Die Katze würde ich gern auch mal sehen.",
+   "ko": "그렇게 하세요. 그리고 하나 더, 그 고양이 저도 한번 보고 싶네요.",
+   "emotion": "amused"
+  }
+ ]
+}

@@ -1,0 +1,24 @@
+제목: 문보다 큰 소파
+장면: 이삿날, Lena 와 {name} 이 계단으로 소파를 새 방까지 들어 올린다.
+1 B: Also, auf drei heben wir an. Eins, zwei, drei! / 자, 셋에 드는 거야. 하나, 둘, 셋! / shout
+2 A: Uff! Das Ding ist unheimlich schwer. Wir hätten die Jungs fragen sollen. / 으악! 이거 엄청나게 무겁다. 남자애들한테 부탁할 걸 그랬어. / annoyed
+3 B: Nicht stöhnen, tragen. Es sind nur noch zwei Stockwerke. / 끙끙대지 말고 들어. 두 층밖에 안 남았어. / stiff
+4 A: Nur noch zwei? Die Strecke kommt mir vor wie ein Marathon. / 두 층밖에? 나한테는 이 거리가 마라톤 같아. / tsukkomi
+5 B: Du machst das prima. Vorsicht, gleich kommt die Kurve. / 너 아주 잘하고 있어. 조심해, 곧 꺾이는 데야. / cheerful
+6 A: Warte, ich klemme fest. Gibst du mir mal ein bisschen Platz? / 잠깐, 나 끼었어. 자리 좀 내줄래? / flustered
+7 B: Geht nicht, hinter mir ist die Wand. Dreh mal dein Ende nach oben. / 안 돼, 내 뒤는 벽이야. 네 쪽 끝을 위로 돌려 봐. / neutral
+8 A: So? Okay, es bewegt sich. Wir sind oben! / 이렇게? 좋아, 움직인다. 다 올라왔어! / excited
+9 B: Geschafft. Jetzt nur noch durch die Tür, dann sind wir fertig. / 해냈다. 이제 문만 통과하면 끝이야. / cheerful
+10 A: Lena. Halt mal kurz an. Schau dir die Tür an. / 레나. 잠깐 멈춰 봐. 문 좀 봐. / worried
+11 B: Was ist mit der Tür? Oh. / 문이 왜? 아. / surprised
+12 A: Das Sofa passt weder gerade noch schräg durch. Es ist einfach zu breit. / 소파가 똑바로도 비스듬히도 안 들어가. 그냥 너무 넓어. / sad
+13 B: Ich hab alles gemessen, das Zimmer, die Treppe. Nur die Tür nicht. / 나 다 쟀거든, 방도, 계단도. 문만 안 쟀어. / flustered
+14 A: Dann wohnst du eben im Flur. Der ist doch auch ganz gemütlich. / 그럼 복도에서 살면 되겠네. 복도도 꽤 아늑하잖아. / teasing
+표현: auf drei = wenn ich bis drei gezählt habe / 셋 하면
+표현: kommt mir vor wie = ist für mein Gefühl wie / 나한테는 ~처럼 느껴져
+표현: Du machst das prima = Du machst das sehr gut. / 너 아주 잘하고 있어
+표현: Geht nicht = Das ist nicht möglich. / 안 돼
+표현: Halt mal kurz an = Bleib bitte einen Moment stehen. / 잠깐 멈춰 봐
+받아쓰기: 4, 12
+반전: 12
+뺀 낱말: Lehrer, beenden, Sex, Labor, Brücke, erpressen, dynamisch

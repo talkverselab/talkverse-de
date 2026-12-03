@@ -1,0 +1,18 @@
+제목: 동시에 미안해
+장면: 어제 다툰 Lena 에게 먼저 사과 문자를 보냈는데, 같은 순간 똑같은 문자가 도착한다.
+1 A: Lena, es tut mir leid wegen gestern. / 레나, 어제 일은 미안해. / sad
+2 B: {name}, es tut mir leid wegen gestern. / {name}, 어제 일은 미안해. / sad
+3 A: Moment. Hast du das gerade auch geschrieben? / 잠깐. 너도 방금 그걸 쓴 거야? / surprised
+4 B: In derselben Sekunde. Das gibt's doch nicht! / 똑같은 순간에. 이럴 수가 있나! / amused
+5 A: Ich war gestern zu laut. Das war nicht fair. / 내가 어제 목소리가 너무 컸어. 그건 옳지 않았어. / shy
+6 B: Und ich war zu direkt. Wie immer. / 그리고 난 너무 직설적이었어. 늘 그렇듯이. / shy
+7 A: Wieder gut? / 이제 화해한 거지? / gentle
+8 B: Wieder gut. Kaffee um vier, und ich bin pünktlich. / 화해했어. 네 시에 커피, 난 시간 맞춰 갈게. / cheerful
+표현: es tut mir leid = Ich möchte mich entschuldigen / 미안해
+표현: Das gibt's doch nicht = Das ist kaum zu glauben / 이럴 수가 있나
+표현: Das war nicht fair = Das war nicht richtig von mir / 그건 옳지 않았어
+표현: Wie immer = So bin ich jedes Mal / 늘 그렇듯이
+표현: Wieder gut? = Sind wir wieder Freunde? / 이제 화해한 거지?
+받아쓰기: 1, 5
+반전: 2
+뺀 낱말: 없음

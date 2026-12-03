@@ -1,0 +1,19 @@
+제목: 고양이부터
+장면: Jonas 가 채팅으로 조심스럽게 같이 살자는 이야기를 꺼낸다.
+1 B: Servus. Darf ich dich was Wichtiges fragen? / 안녕. 중요한 거 하나 물어봐도 돼? / stiff
+2 A: Oh, das klingt ernst. Frag ruhig. / 오, 진지하네. 편하게 물어봐. / worried
+3 B: Die Wohnung über dem Geschäft wird frei. Groß, hell, zwei Zimmer. / 가게 위층 집이 비어. 크고 밝고 방이 두 개야. / neutral
+4 A: Schön! Deine jetzige ist ja ziemlich düster. Ziehst du um? / 좋네! 지금 집은 꽤 어둡잖아. 이사해? / cheerful
+5 B: Vielleicht. Aber vorher: Magst du Katzen? / 아마도. 근데 그 전에. 고양이 좋아해? / stiff
+6 A: Katzen? Ja, klar. Warum fragst du das jetzt? / 고양이? 응, 좋아하지. 그걸 왜 지금 물어? / surprised
+7 B: Weil meine Katze am Anfang schwierig ist. Mit neuen Leuten. / 우리 고양이가 처음엔 좀 까다롭거든. 새로운 사람한테. / worried
+8 A: Moment. Wollt ihr zwei etwa, dass ich einziehe? / 잠깐. 너희 둘, 설마 나보고 들어오라는 거야? / surprised
+9 B: Ja. Zwei Zimmer sind zu viel für mich allein. Zieh bei uns ein. / 응. 방 두 개는 나 혼자한테 너무 많아. 우리랑 같이 살자. / shy
+10 A: Verdammt, ja! In deine Katze hab ich mich eh schon verliebt. / 아 진짜, 좋아! 네 고양이한테는 어차피 벌써 반했어. / excited
+표현: Frag ruhig = Du darfst gern fragen / 편하게 물어봐
+표현: Warum fragst du das jetzt? = Was ist der Grund für diese Frage? / 그걸 왜 지금 물어?
+표현: am Anfang = in der ersten Zeit / 처음에는
+표현: Zieh bei uns ein = Wohn ab jetzt mit uns zusammen / 우리 집에 들어와 살아
+받아쓰기: 2, 9
+반전: 9
+뺀 낱말: Patient · Urlaub

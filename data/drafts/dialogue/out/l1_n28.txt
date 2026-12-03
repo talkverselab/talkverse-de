@@ -1,0 +1,18 @@
+제목: 다음 커피로 갚아
+장면: Mia 가 일하는 카페에 돈 없이 앉아 버린 학습자가 대신 내 달라고 문자한다.
+1 A: Mia, ich sitze in deinem Café. Ohne Geld! / 미아, 나 너희 카페에 앉아 있어. 돈 없이! / flustered
+2 B: Schläfst du noch? Fast wie damals im Kino! / 아직 자는 거야? 그때 영화관이랑 거의 똑같네! / teasing
+3 A: Ich weiß. Kannst du bitte für mich zahlen? / 알아. 나 대신 좀 내 줄 수 있어? / shy
+4 B: Schon gemacht. Mein Kollege weiß Bescheid. / 벌써 했어. 내 동료한테 말해 놨어. / cheerful
+5 A: Danke! Ich geb's dir bald zurück. / 고마워! 곧 갚을게. / cheerful
+6 B: Nee, das machen wir anders. / 아니, 우린 다르게 하자. / teasing
+7 A: Wie denn? / 어떻게? / surprised
+8 B: Der nächste Kaffee geht auf dich. Mit mir zusammen! / 다음 커피는 네가 사. 나랑 같이! / shy
+표현: Schon gemacht = Das ist bereits erledigt / 벌써 했어
+표현: weiß Bescheid = ist schon informiert / 알고 있어
+표현: Ich geb's dir bald zurück = Du bekommst das Geld in kurzer Zeit wieder / 곧 갚을게
+표현: das machen wir anders = Ich habe eine andere Idee / 우린 다르게 하자
+표현: geht auf dich = du bezahlst / 네가 사
+받아쓰기: 5, 8
+반전: 8
+뺀 낱말: 없음

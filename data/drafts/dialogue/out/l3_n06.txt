@@ -1,0 +1,23 @@
+제목: 가장 센 약
+장면: 약국에서 감기약을 사려는데 약사가 뜻밖의 처방을 한다.
+1 B: Moin! Was kann ich für Sie tun? / 안녕하세요! 뭘 도와드릴까요? / cheerful
+2 A: Moin. Ich bin seit gestern erkältet und hätte gern das stärkste Mittel. / 안녕하세요. 어제부터 감기에 걸려서요, 제일 센 약으로 주세요. / sad
+3 B: Oh je. Haben Sie Fieber oder nur Husten und Schnupfen? / 저런. 열이 있나요, 아니면 기침이랑 콧물만 있나요? / worried
+4 A: Kein Fieber. Aber die Nase läuft, und der Hals tut weh. / 열은 없어요. 근데 콧물이 나고 목이 아파요. / neutral
+5 B: Dann ist es vermutlich nur eine normale Erkältung. / 그럼 아마 그냥 보통 감기일 거예요. / gentle
+6 A: Und was nehme ich da am besten? Ich muss morgen fit sein. / 그럼 뭘 먹는 게 제일 좋을까요? 내일은 멀쩡해야 하거든요. / worried
+7 B: Ehrlich gesagt: Tee mit Honig und heute früh ins Bett. / 솔직히 말씀드리면, 꿀 넣은 차 마시고 오늘 일찍 주무세요. / gentle
+8 A: Keine Tabletten? Das ist ja eine Überraschung. / 알약은 없어요? 이건 좀 놀랍네요. / surprised
+9 B: Die brauchen Sie nicht. Ihr Körper schafft das allein, wenn Sie ruhig bleiben. / 필요 없어요. 푹 쉬시면 몸이 알아서 이겨 내요. / gentle
+10 A: Und ich dachte, Sie wollen mir etwas verkaufen. / 저는 뭔가 파시려는 줄 알았는데요. / amused
+11 B: Der Gedanke ist nett, aber Schlaf ist die beste Medizin. / 생각은 고맙지만, 잠이 제일 좋은 약이에요. / amused
+12 A: Na gut. Darf ich wenigstens einen Film schauen? / 알겠어요. 영화 한 편 정도는 봐도 되죠? / teasing
+13 B: Einen ruhigen, ja. Und kommen Sie wieder hierher, falls es schlimmer wird. / 잔잔한 걸로요. 그리고 더 심해지면 다시 이리로 오세요. / gentle
+14 A: Mache ich. Vielen Dank für den ehrlichen Rat! / 그럴게요. 솔직한 조언 정말 감사합니다! / cheerful
+표현: Was kann ich für Sie tun? = Wie kann ich Ihnen helfen? / 뭘 도와드릴까요?
+표현: der Hals tut weh = Ich habe Schmerzen im Hals / 목이 아파요
+표현: Ehrlich gesagt = Ich sage Ihnen die Wahrheit / 솔직히 말하면
+표현: falls es schlimmer wird = wenn es Ihnen schlechter geht / 더 심해지면
+받아쓰기: 4, 7
+반전: 7
+뺀 낱말: trennen, spannungsvoll, Rede, handeln, Alibi

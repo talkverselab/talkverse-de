@@ -1,0 +1,166 @@
+{
+ "id": "l3_n03",
+ "level": "L3",
+ "form": "장면 회화",
+ "title": "취소된 기차",
+ "scene": "기차역 안내 창구에서 열차가 취소됐다는 말을 듣는다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "역 직원"
+ },
+ "register": "polite",
+ "twist": 11,
+ "dictation": [
+  4,
+  5
+ ],
+ "expressions": [
+  {
+   "de": "Der Zug fällt heute aus",
+   "easy": "Der Zug fährt heute nicht",
+   "ko": "그 열차는 오늘 취소됐어요"
+  },
+  {
+   "de": "Dagegen kann ich leider nichts machen",
+   "easy": "Ich kann das nicht ändern",
+   "ko": "그건 저도 어쩔 수 없어요"
+  },
+  {
+   "de": "das klappt",
+   "easy": "Das geht, das funktioniert",
+   "ko": "됩니다"
+  },
+  {
+   "de": "Da bin ich aber froh",
+   "easy": "Das macht mich sehr glücklich",
+   "ko": "정말 다행이에요"
+  },
+  {
+   "de": "Kein Problem",
+   "easy": "Das ist nicht schlimm",
+   "ko": "괜찮아요"
+  }
+ ],
+ "dropped": [
+  "Arm",
+  "Fräulein",
+  "Klinik",
+  "Lied"
+ ],
+ "words": [
+  "Arm",
+  "werdn",
+  "klappen",
+  "Besuch",
+  "nah",
+  "lustig",
+  "Gespräch",
+  "Fräulein",
+  "rot",
+  "obwohl",
+  "Klinik",
+  "Lied",
+  "dagegen",
+  "unbedingt"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "es": "Entschuldigung, auf der Anzeige steht alles in Rot. Fährt mein Zug nach Leipzig nicht?",
+   "ko": "실례합니다, 전광판이 전부 빨간색인데요. 라이프치히 가는 제 기차 안 가나요?",
+   "emotion": "worried"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "es": "Nein, leider nicht. Der Zug fällt heute aus.",
+   "ko": "네, 아쉽지만요. 그 열차는 오늘 취소됐어요.",
+   "emotion": "polite"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "es": "Oh nein! Ich muss unbedingt heute noch hin, ich bin dort zu Besuch.",
+   "ko": "아, 안 돼요! 오늘 꼭 가야 해요, 거기 놀러 가거든요.",
+   "emotion": "worried"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "es": "Dagegen kann ich leider nichts machen. Aber in einer Stunde fährt der nächste.",
+   "ko": "그건 저도 어쩔 수가 없네요. 그래도 한 시간 뒤에 다음 열차가 있어요.",
+   "emotion": "polite"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "es": "Gilt mein Ticket dann auch, obwohl es ein anderer Zug ist?",
+   "ko": "다른 기차인데도 제 표를 쓸 수 있나요?",
+   "emotion": "worried"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "es": "Ja, das klappt. Sie können einfach einsteigen.",
+   "ko": "네, 됩니다. 그냥 타시면 돼요.",
+   "emotion": "gentle"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "es": "Da bin ich aber froh. Von welchem Gleis fährt der?",
+   "ko": "정말 다행이네요. 몇 번 승강장에서 떠나요?",
+   "emotion": "cheerful"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "es": "Gleis sieben, ganz nah, gleich hier vorne. Es wird aber sicher voll.",
+   "ko": "칠 번 승강장이에요, 바로 이 앞이라 아주 가까워요. 다만 분명 붐빌 거예요.",
+   "emotion": "neutral"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "es": "Kein Problem, ich stehe auch gern.",
+   "ko": "괜찮아요, 서서 가도 좋아요.",
+   "emotion": "cheerful"
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "es": "Übrigens, die Dame neben Ihnen hat mich gerade genau dasselbe gefragt.",
+   "ko": "그런데 옆에 계신 분도 방금 똑같은 걸 물어보셨어요.",
+   "emotion": "amused"
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "es": "Welche Dame? Das ist ja meine Freundin Lena!",
+   "ko": "어느 분이요? 어, 제 친구 레나잖아요!",
+   "emotion": "surprised"
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "es": "Na, das ist ja lustig. Dann haben Sie wenigstens ein gutes Gespräch unterwegs.",
+   "ko": "그거 참 재밌네요. 그럼 가는 길에 얘기 상대는 있으시겠어요.",
+   "emotion": "amused"
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "es": "Stimmt. Jetzt ist die Stunde Warten gar nicht mehr so schlimm.",
+   "ko": "맞아요. 이제 한 시간 기다리는 것도 별로 안 힘들겠어요.",
+   "emotion": "cheerful"
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "es": "Na dann, gute Reise Ihnen beiden!",
+   "ko": "그럼 두 분 다 좋은 여행 되세요!",
+   "emotion": "cheerful"
+  }
+ ]
+}

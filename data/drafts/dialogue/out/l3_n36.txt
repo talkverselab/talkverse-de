@@ -1,0 +1,24 @@
+제목: 주운 지갑
+장면: 길에서 지갑을 주운 {name} 이 근처에 서 있던 경찰에게 맡기려 한다.
+1 A: Entschuldigung, ich habe gerade eine Geldbörse gefunden. Kann ich die bei Ihnen abgeben? / 실례합니다, 방금 지갑을 주웠는데요. 여기 맡겨도 될까요? / polite
+2 B: Natürlich. Erzählen Sie mal, wo lag sie denn genau? / 물론이죠. 말씀해 보세요, 정확히 어디에 있었나요? / polite
+3 A: Da vorne an der Ampel, mitten auf dem Gehweg. / 저 앞 신호등 옆, 인도 한가운데요. / neutral
+4 B: Haben Sie schon reingeschaut? / 안을 열어 보셨어요? / neutral
+5 A: Nur kurz. Es sind mehrere Karten drin und ziemlich viel Bargeld. / 잠깐만요. 카드 여러 장이랑 현금이 꽤 많이 들어 있어요. / stiff
+6 B: Sie wirken ein bisschen nervös. Keine Angst, ich verhafte Sie nicht. / 조금 긴장하신 것 같네요. 걱정 마세요, 체포 안 합니다. / teasing
+7 A: Na ja, ich rede sonst nie mit der Polizei. / 그게, 평소에 경찰이랑 말할 일이 없어서요. / shy
+8 B: Das glaube ich Ihnen. Ich schreibe nur kurz Ihren Namen auf. / 그러시겠죠. 성함만 잠깐 적을게요. / gentle
+9 A: Moment mal. Der Mann hinter Ihnen sucht etwas auf dem Boden. / 잠깐만요. 뒤에 있는 남자분이 바닥에서 뭘 찾고 있어요. / surprised
+10 B: Der da, mit dem roten Schal? Der sieht wirklich verzweifelt aus. / 저기 빨간 목도리 한 분요? 정말 다급해 보이네요. / surprised
+11 A: Und er sieht aus wie der Mann auf dem Ausweis hier! / 그리고 여기 신분증 사진 속 남자랑 똑같이 생겼어요! / excited
+12 B: Tatsächlich. Na, so schnell war ich noch nie mit einem Fall fertig. Kommen Sie mit. / 정말이네요. 이렇게 빨리 끝난 사건은 처음이에요. 같이 가시죠. / amused
+13 A: Damit habe ich nicht gerechnet. Der wird sich freuen. / 이건 예상 못 했어요. 저분 정말 좋아하시겠네요. / cheerful
+14 B: Ganz sicher. Reich werden Sie davon nicht, aber ehrliche Leute wie Sie findet man selten. / 그럼요. 이걸로 부자가 되진 않겠지만, 손님처럼 정직한 분은 드물어요. / gentle
+표현: bei Ihnen abgeben = Ihnen geben, damit Sie es aufbewahren / 그쪽에 맡기다
+표현: Keine Angst = Sie müssen sich nicht fürchten. / 걱정 마세요
+표현: Moment mal = Warten Sie kurz, ich sehe etwas. / 잠깐만요
+표현: Damit habe ich nicht gerechnet = Das habe ich nicht erwartet. / 이건 예상 못 했어요
+표현: Kommen Sie mit = Gehen Sie bitte mit mir. / 같이 가시죠
+받아쓰기: 1, 13
+반전: 9
+뺀 낱말: Schlag, schützen, räusperen, scheiße, Verbindung, Internet, eng

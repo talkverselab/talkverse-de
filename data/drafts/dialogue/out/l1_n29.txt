@@ -1,0 +1,17 @@
+제목: 상자 둘과 고양이
+장면: 이사를 도와 달라고 Jonas 에게 부탁하는데, 옮길 짐이 생각보다 훨씬 적다.
+1 A: Jonas, ich ziehe am Samstag um. Ich brauche Hilfe. / 요나스, 나 토요일에 이사해. 도움이 필요해. / worried
+2 B: Klar. Wie viel ist es? / 물론이지. 짐이 얼마나 돼? / neutral
+3 A: Ich schreibe dir gleich eine Liste. / 곧 목록 써서 보낼게. / stiff
+4 B: Okay. Passt alles in mein Auto? / 알았어. 내 차에 다 들어가? / neutral
+5 A: Ich denke schon. Zwei Kartons und eine Katze. / 그럴 것 같아. 상자 두 개랑 고양이 한 마리. / shy
+6 B: Das ist alles? Wie spannend. / 그게 다야? 아주 흥미진진하네. / amused
+7 A: Lach nicht! Sie ist noch jung und hat Angst. / 웃지 마! 아직 어려서 겁이 많아. / tsukkomi
+8 B: Ein Mädchen also. Ich trage sie ganz vorsichtig. / 암컷이구나. 내가 아주 조심해서 들게. / gentle
+표현: Ich brauche Hilfe = Kannst du mir bitte helfen? / 도움이 필요해
+표현: Wie viel ist es? = Wie viele Sachen hast du? / 얼마나 돼?
+표현: Ich denke schon = Ich glaube, ja / 그럴 것 같아
+표현: Das ist alles? = Mehr gibt es nicht? / 그게 다야?
+받아쓰기: 1, 5
+반전: 5
+뺀 낱말: 없음

@@ -1,0 +1,17 @@
+제목: 잘못 보낸 문자
+장면: Mia 에게서 뜻밖의 문자가 오고, Mia 는 잘못 보냈다고 둘러대다가 사실을 털어놓는다.
+1 B: Ich denk an dich. Könntest du heute kommen? / 네 생각 하고 있어. 오늘 올 수 있어? / shy
+2 A: Mia? Ist die Nachricht wirklich für mich? / 미아? 이 문자 진짜 나한테 보낸 거야? / surprised
+3 B: Ups. Die war für meinen Hund. / 앗. 그거 우리 개한테 보낸 거야. / flustered
+4 A: Dein Hund hat ein Handy? Cool. / 너희 개가 휴대폰이 있어? 멋지네. / teasing
+5 B: Na gut. Ich langweile mich hier zu Tode. / 알았어. 나 여기서 심심해 죽겠어. / annoyed
+6 A: Also war sie doch für mich? / 그럼 결국 나한테 보낸 거였어? / amused
+7 B: Ja. Dein Name stand schon richtig drauf. / 응. 네 이름은 처음부터 제대로 적혀 있었어. / shy
+8 A: Ich komme. Räum schon mal dein Zimmer auf! / 갈게. 네 방 미리 치워 놔! / cheerful
+표현: Ich denk an dich = Du bist in meinen Gedanken / 네 생각 하고 있어
+표현: Na gut = Okay, ich sage die Wahrheit / 알았어
+표현: Ich langweile mich hier zu Tode = Mir ist furchtbar langweilig / 나 여기서 심심해 죽겠어
+표현: schon mal = jetzt gleich, bevor ich da bin / 미리
+받아쓰기: 1, 5
+반전: 7
+뺀 낱말: seufzt

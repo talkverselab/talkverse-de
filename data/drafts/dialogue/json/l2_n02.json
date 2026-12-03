@@ -1,0 +1,123 @@
+{
+ "id": "l2_n02",
+ "level": "L2",
+ "form": "긴 채팅·대화",
+ "title": "토요일 세 시",
+ "scene": "언어교류 모임이 끝난 밤, 집에 잘 갔는지 Jonas 와 채팅한다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "Jonas"
+ },
+ "register": "casual",
+ "twist": 8,
+ "dictation": [
+  3,
+  10
+ ],
+ "expressions": [
+  {
+   "de": "Bin schon drin",
+   "easy": "Ich bin schon zu Hause",
+   "ko": "벌써 들어왔어"
+  },
+  {
+   "de": "deswegen frag ich",
+   "easy": "darum möchte ich es wissen",
+   "ko": "그래서 물어보는 거야"
+  },
+  {
+   "de": "Echt jetzt?",
+   "easy": "Ist das wirklich wahr?",
+   "ko": "진짜?"
+  },
+  {
+   "de": "Ich melde mich",
+   "easy": "Ich schreibe dir oder rufe dich an",
+   "ko": "내가 연락할게"
+  }
+ ],
+ "dropped": [],
+ "words": [
+  "Chef",
+  "deswegen",
+  "oft",
+  "drin",
+  "nett",
+  "kaufen",
+  "melden",
+  "reichen",
+  "sondern"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "es": "Hey Jonas, bist du gut nach Hause gekommen?",
+   "ko": "요나스, 집에 잘 들어갔어?",
+   "emotion": "cheerful"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "es": "Ja. Bin schon drin. Und du?",
+   "ko": "응. 벌써 들어왔어. 너는?",
+   "emotion": "neutral"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "es": "Ich auch. Du warst heute so still, deswegen frag ich.",
+   "ko": "나도. 오늘 네가 너무 조용해서 물어보는 거야.",
+   "emotion": "worried"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "es": "Mein Chef hat mich genervt. Aber der Abend war nett.",
+   "ko": "사장님 때문에 짜증 났었어. 그래도 저녁은 좋았어.",
+   "emotion": "gentle"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "es": "Fand ich auch. Kommst du oft zu dem Treffen?",
+   "ko": "나도 그랬어. 그 모임에 자주 와?",
+   "emotion": "cheerful"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "es": "Nicht oft. Ich mag eigentlich keine Gruppen, sondern lieber ruhige Abende.",
+   "ko": "자주는 아니야. 난 원래 여럿이 모이는 것보다 조용한 저녁이 좋아.",
+   "emotion": "neutral"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "es": "Ach so. Dann war das heute zu viel für dich?",
+   "ko": "아, 그렇구나. 그럼 오늘은 너한테 좀 벅찼겠네?",
+   "emotion": "worried"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "es": "Nein. Hast du Samstag Zeit? Ich kauf uns Brezeln.",
+   "ko": "아니. 토요일에 시간 있어? 내가 브레첼 살게.",
+   "emotion": "shy"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "es": "Echt jetzt? Klar! Brezeln reichen mir völlig.",
+   "ko": "진짜? 당연하지! 브레첼이면 충분해.",
+   "emotion": "surprised"
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "es": "Gut. Um drei am Markt. Ich melde mich morgen noch mal.",
+   "ko": "좋아. 세 시에 시장에서. 내일 다시 연락할게.",
+   "emotion": "gentle"
+  }
+ ]
+}

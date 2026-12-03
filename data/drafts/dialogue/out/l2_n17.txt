@@ -1,0 +1,19 @@
+제목: 수프보다 따뜻한
+장면: 감기로 누워 있는 날, Jonas 가 갑자기 병문안을 온다.
+1 A: Jonas? Was machst du denn plötzlich hier? / 요나스? 갑자기 여기 웬일이야? / surprised
+2 B: Lena hat mir Bescheid gesagt. Du bist krank. / 레나가 알려 줬어. 너 아프다고. / worried
+3 A: Es ist bloß eine Erkältung. Nicht so dramatisch. / 그냥 감기야. 그렇게 심각한 거 아니야. / gentle
+4 B: Du klingst aber komisch. Ich hab Suppe dabei. / 근데 목소리가 이상한데. 수프 가져왔어. / worried
+5 A: Du hast Suppe gekocht? Selbst? / 수프를 끓였어? 직접? / surprised
+6 B: Ja. Die Küche sieht jetzt aus wie nach einem Krieg. / 응. 지금 부엌이 전쟁터 같아. / amused
+7 A: Oh nein. Und wer räumt das alles wieder auf? / 저런. 그걸 누가 다 치워? / amused
+8 B: Das übernehme ich. Dein einziger Auftrag heute: essen und schlafen. / 내가 할게. 오늘 네 임무는 딱 하나, 먹고 자는 거야. / gentle
+9 A: Danke. Warum bist du eigentlich so lieb zu mir? / 고마워. 근데 나한테 왜 이렇게 잘해 줘? / shy
+10 B: Weil es mir nicht gut geht, wenn es dir schlecht geht. / 네가 아프면 나도 안 괜찮으니까. / shy
+표현: hat mir Bescheid gesagt = hat es mir erzählt / 나한테 알려 줬어
+표현: Nicht so dramatisch = Es ist nicht so schlimm / 그렇게 심각한 거 아니야
+표현: Ich hab Suppe dabei = Ich habe Suppe mitgebracht / 수프 가져왔어
+표현: Das übernehme ich = Das mache ich für dich / 그건 내가 맡을게
+받아쓰기: 3, 8
+반전: 10
+뺀 낱말: sanft

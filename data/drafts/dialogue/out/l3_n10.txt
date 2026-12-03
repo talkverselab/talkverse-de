@@ -1,0 +1,23 @@
+제목: 나눠서 주세요
+장면: 식당에서 친구와 식사를 마치고 후식과 계산서를 부탁한다.
+1 B: Hat es Ihnen geschmeckt? / 맛있게 드셨어요? / polite
+2 A: Ja, absolut! Ihr Koch ist ein Meister, nur die Suppe war sehr heiß. / 네, 정말로요! 요리사분이 장인이시네요, 수프가 아주 뜨겁긴 했지만요. / cheerful
+3 B: Das freut mich. Darf es noch ein Nachtisch sein? / 다행이네요. 후식도 드릴까요? / polite
+4 A: Gern. Wir hätten gern den Apfelkuchen und dann die Rechnung. / 좋아요. 사과 케이크 하나랑, 그다음에 계산서 주세요. / polite
+5 B: Sehr gern. Zusammen oder getrennt? / 알겠습니다. 같이 계산하세요, 따로 하세요? / polite
+6 A: Äh, das müssen wir kurz besprechen … geteilt, bitte. / 어, 잠깐 상의 좀 하고요… 나눠서요. / flustered
+7 B: Geteilt, alles klar. Ich bin gleich wieder da. / 나눠서요, 알겠습니다. 금방 다시 올게요. / cheerful
+8 A: Entschuldigung, warum bringen Sie einen Kuchen mit zwei Gabeln und nur eine Rechnung? / 저기요, 왜 케이크 하나에 포크 두 개, 계산서는 하나만 가져오셨어요? / surprised
+9 B: Sie haben doch geteilt gesagt. Also teilen Sie sich den Kuchen, oder? / 나눠서라고 하셨잖아요. 그러니까 케이크를 나눠 드시는 거죠? / surprised
+10 A: Oh nein! Ich meinte, jeder zahlt für sich. / 아, 아니에요! 각자 자기 것만 낸다는 뜻이었어요. / flustered
+11 B: Ach, getrennt! Das Wort erwischt fast jeden am Anfang. / 아, 따로요! 그 말은 처음에 거의 다들 헷갈려요. / amused
+12 A: Getrennt, genau. Würden Sie die Rechnung bitte noch einmal machen? / 따로, 맞아요. 계산서를 다시 한 번 해 주시겠어요? / polite
+13 B: Natürlich. Und der Kuchen bleibt, wie er ist, mit zwei Gabeln. / 물론이죠. 케이크는 그대로 둘게요, 포크 두 개랑요. / teasing
+14 A: Einverstanden. Der schmeckt geteilt sowieso besser. / 좋아요. 어차피 나눠 먹어야 더 맛있죠. / amused
+표현: Hat es Ihnen geschmeckt? = War das Essen gut für Sie? / 맛있게 드셨어요?
+표현: Zusammen oder getrennt? = Zahlt einer alles oder jeder für sich? / 같이 계산하세요, 따로 하세요?
+표현: Ich bin gleich wieder da = Ich komme in einem Moment zurück / 금방 다시 올게요
+표현: jeder zahlt für sich = Jede Person bezahlt nur ihr eigenes Essen / 각자 자기 것만 내요
+받아쓰기: 5, 12
+반전: 8
+뺀 낱말: arm, Bord, erschießen, dein, gefährlich, Motor, Tante

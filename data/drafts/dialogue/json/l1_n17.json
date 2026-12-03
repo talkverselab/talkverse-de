@@ -1,0 +1,106 @@
+{
+ "id": "l1_n17",
+ "level": "L1",
+ "form": "짧은 채팅",
+ "title": "뒤를 돌아봐",
+ "scene": "시장을 못 찾아 헤매며 Jonas 에게 문자를 보내는데, Jonas 는 바로 뒤에 서 있다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "Jonas"
+ },
+ "register": "casual",
+ "twist": 6,
+ "dictation": [
+  5,
+  6
+ ],
+ "expressions": [
+  {
+   "de": "Wo bist du?",
+   "easy": "An welchem Ort bist du jetzt?",
+   "ko": "어디야?"
+  },
+  {
+   "de": "Auf jeden Fall",
+   "easy": "Ganz sicher",
+   "ko": "어쨌든, 확실히"
+  },
+  {
+   "de": "Dreh dich mal um",
+   "easy": "Schau bitte hinter dich",
+   "ko": "뒤 좀 돌아봐"
+  },
+  {
+   "de": "Da bist du ja",
+   "easy": "Jetzt sehe ich dich endlich",
+   "ko": "여기 있었네"
+  }
+ ],
+ "dropped": [],
+ "words": [
+  "Handy",
+  "allein",
+  "Fall",
+  "selbst",
+  "Woche",
+  "gerne"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "es": "Jonas, Hilfe! Ich finde den Markt nicht. Wo bist du?",
+   "ko": "요나스, 도와줘! 시장을 못 찾겠어. 어디야?",
+   "emotion": "worried"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "es": "Am Markt. Was sagt dein Handy?",
+   "ko": "시장이야. 휴대폰엔 뭐라고 나와?",
+   "emotion": "neutral"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "es": "Der Akku ist fast leer. Ich bin ganz allein hier.",
+   "ko": "배터리가 거의 없어. 여기 나 혼자야.",
+   "emotion": "worried"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "es": "Was siehst du?",
+   "ko": "뭐가 보여?",
+   "emotion": "gentle"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "es": "Eine Apotheke. Auf jeden Fall keinen Markt!",
+   "ko": "약국. 어쨌든 시장은 아니야!",
+   "emotion": "annoyed"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "es": "Dreh dich mal um.",
+   "ko": "뒤 좀 돌아봐.",
+   "emotion": "amused"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "es": "Da bist du ja! Das passiert mir jede Woche.",
+   "ko": "여기 있었네! 나 매주 이래.",
+   "emotion": "flustered"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "es": "Ich hole dich gerne ab. Selbst im Regen.",
+   "ko": "내가 기꺼이 데리러 갈게. 비가 와도.",
+   "emotion": "gentle"
+  }
+ ]
+}

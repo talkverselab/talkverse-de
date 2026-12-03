@@ -1,0 +1,24 @@
+제목: 가 본 적 없는 집
+장면: 저녁에 Jonas 가 휴대폰으로 옛 사진을 보고 있고, 옆에 앉은 {name} 이 말을 건다.
+1 A: Was schaust du dir da an, Jonas? Ist das ein altes Foto? / 뭘 그렇게 봐, 요나스? 옛날 사진이야? / gentle
+2 B: Ja. Das Haus, in dem ich aufgewachsen bin. Mitten im Dorf. / 응. 내가 자란 집이야. 마을 한가운데 있었어. / gentle
+3 A: Das ist ja riesig! Und der Garten sieht richtig wild aus. / 엄청 크다! 정원은 완전 야생 같네. / surprised
+4 B: War er auch. Wir Kinder haben da jeden Tag irgendeinen Blödsinn gemacht. / 진짜 그랬어. 우리 애들은 거기서 날마다 바보짓을 했지. / amused
+5 A: Zum Beispiel? / 예를 들면? / teasing
+6 B: Einmal bin ich vom Apfelbaum gefallen und im Hühnerstall gelandet. / 한번은 사과나무에서 떨어져서 닭장 안에 떨어졌어. / shy
+7 A: Witzig! Und was haben die Hühner gesagt? / 웃기다! 닭들은 뭐래? / amused
+8 B: Nichts. Aber meine Oma hat sehr laut gelacht. / 아무 말도. 근데 할머니가 엄청 크게 웃으셨어. / cheerful
+9 A: Wohnt deine Familie noch in der Gegend? / 가족들은 아직 그 동네에 살아? / neutral
+10 B: Nein. Das Haus wurde verkauft, seitdem war ich nie wieder dort. / 아니. 집이 팔렸고, 그 뒤로는 한 번도 못 가 봤어. / sad
+11 A: Schade. Komisch, ich war nie da, aber irgendwie vermisse ich es jetzt auch. / 아쉽다. 이상해, 난 가 본 적도 없는데 왠지 나도 그리워졌어. / gentle
+12 B: Glaub mir, es hätte dir gefallen. Im Hof hat es immer nach Brot gerochen. / 진짜야, 네 마음에 들었을 거야. 마당에선 늘 빵 냄새가 났거든. / gentle
+13 A: Dann fahren wir im Sommer hin und schauen es uns von außen an. / 그럼 여름에 같이 가서 밖에서라도 보자. / cheerful
+14 B: Okay. Und ich zeig dir den Apfelbaum, falls er noch steht. / 그래. 사과나무도 보여 줄게, 아직 서 있으면. / shy
+표현: Das ist ja riesig = Das ist sehr groß. / 엄청 크다
+표현: Zum Beispiel? = Kannst du mir eine Geschichte nennen? / 예를 들면?
+표현: seitdem war ich nie wieder dort = Nach dieser Zeit bin ich nicht mehr hingefahren. / 그 뒤로 한 번도 못 가 봤어
+표현: Glaub mir = Das ist wirklich wahr. / 진짜야, 내 말 믿어
+표현: es hätte dir gefallen = Du hättest es schön gefunden. / 네 마음에 들었을 거야
+받아쓰기: 10, 12
+반전: 11
+뺀 낱말: Pfarrer, Hafen, zerstören, Kommissar, Hau, Majestät

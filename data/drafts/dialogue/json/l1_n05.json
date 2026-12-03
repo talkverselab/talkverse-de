@@ -1,0 +1,106 @@
+{
+ "id": "l1_n05",
+ "level": "L1",
+ "form": "짧은 채팅",
+ "title": "내일 같이 타자",
+ "scene": "Lena 가 올린 자전거 사진에 댓글을 달았더니 Lena 가 먼저 같이 타자고 한다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "Lena"
+ },
+ "register": "casual",
+ "twist": 6,
+ "dictation": [
+  4,
+  6
+ ],
+ "expressions": [
+  {
+   "de": "Sieht aber super aus",
+   "easy": "Es ist trotzdem sehr schön",
+   "ko": "그래도 엄청 멋져 보여"
+  },
+  {
+   "de": "Jeden Tag",
+   "easy": "An allen Tagen der Woche",
+   "ko": "매일"
+  },
+  {
+   "de": "Ab zehn hab ich Zeit",
+   "easy": "Von zehn Uhr an bin ich frei",
+   "ko": "열 시부터 시간 돼"
+  },
+  {
+   "de": "Kein Problem",
+   "easy": "Das ist in Ordnung",
+   "ko": "문제없어"
+  }
+ ],
+ "dropped": [],
+ "words": [
+  "Mutter",
+  "richtig",
+  "ab",
+  "weg",
+  "sprechen",
+  "erst"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "es": "Schönes Rad! Ist das neu?",
+   "ko": "자전거 예쁘다! 새 거야?",
+   "emotion": "cheerful"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "es": "Nee, es ist von meiner Mutter. Richtig alt!",
+   "ko": "아니, 우리 엄마 거야. 진짜 오래됐어!",
+   "emotion": "amused"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "es": "Sieht aber super aus. Fährst du viel?",
+   "ko": "그래도 엄청 멋져 보여. 많이 타?",
+   "emotion": "neutral"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "es": "Jeden Tag. Ohne Rad komme ich hier nicht weg.",
+   "ko": "매일. 자전거 없으면 여기서 못 나가.",
+   "emotion": "neutral"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "es": "Ich habe erst seit gestern ein Rad.",
+   "ko": "난 어제서야 자전거가 생겼어.",
+   "emotion": "shy"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "es": "Dann fahr morgen mit mir! Ab zehn hab ich Zeit.",
+   "ko": "그럼 내일 나랑 타자! 열 시부터 시간 돼.",
+   "emotion": "cheerful"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "es": "Gern! Aber sprich bitte langsam, ich fahre auch langsam.",
+   "ko": "좋아! 근데 천천히 말해 줘, 나 타는 것도 느려.",
+   "emotion": "amused"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "es": "Kein Problem. Sei aber pünktlich!",
+   "ko": "문제없어. 대신 시간은 지켜!",
+   "emotion": "teasing"
+  }
+ ]
+}

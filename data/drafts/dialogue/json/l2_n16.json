@@ -1,0 +1,137 @@
+{
+ "id": "l2_n16",
+ "level": "L2",
+ "form": "긴 채팅·대화",
+ "title": "들켜 버린 질투",
+ "scene": "카페에서 질투한 것을 Mia 에게 들킨 뒤의 채팅.",
+ "speakers": {
+  "A": "{name}",
+  "B": "Mia"
+ },
+ "register": "casual",
+ "twist": 7,
+ "dictation": [
+  6,
+  10
+ ],
+ "expressions": [
+  {
+   "de": "darum geht es",
+   "easy": "das ist also das Thema",
+   "ko": "그 얘기구나"
+  },
+  {
+   "de": "wie Luft",
+   "easy": "so, als ob ich gar nicht da bin",
+   "ko": "없는 사람 취급, 투명 인간"
+  },
+  {
+   "de": "Vielleicht ein bisschen",
+   "easy": "Es kann sein, aber nur wenig",
+   "ko": "조금은 그럴지도"
+  },
+  {
+   "de": "Ich finde es süß",
+   "easy": "Das gefällt mir, es ist lieb",
+   "ko": "귀엽다고 생각해"
+  }
+ ],
+ "dropped": [],
+ "words": [
+  "vorher",
+  "wen",
+  "Luft",
+  "wem",
+  "deutsch",
+  "zehn",
+  "erwarten",
+  "Alter",
+  "gucken"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "es": "Warum hast du vorhin im Café so böse geguckt?",
+   "ko": "아까 카페에서 왜 그렇게 무섭게 쳐다봤어?",
+   "emotion": "teasing"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "es": "Ich? Böse? Ich hab nur aus dem Fenster geschaut.",
+   "ko": "내가? 무섭게? 난 그냥 창밖 본 건데.",
+   "emotion": "flustered"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "es": "Zehn Minuten lang? Genau in meine Richtung?",
+   "ko": "십 분 동안? 딱 내 쪽으로?",
+   "emotion": "amused"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "es": "Okay. Mit wem hast du da so lange geredet?",
+   "ko": "알았어. 그때 누구랑 그렇게 오래 얘기했어?",
+   "emotion": "stiff"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "es": "Ach so, darum geht es! Wen meinst du, den Großen?",
+   "ko": "아, 그 얘기구나! 누구, 그 키 큰 사람?",
+   "emotion": "amused"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "es": "Ja. Ihr habt so viel gelacht. Ich war für dich wie Luft.",
+   "ko": "응. 둘이 엄청 웃더라. 난 너한테 투명 인간이었어.",
+   "emotion": "sad"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "es": "Das ist mein Cousin! Und er hat nur nach dir gefragt.",
+   "ko": "걔 내 사촌이야! 그리고 네 얘기만 물어봤어.",
+   "emotion": "amused"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "es": "Dein Cousin? Alter, warum sagst du das nicht vorher?",
+   "ko": "사촌? 와, 그걸 왜 미리 말 안 해?",
+   "emotion": "tsukkomi"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "es": "Ich hab nicht erwartet, dass du so eifersüchtig bist.",
+   "ko": "네가 이렇게 질투할 줄은 몰랐지.",
+   "emotion": "teasing"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "es": "Bin ich gar nicht. Na ja. Vielleicht ein bisschen.",
+   "ko": "질투 아니거든. 뭐. 조금은 했을지도.",
+   "emotion": "shy"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "es": "Ich finde es süß. Ich muss gerade so lachen!",
+   "ko": "귀여워. 나 지금 웃겨 죽겠어!",
+   "emotion": "amused"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "es": "Ich auch. Sagt man das auf Deutsch so: Ich war ein Idiot?",
+   "ko": "나도. 독일어로 이렇게 말해? 나 바보였어?",
+   "emotion": "amused"
+  }
+ ]
+}

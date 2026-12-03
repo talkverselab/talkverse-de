@@ -1,0 +1,17 @@
+제목: 쉬는 날의 카페
+장면: 카페 여는 시간을 묻자 Mia 가 오늘은 쉬는 날이라면서도 문을 열어 주겠다고 한다.
+1 A: Hey Mia, wann macht ihr heute auf? / 미아, 오늘 너희 몇 시에 열어? / neutral
+2 B: Heute gar nicht. Montags haben wir zu. / 오늘은 안 열어. 월요일은 쉬어. / neutral
+3 A: Schade. Ich muss etwas lernen und brauche Kaffee. / 아쉽다. 공부할 게 있어서 커피가 필요한데. / sad
+4 B: Weißt du was? Ich lass dich rein. / 있잖아, 내가 들여보내 줄게. / teasing
+5 A: Echt jetzt? Ich freu mich wie ein Kind! / 진짜로? 애처럼 신난다! / excited
+6 B: Ich bin eh hier und putze die Maschine. / 어차피 여기서 기계 닦고 있거든. / amused
+7 A: Super, ich bin in zehn Minuten bei euch. / 좋아, 십 분 뒤에 너희 가게로 갈게. / cheerful
+8 B: Ich freu mich über Besuch. Klopf zweimal! / 손님 오면 좋지. 두 번 두드려! / cheerful
+표현: Weißt du was? = Ich habe eine Idee / 있잖아
+표현: Echt jetzt? = Ist das wirklich wahr? / 진짜로?
+표현: Ich lass dich rein = Ich mache dir die Tür auf / 내가 들여보내 줄게
+표현: Ich bin eh hier = Ich bin sowieso schon da / 어차피 여기 있어
+받아쓰기: 4, 6
+반전: 4
+뺀 낱말: 없음

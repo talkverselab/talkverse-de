@@ -1,0 +1,181 @@
+{
+ "id": "l3_n07",
+ "level": "L3",
+ "form": "장면 회화",
+ "title": "일요일의 냉장고",
+ "scene": "일요일 저녁, 텅 빈 냉장고 앞에서 Mia 와 저녁을 궁리한다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "Mia"
+ },
+ "register": "casual",
+ "twist": 13,
+ "dictation": [
+  4,
+  8
+ ],
+ "expressions": [
+  {
+   "de": "Mach dir keine Sorgen",
+   "easy": "Du musst keine Angst haben",
+   "ko": "걱정하지 마"
+  },
+  {
+   "de": "Lass mich mal sehen",
+   "easy": "Ich möchte kurz schauen",
+   "ko": "내가 좀 볼게"
+  },
+  {
+   "de": "Warte ab",
+   "easy": "Hab ein bisschen Geduld",
+   "ko": "기다려 봐"
+  },
+  {
+   "de": "Siehst du?",
+   "easy": "Ich habe es dir doch gesagt.",
+   "ko": "거봐"
+  },
+  {
+   "de": "Nichts da!",
+   "easy": "Nein, das machen wir nicht.",
+   "ko": "안 돼!"
+  }
+ ],
+ "dropped": [
+  "ben",
+  "jung",
+  "Polizist",
+  "weh",
+  "Kerl"
+ ],
+ "words": [
+  "nötig",
+  "ben",
+  "Jung",
+  "vorhin",
+  "Polizist",
+  "weh",
+  "sorgen",
+  "Kerl",
+  "Menge",
+  "siehen",
+  "klären",
+  "Schuss",
+  "erledigen",
+  "steigen"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "es": "Mia, schlechte Nachricht: Ich war vorhin beim Supermarkt, und der hat zu.",
+   "ko": "미아, 나쁜 소식이야. 아까 슈퍼에 갔는데 문 닫았더라.",
+   "emotion": "sad"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "es": "Na logisch, heute ist Sonntag. Da hat alles zu.",
+   "ko": "당연하지, 오늘 일요일이잖아. 다 닫아.",
+   "emotion": "amused"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "es": "Das vergesse ich jedes Mal! Und mein Kühlschrank ist total leer.",
+   "ko": "그걸 매번 까먹어! 게다가 냉장고가 완전 텅 비었어.",
+   "emotion": "flustered"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "es": "Mach dir keine Sorgen. Lass mich mal sehen, was noch da ist.",
+   "ko": "걱정하지 마. 뭐가 남았는지 내가 좀 볼게.",
+   "emotion": "gentle"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "es": "Drei Eier, eine Zwiebel, ein bisschen Käse und altes Brot.",
+   "ko": "달걀 세 개, 양파 하나, 치즈 조금, 그리고 오래된 빵.",
+   "emotion": "sad"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "es": "Das ist doch eine Menge! Hast du auch Butter und Milch?",
+   "ko": "그 정도면 많은데! 버터랑 우유도 있어?",
+   "emotion": "excited"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "es": "Butter ja, und einen Schuss Milch für den Kaffee.",
+   "ko": "버터는 있고, 커피에 넣을 우유가 아주 조금.",
+   "emotion": "neutral"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "es": "Perfekt, mehr ist gar nicht nötig. Ich erledige das.",
+   "ko": "완벽해, 더는 필요 없어. 내가 해결할게.",
+   "emotion": "cheerful"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "es": "Was wird das denn? Du schneidest ja das alte Brot.",
+   "ko": "그게 뭐가 되는 건데? 그 오래된 빵을 썰고 있잖아.",
+   "emotion": "surprised"
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "es": "Warte ab. Das kommt alles zusammen in die Pfanne.",
+   "ko": "기다려 봐. 이거 전부 다 같이 프라이팬에 들어가.",
+   "emotion": "teasing"
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "es": "Das riecht richtig gut. Die Spannung steigt!",
+   "ko": "냄새 진짜 좋다. 점점 기대되는데!",
+   "emotion": "excited"
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "es": "So, fertig. Probier mal, aber Vorsicht, heiß!",
+   "ko": "자, 다 됐어. 먹어 봐, 근데 조심해, 뜨거워!",
+   "emotion": "cheerful"
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "es": "Wow! Das ist ehrlich das beste Essen seit Wochen.",
+   "ko": "와! 솔직히 몇 주 만에 먹은 것 중에 최고야.",
+   "emotion": "surprised"
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "es": "Siehst du? Und das an einem Sonntag ohne Einkaufen.",
+   "ko": "거봐. 그것도 장도 못 본 일요일에.",
+   "emotion": "teasing"
+  },
+  {
+   "num": 15,
+   "speaker": "A",
+   "es": "Ab jetzt lasse ich meinen Kühlschrank immer leer, wenn du kommst.",
+   "ko": "이제부터 네가 올 땐 냉장고를 항상 비워 둘게.",
+   "emotion": "teasing"
+  },
+  {
+   "num": 16,
+   "speaker": "B",
+   "es": "Nichts da! Nächsten Samstag gehen wir zusammen einkaufen, das klären wir gleich.",
+   "ko": "안 돼! 다음 토요일에 같이 장 보러 가, 그건 지금 바로 정하자.",
+   "emotion": "tsukkomi"
+  }
+ ]
+}

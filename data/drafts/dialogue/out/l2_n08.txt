@@ -1,0 +1,19 @@
+제목: 기억 안 나는 영화
+장면: Jonas 와 영화를 보고 극장에서 나오는 길.
+1 A: Und, wie fandest du den Film? / 그래서 영화 어땠어? / cheerful
+2 B: Gut. Glaub ich. Am Ende haben die zwei geheiratet, oder? / 좋았어. 아마도. 마지막에 둘이 결혼했지? / stiff
+3 A: Geheiratet? Ich dachte, der Mann ist einfach verschwunden. / 결혼? 난 남자가 그냥 사라진 줄 알았는데. / surprised
+4 B: Hm. Dann erinnere ich mich wohl nicht richtig. / 음. 그럼 내가 제대로 기억 못 하나 봐. / flustered
+5 A: Ich mich auch nicht. Ich hab eh kaum hingeschaut. / 나도 기억 안 나. 어차피 거의 안 봤어. / shy
+6 B: Warum nicht? Du hast doch bestimmt, welchen Film wir sehen. / 왜? 무슨 영화 볼지는 네가 정했잖아. / surprised
+7 A: Du hast deinen Arm auf die Lehne gelegt. Darum. / 네가 팔걸이에 팔을 올려놨잖아. 그래서야. / shy
+8 B: Oh. Ich wollte eigentlich deine Hand nehmen. Ich hab mich nicht getraut. / 아. 사실 네 손 잡고 싶었는데. 용기가 안 났어. / shy
+9 A: Dann darfst du jetzt. Du musst nicht mal darum bitten. / 그럼 지금 잡아. 부탁 안 해도 돼. / gentle
+10 B: Gut. Und den Film schauen wir bestimmt noch mal. / 좋아. 그리고 그 영화는 꼭 다시 보자. / amused
+표현: Glaub ich = Ich bin nicht ganz sicher / 아마 그럴걸
+표현: Ich mich auch nicht = Bei mir ist es genauso / 나도 그래(기억 안 나)
+표현: Ich hab mich nicht getraut = Ich hatte nicht genug Mut / 용기가 안 났어
+표현: noch mal = ein zweites Mal / 한 번 더
+받아쓰기: 5, 8
+반전: 8
+뺀 낱말: 없음

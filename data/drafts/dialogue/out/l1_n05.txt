@@ -1,0 +1,17 @@
+제목: 내일 같이 타자
+장면: Lena 가 올린 자전거 사진에 댓글을 달았더니 Lena 가 먼저 같이 타자고 한다.
+1 A: Schönes Rad! Ist das neu? / 자전거 예쁘다! 새 거야? / cheerful
+2 B: Nee, es ist von meiner Mutter. Richtig alt! / 아니, 우리 엄마 거야. 진짜 오래됐어! / amused
+3 A: Sieht aber super aus. Fährst du viel? / 그래도 엄청 멋져 보여. 많이 타? / neutral
+4 B: Jeden Tag. Ohne Rad komme ich hier nicht weg. / 매일. 자전거 없으면 여기서 못 나가. / neutral
+5 A: Ich habe erst seit gestern ein Rad. / 난 어제서야 자전거가 생겼어. / shy
+6 B: Dann fahr morgen mit mir! Ab zehn hab ich Zeit. / 그럼 내일 나랑 타자! 열 시부터 시간 돼. / cheerful
+7 A: Gern! Aber sprich bitte langsam, ich fahre auch langsam. / 좋아! 근데 천천히 말해 줘, 나 타는 것도 느려. / amused
+8 B: Kein Problem. Sei aber pünktlich! / 문제없어. 대신 시간은 지켜! / teasing
+표현: Sieht aber super aus = Es ist trotzdem sehr schön / 그래도 엄청 멋져 보여
+표현: Jeden Tag = An allen Tagen der Woche / 매일
+표현: Ab zehn hab ich Zeit = Von zehn Uhr an bin ich frei / 열 시부터 시간 돼
+표현: Kein Problem = Das ist in Ordnung / 문제없어
+받아쓰기: 4, 6
+반전: 6
+뺀 낱말: 없음

@@ -1,0 +1,22 @@
+제목: 한밤의 토스트
+장면: 한밤중 셰어하우스에서 화재경보기가 울려 {name} 이 Felix 를 깨운다.
+1 A: Felix! Wach auf! Was ist das für ein schrecklicher Ton? / 펠릭스! 일어나! 이 끔찍한 소리 뭐야? / shout
+2 B: Ich bin wach. Das ist der Rauchmelder, glaub ich. / 깨어 있어. 화재경보기인 것 같아. / flustered
+3 A: Brennt es? Sollen wir rüber zu den Nachbarn laufen? / 불났어? 옆집으로 건너가야 해? / worried
+4 B: Nein, nein, bleib ruhig. Es brennt nichts, es ist nur ein bisschen Rauch. / 아니, 아니, 진정해. 불은 안 났어, 연기가 좀 난 것뿐이야. / stiff
+5 A: Ein bisschen Rauch? Wovon denn, mitten in der Nacht? / 연기가 좀? 뭐 때문에, 이 한밤중에? / tsukkomi
+6 B: Na ja. Ich hatte Hunger und wollte mir schnell einen Toast machen. / 그게. 배가 고파서 토스트 하나만 얼른 구우려고 했어. / shy
+7 A: Was zum Teufel? Der ist ja komplett schwarz! / 이게 대체 뭐야? 완전히 새까맣잖아! / surprised
+8 B: Ich hab mich kurz hingesetzt und bin eingeschlafen. Das passiert mir echt selten. / 잠깐 앉았다가 잠들어 버렸어. 나 이런 일 진짜 드물어. / flustered
+9 A: Mach das Fenster auf, ich drück den Knopf. So, endlich Ruhe. / 창문 열어, 내가 버튼 누를게. 자, 드디어 조용하네. / annoyed
+10 B: Danke. Morgen entschuldige ich mich selbstverständlich im ganzen Haus. / 고마워. 내일 당연히 건물 사람들한테 다 사과할게. / polite
+11 A: Gute Idee. Und schreib bitte eine neue Regel an den Kühlschrank. / 좋은 생각이야. 그리고 냉장고에 새 규칙 하나 써 붙여. / teasing
+12 B: Kein Toast nach Mitternacht. Die Regel hab ich verdient. / 자정 넘으면 토스트 금지. 그 규칙은 내가 자초했네. / amused
+표현: Was ist das für ein = Welche Art von Sache ist das? / 이건 무슨 ~야?
+표현: bleib ruhig = Hab keine Panik. / 진정해
+표현: mitten in der Nacht = sehr spät, wenn alle schlafen / 한밤중에
+표현: Das passiert mir echt selten = Das mache ich fast nie. / 나 이런 일 거의 없어
+표현: endlich Ruhe = Jetzt ist es wieder still. / 드디어 조용하다
+받아쓰기: 4, 8
+반전: 6
+뺀 낱말: nem, Rolle, Vertrag, Droge, verlangen, Taxi, Radio

@@ -1,0 +1,107 @@
+{
+ "id": "l1_n13",
+ "level": "L1",
+ "form": "짧은 채팅",
+ "title": "계획 없는 주말",
+ "scene": "주말에 뭐 하냐고 Jonas 에게 물었는데 둘 다 아무 계획이 없어서 계획이 생긴다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "Jonas"
+ },
+ "register": "casual",
+ "twist": 6,
+ "dictation": [
+  3,
+  7
+ ],
+ "expressions": [
+  {
+   "de": "Und du?",
+   "easy": "Wie ist es bei dir?",
+   "ko": "너는?"
+  },
+  {
+   "de": "nicht mal",
+   "easy": "sogar das nicht",
+   "ko": "~조차 안"
+  },
+  {
+   "de": "ohne Plan",
+   "easy": "Wir haben nichts vor",
+   "ko": "계획 없이"
+  },
+  {
+   "de": "Was hältst du von",
+   "easy": "Wie findest du die Idee mit",
+   "ko": "~ 어때?"
+  }
+ ],
+ "dropped": [],
+ "words": [
+  "okay(오케이",
+  "알았어)",
+  "halten",
+  "zusammen",
+  "lang",
+  "arbeiten",
+  "Papa"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "es": "Jonas, was machst du am Wochenende?",
+   "ko": "요나스, 주말에 뭐 해?",
+   "emotion": "cheerful"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "es": "Nichts. Und du?",
+   "ko": "아무것도. 너는?",
+   "emotion": "neutral"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "es": "Auch nichts. Ich muss nicht mal arbeiten.",
+   "ko": "나도 없어. 일도 안 해도 돼.",
+   "emotion": "neutral"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "es": "Mein Papa wollte kommen. Kommt aber nicht.",
+   "ko": "아빠가 오려고 했는데. 안 오신대.",
+   "emotion": "sad"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "es": "Dann haben wir zwei lange Tage ohne Plan.",
+   "ko": "그럼 우리 계획 없는 긴 이틀이 생겼네.",
+   "emotion": "amused"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "es": "Machen wir zusammen nichts?",
+   "ko": "같이 아무것도 안 할까?",
+   "emotion": "shy"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "es": "Okay! Was hältst du von Frühstück am See?",
+   "ko": "좋아! 호수에서 아침 먹는 거 어때?",
+   "emotion": "excited"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "es": "Gut. Ich bringe Brezeln.",
+   "ko": "좋아. 브레첼 가져갈게.",
+   "emotion": "gentle"
+  }
+ ]
+}

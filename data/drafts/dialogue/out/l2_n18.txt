@@ -1,0 +1,22 @@
+제목: 지금이 더 좋아
+장면: Mia 와 산책하다가 지난 연애 이야기가 나온다.
+1 B: Guck mal, das Büro da oben. Da hat meine letzte Beziehung angefangen. / 저기 봐, 저 위 사무실. 내 지난 연애가 저기서 시작됐어. / neutral
+2 A: Oh. So direkt hast du noch nie darüber geredet. / 아. 그 얘기 이렇게 대놓고 한 적 없잖아. / surprised
+3 B: Stimmt. Stört es dich, wenn ich davon erzähle? / 맞아. 내가 그 얘기 하면 불편해? / worried
+4 A: Nein. Wie lange habt ihr euch gekannt? / 아니. 둘이 얼마나 알고 지냈어? / stiff
+5 B: Zwei Jahre. Am Anfang war es wunderbar, dann nur noch Streit. / 이 년. 처음엔 정말 좋았는데 나중엔 싸움뿐이었어. / sad
+6 A: Das klingt hart. Denkst du noch oft daran? / 힘들었겠다. 아직도 자주 생각나? / gentle
+7 B: Kaum. Wir haben einfach nicht zusammengepasst. Irgendwann war es vorbei. / 거의 안 나. 우린 그냥 안 맞았어. 어느 순간 끝났고. / gentle
+8 A: Und was bedeutet das für uns? / 그럼 우리한테는 그게 무슨 의미야? / worried
+9 B: Dass ich jetzt weiß, was ich will. / 이제 내가 뭘 원하는지 안다는 거. / gentle
+10 A: Und das wäre? / 그게 뭔데? / shy
+11 B: Das hier. Mit dir ist es leichter und viel schöner als damals. / 바로 이거. 너랑은 그때보다 편하고 훨씬 좋아. / shy
+12 A: Dann halt meine Hand ganz fest. Ich lass nicht los. / 그럼 내 손 꽉 잡아. 난 안 놓을게. / gentle
+표현: Guck mal = Sieh mal dorthin / 저기 봐
+표현: Stört es dich, wenn = Ist es ein Problem für dich, wenn / ~하면 불편해?
+표현: Das klingt hart = Das war sicher eine schwere Zeit / 힘들었겠다
+표현: Und das wäre? = Was ist es genau? / 그게 뭔데?
+표현: Ich lass nicht los = Ich halte dich weiter fest / 난 안 놓을게
+받아쓰기: 3, 12
+반전: 11
+뺀 낱말: 없음

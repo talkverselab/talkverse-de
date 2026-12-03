@@ -1,0 +1,17 @@
+제목: 문 앞의 두 사람
+장면: 열쇠를 두고 나와 문 앞에서 Felix 에게 문자를 보냈는데, Felix 도 열쇠 없이 막 도착한다.
+1 A: Felix, bist du zu Hause? Ich hab keinen Schlüssel. / 펠릭스, 집이야? 나 열쇠가 없어. / worried
+2 B: Schon wieder? Das war doch erst letzte Woche! / 또? 지난주에도 그랬잖아! / tsukkomi
+3 A: Ich weiß. Ich stehe seit zehn Minuten vor der Tür. / 알아. 십 분째 문 앞에 서 있어. / sad
+4 B: Ich gerade auch. Schau mal nach links. / 나도 지금 그래. 왼쪽 좀 봐. / amused
+5 A: Was machst du denn hier draußen? / 너 여기 밖에서 뭐 해? / surprised
+6 B: Mein Schlüssel liegt auch drinnen. Zu viele Sachen im Kopf. / 내 열쇠도 안에 있어. 머릿속에 일이 너무 많아서. / flustered
+7 A: Super. Und jetzt? Sonst hat niemand einen. / 잘됐네. 이제 어떡해? 다른 사람은 아무도 열쇠가 없잖아. / annoyed
+8 B: Doch, meine Mama. Ich rufe sie an. / 있어, 우리 엄마. 내가 전화할게. / gentle
+표현: Schon wieder? = Ist das noch einmal passiert? / 또?
+표현: Ich gerade auch = Bei mir ist es in diesem Moment genauso / 나도 지금 그래
+표현: Und jetzt? = Was machen wir nun? / 이제 어떡해?
+표현: Ich rufe sie an = Ich telefoniere mit ihr / 내가 전화할게
+받아쓰기: 3, 8
+반전: 4
+뺀 낱말: 없음

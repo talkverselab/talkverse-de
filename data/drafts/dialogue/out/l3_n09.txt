@@ -1,0 +1,24 @@
+제목: 무서운 판매자
+장면: 벼룩시장 좌판 앞에서 Jonas 와 낡은 램프 값을 깎을지 고민한다.
+1 A: Jonas, schau mal, die alte Lampe da! Die wäre perfekt für mein neues Zimmer. / 요나스, 저기 낡은 램프 좀 봐! 내 새 방에 딱일 텐데. / excited
+2 B: Du bist ja richtig interessiert. Was kostet sie denn? / 너 진짜 마음에 들었구나. 얼만데? / amused
+3 A: Zwanzig Euro steht da. Das ist allerdings ein bisschen viel. / 이십 유로라고 써 있어. 근데 그건 좀 비싸. / worried
+4 B: Dann geh ran und handel. Das gehört hier dazu. / 그럼 가서 흥정해. 여기선 원래 그러는 거야. / gentle
+5 A: Ich trau mich nicht. Der Verkäufer sieht so streng aus. / 용기가 안 나. 파는 아저씨가 너무 무서워 보여. / shy
+6 B: Der ist ganz lieb. Sag einfach zwölf. / 저분 엄청 착해. 그냥 십이 유로라고 해. / amused
+7 A: Zwölf? Und wenn er böse wird? / 십이? 화내면 어떡해? / worried
+8 B: Wird er nicht. Wir müssten nur kurz warten, bis er Zeit hat. / 안 그래. 시간 날 때까지 잠깐만 기다리면 돼. / neutral
+9 A: Woher weißt du das alles? Bist du so oft hier? / 넌 그걸 어떻게 다 알아? 여기 그렇게 자주 와? / surprised
+10 B: Jeden Monat. Das ist mein Onkel Karl. / 매달 와. 저분 우리 카를 삼촌이야. / amused
+11 A: Dein Onkel? Das hättest du längst sagen können! / 너희 삼촌? 그걸 진작 말했어야지! / tsukkomi
+12 B: Wollte ich ja. Aber dein Gesicht war einfach zu schön. / 말하려고 했지. 근데 네 표정이 너무 볼만했어. / teasing
+13 A: Na warte. Dann bekomme ich die Lampe für zehn, und du zahlst das Essen. / 두고 봐. 그럼 램프는 십 유로에 사고, 밥은 네가 사. / teasing
+14 B: Einverstanden. Der Rest reicht dann noch für Brezeln. / 좋아. 남는 돈으로 브레첼도 살 수 있겠다. / cheerful
+표현: Das gehört hier dazu = Das ist hier ganz normal / 여기선 원래 그러는 거야
+표현: Ich trau mich nicht = Ich habe nicht genug Mut / 용기가 안 나
+표현: Woher weißt du das alles? = Warum kennst du das so gut? / 그걸 어떻게 다 알아?
+표현: Das hättest du längst sagen können! = Warum hast du das nicht früher gesagt? / 진작 말했어야지!
+표현: Einverstanden = Okay, so machen wir es / 좋아, 그렇게 하자
+받아쓰기: 5, 11
+반전: 10
+뺀 낱말: erleben, Karte, klopfen, Boden, Berg, Kapitän

@@ -1,0 +1,17 @@
+제목: 뒤를 돌아봐
+장면: 시장을 못 찾아 헤매며 Jonas 에게 문자를 보내는데, Jonas 는 바로 뒤에 서 있다.
+1 A: Jonas, Hilfe! Ich finde den Markt nicht. Wo bist du? / 요나스, 도와줘! 시장을 못 찾겠어. 어디야? / worried
+2 B: Am Markt. Was sagt dein Handy? / 시장이야. 휴대폰엔 뭐라고 나와? / neutral
+3 A: Der Akku ist fast leer. Ich bin ganz allein hier. / 배터리가 거의 없어. 여기 나 혼자야. / worried
+4 B: Was siehst du? / 뭐가 보여? / gentle
+5 A: Eine Apotheke. Auf jeden Fall keinen Markt! / 약국. 어쨌든 시장은 아니야! / annoyed
+6 B: Dreh dich mal um. / 뒤 좀 돌아봐. / amused
+7 A: Da bist du ja! Das passiert mir jede Woche. / 여기 있었네! 나 매주 이래. / flustered
+8 B: Ich hole dich gerne ab. Selbst im Regen. / 내가 기꺼이 데리러 갈게. 비가 와도. / gentle
+표현: Wo bist du? = An welchem Ort bist du jetzt? / 어디야?
+표현: Auf jeden Fall = Ganz sicher / 어쨌든, 확실히
+표현: Dreh dich mal um = Schau bitte hinter dich / 뒤 좀 돌아봐
+표현: Da bist du ja = Jetzt sehe ich dich endlich / 여기 있었네
+받아쓰기: 5, 6
+반전: 6
+뺀 낱말: 없음

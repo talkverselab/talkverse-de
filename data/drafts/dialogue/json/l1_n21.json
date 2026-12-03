@@ -1,0 +1,106 @@
+{
+ "id": "l1_n21",
+ "level": "L1",
+ "form": "짧은 채팅",
+ "title": "선물은 시간",
+ "scene": "아버지 생신 선물이 안 떠올라 Jonas 에게 물었더니 뜻밖의 한마디가 돌아온다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "Jonas"
+ },
+ "register": "casual",
+ "twist": 4,
+ "dictation": [
+  1,
+  6
+ ],
+ "expressions": [
+  {
+   "de": "Mir fällt nichts ein",
+   "easy": "Ich habe keine Idee",
+   "ko": "아무 생각이 안 나"
+  },
+  {
+   "de": "Was mag er?",
+   "easy": "Was findet er gut?",
+   "ko": "뭘 좋아하셔?"
+  },
+  {
+   "de": "so selten",
+   "easy": "fast nie",
+   "ko": "너무 가끔"
+  },
+  {
+   "de": "Das schaffst du",
+   "easy": "Du kannst das sicher",
+   "ko": "넌 할 수 있어"
+  }
+ ],
+ "dropped": [],
+ "words": [
+  "Familie",
+  "holen",
+  "Arbeit",
+  "tot",
+  "schaffen",
+  "fallen"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "es": "Mein Vater hat bald Geburtstag. Mir fällt nichts ein.",
+   "ko": "아버지 생신이 곧이야. 아무 생각이 안 나.",
+   "emotion": "worried"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "es": "Was mag er?",
+   "ko": "뭘 좋아하셔?",
+   "emotion": "neutral"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "es": "Seine Familie. Aber wir sehen uns so selten.",
+   "ko": "가족. 근데 우린 너무 가끔 봐.",
+   "emotion": "sad"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "es": "Dann schenk ihm Zeit.",
+   "ko": "그럼 시간을 선물해.",
+   "emotion": "gentle"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "es": "Zeit? Nach der Arbeit bin ich immer tot.",
+   "ko": "시간? 나 일 끝나면 늘 녹초인데.",
+   "emotion": "flustered"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "es": "Eine Stunde am Sonntag. Das schaffst du.",
+   "ko": "일요일에 한 시간. 넌 할 수 있어.",
+   "emotion": "gentle"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "es": "Stimmt. Ein langer Anruf, nur er und ich.",
+   "ko": "맞아. 긴 통화, 아버지랑 나 둘이서만.",
+   "emotion": "cheerful"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "es": "Und ich hol dir danach eine Brezel.",
+   "ko": "그러고 나면 내가 브레첼 사다 줄게.",
+   "emotion": "amused"
+  }
+ ]
+}

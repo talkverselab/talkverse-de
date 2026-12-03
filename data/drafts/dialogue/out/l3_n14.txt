@@ -1,0 +1,24 @@
+제목: 그 낱말이 뭐더라
+장면: 병원 진료실에서 아픈 곳의 이름을 몰라 몸짓으로 설명한다.
+1 B: Guten Tag. Was führt Sie zu mir? / 안녕하세요. 어디가 불편해서 오셨어요? / polite
+2 A: Guten Tag, Frau Doktor. Ich habe seit gestern Schmerzen, hier. / 안녕하세요, 선생님. 어제부터 여기가 아파요. / worried
+3 B: Am Arm? Zeigen Sie bitte mit dem Finger genau auf den Punkt. / 팔이요? 손가락으로 그 지점을 정확히 짚어 보세요. / gentle
+4 A: Nicht direkt am Arm. Hier, wo man ihn biegt, ich kenne das Wort nicht. / 딱 팔은 아니고요. 여기, 팔을 굽히는 데요, 낱말을 모르겠어요. / flustered
+5 B: Meinen Sie das Handgelenk? / 손목 말씀이세요? / neutral
+6 A: Nein, höher. Das Ding in der Mitte, das beim Tennis wehtut. / 아니요, 더 위요. 가운데 있는 거, 테니스 칠 때 아픈 데요. / flustered
+7 B: Ach, der Ellbogen! Das haben Sie wunderbar erklärt. / 아, 팔꿈치요! 아주 훌륭하게 설명하셨어요. / amused
+8 A: Ellbogen, genau! Das Wort vergesse ich jetzt nie mehr. / 팔꿈치, 맞아요! 이 낱말은 이제 절대 안 잊겠어요. / cheerful
+9 B: Ich überprüfe das kurz. Die Farbe ist normal, aber er ist etwas dick. / 잠깐 확인해 볼게요. 색은 정상인데 조금 부었네요. / neutral
+10 A: Ich bin gestern bei dem starken Wind vom Fahrrad gefallen. / 어제 바람이 세게 불 때 자전거에서 넘어졌어요. / sad
+11 B: Offenbar genau auf den Ellbogen. Tut es weh, wenn ich hier drücke? / 딱 팔꿈치로 떨어지셨나 보네요. 여기 누르면 아파요? / gentle
+12 A: Au, ja! Müssen Sie etwa operieren? / 아야, 네! 설마 수술해야 하나요? / worried
+13 B: Aber nein. Auf den ersten Blick ist nichts gebrochen, Sie brauchen nur Ruhe. / 아니에요. 얼핏 봐서는 부러진 데는 없고, 쉬기만 하면 돼요. / gentle
+14 A: Zum Glück! Dann bin ich jetzt stolz auf mein neues Wort und meinen Ellbogen. / 다행이다! 그럼 이제 새로 배운 낱말도 제 팔꿈치도 자랑스럽네요. / amused
+표현: Was führt Sie zu mir? = Warum kommen Sie heute zu mir? / 어디가 불편해서 오셨어요?
+표현: ich kenne das Wort nicht = Ich weiß nicht, wie das heißt / 그 낱말을 모르겠어요
+표현: Tut es weh, wenn ich hier drücke? = Haben Sie Schmerzen, wenn ich hier fest anfasse? / 여기 누르면 아파요?
+표현: Auf den ersten Blick = wenn man es nur kurz ansieht / 얼핏 봐서는
+표현: Zum Glück! = Wie gut, da bin ich froh. / 다행이다!
+받아쓰기: 4, 11
+반전: 7
+뺀 낱말: dahin, bestehen, Ruf, Angebot, Eins

@@ -1,0 +1,169 @@
+{
+ "id": "l3_n34",
+ "level": "L3",
+ "form": "장면 회화",
+ "title": "나 혼자 박물관",
+ "scene": "문 닫기 십 분 전 박물관 매표소에 {name} 이 숨을 헐떡이며 도착한다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "박물관 직원"
+ },
+ "register": "polite",
+ "twist": 8,
+ "dictation": [
+  3,
+  7
+ ],
+ "expressions": [
+  {
+   "de": "Lohnt sich das überhaupt noch?",
+   "easy": "Ist es jetzt nicht zu spät dafür?",
+   "ko": "지금 해도 의미가 있을까요?"
+  },
+  {
+   "de": "besser als nichts",
+   "easy": "Ein bisschen ist auch gut.",
+   "ko": "없는 것보단 낫다"
+  },
+  {
+   "de": "Das ist aber sehr nett von Ihnen",
+   "easy": "Vielen Dank, Sie sind sehr freundlich.",
+   "ko": "정말 친절하시네요"
+  },
+  {
+   "de": "für sich allein",
+   "easy": "ohne andere Leute",
+   "ko": "혼자 차지해서"
+  },
+  {
+   "de": "Versprochen",
+   "easy": "Ich mache das ganz sicher so.",
+   "ko": "약속할게요"
+  }
+ ],
+ "dropped": [
+  "Bulle",
+  "nachts",
+  "möchtest",
+  "wach",
+  "Einsatz",
+  "teilen",
+  "reagieren"
+ ],
+ "words": [
+  "gespannt",
+  "Bulle)",
+  "auftauchen",
+  "Bus",
+  "nachts",
+  "möchtest",
+  "nutzen",
+  "wach",
+  "kleine",
+  "Einsatz",
+  "teilen",
+  "reagieren",
+  "Augenblick",
+  "irgendein"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "es": "Guten Abend. Ist das Museum noch geöffnet?",
+   "ko": "안녕하세요. 박물관 아직 열려 있나요?",
+   "emotion": "polite"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "es": "Guten Abend. Ja, aber nur noch zehn Minuten. Wir schließen um sechs.",
+   "ko": "안녕하세요. 네, 그런데 십 분 남았어요. 여섯 시에 닫거든요.",
+   "emotion": "polite"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "es": "Oh nein. Mein Bus hatte Verspätung. Lohnt sich das überhaupt noch?",
+   "ko": "아, 이런. 버스가 늦었어요. 지금 들어가도 의미가 있을까요?",
+   "emotion": "worried"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "es": "Einen Augenblick. Für die ganze Ausstellung reicht es nicht, das stimmt.",
+   "ko": "잠시만요. 전시를 다 보기엔 모자라죠, 맞아요.",
+   "emotion": "neutral"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "es": "Schade. Ich war so gespannt auf die alten Landkarten.",
+   "ko": "아쉽네요. 옛날 지도를 정말 기대했거든요.",
+   "emotion": "sad"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "es": "Die Landkarten? Die hängen in einem kleinen Raum gleich hier vorne.",
+   "ko": "지도요? 그건 바로 여기 앞 작은 방에 걸려 있어요.",
+   "emotion": "cheerful"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "es": "Dann hätte ich gern ein Ticket. Zehn Minuten sind besser als nichts.",
+   "ko": "그럼 표 한 장 주세요. 십 분이라도 없는 것보단 낫죠.",
+   "emotion": "cheerful"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "es": "Passen Sie auf: Für zehn Minuten nehme ich kein Geld. Gehen Sie einfach rein.",
+   "ko": "이렇게 하죠. 십 분에 돈은 안 받을게요. 그냥 들어가세요.",
+   "emotion": "gentle"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "es": "Wirklich? Das ist aber sehr nett von Ihnen.",
+   "ko": "정말요? 정말 친절하시네요.",
+   "emotion": "surprised"
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "es": "Außer Ihnen ist sowieso niemand mehr da. Sie haben alles für sich allein.",
+   "ko": "어차피 손님 말고는 아무도 없어요. 전부 혼자 차지하시는 거예요.",
+   "emotion": "amused"
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "es": "Ein ganzes Museum nur für mich. Das muss ich nutzen.",
+   "ko": "박물관 하나가 통째로 제 거라니. 이 기회는 놓치면 안 되죠.",
+   "emotion": "excited"
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "es": "Aber bitte nichts anfassen. Sonst taucht hier sofort mein Kollege auf.",
+   "ko": "대신 아무것도 만지지 마세요. 안 그러면 제 동료가 바로 나타나요.",
+   "emotion": "teasing"
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "es": "Versprochen. Ich schaue nur, ganz leise.",
+   "ko": "약속할게요. 조용히 보기만 할게요.",
+   "emotion": "amused"
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "es": "Viel Spaß. Und kommen Sie an irgendeinem ruhigen Tag wieder, dann zeige ich Ihnen den Rest.",
+   "ko": "즐겁게 보세요. 한가한 날 아무 때나 또 오세요, 나머지도 보여 드릴게요.",
+   "emotion": "cheerful"
+  }
+ ]
+}

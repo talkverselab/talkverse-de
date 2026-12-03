@@ -1,0 +1,19 @@
+제목: 네가 먼저 끊어
+장면: 잠이 안 오는 늦은 밤, Mia 와 통화한다.
+1 B: Du bist ja noch wach. Kannst du auch nicht schlafen? / 아직 안 자네. 너도 잠이 안 와? / gentle
+2 A: Nein. Ich hab versucht zu lesen, aber es hilft nicht. / 응. 책 읽어 보려고 했는데 소용없어. / neutral
+3 B: Mir fehlt irgendwas. Wahrscheinlich das Schlagzeug, heute war keine Probe. / 뭔가 허전해. 아마 드럼일 거야, 오늘 연습이 없었거든. / sad
+4 A: Erzähl mir halt was. Deine Stimme macht mich müde. / 그냥 아무 얘기나 해 줘. 네 목소리 들으면 졸려. / teasing
+5 B: Hey! Das ist kein Kompliment. / 야! 그거 칭찬 아니거든. / tsukkomi
+6 A: Doch. Ich mag den Klang, wenn du langsam redest. / 칭찬 맞아. 네가 천천히 말할 때 그 소리가 좋아. / shy
+7 B: Okay. Jetzt bin ich ganz wach. Leg du auf, es ist spät. / 알았어. 이제 잠이 다 깼네. 네가 끊어, 늦었어. / flustered
+8 A: Nein, leg du auf. Ich kann das nicht. / 아니, 네가 끊어. 난 못 하겠어. / shy
+9 B: Ich auch nicht. Dann bleiben wir dran, bis einer schläft. Versprochen? / 나도 못 해. 그럼 한 명이 잠들 때까지 끊지 말자. 약속? / gentle
+10 A: Versprochen. Aber wenn ich schnarche, sagst du es keinem. / 약속. 근데 내가 코 골면 아무한테도 말하지 마. / amused
+표현: es hilft nicht = es macht die Sache nicht besser / 소용없어
+표현: Mir fehlt irgendwas = Ich habe das Gefühl, etwas ist nicht da / 뭔가 허전해
+표현: Leg du auf = Mach du das Gespräch zu Ende / 네가 끊어
+표현: bleiben wir dran = wir machen das Telefon nicht aus / 끊지 말고 있자
+받아쓰기: 2, 7
+반전: 8
+뺀 낱말: 없음

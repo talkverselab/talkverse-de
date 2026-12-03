@@ -1,0 +1,165 @@
+{
+ "id": "l3_n01",
+ "level": "L3",
+ "form": "장면 회화",
+ "title": "왕의 빵",
+ "scene": "아침 빵집에서 처음 주문하다가 빵 이름을 잘못 말한다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "빵집 점원"
+ },
+ "register": "polite",
+ "twist": 10,
+ "dictation": [
+  6,
+  12
+ ],
+ "expressions": [
+  {
+   "de": "Was darf es sein?",
+   "easy": "Was möchten Sie kaufen?",
+   "ko": "뭐 드릴까요?"
+  },
+  {
+   "de": "Ich hätte gern",
+   "easy": "Ich möchte bitte haben",
+   "ko": "~ 주세요"
+  },
+  {
+   "de": "Was kosten die?",
+   "easy": "Wie viel muss ich dafür bezahlen?",
+   "ko": "그거 얼마예요?"
+  },
+  {
+   "de": "Mein Fehler!",
+   "easy": "Ich habe das falsch gemacht.",
+   "ko": "제 실수예요!"
+  },
+  {
+   "de": "Vertrauen Sie mir",
+   "easy": "Sie können mir glauben",
+   "ko": "저를 믿으세요"
+  }
+ ],
+ "dropped": [
+  "Bank",
+  "Stein",
+  "Haar"
+ ],
+ "words": [
+  "König",
+  "kalt",
+  "Art",
+  "Bank",
+  "Stein",
+  "vertrauen",
+  "kosten",
+  "dringend",
+  "gesund",
+  "Haar",
+  "aussehen",
+  "Million",
+  "persönlich",
+  "schaun"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "es": "Guten Morgen! Ganz schön kalt heute, oder?",
+   "ko": "좋은 아침이에요! 오늘 꽤 춥죠?",
+   "emotion": "cheerful"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "es": "Guten Morgen! Ja, und ich brauche dringend Frühstück.",
+   "ko": "안녕하세요! 네, 그래서 아침밥이 급해요.",
+   "emotion": "cheerful"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "es": "Dann sind Sie hier richtig. Was darf es sein?",
+   "ko": "그럼 잘 오셨어요. 뭐 드릴까요?",
+   "emotion": "polite"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "es": "Welche Art Brötchen haben Sie denn?",
+   "ko": "어떤 종류의 빵이 있어요?",
+   "emotion": "polite"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "es": "Schauen Sie mal: Mohn, Sesam und Körner. Die Körnerbrötchen sind besonders gesund.",
+   "ko": "여기 보세요, 양귀비씨, 참깨, 곡물이 있어요. 곡물빵이 특히 건강에 좋아요.",
+   "emotion": "gentle"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "es": "Ich hätte gern zwei Königsbrötchen, bitte.",
+   "ko": "왕빵 두 개 주세요.",
+   "emotion": "polite"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "es": "Königsbrötchen? Ach so, Sie meinen die Kaiserbrötchen hier!",
+   "ko": "왕빵이요? 아, 여기 황제빵 말씀이시군요!",
+   "emotion": "amused"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "es": "Genau, die sehen gut aus. Was kosten die?",
+   "ko": "맞아요, 맛있어 보이네요. 얼마예요?",
+   "emotion": "flustered"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "es": "Fünfzig Cent das Stück, also ein Euro. Probieren Sie ruhig gleich eins!",
+   "ko": "한 개에 오십 센트, 그러니까 일 유로예요. 바로 하나 드셔 보세요!",
+   "emotion": "cheerful"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "es": "Mmh, lecker! Eigentlich wollte ich ja Körnerbrötchen.",
+   "ko": "음, 맛있다! 사실은 곡물빵을 사려고 했거든요.",
+   "emotion": "surprised"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "es": "Echt? Sie haben König gesagt, da habe ich an Kaiser gedacht.",
+   "ko": "정말요? 왕이라고 하셔서 황제를 떠올렸죠.",
+   "emotion": "amused"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "es": "Mein Fehler! Aber die gebe ich nicht für eine Million wieder her.",
+   "ko": "제 실수예요! 그래도 이건 백만 유로를 줘도 안 돌려드려요.",
+   "emotion": "amused"
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "es": "Vertrauen Sie mir: Ich persönlich esse die auch jeden Morgen.",
+   "ko": "저를 믿으세요. 저도 개인적으로 매일 아침 이걸 먹어요.",
+   "emotion": "teasing"
+  },
+  {
+   "num": 14,
+   "speaker": "A",
+   "es": "Dann komme ich morgen wieder, für zwei Königsbrötchen!",
+   "ko": "그럼 내일 또 올게요, 왕빵 두 개 사러요!",
+   "emotion": "cheerful"
+  }
+ ]
+}

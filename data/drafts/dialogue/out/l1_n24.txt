@@ -1,0 +1,17 @@
+제목: 이미 가게 앞
+장면: 일을 마친 Mia 가 데리러 올 수 있냐고 묻는데, 학습자는 이미 가게 앞에서 기다리고 있다.
+1 B: Endlich Feierabend! Kannst du mich abholen? / 드디어 퇴근! 나 데리러 올 수 있어? / cheerful
+2 A: Wann denn? In einer Stunde? / 언제? 한 시간 뒤에? / teasing
+3 B: Nein, jetzt! Meine Tasche ist so schwer heute. / 아니, 지금! 오늘 가방이 너무 무거워. / annoyed
+4 A: Ist das denn so wichtig? / 그게 그렇게 중요해? / teasing
+5 B: Ja! Vergiss es, ich nehme den Bus. / 응! 됐어, 버스 탈게. / annoyed
+6 A: Warte. Schau mal aus dem Fenster. / 잠깐. 창밖 좀 봐. / amused
+7 B: Du stehst ja schon da! Seit wann? / 너 벌써 거기 서 있네! 언제부터? / surprised
+8 A: Ich trage die Tasche. Und dazu gibt's ein Eis. / 가방은 내가 들게. 거기에 아이스크림도 있어. / gentle
+표현: Endlich Feierabend = Die Arbeit ist für heute fertig / 드디어 퇴근
+표현: Kannst du mich abholen? = Kommst du her und gehst mit mir? / 나 데리러 올 수 있어?
+표현: Vergiss es = Es ist egal, lass es / 됐어
+표현: Seit wann? = Wie lange schon? / 언제부터?
+받아쓰기: 1, 5
+반전: 6
+뺀 낱말: 없음

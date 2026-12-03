@@ -1,0 +1,168 @@
+{
+ "id": "l3_n17",
+ "level": "L3",
+ "form": "장면 회화",
+ "title": "창문을 열면",
+ "scene": "세 놓은 방을 보러 가서 집주인의 안내를 받는다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "집주인"
+ },
+ "register": "polite",
+ "twist": 10,
+ "dictation": [
+  8,
+  14
+ ],
+ "expressions": [
+  {
+   "de": "Kommen Sie rein",
+   "easy": "Bitte treten Sie ein",
+   "ko": "들어오세요"
+  },
+  {
+   "de": "Klein, aber fein",
+   "easy": "nicht groß, aber trotzdem schön",
+   "ko": "작지만 알차요"
+  },
+  {
+   "de": "ob es das wert ist",
+   "easy": "ob der Preis dafür in Ordnung ist",
+   "ko": "그만한 값어치가 있는지"
+  },
+  {
+   "de": "Wozu denn?",
+   "easy": "Warum soll ich das machen?",
+   "ko": "왜요? 뭐 하러요?"
+  },
+  {
+   "de": "Wann könnte ich einziehen?",
+   "easy": "Ab wann darf ich hier wohnen?",
+   "ko": "언제 들어올 수 있을까요?"
+  }
+ ],
+ "dropped": [
+  "Feuer",
+  "Arschloch",
+  "Richter",
+  "privat",
+  "Anruf",
+  "ermorden"
+ ],
+ "words": [
+  "Feuer",
+  "wozu",
+  "probieren",
+  "Arschloch",
+  "bewegen",
+  "Richter",
+  "stell",
+  "wert",
+  "Sonne",
+  "privat",
+  "fein",
+  "Anruf",
+  "ermorden",
+  "Mund"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "es": "Kommen Sie rein. Das ist das Zimmer, von dem ich am Telefon erzählt habe.",
+   "ko": "들어오세요. 이게 제가 전화로 말씀드린 방이에요.",
+   "emotion": "polite"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "es": "Danke. Oh, es ist ziemlich klein.",
+   "ko": "감사합니다. 아, 꽤 작네요.",
+   "emotion": "stiff"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "es": "Klein, aber fein. Hier können Sie das Bett hinstellen und dort den Schreibtisch.",
+   "ko": "작지만 알차요. 여기에 침대를 놓고 저기에 책상을 놓으시면 돼요.",
+   "emotion": "cheerful"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "es": "Und dann kann ich mich kaum noch bewegen, oder?",
+   "ko": "그러면 저는 거의 움직이지도 못하겠는데요?",
+   "emotion": "worried"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "es": "Na ja, zum Tanzen reicht es nicht. Bad und Küche teilen Sie mit zwei anderen.",
+   "ko": "뭐, 춤추기엔 모자라죠. 욕실과 부엌은 다른 두 분과 같이 쓰세요.",
+   "emotion": "amused"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "es": "Verstehe. Und wie viel kostet das Zimmer im Monat?",
+   "ko": "그렇군요. 방세는 한 달에 얼마예요?",
+   "emotion": "neutral"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "es": "Vierhundertfünfzig Euro, warm.",
+   "ko": "사백오십 유로요, 관리비 포함해서요.",
+   "emotion": "neutral"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "es": "Hm. Ehrlich gesagt weiß ich nicht, ob es das wert ist.",
+   "ko": "음. 솔직히 그만한 값어치가 있는지 모르겠어요.",
+   "emotion": "worried"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "es": "Probieren Sie mal etwas: Machen Sie bitte das Fenster auf.",
+   "ko": "하나만 해 보세요. 창문을 열어 보시겠어요?",
+   "emotion": "gentle"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "es": "Wozu denn? Oh, man sieht ja den ganzen Fluss!",
+   "ko": "왜요? 와, 강이 통째로 보이네요!",
+   "emotion": "surprised"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "es": "Und abends geht die Sonne genau dort hinter der Brücke unter.",
+   "ko": "그리고 저녁엔 해가 딱 저 다리 뒤로 져요.",
+   "emotion": "gentle"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "es": "Das ist ja unglaublich. Mir bleibt der Mund offen stehen.",
+   "ko": "정말 믿기지가 않네요. 입이 다물어지지 않아요.",
+   "emotion": "excited"
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "es": "Das sagen alle. Die meisten vergessen dann, wie klein das Zimmer ist.",
+   "ko": "다들 그러세요. 그러고 나면 대부분 방이 작다는 걸 잊어버려요.",
+   "emotion": "amused"
+  },
+  {
+   "num": 14,
+   "speaker": "A",
+   "es": "Ich auch. Wann könnte ich einziehen?",
+   "ko": "저도요. 언제 들어올 수 있을까요?",
+   "emotion": "cheerful"
+  }
+ ]
+}

@@ -1,0 +1,24 @@
+제목: 못생긴 브레첼
+장면: 새벽 빵집에서 {name} 이 Jonas 를 도와 처음으로 브레첼을 빚는다.
+1 B: Morgen. Schön, dass du da bist. Hier ist deine Schürze. / 안녕. 와 줘서 좋다. 여기 네 앞치마. / gentle
+2 A: Morgen, Jonas. Es ist halb vier. Ich kann es selbst kaum fassen. / 안녕, 요나스. 지금 세 시 반이야. 나도 안 믿겨. / tsukkomi
+3 B: Man gewöhnt sich dran. Fass mal den Teig an, der ist noch warm. / 익숙해져. 반죽 한번 만져 봐, 아직 따뜻해. / cheerful
+4 A: Oh, der fühlt sich gut an. Und wie macht man daraus eine Brezel? / 오, 느낌 좋다. 이걸로 브레첼은 어떻게 만들어? / excited
+5 B: Rollen, drehen, andrücken. Nicht hauen, ganz sanft. / 굴리고, 꼬고, 눌러 붙여. 치지 말고, 아주 살살. / neutral
+6 A: So? Oh nein. Meine sieht furchtbar aus, wie ein Knoten. / 이렇게? 아, 안 돼. 내 건 끔찍해, 그냥 매듭 같아. / flustered
+7 B: Hm. Ja. Die ist besonders. / 음. 그래. 특별하긴 하네. / amused
+8 A: Wenn ich das gewusst hätte, hätt ich vorher geübt. / 이럴 줄 알았으면 미리 연습했을 텐데. / sad
+9 B: Egal. Wir backen sie trotzdem mit. Wegwerfen gibt's bei mir nicht. / 상관없어. 그래도 같이 굽자. 내 사전에 버리는 건 없어. / gentle
+10 A: Jonas, schau mal! Die erste Kundin zeigt genau auf meine Brezel. / 요나스, 저기 봐! 첫 손님이 딱 내 브레첼을 가리켜. / surprised
+11 B: Sie hat gesagt, die sieht aus wie ein Herz. Verkauft. / 하트처럼 생겼대. 팔렸어. / cheerful
+12 A: Echt jetzt? Meine kaputte Brezel war als erste weg? / 진짜야? 내 망가진 브레첼이 제일 먼저 나갔다고? / excited
+13 B: Applaus für dich. Morgen machst du zehn Stück davon. / 박수 쳐 줄게. 내일은 그걸로 열 개 만들어. / teasing
+14 A: Morgen? Ich dachte, nach heute hab ich für immer Feierabend. / 내일? 난 오늘로 영원히 퇴근인 줄 알았는데. / tsukkomi
+표현: kaum fassen = fast nicht glauben können / 믿기 어렵다
+표현: Man gewöhnt sich dran = Nach einiger Zeit ist es normal. / 익숙해져
+표현: Wenn ich das gewusst hätte = Ich habe das leider nicht gewusst. / 이럴 줄 알았으면
+표현: Wegwerfen gibt's bei mir nicht = Ich werfe nie etwas weg. / 난 버리는 법이 없어
+표현: Echt jetzt? = Ist das wirklich wahr? / 진짜야?
+받아쓰기: 3, 8
+반전: 11
+뺀 낱말: Kaiser, Verzeihung, seid, bestätigen, verbringen, verhindern

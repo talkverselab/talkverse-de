@@ -1,0 +1,169 @@
+{
+ "id": "l3_n39",
+ "level": "L3",
+ "form": "장면 회화",
+ "title": "문보다 큰 소파",
+ "scene": "이삿날, Lena 와 {name} 이 계단으로 소파를 새 방까지 들어 올린다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "Lena"
+ },
+ "register": "casual",
+ "twist": 12,
+ "dictation": [
+  4,
+  12
+ ],
+ "expressions": [
+  {
+   "de": "auf drei",
+   "easy": "wenn ich bis drei gezählt habe",
+   "ko": "셋 하면"
+  },
+  {
+   "de": "kommt mir vor wie",
+   "easy": "ist für mein Gefühl wie",
+   "ko": "나한테는 ~처럼 느껴져"
+  },
+  {
+   "de": "Du machst das prima",
+   "easy": "Du machst das sehr gut.",
+   "ko": "너 아주 잘하고 있어"
+  },
+  {
+   "de": "Geht nicht",
+   "easy": "Das ist nicht möglich.",
+   "ko": "안 돼"
+  },
+  {
+   "de": "Halt mal kurz an",
+   "easy": "Bleib bitte einen Moment stehen.",
+   "ko": "잠깐 멈춰 봐"
+  }
+ ],
+ "dropped": [
+  "Lehrer",
+  "beenden",
+  "Sex",
+  "Labor",
+  "Brücke",
+  "erpressen",
+  "dynamisch"
+ ],
+ "words": [
+  "Lehrer",
+  "Jungs",
+  "unheimlich",
+  "beenden",
+  "Sex",
+  "Labor",
+  "weder",
+  "Brücke",
+  "prima",
+  "Strecke",
+  "Stöhnen",
+  "erpressen",
+  "dynamisch",
+  "gibst"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "es": "Also, auf drei heben wir an. Eins, zwei, drei!",
+   "ko": "자, 셋에 드는 거야. 하나, 둘, 셋!",
+   "emotion": "shout"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "es": "Uff! Das Ding ist unheimlich schwer. Wir hätten die Jungs fragen sollen.",
+   "ko": "으악! 이거 엄청나게 무겁다. 남자애들한테 부탁할 걸 그랬어.",
+   "emotion": "annoyed"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "es": "Nicht stöhnen, tragen. Es sind nur noch zwei Stockwerke.",
+   "ko": "끙끙대지 말고 들어. 두 층밖에 안 남았어.",
+   "emotion": "stiff"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "es": "Nur noch zwei? Die Strecke kommt mir vor wie ein Marathon.",
+   "ko": "두 층밖에? 나한테는 이 거리가 마라톤 같아.",
+   "emotion": "tsukkomi"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "es": "Du machst das prima. Vorsicht, gleich kommt die Kurve.",
+   "ko": "너 아주 잘하고 있어. 조심해, 곧 꺾이는 데야.",
+   "emotion": "cheerful"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "es": "Warte, ich klemme fest. Gibst du mir mal ein bisschen Platz?",
+   "ko": "잠깐, 나 끼었어. 자리 좀 내줄래?",
+   "emotion": "flustered"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "es": "Geht nicht, hinter mir ist die Wand. Dreh mal dein Ende nach oben.",
+   "ko": "안 돼, 내 뒤는 벽이야. 네 쪽 끝을 위로 돌려 봐.",
+   "emotion": "neutral"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "es": "So? Okay, es bewegt sich. Wir sind oben!",
+   "ko": "이렇게? 좋아, 움직인다. 다 올라왔어!",
+   "emotion": "excited"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "es": "Geschafft. Jetzt nur noch durch die Tür, dann sind wir fertig.",
+   "ko": "해냈다. 이제 문만 통과하면 끝이야.",
+   "emotion": "cheerful"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "es": "Lena. Halt mal kurz an. Schau dir die Tür an.",
+   "ko": "레나. 잠깐 멈춰 봐. 문 좀 봐.",
+   "emotion": "worried"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "es": "Was ist mit der Tür? Oh.",
+   "ko": "문이 왜? 아.",
+   "emotion": "surprised"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "es": "Das Sofa passt weder gerade noch schräg durch. Es ist einfach zu breit.",
+   "ko": "소파가 똑바로도 비스듬히도 안 들어가. 그냥 너무 넓어.",
+   "emotion": "sad"
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "es": "Ich hab alles gemessen, das Zimmer, die Treppe. Nur die Tür nicht.",
+   "ko": "나 다 쟀거든, 방도, 계단도. 문만 안 쟀어.",
+   "emotion": "flustered"
+  },
+  {
+   "num": 14,
+   "speaker": "A",
+   "es": "Dann wohnst du eben im Flur. Der ist doch auch ganz gemütlich.",
+   "ko": "그럼 복도에서 살면 되겠네. 복도도 꽤 아늑하잖아.",
+   "emotion": "teasing"
+  }
+ ]
+}

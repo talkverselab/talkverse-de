@@ -1,0 +1,19 @@
+제목: 더 신난 레나
+장면: Lena 가 소개해 준 사람과 만난 뒤, Lena 가 채팅으로 결과를 묻는다.
+1 B: Und? Wie war es? Ich warte seit zwei Stunden! / 그래서? 어땠어? 나 두 시간째 기다리고 있어! / excited
+2 A: Ganz nett. Wir waren auf einem Schiff essen, mitten auf dem Fluss. / 꽤 괜찮았어. 강 한가운데 배에서 밥 먹었어. / neutral
+3 B: Nur nett? Du wolltest doch unbedingt jemanden kennenlernen! / 그냥 괜찮았다고? 누구 꼭 만나고 싶다며! / tsukkomi
+4 A: Na ja. Die Stimme war schön. Und wir haben viel gelacht. / 뭐. 목소리가 좋더라. 그리고 많이 웃었어. / shy
+5 B: Und weiter? Was habt ihr geredet? Seht ihr euch wieder? / 그리고? 무슨 얘기 했어? 또 만나? / excited
+6 A: Lena, du fragst mehr als meine Mutter. / 레나, 너 우리 엄마보다 더 물어본다. / amused
+7 B: Quatsch! Ich hab euch vorgestellt, ich verdiene wenigstens ein paar Infos. / 무슨! 내가 소개해 줬으니까 최소한 정보 몇 개는 받을 자격 있지. / tsukkomi
+8 A: Okay, okay. Wir sehen uns am Freitag wieder. / 알았어, 알았어. 금요일에 또 만나. / shy
+9 B: Ja! An deiner Stelle würde ich jetzt gleich schreiben. Nimm das Handy! / 좋았어! 나라면 지금 바로 문자 보낸다. 휴대폰 들어! / excited
+10 A: Warum bist du aufgeregter als ich? Das ist mein Date! / 왜 네가 나보다 더 신났어? 내 데이트거든! / amused
+표현: Ganz nett = gut, aber nicht super / 꽤 괜찮았어
+표현: Und weiter? = Was ist dann passiert? / 그리고? 그다음은?
+표현: Wir sehen uns am Freitag wieder = Am Freitag treffen wir uns noch einmal / 금요일에 또 만나
+표현: An deiner Stelle = Wenn ich du wäre / 내가 너라면
+받아쓰기: 5, 8
+반전: 10
+뺀 낱말: töten

@@ -1,0 +1,19 @@
+제목: 장갑 한 짝
+장면: 크리스마스 시장에서 Jonas 와 걷는데 손이 시리다.
+1 A: Brr, meine Finger! Ich hab meine Handschuhe zu Hause vergessen. / 으, 손가락! 장갑을 집에 두고 왔어. / annoyed
+2 B: Hier. Nimm einen von mir. / 자. 내 거 한 짝 껴. / gentle
+3 A: Nur einen? Und was mache ich mit der zweiten Hand? / 한 짝만? 그럼 다른 손은 어떡해? / amused
+4 B: Die halte ich. Wenn du willst. / 그 손은 내가 잡을게. 네가 좋다면. / shy
+5 A: Jonas! Das ist verrückt. Aber schön warm. / 요나스! 이거 말도 안 돼. 근데 따뜻하고 좋다. / flustered
+6 B: Gut. Dann ändern wir daran nichts mehr. / 좋아. 그럼 이대로 쭉 가자. / gentle
+7 A: Cool. Komm, da unten gibt es heiße Schokolade. / 좋아. 가자, 저 아래에 핫초코 있어. / cheerful
+8 B: Wer zuerst da ist, gewinnt. Der andere zahlt. / 먼저 도착하는 사람이 이기는 거야. 진 사람이 사고. / amused
+9 A: Wir halten uns doch an der Hand. Keiner kann gewinnen! / 우리 손 잡고 있잖아. 아무도 못 이겨! / tsukkomi
+10 B: Genau. Dann zahlen wir zusammen. Schluss mit kalten Fingern. / 맞아. 그럼 같이 내자. 시린 손은 이제 끝이야. / gentle
+표현: Nimm einen von mir = Du bekommst einen von meinen / 내 거 하나 가져
+표현: Wenn du willst = Nur wenn du das auch möchtest / 네가 좋다면
+표현: Wer zuerst da ist, gewinnt = Die schnellere Person ist der Sieger / 먼저 오는 사람이 이기는 거야
+표현: Schluss mit = jetzt ist es vorbei mit / ~은 이제 끝
+받아쓰기: 4, 8
+반전: 4
+뺀 낱말: Untertitel

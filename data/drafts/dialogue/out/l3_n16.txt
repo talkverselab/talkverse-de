@@ -1,0 +1,26 @@
+제목: 누구 편이야
+장면: 축구 경기를 틀어 주는 술집에서 Jonas 와 나란히 앉아 응원한다.
+1 A: Jonas, hier! Ich hab uns zwei Plätze direkt vor dem Bildschirm besorgt. / 요나스, 여기! 화면 바로 앞에 두 자리 잡아 놨어. / excited
+2 B: Super. Zwei Meter vom Fernseher, besser geht's nicht. / 좋네. 텔레비전에서 이 미터, 이보다 좋을 순 없지. / cheerful
+3 A: Das wird spannend heute. Ich bin schon total nervös. / 오늘 재밌겠다. 나 벌써 엄청 떨려. / excited
+4 B: Ich auch. Wir brauchen heute ein Wunder. / 나도. 오늘 우리한텐 기적이 필요해. / worried
+5 A: Wieso ein Wunder? Wir gewinnen das locker! / 기적이 왜 필요해? 우리가 가볍게 이기지! / surprised
+6 B: Na gut, wenn du meinst. Da, es geht los! / 그래, 네가 그렇게 생각한다면. 저기, 시작한다! / neutral
+7 A: Tor! Jaaa, eins zu null! / 골! 예에, 일 대 영! / shout
+8 B: Oh nein, wieder in die falsche Richtung. / 아, 안 돼, 또 엉뚱한 방향으로. / sad
+9 A: Moment mal. Warum freust du dich nicht? / 잠깐만. 넌 왜 안 좋아해? / surprised
+10 B: Warum freust du dich? Das Tor war gegen uns. / 넌 왜 좋아하는데? 그 골은 우리가 먹은 거야. / tsukkomi
+11 A: Gegen uns? Ich bin doch für die Roten! / 우리가 먹었다고? 나는 빨간 팀 응원하는데! / surprised
+12 B: Und ich für die Blauen, schon seit ich klein bin. / 난 파란 팀이야, 어릴 때부터 쭉. / stiff
+13 A: Das hast du mir nie verraten! Ich finde das unglaublich. / 그걸 나한테 한 번도 말 안 했잖아! 진짜 어이없다. / tsukkomi
+14 B: Entschuldige. Ich dachte, das ist bekannt. / 미안. 다들 아는 줄 알았어. / shy
+15 A: Okay, wie lösen wir das jetzt? Ich will nicht mit dir streiten. / 좋아, 이제 이걸 어떻게 풀지? 너랑 싸우긴 싫어. / worried
+16 B: Ganz einfach: Wer verliert, zahlt die Brezeln. / 아주 간단해. 지는 쪽이 브레첼 사기. / amused
+표현: besser geht's nicht = Das ist das Beste, mehr ist nicht möglich / 이보다 좋을 순 없어
+표현: es geht los = Es fängt jetzt an / 시작한다
+표현: Ich bin doch für die Roten = Ich möchte, dass die Roten gewinnen / 나는 빨간 팀 편이야
+표현: Das hast du mir nie verraten! = Du hast mir das nie gesagt! / 그걸 한 번도 말 안 했잖아!
+표현: Ganz einfach = Das ist nicht schwer / 아주 간단해
+받아쓰기: 2, 13
+반전: 10
+뺀 낱말: Ehe, Geschenk, Aussage, Gefängnis, folgen, Gericht

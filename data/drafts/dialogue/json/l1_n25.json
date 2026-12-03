@@ -1,0 +1,106 @@
+{
+ "id": "l1_n25",
+ "level": "L1",
+ "form": "짧은 채팅",
+ "title": "사진 속 아이",
+ "scene": "Jonas 가 올린 어릴 때 사진에 댓글을 다는데, 옆에 있는 아이가 아는 사람이다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "Jonas"
+ },
+ "register": "casual",
+ "twist": 5,
+ "dictation": [
+  4,
+  7
+ ],
+ "expressions": [
+  {
+   "de": "Bist du das links?",
+   "easy": "Ist die Person auf der linken Seite du?",
+   "ko": "왼쪽이 너야?"
+  },
+  {
+   "de": "Ist das etwa",
+   "easy": "Kann es wirklich sein, dass das",
+   "ko": "혹시 ~야?"
+  },
+  {
+   "de": "schon damals",
+   "easy": "auch früher, vor langer Zeit",
+   "ko": "그때도 이미"
+  },
+  {
+   "de": "Die Welt ist klein",
+   "easy": "Man trifft überall Leute, die man kennt",
+   "ko": "세상 좁다"
+  }
+ ],
+ "dropped": [],
+ "words": [
+  "sterben",
+  "endlich",
+  "nun",
+  "treffen",
+  "fertig",
+  "Welt"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "es": "Bist du das links? Ich sterbe, so süß!",
+   "ko": "왼쪽이 너야? 나 죽겠다, 너무 귀여워!",
+   "emotion": "excited"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "es": "Ja. Ich war fünf.",
+   "ko": "응. 다섯 살 때야.",
+   "emotion": "shy"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "es": "Und wer ist das Kind neben dir?",
+   "ko": "그럼 네 옆에 있는 애는 누구야?",
+   "emotion": "neutral"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "es": "Rate. Du triffst sie jede Woche.",
+   "ko": "맞혀 봐. 네가 매주 만나는 애야.",
+   "emotion": "teasing"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "es": "Nein! Ist das etwa Mia?",
+   "ko": "설마! 혹시 미아야?",
+   "emotion": "surprised"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "es": "Ja. Sie hat schon damals getrommelt. Auf Töpfen.",
+   "ko": "응. 그때도 이미 두드리고 있었어. 냄비를.",
+   "emotion": "amused"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "es": "Die Welt ist klein! Nun verstehe ich euch endlich.",
+   "ko": "세상 좁다! 이제야 너희를 알겠어.",
+   "emotion": "amused"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "es": "Fertig mit Lachen? Jetzt will ich dein Kinderfoto.",
+   "ko": "다 웃었어? 이제 네 어릴 때 사진 보고 싶다.",
+   "emotion": "teasing"
+  }
+ ]
+}

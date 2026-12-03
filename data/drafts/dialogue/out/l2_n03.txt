@@ -1,0 +1,21 @@
+제목: 숨겨 둔 그곳
+장면: Mia 와 첫 데이트 장소를 채팅으로 정한다.
+1 B: Also, wohin gehen wir am Samstag? Du darfst wählen. / 자, 토요일에 어디 갈까? 네가 골라. / cheerful
+2 A: Hm, ich kenne da einen Ort. Aber der ist ein bisschen komisch. / 음, 아는 데가 있긴 한데. 좀 이상한 곳이야. / shy
+3 B: Komisch ist gut. Ich hab auch eine Idee, aber sag du zuerst. / 이상한 거 좋아. 나도 생각한 데가 있는데 너 먼저 말해. / teasing
+4 A: Nein, du zuerst! Schick mir einfach ein Foto. / 아니, 너 먼저! 그냥 사진 하나 보내 줘. / amused
+5 B: Kein Foto. Nur ein Wort: Dort kann man laut singen. / 사진은 안 돼. 한마디만 할게. 거기선 크게 노래할 수 있어. / teasing
+6 A: Moment. Ist das neben der alten Schule am Fluss? / 잠깐. 강가 옛날 학교 옆에 있는 데야? / surprised
+7 B: Was? Ja! Die kleine Bar in dem alten Wagen. Woher weißt du das? / 뭐? 맞아! 낡은 차 안에 있는 작은 바. 어떻게 알아? / surprised
+8 A: Das war mein Ort! Ich wollte ihn dir zeigen. / 거기가 내가 말한 데야! 너한테 보여 주려고 했는데. / excited
+9 B: Das gibt's nicht! Ich dachte, den kennt keiner. / 말도 안 돼! 아무도 모르는 줄 알았는데. / amused
+10 A: Ich lerne dort manchmal Deutsch. Die Lieder helfen total. / 나 거기서 가끔 독일어 공부해. 노래가 완전 도움 돼. / cheerful
+11 B: Dann stell dir vor: wir zwei, ein Lied, Samstag um acht. / 그럼 상상해 봐. 우리 둘, 노래 한 곡, 토요일 여덟 시. / teasing
+12 A: Abgemacht. Aber du singst zuerst! / 좋아, 그렇게 하자. 근데 네가 먼저 불러! / amused
+표현: du zuerst = du sollst anfangen / 너 먼저
+표현: Das gibt's nicht! = Das kann ich kaum glauben / 말도 안 돼!
+표현: stell dir vor = mach dir ein Bild davon im Kopf / 상상해 봐
+표현: Abgemacht = Okay, so machen wir das / 좋아, 그렇게 하자
+받아쓰기: 9, 12
+반전: 8
+뺀 낱말: 없음

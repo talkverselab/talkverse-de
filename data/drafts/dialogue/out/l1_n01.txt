@@ -1,0 +1,17 @@
+제목: 같은 건물이라고?
+장면: 언어교류 앱 첫 대화에서 Lena 와 사는 곳 이야기를 하다가 주소가 같다는 걸 알게 된다.
+1 B: Hallo {name}! Ich bin Lena. Warum lernst du Deutsch? / 안녕 {name}! 난 레나야. 독일어는 왜 배워? / cheerful
+2 A: Weil ich jetzt hier wohne. Seit heute! / 이제 여기 사니까. 오늘부터! / excited
+3 B: Echt? Wo denn? Ich wohne in der Gartenstraße. / 진짜? 어디? 난 가르텐 거리에 살아. / neutral
+4 A: Warte mal. Gartenstraße zwölf? Da wohne ich auch! / 잠깐만. 가르텐 거리 십이 번지? 나도 거기 살아! / surprised
+5 B: Nein! Ich glaub's nicht. Das ist unser Haus! / 말도 안 돼! 못 믿겠어. 거기 우리 건물이야! / surprised
+6 A: Ich denke, wir sind Nachbarn. Wie finde ich dich? / 우리 이웃인 것 같아. 널 어떻게 찾아? / amused
+7 B: Dritter Stock. Nicht die linke, die andere Tür! / 삼 층. 왼쪽 말고 다른 쪽 문! / cheerful
+8 A: Okay, bis gleich! Ich bringe Kekse mit. / 알았어, 금방 봐! 과자 들고 갈게. / excited
+표현: Warte mal = Einen Moment, bitte / 잠깐만
+표현: Ich glaub's nicht = Das kann doch nicht wahr sein / 못 믿겠어
+표현: Wo denn? = An welchem Ort genau? / 어디?
+표현: bis gleich = Wir sehen uns in ein paar Minuten / 금방 봐
+받아쓰기: 4, 5
+반전: 5
+뺀 낱말: 없음

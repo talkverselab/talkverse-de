@@ -1,0 +1,17 @@
+제목: 브레첼 두 개
+장면: 빵집에 줄 선 학습자가 Jonas 에게 뭐 사다 줄지 묻는데, 답은 내내 한마디뿐이다.
+1 A: Ich stehe gerade beim Bäcker. Brauchst du was? / 나 지금 빵집이야. 뭐 필요해? / cheerful
+2 B: Brezel. / 브레첼. / neutral
+3 A: Nur eine? Sonst gar nichts? / 하나만? 다른 건 전혀 없고? / amused
+4 B: Zwei. / 두 개. / neutral
+5 A: Okay. Die Schlange ist lang, alle wollen Brot. / 알았어. 줄이 길어, 다들 빵 사려고 해. / neutral
+6 B: Bester Bäcker seit Jahren. Sagt mein Vater. / 몇 년째 최고의 빵집이래. 우리 아버지 말씀. / neutral
+7 A: Wow, zwei ganze Sätze von dir! / 와, 네가 문장을 두 개나 썼네! / teasing
+8 B: Die zweite ist für dich. Schön, dass es dich gibt. / 두 번째는 네 거야. 네가 있어서 좋아. / gentle
+표현: Brauchst du was? = Soll ich dir etwas kaufen? / 뭐 필요해?
+표현: Sonst gar nichts? = Ist das wirklich alles? / 다른 건 전혀 없고?
+표현: Die Schlange ist lang = Viele Leute warten vor mir / 줄이 길어
+표현: Schön, dass es dich gibt = Ich bin froh, dass du da bist / 네가 있어서 좋아
+받아쓰기: 1, 8
+반전: 8
+뺀 낱말: 없음

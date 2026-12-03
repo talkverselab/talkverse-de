@@ -1,0 +1,19 @@
+제목: 버스는 보내고
+장면: 비 오는 날, Jonas 와 버스 정류장에서 버스를 기다린다.
+1 A: So ein blödes Wetter! Und ich hab keinen Schirm dabei. / 날씨 진짜 별로다! 우산도 안 가져왔는데. / annoyed
+2 B: Komm auf meine Seite. Hier wirst du nicht nass. / 내 쪽으로 와. 여기는 비 안 맞아. / gentle
+3 A: Danke. Bei solchem Regen kommt der Bus bestimmt zu spät. / 고마워. 이런 비에는 버스가 분명 늦을 거야. / worried
+4 B: Möglich. Deine Hände sind kalt. Steck sie in meine Jackentasche. / 그럴 수도. 손이 차네. 내 주머니에 넣어. / gentle
+5 A: Oh. Okay. Die ist ja richtig warm. / 어. 알았어. 진짜 따뜻하네. / shy
+6 B: Da war vorhin eine Brezel drin. / 아까 거기 브레첼이 들어 있었거든. / amused
+7 A: Typisch! Schau, da kommt unser Bus. / 역시 너답다! 봐, 우리 버스 온다. / amused
+8 B: Tja. Ich hab mir gewünscht, dass er später kommt. / 음. 좀 더 늦게 오길 바랐는데. / shy
+9 A: Ich auch. Merkst du was? Wir stehen beide noch hier. / 나도. 눈치챘어? 우리 둘 다 아직 여기 서 있어. / teasing
+10 B: Jetzt ist er weg. Der nächste kommt in zwanzig Minuten. Gut so. / 이제 갔네. 다음 버스는 이십 분 뒤야. 잘됐다. / gentle
+표현: So ein blödes Wetter! = Das Wetter ist heute wirklich schlecht! / 날씨 진짜 별로다!
+표현: Typisch! = So bist du immer! / 역시 너답다!
+표현: Merkst du was? = Siehst du, was gerade passiert? / 뭐 눈치챈 거 없어?
+표현: Gut so = Das finde ich gut / 잘됐다
+받아쓰기: 1, 9
+반전: 9
+뺀 낱말: Baby

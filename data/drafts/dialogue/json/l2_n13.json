@@ -1,0 +1,123 @@
+{
+ "id": "l2_n13",
+ "level": "L2",
+ "form": "긴 채팅·대화",
+ "title": "사진 밑 한마디",
+ "scene": "Mia 가 같이 사진을 찍자고 채팅한다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "Mia"
+ },
+ "register": "casual",
+ "twist": 9,
+ "dictation": [
+  1,
+  6
+ ],
+ "expressions": [
+  {
+   "de": "Das müssen wir ändern!",
+   "easy": "Das soll nicht so bleiben!",
+   "ko": "이건 바꿔야 해!"
+  },
+  {
+   "de": "Na gut",
+   "easy": "Okay, ich bin einverstanden",
+   "ko": "알았어, 그래"
+  },
+  {
+   "de": "Klingt gut",
+   "easy": "Die Idee gefällt mir",
+   "ko": "좋은데"
+  },
+  {
+   "de": "Die Wahrheit?",
+   "easy": "Soll ich ganz ehrlich sein?",
+   "ko": "솔직히 말할까?"
+  }
+ ],
+ "dropped": [],
+ "words": [
+  "Unfall",
+  "Hotel",
+  "Schuld",
+  "tragen",
+  "Wahrheit",
+  "wär",
+  "klingen",
+  "willen",
+  "Opfer"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "es": "Wir haben kein einziges Foto zusammen. Das müssen wir ändern!",
+   "ko": "우리 같이 찍은 사진이 한 장도 없어. 이건 바꿔야 해!",
+   "emotion": "cheerful"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "es": "Ich weiß nicht. Auf Fotos sehe ich aus wie nach einem Unfall.",
+   "ko": "글쎄. 난 사진에서 꼭 사고 난 사람처럼 나와.",
+   "emotion": "amused"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "es": "Quatsch. Das wäre dann meine Schuld, ich mache ja das Foto.",
+   "ko": "말도 안 돼. 그럼 그건 내 잘못이지, 사진은 내가 찍으니까.",
+   "emotion": "teasing"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "es": "Na gut. Was soll ich tragen? Das blaue Hemd?",
+   "ko": "알았어. 뭐 입을까? 파란 셔츠?",
+   "emotion": "shy"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "es": "Trag, was du willst. Samstag am Fluss, vor dem alten Hotel?",
+   "ko": "입고 싶은 거 입어. 토요일에 강가, 옛날 호텔 앞 어때?",
+   "emotion": "cheerful"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "es": "Klingt gut. Aber du stellst es nicht online, oder?",
+   "ko": "좋아. 근데 인터넷에 올리진 않을 거지?",
+   "emotion": "worried"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "es": "Die Wahrheit? Ich hab gestern schon ein Foto von dir gepostet.",
+   "ko": "솔직히? 어제 네 사진 하나 벌써 올렸어.",
+   "emotion": "flustered"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "es": "Was? Welches? Und was steht darunter?",
+   "ko": "뭐? 어떤 거? 밑에 뭐라고 썼어?",
+   "emotion": "surprised"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "es": "Da steht nur: Mein Lieblingsmensch. Mit einem Herz.",
+   "ko": "그냥 이렇게 썼어. 내가 제일 좋아하는 사람. 하트랑 같이.",
+   "emotion": "shy"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "es": "Okay. Dann bin ich gern dein Opfer. Samstag um drei!",
+   "ko": "좋아. 그럼 기꺼이 네 모델이 돼 줄게. 토요일 세 시!",
+   "emotion": "amused"
+  }
+ ]
+}

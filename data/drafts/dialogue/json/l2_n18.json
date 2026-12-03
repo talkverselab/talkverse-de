@@ -1,0 +1,142 @@
+{
+ "id": "l2_n18",
+ "level": "L2",
+ "form": "긴 채팅·대화",
+ "title": "지금이 더 좋아",
+ "scene": "Mia 와 산책하다가 지난 연애 이야기가 나온다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "Mia"
+ },
+ "register": "casual",
+ "twist": 11,
+ "dictation": [
+  3,
+  12
+ ],
+ "expressions": [
+  {
+   "de": "Guck mal",
+   "easy": "Sieh mal dorthin",
+   "ko": "저기 봐"
+  },
+  {
+   "de": "Stört es dich, wenn",
+   "easy": "Ist es ein Problem für dich, wenn",
+   "ko": "~하면 불편해?"
+  },
+  {
+   "de": "Das klingt hart",
+   "easy": "Das war sicher eine schwere Zeit",
+   "ko": "힘들었겠다"
+  },
+  {
+   "de": "Und das wäre?",
+   "easy": "Was ist es genau?",
+   "ko": "그게 뭔데?"
+  },
+  {
+   "de": "Ich lass nicht los",
+   "easy": "Ich halte dich weiter fest",
+   "ko": "난 안 놓을게"
+  }
+ ],
+ "dropped": [],
+ "words": [
+  "direkt",
+  "guck",
+  "irgendwann",
+  "Pass",
+  "habt",
+  "Büro",
+  "wunderbar",
+  "fest",
+  "bedeuten"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "es": "Guck mal, das Büro da oben. Da hat meine letzte Beziehung angefangen.",
+   "ko": "저기 봐, 저 위 사무실. 내 지난 연애가 저기서 시작됐어.",
+   "emotion": "neutral"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "es": "Oh. So direkt hast du noch nie darüber geredet.",
+   "ko": "아. 그 얘기 이렇게 대놓고 한 적 없잖아.",
+   "emotion": "surprised"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "es": "Stimmt. Stört es dich, wenn ich davon erzähle?",
+   "ko": "맞아. 내가 그 얘기 하면 불편해?",
+   "emotion": "worried"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "es": "Nein. Wie lange habt ihr euch gekannt?",
+   "ko": "아니. 둘이 얼마나 알고 지냈어?",
+   "emotion": "stiff"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "es": "Zwei Jahre. Am Anfang war es wunderbar, dann nur noch Streit.",
+   "ko": "이 년. 처음엔 정말 좋았는데 나중엔 싸움뿐이었어.",
+   "emotion": "sad"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "es": "Das klingt hart. Denkst du noch oft daran?",
+   "ko": "힘들었겠다. 아직도 자주 생각나?",
+   "emotion": "gentle"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "es": "Kaum. Wir haben einfach nicht zusammengepasst. Irgendwann war es vorbei.",
+   "ko": "거의 안 나. 우린 그냥 안 맞았어. 어느 순간 끝났고.",
+   "emotion": "gentle"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "es": "Und was bedeutet das für uns?",
+   "ko": "그럼 우리한테는 그게 무슨 의미야?",
+   "emotion": "worried"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "es": "Dass ich jetzt weiß, was ich will.",
+   "ko": "이제 내가 뭘 원하는지 안다는 거.",
+   "emotion": "gentle"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "es": "Und das wäre?",
+   "ko": "그게 뭔데?",
+   "emotion": "shy"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "es": "Das hier. Mit dir ist es leichter und viel schöner als damals.",
+   "ko": "바로 이거. 너랑은 그때보다 편하고 훨씬 좋아.",
+   "emotion": "shy"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "es": "Dann halt meine Hand ganz fest. Ich lass nicht los.",
+   "ko": "그럼 내 손 꽉 잡아. 난 안 놓을게.",
+   "emotion": "gentle"
+  }
+ ]
+}

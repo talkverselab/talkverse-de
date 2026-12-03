@@ -1,0 +1,182 @@
+{
+ "id": "l3_n16",
+ "level": "L3",
+ "form": "장면 회화",
+ "title": "누구 편이야",
+ "scene": "축구 경기를 틀어 주는 술집에서 Jonas 와 나란히 앉아 응원한다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "Jonas"
+ },
+ "register": "casual",
+ "twist": 10,
+ "dictation": [
+  2,
+  13
+ ],
+ "expressions": [
+  {
+   "de": "besser geht's nicht",
+   "easy": "Das ist das Beste, mehr ist nicht möglich",
+   "ko": "이보다 좋을 순 없어"
+  },
+  {
+   "de": "es geht los",
+   "easy": "Es fängt jetzt an",
+   "ko": "시작한다"
+  },
+  {
+   "de": "Ich bin doch für die Roten",
+   "easy": "Ich möchte, dass die Roten gewinnen",
+   "ko": "나는 빨간 팀 편이야"
+  },
+  {
+   "de": "Das hast du mir nie verraten!",
+   "easy": "Du hast mir das nie gesagt!",
+   "ko": "그걸 한 번도 말 안 했잖아!"
+  },
+  {
+   "de": "Ganz einfach",
+   "easy": "Das ist nicht schwer",
+   "ko": "아주 간단해"
+  }
+ ],
+ "dropped": [
+  "Ehe",
+  "Geschenk",
+  "Aussage",
+  "Gefängnis",
+  "folgen",
+  "Gericht"
+ ],
+ "words": [
+  "Wunder",
+  "lösen",
+  "Entschuldigen",
+  "verraten",
+  "Richtung",
+  "Ehe",
+  "Meter",
+  "Geschenk",
+  "Aussage",
+  "Gefängnis",
+  "folgen",
+  "find",
+  "Gericht",
+  "bekannt"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "es": "Jonas, hier! Ich hab uns zwei Plätze direkt vor dem Bildschirm besorgt.",
+   "ko": "요나스, 여기! 화면 바로 앞에 두 자리 잡아 놨어.",
+   "emotion": "excited"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "es": "Super. Zwei Meter vom Fernseher, besser geht's nicht.",
+   "ko": "좋네. 텔레비전에서 이 미터, 이보다 좋을 순 없지.",
+   "emotion": "cheerful"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "es": "Das wird spannend heute. Ich bin schon total nervös.",
+   "ko": "오늘 재밌겠다. 나 벌써 엄청 떨려.",
+   "emotion": "excited"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "es": "Ich auch. Wir brauchen heute ein Wunder.",
+   "ko": "나도. 오늘 우리한텐 기적이 필요해.",
+   "emotion": "worried"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "es": "Wieso ein Wunder? Wir gewinnen das locker!",
+   "ko": "기적이 왜 필요해? 우리가 가볍게 이기지!",
+   "emotion": "surprised"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "es": "Na gut, wenn du meinst. Da, es geht los!",
+   "ko": "그래, 네가 그렇게 생각한다면. 저기, 시작한다!",
+   "emotion": "neutral"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "es": "Tor! Jaaa, eins zu null!",
+   "ko": "골! 예에, 일 대 영!",
+   "emotion": "shout"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "es": "Oh nein, wieder in die falsche Richtung.",
+   "ko": "아, 안 돼, 또 엉뚱한 방향으로.",
+   "emotion": "sad"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "es": "Moment mal. Warum freust du dich nicht?",
+   "ko": "잠깐만. 넌 왜 안 좋아해?",
+   "emotion": "surprised"
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "es": "Warum freust du dich? Das Tor war gegen uns.",
+   "ko": "넌 왜 좋아하는데? 그 골은 우리가 먹은 거야.",
+   "emotion": "tsukkomi"
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "es": "Gegen uns? Ich bin doch für die Roten!",
+   "ko": "우리가 먹었다고? 나는 빨간 팀 응원하는데!",
+   "emotion": "surprised"
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "es": "Und ich für die Blauen, schon seit ich klein bin.",
+   "ko": "난 파란 팀이야, 어릴 때부터 쭉.",
+   "emotion": "stiff"
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "es": "Das hast du mir nie verraten! Ich finde das unglaublich.",
+   "ko": "그걸 나한테 한 번도 말 안 했잖아! 진짜 어이없다.",
+   "emotion": "tsukkomi"
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "es": "Entschuldige. Ich dachte, das ist bekannt.",
+   "ko": "미안. 다들 아는 줄 알았어.",
+   "emotion": "shy"
+  },
+  {
+   "num": 15,
+   "speaker": "A",
+   "es": "Okay, wie lösen wir das jetzt? Ich will nicht mit dir streiten.",
+   "ko": "좋아, 이제 이걸 어떻게 풀지? 너랑 싸우긴 싫어.",
+   "emotion": "worried"
+  },
+  {
+   "num": 16,
+   "speaker": "B",
+   "es": "Ganz einfach: Wer verliert, zahlt die Brezeln.",
+   "ko": "아주 간단해. 지는 쪽이 브레첼 사기.",
+   "emotion": "amused"
+  }
+ ]
+}

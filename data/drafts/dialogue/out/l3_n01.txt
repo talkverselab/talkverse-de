@@ -1,0 +1,24 @@
+제목: 왕의 빵
+장면: 아침 빵집에서 처음 주문하다가 빵 이름을 잘못 말한다.
+1 B: Guten Morgen! Ganz schön kalt heute, oder? / 좋은 아침이에요! 오늘 꽤 춥죠? / cheerful
+2 A: Guten Morgen! Ja, und ich brauche dringend Frühstück. / 안녕하세요! 네, 그래서 아침밥이 급해요. / cheerful
+3 B: Dann sind Sie hier richtig. Was darf es sein? / 그럼 잘 오셨어요. 뭐 드릴까요? / polite
+4 A: Welche Art Brötchen haben Sie denn? / 어떤 종류의 빵이 있어요? / polite
+5 B: Schauen Sie mal: Mohn, Sesam und Körner. Die Körnerbrötchen sind besonders gesund. / 여기 보세요, 양귀비씨, 참깨, 곡물이 있어요. 곡물빵이 특히 건강에 좋아요. / gentle
+6 A: Ich hätte gern zwei Königsbrötchen, bitte. / 왕빵 두 개 주세요. / polite
+7 B: Königsbrötchen? Ach so, Sie meinen die Kaiserbrötchen hier! / 왕빵이요? 아, 여기 황제빵 말씀이시군요! / amused
+8 A: Genau, die sehen gut aus. Was kosten die? / 맞아요, 맛있어 보이네요. 얼마예요? / flustered
+9 B: Fünfzig Cent das Stück, also ein Euro. Probieren Sie ruhig gleich eins! / 한 개에 오십 센트, 그러니까 일 유로예요. 바로 하나 드셔 보세요! / cheerful
+10 A: Mmh, lecker! Eigentlich wollte ich ja Körnerbrötchen. / 음, 맛있다! 사실은 곡물빵을 사려고 했거든요. / surprised
+11 B: Echt? Sie haben König gesagt, da habe ich an Kaiser gedacht. / 정말요? 왕이라고 하셔서 황제를 떠올렸죠. / amused
+12 A: Mein Fehler! Aber die gebe ich nicht für eine Million wieder her. / 제 실수예요! 그래도 이건 백만 유로를 줘도 안 돌려드려요. / amused
+13 B: Vertrauen Sie mir: Ich persönlich esse die auch jeden Morgen. / 저를 믿으세요. 저도 개인적으로 매일 아침 이걸 먹어요. / teasing
+14 A: Dann komme ich morgen wieder, für zwei Königsbrötchen! / 그럼 내일 또 올게요, 왕빵 두 개 사러요! / cheerful
+표현: Was darf es sein? = Was möchten Sie kaufen? / 뭐 드릴까요?
+표현: Ich hätte gern = Ich möchte bitte haben / ~ 주세요
+표현: Was kosten die? = Wie viel muss ich dafür bezahlen? / 그거 얼마예요?
+표현: Mein Fehler! = Ich habe das falsch gemacht. / 제 실수예요!
+표현: Vertrauen Sie mir = Sie können mir glauben / 저를 믿으세요
+받아쓰기: 6, 12
+반전: 10
+뺀 낱말: Bank, Stein, Haar

@@ -1,0 +1,18 @@
+제목: 문 앞의 담요
+장면: 난방이 고장 나 방이 너무 춥다고 Felix 에게 문자했더니 문 앞에 뭔가가 놓여 있다.
+1 A: Felix, frierst du auch? Mein Zimmer ist ein Kühlschrank! / 펠릭스, 너도 추워? 내 방이 냉장고야! / annoyed
+2 B: Die Heizung ist kaputt. Der Techniker kommt erst morgen. / 난방이 고장 났어. 기사님은 내일에야 와. / neutral
+3 A: Morgen? Ich trage schon zwei Pullover! / 내일? 나 벌써 스웨터를 두 개 입었어! / shout
+4 B: Mach dir einen Tee. Das hilft ein bisschen. / 차 한잔 끓여. 조금은 도움이 돼. / gentle
+5 A: Hab ich schon. Meine Füße sind trotzdem Eis. / 벌써 했어. 그래도 발이 얼음이야. / sad
+6 B: Schau mal vor deine Tür. / 네 방문 앞 좀 봐. / teasing
+7 A: Deine dicke Decke? Und was nimmst du? / 네 두꺼운 담요? 그럼 넌 뭘 덮어? / surprised
+8 B: Ich hab noch den Schlafsack. Schlaf gut! / 난 침낭이 있어. 잘 자! / gentle
+표현: frierst du auch? = Ist dir auch so kalt? / 너도 추워?
+표현: ist kaputt = funktioniert nicht mehr / 고장 났어
+표현: Das hilft ein bisschen = Danach geht es etwas besser / 조금은 도움이 돼
+표현: Hab ich schon = Das habe ich bereits gemacht / 벌써 했어
+표현: Schlaf gut = Ich wünsche dir eine gute Nacht / 잘 자
+받아쓰기: 2, 4
+반전: 7
+뺀 낱말: 없음

@@ -1,0 +1,111 @@
+{
+ "id": "l1_n32",
+ "level": "L1",
+ "form": "짧은 채팅",
+ "title": "선생님의 동생",
+ "scene": "언어교류 앱에서 Mia 와 가족 이야기를 하다가 Mia 의 오빠가 학습자를 이미 안다는 걸 알게 된다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "Mia"
+ },
+ "register": "casual",
+ "twist": 5,
+ "dictation": [
+  2,
+  8
+ ],
+ "expressions": [
+  {
+   "de": "Hast du Geschwister",
+   "easy": "Hast du einen Bruder oder eine Schwester",
+   "ko": "형제 있어?"
+  },
+  {
+   "de": "weit weg",
+   "easy": "nicht in der Nähe",
+   "ko": "멀리"
+  },
+  {
+   "de": "kommt oft vorbei",
+   "easy": "besucht mich viele Male",
+   "ko": "자주 들러"
+  },
+  {
+   "de": "Genau!",
+   "easy": "Ja, das stimmt",
+   "ko": "맞아!"
+  },
+  {
+   "de": "sag ihm bitte nichts",
+   "easy": "Erzähl es ihm nicht",
+   "ko": "그 사람한테는 아무 말도 하지 마"
+  }
+ ],
+ "dropped": [],
+ "words": [
+  "hör",
+  "kommn",
+  "deshalb",
+  "sogar",
+  "danke",
+  "wohnen"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "es": "Hast du Geschwister, {name}?",
+   "ko": "{name}, 형제 있어?",
+   "emotion": "cheerful"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "es": "Eine Schwester. Sie wohnt aber weit weg. Und du?",
+   "ko": "여동생 하나. 근데 멀리 살아. 너는?",
+   "emotion": "neutral"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "es": "Einen Bruder. Er ist Lehrer und kommt oft vorbei.",
+   "ko": "오빠 하나. 선생님인데 자주 들러.",
+   "emotion": "neutral"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "es": "Lehrer? Was unterrichtet er denn?",
+   "ko": "선생님? 뭘 가르치는데?",
+   "emotion": "neutral"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "es": "Deutsch. Hör mal, er kennt dich sogar.",
+   "ko": "독일어. 있잖아, 오빠가 널 알기까지 해.",
+   "emotion": "teasing"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "es": "Mich? Moment. Ist dein Bruder etwa Herr Brandt?",
+   "ko": "나를? 잠깐. 혹시 네 오빠가 브란트 선생님이야?",
+   "emotion": "surprised"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "es": "Genau! Deshalb weiß ich, dass du fleißig bist.",
+   "ko": "맞아! 그래서 네가 열심히 한다는 걸 알지.",
+   "emotion": "amused"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "es": "Oh nein. Danke, aber sag ihm bitte nichts!",
+   "ko": "안 돼. 고맙긴 한데 오빠한테는 아무 말도 하지 마!",
+   "emotion": "flustered"
+  }
+ ]
+}

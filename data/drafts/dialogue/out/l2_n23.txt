@@ -1,0 +1,19 @@
+제목: 더 떨리는 쪽
+장면: Mia 의 부모님을 만나기 전날, 걱정이 되어 Mia 와 채팅한다.
+1 A: Mia, ich brauch deine Hilfe. Was soll ich morgen sagen? / 미아, 도와줘. 내일 뭐라고 말해야 해? / worried
+2 B: Ganz ruhig. Erst mal tief durchatmen. / 진정해. 일단 숨 깊이 쉬어. / gentle
+3 A: Ich hab einige Sätze geübt. Aber all meine Wörter sind weg! / 문장 몇 개 연습했는데. 단어가 다 날아갔어! / flustered
+4 B: Du brauchst keine perfekten Sätze. Sei einfach du. / 완벽한 문장 필요 없어. 그냥 너답게 해. / gentle
+5 A: Und wenn deine Eltern mich nicht mögen? / 너희 부모님이 날 안 좋아하시면? / worried
+6 B: Warte, ich zeig dir was. Eine Nachricht von meiner Mutter. / 잠깐, 뭐 보여 줄게. 우리 엄마가 보낸 메시지야. / amused
+7 A: Was schreibt sie? Ist es etwas Schlimmes? / 뭐라고 쓰셨어? 안 좋은 거야? / worried
+8 B: Sie fragt, ob ihr Englisch gut genug für dich ist. / 자기 영어가 너랑 얘기하기에 충분한지 물어보셔. / amused
+9 A: Im Ernst? Deine Eltern sind auch nervös? / 진짜? 너희 부모님도 긴장하셔? / surprised
+10 B: Und wie! Glaub mir, sie haben dich schon ins Herz geschlossen. / 엄청! 내 말 믿어, 벌써 널 마음에 들어 하셔. / gentle
+표현: Ganz ruhig = Bleib ruhig, alles ist gut / 진정해
+표현: Sei einfach du = Du musst nichts spielen / 그냥 너답게 해
+표현: Im Ernst? = Ist das wirklich wahr? / 진짜?
+표현: ins Herz geschlossen = sie mögen dich schon sehr / 마음에 쏙 들어 하다
+받아쓰기: 4, 10
+반전: 8
+뺀 낱말: hsen · brauchsen

@@ -1,0 +1,24 @@
+제목: 바람 빠진 바퀴
+장면: 문 닫힌 자전거 가게 앞, Lena 의 자전거 바퀴에 바람이 빠졌다.
+1 B: So ein Mist! Der Laden hat zu, und mein Reifen ist platt. / 아, 진짜! 가게는 닫았고 내 바퀴는 바람이 빠졌어. / annoyed
+2 A: Oh nein. Was ist denn geschehen? / 저런. 무슨 일이 있었는데? / worried
+3 B: Ich hab nicht aufgepasst und bin über Glas gefahren. / 조심을 안 해서 유리 조각 위로 지나갔어. / annoyed
+4 A: Im Fenster hängt ein Zettel: Heute geschlossen. / 창문에 쪽지가 붙어 있네. 오늘 휴무래. / neutral
+5 B: Na super. Und ich hab in zwanzig Minuten Dienst in der Bibliothek. / 잘됐네, 진짜. 나 이십 분 뒤에 도서관 근무인데. / worried
+6 A: Lass mich kurz nachdenken. Hast du Flickzeug dabei? / 잠깐 생각 좀 해 볼게. 펑크 수리 도구 갖고 있어? / neutral
+7 B: Ja, in der Tasche. Aber ich hab das Zeug noch nie benutzt. / 응, 가방에 있어. 근데 그거 한 번도 써 본 적 없어. / flustered
+8 A: Du? Du fährst doch jeden Tag Fahrrad! / 네가? 너 매일 자전거 타잖아! / surprised
+9 B: Sorry, sonst macht das immer mein Bruder. / 미안, 보통은 항상 우리 오빠가 해 줘. / shy
+10 A: Dann hol es mal raus. Ich hab das früher oft gemacht. / 그럼 꺼내 봐. 나 예전에 그거 자주 했어. / cheerful
+11 B: Echt jetzt? Du kannst Reifen flicken? / 진짜? 너 펑크 때울 줄 알아? / surprised
+12 A: Klar. Stell das Rad neben den Baum und halt es fest. / 그럼. 자전거를 나무 옆에 세우고 꽉 잡아. / cheerful
+13 B: Wow, das ging ja schnell. Ich bin echt beeindruckt. / 와, 진짜 금방 했네. 나 정말 감탄했어. / excited
+14 A: Gern geschehen. Dafür bringst du mir morgen einen Kaffee mit. / 천만에. 대신 내일 나한테 커피 한 잔 사 와. / teasing
+표현: So ein Mist! = Das ist sehr ärgerlich. / 아, 진짜 짜증 나!
+표현: Lass mich kurz nachdenken = Ich brauche einen Moment zum Überlegen / 잠깐 생각 좀 해 볼게
+표현: Echt jetzt? = Ist das wirklich wahr? / 진짜?
+표현: das ging ja schnell = Das war in kurzer Zeit fertig / 금방 됐네
+표현: Gern geschehen = Bitte, das habe ich gern gemacht / 천만에
+받아쓰기: 6, 14
+반전: 10
+뺀 낱말: Keller, Prost

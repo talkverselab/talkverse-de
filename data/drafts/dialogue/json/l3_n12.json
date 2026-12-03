@@ -1,0 +1,169 @@
+{
+ "id": "l3_n12",
+ "level": "L3",
+ "form": "장면 회화",
+ "title": "미뤄진 점심",
+ "scene": "관청 창구에서 전입 신고를 하려는데 서류가 하나 모자라다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "관청 직원"
+ },
+ "register": "polite",
+ "twist": 11,
+ "dictation": [
+  2,
+  11
+ ],
+ "expressions": [
+  {
+   "de": "Ich möchte mich anmelden",
+   "easy": "Ich will meinen neuen Wohnort melden",
+   "ko": "전입 신고를 하고 싶어요"
+  },
+  {
+   "de": "Sie sind nicht schuld",
+   "easy": "Das ist nicht Ihr Fehler",
+   "ko": "당신 잘못이 아니에요"
+  },
+  {
+   "de": "Geht das auch?",
+   "easy": "Ist das auch möglich?",
+   "ko": "그것도 되나요?"
+  },
+  {
+   "de": "Ach was",
+   "easy": "Nein, das ist kein Problem",
+   "ko": "아니에요, 괜찮아요"
+  },
+  {
+   "de": "ich warte so lange",
+   "easy": "Ich bleibe hier, bis Sie fertig sind",
+   "ko": "그동안 기다릴게요"
+  }
+ ],
+ "dropped": [
+  "hübsch",
+  "schwanger",
+  "klauen",
+  "Kripo",
+  "Fuck",
+  "teuer",
+  "Wein"
+ ],
+ "words": [
+  "hübsch",
+  "schwanger",
+  "schuld",
+  "tatsächlich",
+  "klauen",
+  "Kripo",
+  "Situation",
+  "bestellen",
+  "Fuck",
+  "Fisch",
+  "Ärger",
+  "teuer",
+  "Wein",
+  "bereits"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "es": "Der Nächste, bitte! Was kann ich für Sie tun?",
+   "ko": "다음 분 오세요! 무슨 일로 오셨어요?",
+   "emotion": "stiff"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "es": "Guten Tag. Ich möchte mich anmelden, ich bin neu in der Stadt.",
+   "ko": "안녕하세요. 전입 신고를 하고 싶어요, 이 도시에 새로 왔거든요.",
+   "emotion": "polite"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "es": "Ausweis, Formular und die Bestätigung vom Vermieter, bitte.",
+   "ko": "신분증, 신청서, 그리고 집주인 확인서 주세요.",
+   "emotion": "stiff"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "es": "Hier sind Ausweis und Formular. Welche Bestätigung meinen Sie?",
+   "ko": "신분증이랑 신청서는 여기 있어요. 어떤 확인서 말씀이세요?",
+   "emotion": "worried"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "es": "Die vom Vermieter. Ohne die kann ich Sie tatsächlich nicht anmelden.",
+   "ko": "집주인이 써 주는 거요. 그게 없으면 정말로 신고를 받아 드릴 수가 없어요.",
+   "emotion": "stiff"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "es": "Oh nein. Ich habe bereits drei Wochen auf diesen Termin gewartet.",
+   "ko": "아, 이런. 이 예약을 벌써 삼 주나 기다렸는데요.",
+   "emotion": "sad"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "es": "Das ist eine blöde Situation, ich weiß. Sie sind nicht schuld.",
+   "ko": "곤란한 상황이죠, 알아요. 손님 잘못은 아니에요.",
+   "emotion": "gentle"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "es": "Mein Vermieter könnte sie mir sofort per Mail schicken. Geht das auch?",
+   "ko": "집주인이 메일로 바로 보내 줄 수 있을 거예요. 그것도 되나요?",
+   "emotion": "worried"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "es": "Eigentlich mache ich jetzt Mittagspause.",
+   "ko": "원래 저는 지금 점심시간인데요.",
+   "emotion": "stiff"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "es": "Verstehe. Dann will ich Ihnen keinen Ärger machen.",
+   "ko": "알겠습니다. 그럼 폐를 끼치고 싶지 않아요.",
+   "emotion": "sad"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "es": "Ach was. Rufen Sie ihn an, ich warte so lange.",
+   "ko": "아니에요. 전화해 보세요, 그동안 기다릴게요.",
+   "emotion": "gentle"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "es": "Wirklich? Und Ihr Mittagessen?",
+   "ko": "정말요? 점심은 어떡하시고요?",
+   "emotion": "surprised"
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "es": "Der Fisch in der Kantine läuft mir nicht weg.",
+   "ko": "구내식당 생선이 어디 도망가진 않아요.",
+   "emotion": "amused"
+  },
+  {
+   "num": 14,
+   "speaker": "A",
+   "es": "Vielen Dank! Ich würde Ihnen am liebsten ein Mittagessen bestellen.",
+   "ko": "정말 감사합니다! 마음 같아선 점심을 한 끼 시켜 드리고 싶어요.",
+   "emotion": "cheerful"
+  }
+ ]
+}

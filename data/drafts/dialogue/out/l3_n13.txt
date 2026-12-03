@@ -1,0 +1,21 @@
+제목: 첫 손님
+장면: Mia 가 일하는 카페에서 처음으로 주문을 받아 보기 직전이다.
+1 B: Hey {name}, bist du bereit? Gleich nimmst du deine erste Bestellung auf. / 야 {name}, 준비됐어? 곧 네 첫 주문을 받는 거야. / cheerful
+2 A: Ich bin wahnsinnig nervös. Was, wenn ich alles falsch verstehe? / 나 미치게 떨려. 다 잘못 알아들으면 어떡해? / worried
+3 B: Solange du lächelst, ist alles gut. Manche Gäste merken das gar nicht. / 웃고만 있으면 다 괜찮아. 어떤 손님들은 눈치도 못 채. / gentle
+4 A: Und wenn jemand ganz schnell spricht? / 누가 엄청 빨리 말하면? / worried
+5 B: Dann fragst du einfach nach. Ich bleibe in deiner Nähe. / 그럼 그냥 다시 물어봐. 내가 근처에 있을게. / gentle
+6 A: Okay. Oh Himmel, da setzt sich schon jemand an Tisch sieben! / 알았어. 맙소사, 벌써 누가 칠 번 테이블에 앉아! / flustered
+7 B: Schau doch mal genau hin. Den kennst du. / 잘 좀 봐 봐. 네가 아는 사람이야. / teasing
+8 A: Das ist ja Jonas! Hast du ihm etwa Bescheid gesagt? / 요나스잖아! 설마 네가 알려 준 거야? / surprised
+9 B: Vielleicht. Er wollte unbedingt dein erster Gast sein. / 아마도. 꼭 네 첫 손님이 되고 싶대. / amused
+10 A: Wie süß. Und ich weiß sogar schon, was er nimmt. / 귀엽네. 게다가 난 걔가 뭘 시킬지도 벌써 알아. / shy
+11 B: Na, was denn? / 그래, 뭔데? / teasing
+12 A: Eine Brezel und ein Glas Apfelschorle, wie immer. Ich geh dann mal! / 브레첼 하나랑 사과 탄산 주스 한 잔, 늘 그렇듯이. 그럼 나 간다! / cheerful
+표현: Was, wenn = Was passiert, wenn / ~하면 어떡해?
+표현: Dann fragst du einfach nach = Bitte die Person, es noch einmal zu sagen / 그럼 그냥 다시 물어봐
+표현: Ich bleibe in deiner Nähe = Ich bin nicht weit weg von dir / 내가 근처에 있을게
+표현: wie immer = so wie jedes Mal / 늘 그렇듯이
+받아쓰기: 5, 12
+반전: 8
+뺀 낱말: Idiot, wunderschön, Klaviermusik, Vogel, Blume, still

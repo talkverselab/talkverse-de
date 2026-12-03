@@ -1,0 +1,21 @@
+제목: 탄 그라탱의 밤
+장면: Jonas 가 요리해 주겠다고 집으로 초대한 저녁.
+1 B: Komm rein. Du bist heute mein Gast, also setz dich. / 들어와. 오늘은 네가 손님이니까 앉아. / gentle
+2 A: Danke! Hier riecht es aber komisch. Ist das normal? / 고마워! 근데 냄새가 좀 이상한데. 원래 이래? / worried
+3 B: Nein. Ich hab zu früh angefangen und dann den Ofen vergessen. / 아니. 너무 일찍 시작해 놓고 오븐을 깜빡했어. / flustered
+4 A: Oh nein. Zeig mal. Was sollte das werden? / 저런. 보여 줘. 뭐 만들려던 거야? / amused
+5 B: Ein Auflauf. Jetzt ist es eher Kohle. / 그라탱. 지금은 거의 숯이야. / sad
+6 A: Ich bin ehrlich: Das können wir nicht mehr essen. / 솔직히 말할게. 이건 못 먹겠다. / teasing
+7 B: Ich weiß. Ich hab Mist gebaut. Der Abend ist kaputt. / 알아. 내가 망쳤어. 저녁 다 망했네. / sad
+8 A: Gar nicht! Außerdem hab ich gerade etwas Neues erfahren. / 전혀! 게다가 방금 새로운 걸 하나 알았어. / cheerful
+9 B: Was denn? Dass ich nicht kochen kann? / 뭔데? 내가 요리 못한다는 거? / stiff
+10 A: Dass du für mich drei Stunden in der Küche stehst. / 네가 날 위해 세 시간이나 부엌에 서 있었다는 거. / gentle
+11 B: Hm. Dann bin ich froh, dass du da bist. Brezeln hab ich noch. / 음. 그럼 네가 와 줘서 다행이야. 브레첼은 아직 있어. / shy
+12 A: Perfekt. Brezeln, und danach bestellen wir Pizza. Bester Abend. / 완벽해. 브레첼 먹고 그다음에 피자 시키자. 최고의 저녁이야. / cheerful
+표현: Zeig mal = Lass mich das bitte sehen / 보여 줘 봐
+표현: Ich hab Mist gebaut = Ich habe einen dummen Fehler gemacht / 내가 망쳤어
+표현: Gar nicht! = Nein, überhaupt nicht! / 전혀 아니야!
+표현: Was denn? = Was meinst du genau? / 뭔데?
+받아쓰기: 7, 11
+반전: 10
+뺀 낱말: 없음

@@ -1,0 +1,24 @@
+제목: 미뤄진 점심
+장면: 관청 창구에서 전입 신고를 하려는데 서류가 하나 모자라다.
+1 B: Der Nächste, bitte! Was kann ich für Sie tun? / 다음 분 오세요! 무슨 일로 오셨어요? / stiff
+2 A: Guten Tag. Ich möchte mich anmelden, ich bin neu in der Stadt. / 안녕하세요. 전입 신고를 하고 싶어요, 이 도시에 새로 왔거든요. / polite
+3 B: Ausweis, Formular und die Bestätigung vom Vermieter, bitte. / 신분증, 신청서, 그리고 집주인 확인서 주세요. / stiff
+4 A: Hier sind Ausweis und Formular. Welche Bestätigung meinen Sie? / 신분증이랑 신청서는 여기 있어요. 어떤 확인서 말씀이세요? / worried
+5 B: Die vom Vermieter. Ohne die kann ich Sie tatsächlich nicht anmelden. / 집주인이 써 주는 거요. 그게 없으면 정말로 신고를 받아 드릴 수가 없어요. / stiff
+6 A: Oh nein. Ich habe bereits drei Wochen auf diesen Termin gewartet. / 아, 이런. 이 예약을 벌써 삼 주나 기다렸는데요. / sad
+7 B: Das ist eine blöde Situation, ich weiß. Sie sind nicht schuld. / 곤란한 상황이죠, 알아요. 손님 잘못은 아니에요. / gentle
+8 A: Mein Vermieter könnte sie mir sofort per Mail schicken. Geht das auch? / 집주인이 메일로 바로 보내 줄 수 있을 거예요. 그것도 되나요? / worried
+9 B: Eigentlich mache ich jetzt Mittagspause. / 원래 저는 지금 점심시간인데요. / stiff
+10 A: Verstehe. Dann will ich Ihnen keinen Ärger machen. / 알겠습니다. 그럼 폐를 끼치고 싶지 않아요. / sad
+11 B: Ach was. Rufen Sie ihn an, ich warte so lange. / 아니에요. 전화해 보세요, 그동안 기다릴게요. / gentle
+12 A: Wirklich? Und Ihr Mittagessen? / 정말요? 점심은 어떡하시고요? / surprised
+13 B: Der Fisch in der Kantine läuft mir nicht weg. / 구내식당 생선이 어디 도망가진 않아요. / amused
+14 A: Vielen Dank! Ich würde Ihnen am liebsten ein Mittagessen bestellen. / 정말 감사합니다! 마음 같아선 점심을 한 끼 시켜 드리고 싶어요. / cheerful
+표현: Ich möchte mich anmelden = Ich will meinen neuen Wohnort melden / 전입 신고를 하고 싶어요
+표현: Sie sind nicht schuld = Das ist nicht Ihr Fehler / 당신 잘못이 아니에요
+표현: Geht das auch? = Ist das auch möglich? / 그것도 되나요?
+표현: Ach was = Nein, das ist kein Problem / 아니에요, 괜찮아요
+표현: ich warte so lange = Ich bleibe hier, bis Sie fertig sind / 그동안 기다릴게요
+받아쓰기: 2, 11
+반전: 11
+뺀 낱말: hübsch, schwanger, klauen, Kripo, Fuck, teuer, Wein

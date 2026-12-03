@@ -1,0 +1,169 @@
+{
+ "id": "l3_n38",
+ "level": "L3",
+ "form": "장면 회화",
+ "title": "먼저 나온 휴가",
+ "scene": "직장에서 {name} 이 휴가를 부탁하려고 Herr Wagner 의 방을 찾아간다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "Herr Wagner"
+ },
+ "register": "polite",
+ "twist": 6,
+ "dictation": [
+  1,
+  8
+ ],
+ "expressions": [
+  {
+   "de": "darf ich kurz stören?",
+   "easy": "Haben Sie einen Moment Zeit für mich?",
+   "ko": "잠깐 실례해도 될까요?"
+  },
+  {
+   "de": "Das dachte ich mir",
+   "easy": "Das habe ich schon vermutet.",
+   "ko": "그럴 줄 알았어요"
+  },
+  {
+   "de": "Dann sind wir uns ja einig",
+   "easy": "Wir haben die gleiche Meinung.",
+   "ko": "그럼 우리 생각이 같네요"
+  },
+  {
+   "de": "Gold wert",
+   "easy": "sehr wichtig und sehr gut",
+   "ko": "아주 값지다"
+  },
+  {
+   "de": "erst recht",
+   "easy": "jetzt noch mehr als vorher",
+   "ko": "더더욱"
+  }
+ ],
+ "dropped": [
+  "Willkommen",
+  "Fingerabdrück",
+  "läuten",
+  "Feind",
+  "quietschen",
+  "Ermittlung",
+  "Kohle"
+ ],
+ "words": [
+  "Willkommen",
+  "Fingerabdrück",
+  "verpassen",
+  "Gold",
+  "gegessen",
+  "Zahl",
+  "läuten",
+  "Feind",
+  "quietschen",
+  "Ermittlung",
+  "Kohle)",
+  "krieg",
+  "aufgeregt",
+  "dunkel"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "es": "Herr Wagner, darf ich kurz stören? Es geht um eine Bitte.",
+   "ko": "바그너 씨, 잠깐 실례해도 될까요? 부탁드릴 게 있어서요.",
+   "emotion": "polite"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "es": "Kommen Sie rein. Haben Sie eigentlich heute schon etwas gegessen?",
+   "ko": "들어오세요. 그런데 오늘 뭐 좀 드셨어요?",
+   "emotion": "gentle"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "es": "Ehrlich gesagt, nein. Ich wollte erst die Zahlen fertig machen.",
+   "ko": "솔직히 아니요. 숫자부터 마무리하려고 했어요.",
+   "emotion": "flustered"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "es": "Das dachte ich mir. Und gestern war bei Ihnen noch Licht, als es draußen dunkel war.",
+   "ko": "그럴 줄 알았어요. 어제도 밖이 어두워졌는데 자리에 불이 켜져 있더군요.",
+   "emotion": "worried"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "es": "Ja, es war viel zu tun. Deshalb wollte ich Sie etwas fragen.",
+   "ko": "네, 일이 많았어요. 그래서 여쭤볼 게 있는데요.",
+   "emotion": "stiff"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "es": "Moment, zuerst ich. Sie sehen müde aus. Nehmen Sie sich bitte eine Woche frei.",
+   "ko": "잠깐, 제가 먼저요. 피곤해 보여요. 일주일 쉬세요.",
+   "emotion": "gentle"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "es": "Wie bitte? Genau darum wollte ich Sie gerade bitten!",
+   "ko": "네? 제가 지금 딱 그걸 부탁드리려고 했어요!",
+   "emotion": "surprised"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "es": "Na also. Dann sind wir uns ja einig.",
+   "ko": "거봐요. 그럼 우리 생각이 같네요.",
+   "emotion": "amused"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "es": "Ich war so aufgeregt. Ich dachte, Sie sagen sicher Nein.",
+   "ko": "너무 떨렸어요. 분명히 안 된다고 하실 줄 알았거든요.",
+   "emotion": "shy"
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "es": "Warum denn? Ihre Arbeit ist Gold wert, aber nur, wenn Sie gesund bleiben.",
+   "ko": "왜요? 일을 정말 잘해 주고 있어요, 다만 건강해야 그것도 되죠.",
+   "emotion": "gentle"
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "es": "Danke. Meine Schwester heiratet nächste Woche, das möchte ich nicht verpassen.",
+   "ko": "감사합니다. 다음 주에 여동생이 결혼해서 꼭 가고 싶었어요.",
+   "emotion": "cheerful"
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "es": "Eine Hochzeit! Dann kriegen Sie die Woche erst recht.",
+   "ko": "결혼식이군요! 그럼 더더욱 쉬어야죠.",
+   "emotion": "cheerful"
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "es": "Vielen Dank. Die Kollegen wissen schon Bescheid, es ist alles vorbereitet.",
+   "ko": "정말 감사합니다. 동료들한테는 이미 말해 뒀고, 준비도 다 해 놨어요.",
+   "emotion": "polite"
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "es": "Sehr gut. Dann essen Sie jetzt etwas, und ab Montag will ich Sie hier nicht sehen.",
+   "ko": "좋아요. 이제 뭐 좀 드세요, 그리고 월요일부터는 여기서 안 보이는 겁니다.",
+   "emotion": "teasing"
+  }
+ ]
+}

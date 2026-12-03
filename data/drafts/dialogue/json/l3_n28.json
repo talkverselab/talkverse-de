@@ -1,0 +1,175 @@
+{
+ "id": "l3_n28",
+ "level": "L3",
+ "form": "장면 회화",
+ "title": "바다냐 산이냐",
+ "scene": "카페에서 쉬는 시간을 낸 Mia 와 {name} 이 긴 주말에 어디로 갈지 정한다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "Mia"
+ },
+ "register": "casual",
+ "twist": 11,
+ "dictation": [
+  3,
+  13
+ ],
+ "expressions": [
+  {
+   "de": "Genau das will ich ja",
+   "easy": "Das ist genau mein Wunsch.",
+   "ko": "내가 바라는 게 딱 그거야"
+  },
+  {
+   "de": "Warte mal",
+   "easy": "Einen Moment, ich habe eine Idee.",
+   "ko": "잠깐만"
+  },
+  {
+   "de": "Ist mir gerade erst eingefallen",
+   "easy": "Ich habe erst jetzt daran gedacht.",
+   "ko": "방금 생각났어"
+  },
+  {
+   "de": "Abgemacht",
+   "easy": "So machen wir es.",
+   "ko": "그렇게 하기로 한 거야"
+  }
+ ],
+ "dropped": [
+  "unterschreiben",
+  "Bürgermeister",
+  "Messer",
+  "Soldat"
+ ],
+ "words": [
+  "unterschreiben",
+  "ner",
+  "überraschen",
+  "stammen",
+  "Bürgermeister",
+  "angespannt",
+  "Messer",
+  "Pause",
+  "Soldat",
+  "Wochenende",
+  "seltsam",
+  "Lösung",
+  "Frühstück",
+  "einige"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "es": "So, ich hab Pause. Zeig mal, was hast du für unser langes Wochenende gefunden?",
+   "ko": "자, 나 쉬는 시간이야. 봐 봐, 긴 주말에 갈 데 뭐 찾았어?",
+   "emotion": "cheerful"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "es": "Einige Sachen. Am besten gefällt mir eine kleine Hütte in den Bergen.",
+   "ko": "몇 군데. 산속 작은 오두막이 제일 마음에 들어.",
+   "emotion": "excited"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "es": "Berge? Ich dachte, wir fahren ans Meer!",
+   "ko": "산? 난 바다 가는 줄 알았는데!",
+   "emotion": "surprised"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "es": "Ans Meer? Da liegt man doch nur herum.",
+   "ko": "바다? 거긴 누워만 있잖아.",
+   "emotion": "tsukkomi"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "es": "Genau das will ich ja. Liegen, schwimmen, nichts tun.",
+   "ko": "내가 바라는 게 딱 그거야. 눕고, 수영하고, 아무것도 안 하기.",
+   "emotion": "amused"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "es": "Und ich will wandern. Beim Wandern bin ich endlich mal nicht so angespannt.",
+   "ko": "난 걷고 싶어. 산길을 걸어야 긴장이 좀 풀리거든.",
+   "emotion": "gentle"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "es": "Hm. Jetzt haben wir ein Problem.",
+   "ko": "음. 이제 문제가 생겼네.",
+   "emotion": "worried"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "es": "Na ja. Vielleicht gibt's ja eine Lösung, mit der wir beide leben können.",
+   "ko": "글쎄. 둘 다 괜찮은 방법이 있을지도 몰라.",
+   "emotion": "neutral"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "es": "Warte mal. Meine Oma stammt aus ner kleinen Stadt an einem See.",
+   "ko": "잠깐만. 우리 할머니 고향이 호숫가 작은 도시야.",
+   "emotion": "excited"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "es": "Ein See? Und was hat das mit den Bergen zu tun?",
+   "ko": "호수? 그게 산이랑 무슨 상관이야?",
+   "emotion": "neutral"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "es": "Der See liegt mitten in den Bergen. Du wanderst, ich schwimme.",
+   "ko": "그 호수가 산 한가운데 있어. 넌 걷고, 난 수영하고.",
+   "emotion": "cheerful"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "es": "Das überrascht mich jetzt. Warum sagst du das erst jetzt?",
+   "ko": "이건 좀 놀랍네. 그걸 왜 이제야 말해?",
+   "emotion": "tsukkomi"
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "es": "Ist mir gerade erst eingefallen. Und das Frühstück bei Oma ist legendär.",
+   "ko": "방금 생각났어. 그리고 할머니네 아침밥은 전설이야.",
+   "emotion": "teasing"
+  },
+  {
+   "num": 14,
+   "speaker": "A",
+   "es": "Seltsam, plötzlich finde ich Seen total gut.",
+   "ko": "이상하네, 갑자기 호수가 엄청 좋아졌어.",
+   "emotion": "amused"
+  },
+  {
+   "num": 15,
+   "speaker": "B",
+   "es": "Dann ruf ich sie nachher an. Abgemacht?",
+   "ko": "그럼 이따가 할머니한테 전화할게. 정한 거다?",
+   "emotion": "cheerful"
+  },
+  {
+   "num": 16,
+   "speaker": "A",
+   "es": "Abgemacht. Aber einen Tag kommst du mit auf den Berg.",
+   "ko": "정한 거야. 대신 하루는 너도 산에 같이 올라가.",
+   "emotion": "teasing"
+  }
+ ]
+}

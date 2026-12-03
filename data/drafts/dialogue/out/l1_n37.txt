@@ -1,0 +1,18 @@
+제목: 첫 월급의 쓸모
+장면: 일자리를 구했다는 소식을 Jonas 에게 알리고, 첫 월급으로 뭘 살지 말해 준다.
+1 A: Jonas! Eben hat mein Telefon geklingelt. Rate mal! / 요나스! 방금 내 전화가 울렸어. 맞혀 봐! / excited
+2 B: Der Job? / 일자리? / surprised
+3 A: Ja! Ich hab ihn! Die Suche ist endlich vorbei. / 응! 됐어! 구직이 드디어 끝났어. / excited
+4 B: Stark. Darauf habe ich gewartet. / 멋지다. 그 소식 기다렸어. / gentle
+5 A: Ich bekomme sogar einen eigenen Schreibtisch. / 내 책상까지 따로 생겨. / cheerful
+6 B: Und was kaufst du vom ersten Gehalt? / 그럼 첫 월급으로 뭐 살 거야? / neutral
+7 A: Brezeln. Eine ganze Tüte, nur für dich. / 브레첼. 한 봉지 가득, 오직 널 위해서. / gentle
+8 B: Bester Plan. Ich bin stolz auf dich. / 최고의 계획이네. 네가 자랑스러워. / shy
+표현: Rate mal = Was glaubst du, was passiert ist? / 맞혀 봐
+표현: Ich hab ihn = Ich habe den Job bekommen / 됐어, 내가 따냈어
+표현: endlich vorbei = nach langer Zeit zu Ende / 드디어 끝난
+표현: Darauf habe ich gewartet = Das wollte ich schon lange hören / 그 소식 기다렸어
+표현: Ich bin stolz auf dich = Du hast das toll gemacht / 네가 자랑스러워
+받아쓰기: 3, 8
+반전: 7
+뺀 낱말: ned

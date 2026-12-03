@@ -1,0 +1,21 @@
+제목: 표 한 장 더
+장면: 새벽 첫 기차를 타러 가는 길, Mia 가 역까지 배웅을 나온다.
+1 B: Fünf Uhr morgens. Für dich steh ich sogar so früh auf. / 새벽 다섯 시. 널 위해서라면 이렇게 일찍도 일어나네. / teasing
+2 A: Danke, dass du mich zum Bahnhof bringst. Meine Füße schlafen noch. / 역까지 데려다줘서 고마워. 내 발은 아직 자고 있어. / gentle
+3 B: Musst du wirklich drei Tage weg? Ohne mich? / 진짜 사흘이나 가야 해? 나 없이? / sad
+4 A: Ich besuche nur meine Tante. Ich bin schnell wieder da. / 이모 댁에 다녀오는 것뿐이야. 금방 돌아올게. / gentle
+5 B: Drei Tage sind lang. Wer tanzt dann mit mir in der Küche? / 사흘은 길어. 그럼 누가 나랑 부엌에서 춤춰? / sad
+6 A: Mach es mir nicht so schwer. Du brichst mir das Herz. / 자꾸 그러지 마. 마음 아프잖아. / sad
+7 B: Der Automat da funktioniert übrigens wieder. Ich hab ihn gerade getestet. / 참, 저 발매기 다시 되더라. 방금 써 봤어. / teasing
+8 A: Warum testest du den Automaten? Ich hab doch schon ein Ticket. / 발매기를 왜 써 봐? 나 표 이미 있는데. / surprised
+9 B: Du schon. Aber was verstecke ich wohl hinter meinem Rücken? / 너는 있지. 근데 내가 등 뒤에 뭘 숨기고 있을까? / teasing
+10 A: Echt? Ein zweites Ticket? Du kommst mit? / 진짜? 표 한 장 더? 너도 같이 가? / excited
+11 B: Ich hab frei bekommen. Deine Tante mag doch Musik, oder? / 휴가 받았어. 너희 이모 음악 좋아하시지? / cheerful
+12 A: Sie wird dich lieben. Komm, unser Zug fährt gleich! / 널 엄청 좋아하실 거야. 가자, 우리 기차 곧 출발해! / excited
+표현: Ich bin schnell wieder da = Ich komme bald zurück / 금방 돌아올게
+표현: Mach es mir nicht so schwer = Bitte mach mich nicht noch trauriger / 날 더 힘들게 하지 마
+표현: Du kommst mit? = Fährst du zusammen mit mir? / 너도 같이 가?
+표현: Ich hab frei bekommen = Ich muss in diesen Tagen nicht arbeiten / 휴가 받았어
+받아쓰기: 4, 6
+반전: 10
+뺀 낱말: 없음

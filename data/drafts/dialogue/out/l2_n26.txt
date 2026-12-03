@@ -1,0 +1,21 @@
+제목: 놓쳐서 다행
+장면: 막차를 놓치고 Jonas 와 밤길을 걸어서 돌아간다.
+1 A: Da fährt er. Unser letzter Zug. Na super. / 저기 간다. 우리 막차. 아주 잘됐네. / annoyed
+2 B: Zu Fuß sind es nur vierzig Minuten. Komm. / 걸어가면 사십 분밖에 안 걸려. 가자. / gentle
+3 A: Vierzig? Puh. Hat hier noch irgendwas offen? / 사십 분? 휴. 여기 아직 문 연 데 있어? / worried
+4 B: Der Kiosk an der Ecke. Da gibt es übrigens gute Brezeln. / 모퉁이 매점. 참고로 거기 브레첼 맛있어. / cheerful
+5 A: Natürlich weißt du das. Kennst du jeden Ort mit Brezeln? / 당연히 네가 알지. 브레첼 파는 데는 다 알아? / teasing
+6 B: Fast jeden. Hier in der Straße hab ich als Kind gewohnt. / 거의 다. 어릴 때 이 거리에 살았어. / gentle
+7 A: Wirklich? Das hast du mir nie erzählt! / 정말? 그런 얘기 한 번도 안 했잖아! / surprised
+8 B: Da oben, das Fenster. Dort hab ich mein erstes Buch gelesen. / 저 위, 저 창문. 저기서 내 첫 책을 읽었어. / gentle
+9 A: Heute lerne ich dich ganz neu kennen. / 오늘 널 완전히 새로 알게 되네. / gentle
+10 B: Ich hab nämlich überlegt, ob ich dir das mal zeige. / 사실 이걸 너한테 보여 줄까 생각하고 있었거든. / shy
+11 A: Dann bin ich froh, dass wir den Zug verpasst haben. / 그럼 기차 놓친 게 다행이다. / cheerful
+12 B: Ich auch. Vielleicht beginnt hier ja etwas Neues. / 나도. 어쩌면 여기서 뭔가 새로 시작될지도. / shy
+표현: Na super = Das ist ja gar nicht gut (man meint das Gegenteil) / 아주 잘됐네(반어)
+표현: Zu Fuß = ohne Bus und Bahn, man geht selbst / 걸어서
+표현: Das hast du mir nie erzählt! = Davon hast du noch nie gesprochen! / 그런 얘기 한 번도 안 했잖아!
+표현: den Zug verpasst = wir waren zu spät für den Zug / 기차를 놓쳤다
+받아쓰기: 2, 11
+반전: 11
+뺀 낱말: Anwalt

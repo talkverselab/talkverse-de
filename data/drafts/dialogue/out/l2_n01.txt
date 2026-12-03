@@ -1,0 +1,19 @@
+제목: 세 시간의 이유
+장면: 카페 마감 뒤, Mia 가 오늘 왜 그렇게 오래 앉아 있었는지 문자로 묻는다.
+1 B: Sag mal, du warst heute drei Stunden bei uns im Café. / 있잖아, 너 오늘 우리 카페에 세 시간이나 있었어. / teasing
+2 A: Echt, so lange? Ich hab nur einen Kaffee für drei Euro bestellt. / 진짜 그렇게 오래? 3유로짜리 커피 한 잔밖에 안 시켰는데. / flustered
+3 B: Eben! Und du hast alle fünf Minuten zur Theke geschaut. / 그러니까! 그리고 오 분마다 카운터 쪽을 봤잖아. / amused
+4 A: Na ja, zu Hause sitze ich halt nicht gern alleine. / 뭐, 집에 혼자 앉아 있는 게 싫어서 그렇지. / shy
+5 B: Seit einem Monat kommst du jeden Tag. Ist das der einzige Grund? / 한 달째 매일 오잖아. 이유가 그것뿐이야? / teasing
+6 A: Ist das schlimm? Soll ich lieber woanders hingehen? / 그게 안 좋아? 다른 데로 갈까? / worried
+7 B: Quatsch! Mein Chef schreit nur, wenn jemand nichts bestellt. / 무슨 소리! 사장님은 아무것도 안 시킬 때만 소리 질러. / amused
+8 A: Okay, ehrlich: Der Kaffee ist mir egal. Ich komme wegen dir. / 좋아, 솔직히 말할게. 커피는 상관없어. 너 때문에 가는 거야. / shy
+9 B: Das hab ich gehofft. Dein Blick lässt mich nämlich auch nicht los. / 그러길 바랐어. 나도 네 눈빛이 자꾸 생각나거든. / shy
+10 A: Dann komm ich morgen wieder. Aber diesmal bleib ich bis zum Schluss. / 그럼 내일 또 갈게. 근데 이번엔 마감까지 있을 거야. / cheerful
+표현: Sag mal = Ich möchte dich etwas fragen / 있잖아, 저기
+표현: Ist das schlimm? = Ist das ein Problem? / 그게 안 좋아?
+표현: ist mir egal = das ist für mich nicht wichtig / 난 상관없어
+표현: Ich komme wegen dir = Du bist der Grund, warum ich komme / 너 때문에 오는 거야
+받아쓰기: 6, 8
+반전: 8
+뺀 낱말: Arzt

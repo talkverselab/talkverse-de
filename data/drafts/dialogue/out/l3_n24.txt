@@ -1,0 +1,24 @@
+제목: 발표 주제는 너
+장면: 독일어 수업이 끝난 복도에서 Lena 가 {name} 에게 금요일 발표 과제를 알려 준다.
+1 B: {name}, warte mal! Hast du die Aufgabe für Freitag schon gelesen? / {name}, 잠깐만! 금요일 과제 읽어 봤어? / cheerful
+2 A: Nur kurz. Wir sollen zu zweit etwas vor der Klasse vorstellen, oder? / 대충만. 둘이서 반 앞에서 뭘 발표하는 거지? / neutral
+3 B: Genau. Und Achtung, jetzt kommt's: Das Thema ist der Partner. / 맞아. 근데 잘 들어, 이게 핵심이야. 주제가 짝이야. / teasing
+4 A: Moment. Heißt das, ich halte einen Vortrag über dich? / 잠깐. 그럼 내가 너에 대해 발표한다는 거야? / surprised
+5 B: Und ich über dich. Wir hatten leider keine Wahl. / 나는 너에 대해서. 아쉽지만 선택권이 없었어. / amused
+6 A: Na super. Was soll ich denn über dich erzählen? / 참 잘됐네. 너에 대해 뭘 말하라는 거야? / flustered
+7 B: Die Wahrheit. Ich komme nie zu spät und fahre bei jedem Wetter Rad. / 사실대로. 난 절대 안 늦고 날씨가 어떻든 자전거 탄다고. / stiff
+8 A: Und dass du mal mit dem Rad bis ans Meer gefahren bist. / 그리고 자전거로 바다까지 간 적 있다는 것도. / teasing
+9 B: Stimmt. Nachdem ich angekommen war, hab ich zwei Tage nur geschlafen. / 맞아. 도착하고 나서 이틀 동안 잠만 잤지. / amused
+10 A: Das kommt rein. Und was erzählst du über mich? / 그거 넣는다. 넌 나에 대해 뭐라고 할 건데? / worried
+11 B: Dass du auf jeder Party zuerst das Essen suchst. / 파티만 가면 먹을 것부터 찾는다고. / teasing
+12 A: Lena! Das kannst du doch nicht sagen! / 레나! 그런 걸 말하면 어떡해! / shout
+13 B: Keine Sorge. Ich sag auch, dass du der netteste Mensch im Kurs bist. / 걱정 마. 네가 우리 반에서 제일 착한 사람이라는 말도 할 거야. / gentle
+14 A: Okay, jetzt hab ich fast Angst vor Freitag. Aber danke. / 그래, 이제 금요일이 좀 무섭다. 그래도 고마워. / shy
+표현: zu zweit = mit zwei Personen zusammen / 둘이서
+표현: jetzt kommt's = Jetzt sage ich das Wichtigste. / 이제부터가 진짜야
+표현: keine Wahl = keine andere Möglichkeit / 선택의 여지가 없음
+표현: Das kommt rein = Das nehmen wir in den Vortrag. / 그거 넣자
+표현: Keine Sorge = Du musst keine Angst haben. / 걱정 마
+받아쓰기: 4, 13
+반전: 13
+뺀 낱말: schluchzen, Schloss, entfernt, leiden, bieten, weiße

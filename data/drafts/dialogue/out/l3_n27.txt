@@ -1,0 +1,24 @@
+제목: 소포와 사과 케이크
+장면: 이웃 Frau Becker 가 {name} 이 대신 받아 둔 소포를 찾으러 문 앞에 왔다.
+1 B: Guten Abend! Ich habe gehört, Sie haben mein Paket angenommen. / 안녕하세요! 제 소포를 받아 주셨다고 들었어요. / polite
+2 A: Guten Abend, Frau Becker. Ja, einen Moment, es steht hier im Flur. / 안녕하세요, 베커 부인. 네, 잠시만요, 여기 현관에 있어요. / cheerful
+3 B: Das ist wirklich nett. Der Bote wartet ja nie, das macht mich jedes Mal wütend. / 정말 고마워요. 배달원이 기다려 주질 않아서 매번 화가 나요. / annoyed
+4 A: Das kenne ich. Vorsicht, es ist schwer wie ein Koffer. Was ist denn da drin? / 저도 알아요. 조심하세요, 여행 가방만큼 무거워요. 안에 뭐가 들었어요? / amused
+5 B: Eine Maschine, mit der man Nudeln machen kann. Das war ein alter Wunsch von mir. / 국수 만드는 기계예요. 오래전부터 갖고 싶었거든요. / shy
+6 A: Wie schön! Soll ich Ihnen das Paket nach oben tragen? / 멋지네요! 소포를 위층까지 들어다 드릴까요? / gentle
+7 B: Das würden Sie tun? Dann habe ich aber auch etwas für Sie. / 그래 주시겠어요? 그럼 저도 드릴 게 있어요. / surprised
+8 A: Für mich? Das wäre doch nicht nötig gewesen. / 저한테요? 안 그러셔도 되는데요. / flustered
+9 B: Doch, doch. Ein Stück Apfelkuchen, heute Nachmittag gebacken. / 아니에요. 사과 케이크 한 조각이에요, 오늘 오후에 구웠어요. / cheerful
+10 A: Der riecht ja wunderbar. Verraten Sie mir das Rezept? / 냄새가 정말 좋네요. 만드는 법 알려 주실래요? / excited
+11 B: Nein, das bleibt mein Geheimnis. Aber ich habe eine bessere Idee. / 아니요, 그건 제 비밀이에요. 대신 더 좋은 생각이 있어요. / teasing
+12 A: Ach ja? Was meinen Sie? / 그래요? 어떤 건데요? / amused
+13 B: Kommen Sie am Sonntag zum Essen. Dann probieren wir die neue Maschine zusammen aus. / 일요일에 식사하러 오세요. 새 기계를 같이 써 봐요. / gentle
+14 A: Sehr gern, das ist mir eine Ehre! Ich bringe dann den Nachtisch mit. / 좋죠, 영광이에요! 그럼 디저트는 제가 가져갈게요. / cheerful
+표현: Was ist denn da drin? = Was liegt in dem Paket? / 안에 뭐가 들었어요?
+표현: Das würden Sie tun? = Wollen Sie mir wirklich helfen? / 그래 주시겠어요?
+표현: Das wäre doch nicht nötig gewesen = Sie mussten mir nichts schenken. / 안 그러셔도 되는데요
+표현: das bleibt mein Geheimnis = Das sage ich niemandem. / 그건 비밀이에요
+표현: das ist mir eine Ehre = Ich freue mich sehr über die Einladung. / 영광이에요
+받아쓰기: 8, 11
+반전: 13
+뺀 낱말: Tat, Hintergrund, Jubel, Video, Beruf, enden, Medikament

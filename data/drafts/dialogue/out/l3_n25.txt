@@ -1,0 +1,24 @@
+제목: 너무 예쁜 서명
+장면: 은행 창구에서 {name} 이 처음으로 계좌를 만든다.
+1 B: Guten Tag! Was kann ich für Sie tun? / 안녕하세요! 무엇을 도와드릴까요? / polite
+2 A: Guten Tag. Ich würde gern ein Konto eröffnen. / 안녕하세요. 계좌를 만들고 싶은데요. / polite
+3 B: Sehr gern. Haben Sie Ihren Ausweis und die Anmeldung dabei? / 네, 좋습니다. 신분증이랑 전입신고서 가져오셨어요? / neutral
+4 A: Ja, eine Sekunde. Ich habe mir extra eine Liste gemacht. / 네, 잠시만요. 일부러 목록까지 만들어 왔어요. / cheerful
+5 B: Großartig, das ist ja alles komplett. Das würde ich gern öfter sehen. / 훌륭하네요, 하나도 안 빠졌어요. 이런 분을 더 자주 봤으면 좋겠어요. / amused
+6 A: Ich wollte einfach nicht zweimal kommen müssen. / 그냥 두 번 오기 싫어서요. / shy
+7 B: Verständlich. Dann bitte hier unten noch unterschreiben. / 그럴 만하죠. 그럼 여기 아래에 서명만 해 주세요. / polite
+8 A: So, fertig. Ich habe ganz langsam und ordentlich geschrieben. / 자, 다 했어요. 아주 천천히 또박또박 썼어요. / cheerful
+9 B: Oh. Das ist wunderschön, aber Sie haben Ihren Namen in Druckbuchstaben geschrieben. / 아. 정말 예쁜데요, 이름을 정자체로 쓰셨네요. / surprised
+10 A: Ist das falsch? Oben stand doch: Bitte in Druckbuchstaben. / 틀렸나요? 위에는 정자체로 쓰라고 돼 있었는데요. / flustered
+11 B: Oben ja. Hier unten brauche ich aber statt Druckbuchstaben Ihre richtige Unterschrift. / 위에는 그렇죠. 그런데 여기 아래에는 정자체 말고 진짜 서명이 필요해요. / gentle
+12 A: Ach so! Wie peinlich. Kann ich ein neues Formular bekommen? / 아, 그렇군요! 창피하네요. 새 양식 하나 받을 수 있을까요? / flustered
+13 B: Natürlich. Und geben Sie nicht auf, beim zweiten Mal klappt es immer. / 물론이죠. 포기하지 마세요, 두 번째에는 늘 잘되니까요. / teasing
+14 A: Danke. Diesmal schreibe ich so schnell, dass es niemand lesen kann. / 고맙습니다. 이번엔 아무도 못 읽게 빨리 쓸게요. / amused
+표현: Was kann ich für Sie tun? = Wie kann ich Ihnen helfen? / 무엇을 도와드릴까요?
+표현: Ich würde gern ein Konto eröffnen = Ich möchte ein neues Konto haben. / 계좌를 만들고 싶어요
+표현: eine Sekunde = Bitte warten Sie ganz kurz. / 잠시만요
+표현: Wie peinlich = Das ist mir unangenehm. / 창피하네요
+표현: beim zweiten Mal klappt es = Der zweite Versuch funktioniert. / 두 번째에는 잘된다
+받아쓰기: 2, 12
+반전: 9
+뺀 낱말: entdecken, nachher, spinnen, flüstern, Anzeige, Freude, Schrei

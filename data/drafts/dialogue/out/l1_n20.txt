@@ -1,0 +1,17 @@
+제목: 문 앞의 차
+장면: 아파서 누워 있는데 Mia 가 안부를 묻더니 당장 문 앞에 나가 보라고 한다.
+1 B: Na, wie geht's dir? Immer noch krank? / 좀 어때? 아직도 아파? / worried
+2 A: Ja. Ich liege im Bett. Niemand ist da. / 응. 침대에 누워 있어. 아무도 없어. / sad
+3 B: Dann geh mal sofort zur Tür. / 그럼 지금 바로 문 앞에 가 봐. / teasing
+4 A: Wieso? Hat es geklingelt? Ich hab nichts gehört. / 왜? 초인종 울렸어? 아무 소리도 못 들었는데. / surprised
+5 B: Ich war nicht laut. Schau einfach nach! / 내가 조용히 했거든. 그냥 가서 봐! / amused
+6 A: Da steht Tee! Und ein Zettel mit meinem Namen. / 차가 놓여 있네! 내 이름이 적힌 쪽지도. / surprised
+7 B: Trink ihn warm und bleib ruhig im Bett. / 따뜻할 때 마시고 그냥 침대에 있어. / gentle
+8 A: Danke, Mia. Nächstes Mal koche ich für dich. / 고마워, 미아. 다음엔 내가 요리해 줄게. / shy
+표현: wie geht's dir? = Fühlst du dich gut oder schlecht? / 좀 어때?
+표현: Immer noch krank? = Bist du noch nicht gesund? / 아직도 아파?
+표현: Schau einfach nach = Geh hin und sieh es dir an / 그냥 가서 봐
+표현: Nächstes Mal = Wenn es wieder so ist / 다음엔
+받아쓰기: 1, 8
+반전: 6
+뺀 낱말: 없음

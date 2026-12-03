@@ -1,0 +1,19 @@
+제목: 대신 보낼 뻔
+장면: 고백을 할까 말까, Lena 와 채팅으로 고민한다.
+1 A: Lena, soll ich es sagen oder nicht? Ich werde noch krank davon. / 레나, 말할까 말까? 이러다 병나겠어. / worried
+2 B: Sag es. Sei ehrlich, das ist immer besser. / 말해. 솔직한 게 언제나 나아. / neutral
+3 A: Aber mein Herz klopft schon, wenn ich nur das Handy sehe. / 근데 휴대폰만 봐도 심장이 뛰어. / flustered
+4 B: Du bist stark genug. Oder gib mir einfach die Nummer. / 넌 충분히 강해. 아니면 그냥 나한테 번호 줘. / teasing
+5 A: Wozu brauchst du die Nummer? / 번호는 뭐 하게? / surprised
+6 B: Ich schreib für dich. Ich hab den Text schon fertig. / 내가 대신 보낼게. 문자 벌써 다 써 놨어. / cheerful
+7 A: Bist du völlig verrückt? Lösch das sofort! / 너 완전 미쳤어? 당장 지워! / shout
+8 B: Ruhig. Ich hab noch nichts geschickt. Ich wollte dich nur retten. / 진정해. 아직 안 보냈어. 널 구해 주려던 것뿐이야. / amused
+9 A: Okay, okay. Ich mach es selbst. Heute Abend, ganz sicher. / 알았어, 알았어. 내가 직접 할게. 오늘 저녁에, 꼭. / stiff
+10 B: Gut. Und wenn es klappt, bezahlst du mir ein Eis. / 좋아. 잘되면 나한테 아이스크림 사. / teasing
+표현: Sei ehrlich = Sag, was du wirklich denkst / 솔직해져
+표현: Bist du völlig verrückt? = Das ist doch eine ganz dumme Idee! / 너 완전 미쳤어?
+표현: Ich mach es selbst = Ich brauche dabei keine Hilfe / 내가 직접 할게
+표현: wenn es klappt = wenn es gut geht / 잘되면
+받아쓰기: 2, 9
+반전: 6
+뺀 낱말: Täter

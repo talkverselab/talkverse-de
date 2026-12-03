@@ -1,0 +1,19 @@
+제목: 레나는 다 알아
+장면: 밤늦게 Lena 에게 좋아하는 사람이 생긴 것 같다고 채팅한다.
+1 A: Lena, bist du noch wach? Ich glaub, ich hab ein Problem. / 레나, 아직 안 자? 나 문제가 생긴 것 같아. / worried
+2 B: Es ist halb zwölf. Aber gut, was ist los? / 지금 열한 시 반이야. 그래, 무슨 일인데? / annoyed
+3 A: Ich denke seit vier Tagen nur an eine Person. / 나흘째 한 사람 생각만 나. / shy
+4 B: Aha. Und was sagt dein Herz? / 아하. 그래서 네 마음은 뭐래? / teasing
+5 A: Es klopft irgendwie zu schnell. Eigentlich gar nicht mein Typ! / 왠지 너무 빨리 뛰어. 원래 전혀 내 타입이 아닌데! / flustered
+6 B: Lass mich raten: Die Person sitzt im Kurs immer neben dir. / 맞혀 볼까. 수업에서 늘 네 옆에 앉는 사람이지. / teasing
+7 A: Woher weißt du das? Ich hab nie darüber gesprochen! / 어떻게 알아? 한 번도 그 얘기 안 했는데! / surprised
+8 B: Du redest seit Wochen von nichts anderem. Ich wusste es längst. / 너 몇 주째 그 얘기만 해. 난 진작 알았어. / amused
+9 A: Und was mach ich jetzt? Ich muss ständig daran denken. / 그럼 이제 어떡해? 자꾸 그 생각만 나. / worried
+10 B: Hör auf zu stöhnen und schreib einfach Hallo. Jetzt. / 끙끙대지 말고 그냥 안녕이라고 보내. 지금. / tsukkomi
+표현: was ist los? = was ist passiert? / 무슨 일이야?
+표현: Lass mich raten = Ich glaube, ich weiß es schon / 내가 맞혀 볼게
+표현: nicht mein Typ = so eine Person gefällt mir sonst nicht / 내 타입이 아니야
+표현: Ich wusste es längst = Das war mir schon lange klar / 난 진작 알고 있었어
+받아쓰기: 2, 8
+반전: 8
+뺀 낱말: 없음

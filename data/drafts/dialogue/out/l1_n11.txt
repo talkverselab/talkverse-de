@@ -1,0 +1,17 @@
+제목: 오늘의 낱말
+장면: 언어교류 앱에서 오늘 배운 낱말을 하나씩 주고받는데, Lena 가 고른 낱말이 고백처럼 들린다.
+1 B: Dein Wort für heute, {name}? / {name}, 오늘의 낱말은? / cheerful
+2 A: Mein Wort ist rausgehen. Morgen gehe ich raus! / 내 낱말은 밖에 나가다야. 내일은 밖에 나갈 거야! / cheerful
+3 B: Gut! Meins ist schwerer: zusammengehören. / 좋아! 내 건 더 어려워. 서로 짝이다. / neutral
+4 A: Darf ich fragen, was das heißt? / 그게 무슨 뜻인지 물어봐도 돼? / polite
+5 B: Zwei Dinge gehören zusammen. Wie wir zwei wohl. / 두 가지가 서로 짝이라는 거야. 아마 우리 둘처럼. / shy
+6 A: Moment. Meinst du das ernst? / 잠깐. 그거 진심이야? / flustered
+7 B: Frag nicht so viel. Schreib einfach zurück! / 너무 많이 묻지 마. 그냥 답장이나 해! / tsukkomi
+8 A: Okay. Mein neues Lieblingswort: zusammengehören. / 알았어. 내가 새로 제일 좋아하는 낱말은 서로 짝이다야. / shy
+표현: Darf ich fragen = Ich möchte gern etwas wissen / 물어봐도 돼?
+표현: was das heißt = was dieses Wort bedeutet / 그게 무슨 뜻인지
+표현: Meinst du das ernst? = Ist das kein Spaß? / 그거 진심이야?
+표현: Schreib einfach zurück = Antworte mir doch einfach / 그냥 답장해
+받아쓰기: 4, 5
+반전: 5
+뺀 낱말: 없음

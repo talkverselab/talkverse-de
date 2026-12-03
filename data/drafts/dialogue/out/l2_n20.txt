@@ -1,0 +1,21 @@
+제목: 고작 일주일
+장면: Mia 가 멀리 떠나기 전날 밤의 채팅.
+1 A: Morgen fliegst du also wirklich. Ich kann es kaum glauben. / 내일 진짜 떠나는구나. 믿기지가 않아. / sad
+2 B: Ja, um sechs bin ich schon unterwegs zum Flughafen. / 응, 여섯 시면 벌써 공항 가는 길이야. / neutral
+3 A: Ich wollte dich bringen, aber ich hab morgen früh einen Termin. / 데려다주고 싶었는데 내일 아침에 약속이 있어. / sad
+4 B: Kein Problem. Wir sagen einfach jetzt Tschüs. / 괜찮아. 그냥 지금 인사하자. / gentle
+5 A: Das klingt so traurig. Ohne dich ist die Stadt leer. / 그 말 너무 슬프다. 너 없으면 이 도시가 텅 비어. / sad
+6 B: Moment. Wie lange bin ich denn weg, was denkst du? / 잠깐. 내가 얼마나 가 있는다고 생각하는 거야? / surprised
+7 A: Na ja, etwa ein Jahr? Du hast gesagt: weit weg. / 음, 일 년쯤? 멀리 간다고 했잖아. / worried
+8 B: Ein Jahr? Ich bin eine Woche bei meiner Oma! / 일 년? 나 할머니 댁에 일주일 가는 거야! / amused
+9 A: Was? Nur eine Woche? Ich hab fast geweint! / 뭐? 겨우 일주일? 나 울 뻔했잖아! / flustered
+10 B: Sie kommt aus dem Krankenhaus. Und jemand muss ihr Pferd füttern. / 할머니가 퇴원하시거든. 그리고 누가 말 밥도 줘야 해. / gentle
+11 A: Okay, das ist süß. Sieben Tage sind viel weniger schlimm. / 그래, 그건 귀엽네. 칠 일이면 훨씬 덜 힘들지. / amused
+12 B: Trotzdem schön, dass du mich so vermisst. Ich schick dir Fotos. / 그래도 날 그렇게 보고 싶어 해 줘서 좋다. 사진 보낼게. / shy
+표현: Ich kann es kaum glauben = Es ist für mich schwer zu glauben / 믿기지가 않아
+표현: Kein Problem = Das ist okay für mich / 괜찮아
+표현: was denkst du? = was ist deine Idee dazu? / 넌 어떻게 생각해?
+표현: Ich hab fast geweint = Ich war so traurig, die Tränen waren schon nah / 울 뻔했어
+받아쓰기: 1, 9
+반전: 8
+뺀 낱말: Spur

@@ -1,0 +1,169 @@
+{
+ "id": "l3_n23",
+ "level": "L3",
+ "form": "장면 회화",
+ "title": "노란 스웨터",
+ "scene": "옷가게에서 {name} 이 작은 스웨터를 큰 치수로 바꾸려는데 노란색만 남아 있다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "옷가게 점원"
+ },
+ "register": "polite",
+ "twist": 11,
+ "dictation": [
+  1,
+  11
+ ],
+ "expressions": [
+  {
+   "de": "Er ist mir zu klein",
+   "easy": "Ich brauche eine größere Größe.",
+   "ko": "저한테 너무 작아요"
+  },
+  {
+   "de": "Das macht nichts",
+   "easy": "Das ist kein Problem.",
+   "ko": "괜찮아요"
+  },
+  {
+   "de": "anprobieren kostet ja nichts",
+   "easy": "Man kann es ohne Risiko versuchen.",
+   "ko": "입어 보는 건 공짜니까요"
+  },
+  {
+   "de": "Das gibt's doch nicht",
+   "easy": "Das kann ich kaum glauben.",
+   "ko": "이럴 수가"
+  },
+  {
+   "de": "steht mir ja richtig gut",
+   "easy": "sieht an mir sehr schön aus",
+   "ko": "나한테 정말 잘 어울린다"
+  }
+ ],
+ "dropped": [
+  "Gefahr",
+  "Ziel",
+  "Team",
+  "untersuchen",
+  "Antwort",
+  "verbieten",
+  "riechen"
+ ],
+ "words": [
+  "erlauben",
+  "Gefahr",
+  "Papier",
+  "Ziel",
+  "schrecklich",
+  "Team",
+  "untersuchen",
+  "Verdacht",
+  "Antwort",
+  "verbieten",
+  "ganze",
+  "rechts",
+  "riechen",
+  "Preis"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "es": "Entschuldigung, ich würde gern diesen Pullover umtauschen. Er ist mir zu klein.",
+   "ko": "저기요, 이 스웨터를 바꾸고 싶은데요. 저한테 너무 작아요.",
+   "emotion": "polite"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "es": "Kein Problem. Haben Sie den Kassenzettel noch?",
+   "ko": "그럼요. 영수증 아직 갖고 계세요?",
+   "emotion": "polite"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "es": "Ja, hier. Das Papier ist leider etwas zerknittert.",
+   "ko": "네, 여기요. 종이가 좀 구겨졌네요.",
+   "emotion": "flustered"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "es": "Das macht nichts. Eine Nummer größer haben wir, aber nur noch in Gelb.",
+   "ko": "괜찮아요. 한 치수 큰 게 있긴 한데 노란색만 남았어요.",
+   "emotion": "neutral"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "es": "Gelb? Oh nein. In Gelb sehe ich schrecklich aus, das sagt meine ganze Familie.",
+   "ko": "노란색요? 아, 안 돼요. 노란색 입으면 끔찍하대요, 가족들이 다 그래요.",
+   "emotion": "worried"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "es": "Wenn Sie erlauben: Probieren Sie ihn doch einfach mal an. Die Kabinen sind hinten rechts.",
+   "ko": "실례지만 그냥 한번 입어 보세요. 탈의실은 뒤쪽 오른편이에요.",
+   "emotion": "cheerful"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "es": "Na gut, anprobieren kostet ja nichts.",
+   "ko": "그래요, 입어 보는 데 돈 드는 건 아니니까요.",
+   "emotion": "neutral"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "es": "Und? Passt er?",
+   "ko": "어때요? 맞아요?",
+   "emotion": "cheerful"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "es": "Ja, die Größe passt genau. Aber Moment mal.",
+   "ko": "네, 치수는 딱 맞아요. 그런데 잠깐만요.",
+   "emotion": "stiff"
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "es": "Na, was sagt der Spiegel?",
+   "ko": "자, 거울이 뭐래요?",
+   "emotion": "teasing"
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "es": "Das gibt's doch nicht. Die Farbe steht mir ja richtig gut!",
+   "ko": "이럴 수가. 이 색 저한테 진짜 잘 어울리네요!",
+   "emotion": "surprised"
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "es": "Sehen Sie? Ich hatte da gleich so einen Verdacht.",
+   "ko": "보세요. 제가 처음부터 그럴 것 같더라고요.",
+   "emotion": "amused"
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "es": "Dann nehme ich ihn. Bleibt der Preis gleich?",
+   "ko": "그럼 이걸로 할게요. 가격은 그대로예요?",
+   "emotion": "polite"
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "es": "Ja, der Preis bleibt gleich. Viel Freude damit, und tragen Sie ihn ruhig oft!",
+   "ko": "네, 가격은 같아요. 예쁘게 입으세요, 자주 입으셔도 돼요!",
+   "emotion": "cheerful"
+  }
+ ]
+}

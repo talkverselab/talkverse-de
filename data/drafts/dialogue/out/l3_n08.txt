@@ -1,0 +1,24 @@
+제목: 한밤의 기타
+장면: 아침 계단에서 이웃 Frau Becker 를 만나 어젯밤 소음 이야기를 한다.
+1 B: Guten Morgen, {name}! Vorsicht, die Stufe links ist noch nass. / 좋은 아침이에요, {name}! 조심해요, 왼쪽 계단이 아직 젖어 있어요. / gentle
+2 A: Danke, Frau Becker! Sie sehen aber müde aus. / 고맙습니다, 베커 부인! 그런데 피곤해 보이세요. / polite
+3 B: Ich habe kaum geschlafen. Haben Sie den Lärm gestern Nacht auch gehört? / 거의 못 잤어요. 어젯밤 그 소리, {name} 씨도 들었어요? / worried
+4 A: Ja, bis Mitternacht! Ich dachte, das kommt von oben. / 네, 자정까지요! 저는 위층에서 나는 줄 알았어요. / annoyed
+5 B: Es tut mir so leid. Der Lärm kam aus meiner Wohnung. / 정말 미안해요. 그 소리는 우리 집에서 난 거예요. / flustered
+6 A: Von Ihnen? Das kann ich mir gar nicht vorstellen. / 부인 댁에서요? 전혀 상상이 안 되는데요. / surprised
+7 B: Mein Enkel ist zu Besuch und hat bis spät Gitarre geübt. / 손자가 놀러 와서 늦게까지 기타 연습을 했어요. / shy
+8 A: Ach so! Und ich wollte mich schon beschweren. / 아, 그랬군요! 저는 항의하려던 참이었어요. / amused
+9 B: Das sollten Sie auch! Mit fünfzehn ist er gerade etwas schwierig. / 항의하셔야죠! 열다섯 살이라 요즘 좀 다루기 힘들어요. / tsukkomi
+10 A: Na ja, er spielt gar nicht schlecht. Das Lied habe ich im Kopf behalten. / 뭐, 꽤 잘 치던데요. 그 노래가 머릿속에 남았어요. / amused
+11 B: Wirklich? Das sage ich ihm, wenn seine Mutter ihn heute abholt. / 정말요? 오늘 애 엄마가 데리러 오면 그 말 전할게요. / cheerful
+12 A: Aber vielleicht übt er das nächste Mal vor zehn Uhr? / 그래도 다음에는 열 시 전에 연습하면 어떨까요? / teasing
+13 B: Versprochen. Darf ich Sie dafür morgen zum Kaffee einladen? / 약속할게요. 대신 내일 커피 마시러 오시겠어요? / gentle
+14 A: Sehr gern. Und Ihr Enkel kann ruhig auch kommen. / 좋지요. 손자분도 같이 와도 돼요. / cheerful
+표현: Es tut mir so leid = Ich möchte mich sehr entschuldigen / 정말 미안해요
+표현: Das kann ich mir gar nicht vorstellen = Das glaube ich kaum / 전혀 상상이 안 돼요
+표현: Ach so! = Jetzt verstehe ich es. / 아, 그랬군요!
+표현: Versprochen = Ich sage fest zu, dass es so wird / 약속할게요
+표현: Sehr gern = Ja, das mache ich mit Freude / 좋지요
+받아쓰기: 6, 13
+반전: 7
+뺀 낱말: beweisen, Boot, Scheiß, Kollegin, verheiraten

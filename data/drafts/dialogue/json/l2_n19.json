@@ -1,0 +1,125 @@
+{
+ "id": "l2_n19",
+ "level": "L2",
+ "form": "긴 채팅·대화",
+ "title": "장갑 한 짝",
+ "scene": "크리스마스 시장에서 Jonas 와 걷는데 손이 시리다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "Jonas"
+ },
+ "register": "casual",
+ "twist": 4,
+ "dictation": [
+  4,
+  8
+ ],
+ "expressions": [
+  {
+   "de": "Nimm einen von mir",
+   "easy": "Du bekommst einen von meinen",
+   "ko": "내 거 하나 가져"
+  },
+  {
+   "de": "Wenn du willst",
+   "easy": "Nur wenn du das auch möchtest",
+   "ko": "네가 좋다면"
+  },
+  {
+   "de": "Wer zuerst da ist, gewinnt",
+   "easy": "Die schnellere Person ist der Sieger",
+   "ko": "먼저 오는 사람이 이기는 거야"
+  },
+  {
+   "de": "Schluss mit",
+   "easy": "jetzt ist es vorbei mit",
+   "ko": "~은 이제 끝"
+  }
+ ],
+ "dropped": [
+  "Untertitel"
+ ],
+ "words": [
+  "zweiter",
+  "unten",
+  "cool",
+  "verrückt",
+  "ändern",
+  "Schluss",
+  "zahlen",
+  "Untertitel",
+  "gewinnen"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "es": "Brr, meine Finger! Ich hab meine Handschuhe zu Hause vergessen.",
+   "ko": "으, 손가락! 장갑을 집에 두고 왔어.",
+   "emotion": "annoyed"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "es": "Hier. Nimm einen von mir.",
+   "ko": "자. 내 거 한 짝 껴.",
+   "emotion": "gentle"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "es": "Nur einen? Und was mache ich mit der zweiten Hand?",
+   "ko": "한 짝만? 그럼 다른 손은 어떡해?",
+   "emotion": "amused"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "es": "Die halte ich. Wenn du willst.",
+   "ko": "그 손은 내가 잡을게. 네가 좋다면.",
+   "emotion": "shy"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "es": "Jonas! Das ist verrückt. Aber schön warm.",
+   "ko": "요나스! 이거 말도 안 돼. 근데 따뜻하고 좋다.",
+   "emotion": "flustered"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "es": "Gut. Dann ändern wir daran nichts mehr.",
+   "ko": "좋아. 그럼 이대로 쭉 가자.",
+   "emotion": "gentle"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "es": "Cool. Komm, da unten gibt es heiße Schokolade.",
+   "ko": "좋아. 가자, 저 아래에 핫초코 있어.",
+   "emotion": "cheerful"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "es": "Wer zuerst da ist, gewinnt. Der andere zahlt.",
+   "ko": "먼저 도착하는 사람이 이기는 거야. 진 사람이 사고.",
+   "emotion": "amused"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "es": "Wir halten uns doch an der Hand. Keiner kann gewinnen!",
+   "ko": "우리 손 잡고 있잖아. 아무도 못 이겨!",
+   "emotion": "tsukkomi"
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "es": "Genau. Dann zahlen wir zusammen. Schluss mit kalten Fingern.",
+   "ko": "맞아. 그럼 같이 내자. 시린 손은 이제 끝이야.",
+   "emotion": "gentle"
+  }
+ ]
+}

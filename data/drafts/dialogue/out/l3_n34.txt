@@ -1,0 +1,24 @@
+제목: 나 혼자 박물관
+장면: 문 닫기 십 분 전 박물관 매표소에 {name} 이 숨을 헐떡이며 도착한다.
+1 A: Guten Abend. Ist das Museum noch geöffnet? / 안녕하세요. 박물관 아직 열려 있나요? / polite
+2 B: Guten Abend. Ja, aber nur noch zehn Minuten. Wir schließen um sechs. / 안녕하세요. 네, 그런데 십 분 남았어요. 여섯 시에 닫거든요. / polite
+3 A: Oh nein. Mein Bus hatte Verspätung. Lohnt sich das überhaupt noch? / 아, 이런. 버스가 늦었어요. 지금 들어가도 의미가 있을까요? / worried
+4 B: Einen Augenblick. Für die ganze Ausstellung reicht es nicht, das stimmt. / 잠시만요. 전시를 다 보기엔 모자라죠, 맞아요. / neutral
+5 A: Schade. Ich war so gespannt auf die alten Landkarten. / 아쉽네요. 옛날 지도를 정말 기대했거든요. / sad
+6 B: Die Landkarten? Die hängen in einem kleinen Raum gleich hier vorne. / 지도요? 그건 바로 여기 앞 작은 방에 걸려 있어요. / cheerful
+7 A: Dann hätte ich gern ein Ticket. Zehn Minuten sind besser als nichts. / 그럼 표 한 장 주세요. 십 분이라도 없는 것보단 낫죠. / cheerful
+8 B: Passen Sie auf: Für zehn Minuten nehme ich kein Geld. Gehen Sie einfach rein. / 이렇게 하죠. 십 분에 돈은 안 받을게요. 그냥 들어가세요. / gentle
+9 A: Wirklich? Das ist aber sehr nett von Ihnen. / 정말요? 정말 친절하시네요. / surprised
+10 B: Außer Ihnen ist sowieso niemand mehr da. Sie haben alles für sich allein. / 어차피 손님 말고는 아무도 없어요. 전부 혼자 차지하시는 거예요. / amused
+11 A: Ein ganzes Museum nur für mich. Das muss ich nutzen. / 박물관 하나가 통째로 제 거라니. 이 기회는 놓치면 안 되죠. / excited
+12 B: Aber bitte nichts anfassen. Sonst taucht hier sofort mein Kollege auf. / 대신 아무것도 만지지 마세요. 안 그러면 제 동료가 바로 나타나요. / teasing
+13 A: Versprochen. Ich schaue nur, ganz leise. / 약속할게요. 조용히 보기만 할게요. / amused
+14 B: Viel Spaß. Und kommen Sie an irgendeinem ruhigen Tag wieder, dann zeige ich Ihnen den Rest. / 즐겁게 보세요. 한가한 날 아무 때나 또 오세요, 나머지도 보여 드릴게요. / cheerful
+표현: Lohnt sich das überhaupt noch? = Ist es jetzt nicht zu spät dafür? / 지금 해도 의미가 있을까요?
+표현: besser als nichts = Ein bisschen ist auch gut. / 없는 것보단 낫다
+표현: Das ist aber sehr nett von Ihnen = Vielen Dank, Sie sind sehr freundlich. / 정말 친절하시네요
+표현: für sich allein = ohne andere Leute / 혼자 차지해서
+표현: Versprochen = Ich mache das ganz sicher so. / 약속할게요
+받아쓰기: 3, 7
+반전: 8
+뺀 낱말: Bulle, nachts, möchtest, wach, Einsatz, teilen, reagieren

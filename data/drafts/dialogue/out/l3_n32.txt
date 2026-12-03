@@ -1,0 +1,24 @@
+제목: 두 번째 종이
+장면: 시험 결과가 붙은 복도 게시판 앞에서 Lena 와 {name} 이 이름을 찾는다.
+1 B: Da bist du ja endlich! Die Liste hängt seit zehn Minuten an der Wand. / 드디어 왔네! 명단이 벽에 붙은 지 십 분 됐어. / annoyed
+2 A: Entschuldige, ich konnte nicht schneller. Mir schlägt das Herz bis zum Hals. / 미안, 더 빨리는 못 왔어. 심장이 터질 것 같아. / worried
+3 B: Komm, wir schauen zusammen. Ich stehe auf dem blauen Blatt, bestanden. / 와, 같이 보자. 나는 파란 종이에 있어, 합격. / cheerful
+4 A: Glückwunsch! Und ich? Siehst du meinen Namen irgendwo? / 축하해! 나는? 내 이름 어디 보여? / excited
+5 B: Moment. Nein. Hier steht er nicht. / 잠깐. 아니. 여긴 없어. / stiff
+6 A: Was? Lies bitte noch mal. Ganz langsam. / 뭐? 다시 읽어 봐. 아주 천천히. / worried
+7 B: Hab ich. Du stehst nicht drauf, {name}. / 읽었어. 네 이름은 없어, {name}. / sad
+8 A: Ausgerechnet heute. Ich hab doch den ganzen Monat gelernt. / 하필 오늘. 한 달 내내 공부했는데. / sad
+9 B: Warte mal. Da hängt noch ein zweites Blatt dahinter. / 잠깐만. 뒤에 종이가 한 장 더 붙어 있어. / surprised
+10 A: Ein zweites Blatt? Sag schon, was steht da? / 한 장 더? 빨리 말해, 뭐라고 적혀 있어? / excited
+11 B: Da bist du! Bestanden, und sogar mit einer besseren Note als ich. / 여기 있다! 합격, 그것도 나보다 점수가 높아. / surprised
+12 A: Echt? Ich dachte schon, ich überlebe diesen Nachmittag nicht. / 정말? 오늘 오후를 못 넘기는 줄 알았어. / excited
+13 B: Tschuldigung für den Schreck. Ich hätte gleich umblättern sollen. / 놀라게 해서 미안. 바로 넘겨 봤어야 했는데. / shy
+14 A: Entschuldigung angenommen. Komm, das feiern wir, ich lade dich ein. / 사과 받아 줄게. 가자, 축하해야지, 내가 살게. / cheerful
+표현: Da bist du ja endlich = Ich habe lange auf dich gewartet. / 드디어 왔네
+표현: Mir schlägt das Herz bis zum Hals = Ich bin sehr aufgeregt. / 심장이 터질 것 같아
+표현: Ausgerechnet heute = Warum muss das gerade heute passieren? / 하필 오늘
+표현: Sag schon = Sag es bitte schnell. / 빨리 말해
+표현: Entschuldigung angenommen = Ich bin nicht mehr böse. / 사과 받아 줄게
+받아쓰기: 2, 8
+반전: 9
+뺀 낱말: besonderer, wachsen, Lady, russisch, Körper

@@ -1,0 +1,123 @@
+{
+ "id": "l2_n08",
+ "level": "L2",
+ "form": "긴 채팅·대화",
+ "title": "기억 안 나는 영화",
+ "scene": "Jonas 와 영화를 보고 극장에서 나오는 길.",
+ "speakers": {
+  "A": "{name}",
+  "B": "Jonas"
+ },
+ "register": "casual",
+ "twist": 8,
+ "dictation": [
+  5,
+  8
+ ],
+ "expressions": [
+  {
+   "de": "Glaub ich",
+   "easy": "Ich bin nicht ganz sicher",
+   "ko": "아마 그럴걸"
+  },
+  {
+   "de": "Ich mich auch nicht",
+   "easy": "Bei mir ist es genauso",
+   "ko": "나도 그래(기억 안 나)"
+  },
+  {
+   "de": "Ich hab mich nicht getraut",
+   "easy": "Ich hatte nicht genug Mut",
+   "ko": "용기가 안 났어"
+  },
+  {
+   "de": "noch mal",
+   "easy": "ein zweites Mal",
+   "ko": "한 번 더"
+  }
+ ],
+ "dropped": [],
+ "words": [
+  "heiraten",
+  "verschwinden",
+  "bestimmen",
+  "erinnern",
+  "legen",
+  "eh",
+  "darum",
+  "bitten",
+  "bestimmt"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "es": "Und, wie fandest du den Film?",
+   "ko": "그래서 영화 어땠어?",
+   "emotion": "cheerful"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "es": "Gut. Glaub ich. Am Ende haben die zwei geheiratet, oder?",
+   "ko": "좋았어. 아마도. 마지막에 둘이 결혼했지?",
+   "emotion": "stiff"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "es": "Geheiratet? Ich dachte, der Mann ist einfach verschwunden.",
+   "ko": "결혼? 난 남자가 그냥 사라진 줄 알았는데.",
+   "emotion": "surprised"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "es": "Hm. Dann erinnere ich mich wohl nicht richtig.",
+   "ko": "음. 그럼 내가 제대로 기억 못 하나 봐.",
+   "emotion": "flustered"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "es": "Ich mich auch nicht. Ich hab eh kaum hingeschaut.",
+   "ko": "나도 기억 안 나. 어차피 거의 안 봤어.",
+   "emotion": "shy"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "es": "Warum nicht? Du hast doch bestimmt, welchen Film wir sehen.",
+   "ko": "왜? 무슨 영화 볼지는 네가 정했잖아.",
+   "emotion": "surprised"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "es": "Du hast deinen Arm auf die Lehne gelegt. Darum.",
+   "ko": "네가 팔걸이에 팔을 올려놨잖아. 그래서야.",
+   "emotion": "shy"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "es": "Oh. Ich wollte eigentlich deine Hand nehmen. Ich hab mich nicht getraut.",
+   "ko": "아. 사실 네 손 잡고 싶었는데. 용기가 안 났어.",
+   "emotion": "shy"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "es": "Dann darfst du jetzt. Du musst nicht mal darum bitten.",
+   "ko": "그럼 지금 잡아. 부탁 안 해도 돼.",
+   "emotion": "gentle"
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "es": "Gut. Und den Film schauen wir bestimmt noch mal.",
+   "ko": "좋아. 그리고 그 영화는 꼭 다시 보자.",
+   "emotion": "amused"
+  }
+ ]
+}

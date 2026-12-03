@@ -1,0 +1,24 @@
+제목: 먼저 나온 휴가
+장면: 직장에서 {name} 이 휴가를 부탁하려고 Herr Wagner 의 방을 찾아간다.
+1 A: Herr Wagner, darf ich kurz stören? Es geht um eine Bitte. / 바그너 씨, 잠깐 실례해도 될까요? 부탁드릴 게 있어서요. / polite
+2 B: Kommen Sie rein. Haben Sie eigentlich heute schon etwas gegessen? / 들어오세요. 그런데 오늘 뭐 좀 드셨어요? / gentle
+3 A: Ehrlich gesagt, nein. Ich wollte erst die Zahlen fertig machen. / 솔직히 아니요. 숫자부터 마무리하려고 했어요. / flustered
+4 B: Das dachte ich mir. Und gestern war bei Ihnen noch Licht, als es draußen dunkel war. / 그럴 줄 알았어요. 어제도 밖이 어두워졌는데 자리에 불이 켜져 있더군요. / worried
+5 A: Ja, es war viel zu tun. Deshalb wollte ich Sie etwas fragen. / 네, 일이 많았어요. 그래서 여쭤볼 게 있는데요. / stiff
+6 B: Moment, zuerst ich. Sie sehen müde aus. Nehmen Sie sich bitte eine Woche frei. / 잠깐, 제가 먼저요. 피곤해 보여요. 일주일 쉬세요. / gentle
+7 A: Wie bitte? Genau darum wollte ich Sie gerade bitten! / 네? 제가 지금 딱 그걸 부탁드리려고 했어요! / surprised
+8 B: Na also. Dann sind wir uns ja einig. / 거봐요. 그럼 우리 생각이 같네요. / amused
+9 A: Ich war so aufgeregt. Ich dachte, Sie sagen sicher Nein. / 너무 떨렸어요. 분명히 안 된다고 하실 줄 알았거든요. / shy
+10 B: Warum denn? Ihre Arbeit ist Gold wert, aber nur, wenn Sie gesund bleiben. / 왜요? 일을 정말 잘해 주고 있어요, 다만 건강해야 그것도 되죠. / gentle
+11 A: Danke. Meine Schwester heiratet nächste Woche, das möchte ich nicht verpassen. / 감사합니다. 다음 주에 여동생이 결혼해서 꼭 가고 싶었어요. / cheerful
+12 B: Eine Hochzeit! Dann kriegen Sie die Woche erst recht. / 결혼식이군요! 그럼 더더욱 쉬어야죠. / cheerful
+13 A: Vielen Dank. Die Kollegen wissen schon Bescheid, es ist alles vorbereitet. / 정말 감사합니다. 동료들한테는 이미 말해 뒀고, 준비도 다 해 놨어요. / polite
+14 B: Sehr gut. Dann essen Sie jetzt etwas, und ab Montag will ich Sie hier nicht sehen. / 좋아요. 이제 뭐 좀 드세요, 그리고 월요일부터는 여기서 안 보이는 겁니다. / teasing
+표현: darf ich kurz stören? = Haben Sie einen Moment Zeit für mich? / 잠깐 실례해도 될까요?
+표현: Das dachte ich mir = Das habe ich schon vermutet. / 그럴 줄 알았어요
+표현: Dann sind wir uns ja einig = Wir haben die gleiche Meinung. / 그럼 우리 생각이 같네요
+표현: Gold wert = sehr wichtig und sehr gut / 아주 값지다
+표현: erst recht = jetzt noch mehr als vorher / 더더욱
+받아쓰기: 1, 8
+반전: 6
+뺀 낱말: Willkommen, Fingerabdrück, läuten, Feind, quietschen, Ermittlung, Kohle

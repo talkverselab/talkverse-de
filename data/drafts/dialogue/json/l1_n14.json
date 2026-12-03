@@ -1,0 +1,111 @@
+{
+ "id": "l1_n14",
+ "level": "L1",
+ "form": "짧은 채팅",
+ "title": "누구의 택배",
+ "scene": "집에 온 택배가 누구 것인지 Felix 에게 묻는데, 상자 안에는 둘이 같이 쓸 물건이 들어 있다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "Felix"
+ },
+ "register": "casual",
+ "twist": 6,
+ "dictation": [
+  3,
+  6
+ ],
+ "expressions": [
+  {
+   "de": "Für wen ist das?",
+   "easy": "Wem gehört das?",
+   "ko": "누구 거야?"
+  },
+  {
+   "de": "Gerade eben",
+   "easy": "Vor einem kurzen Moment",
+   "ko": "방금 전에"
+  },
+  {
+   "de": "Was ist drin?",
+   "easy": "Was liegt in dem Paket?",
+   "ko": "안에 뭐야?"
+  },
+  {
+   "de": "Mach es auf",
+   "easy": "Öffne es",
+   "ko": "열어 봐"
+  },
+  {
+   "de": "für uns beide",
+   "easy": "für dich und für mich",
+   "ko": "우리 둘 거"
+  }
+ ],
+ "dropped": [],
+ "words": [
+  "hin",
+  "erzählen",
+  "Sache",
+  "wann",
+  "bekommen",
+  "einmal"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "es": "Felix, wir haben ein Paket bekommen. Für wen ist das?",
+   "ko": "펠릭스, 우리 택배 왔어. 누구 거야?",
+   "emotion": "neutral"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "es": "Endlich! Wann war der Bote denn da?",
+   "ko": "드디어! 배달원이 언제 왔어?",
+   "emotion": "excited"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "es": "Gerade eben. Die Sache ist echt schwer. Was ist drin?",
+   "ko": "방금 전에. 이거 진짜 무겁다. 안에 뭐야?",
+   "emotion": "surprised"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "es": "Das erzähle ich dir nicht. Mach es auf!",
+   "ko": "그건 말 안 해 줄래. 열어 봐!",
+   "emotion": "teasing"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "es": "Darf ich? Es steht doch dein Name drauf.",
+   "ko": "그래도 돼? 네 이름이 적혀 있는데.",
+   "emotion": "polite"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "es": "Es ist für uns beide. Schau doch einmal rein!",
+   "ko": "우리 둘 거야. 한번 들여다봐!",
+   "emotion": "gentle"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "es": "Eine Kaffeemaschine! Wo stellen wir die hin?",
+   "ko": "커피 머신이네! 이거 어디에 둘까?",
+   "emotion": "excited"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "es": "In die Küche. Und der Kaffeesatz kommt in den Biomüll!",
+   "ko": "부엌에. 그리고 커피 찌꺼기는 음식물 쓰레기통에!",
+   "emotion": "stiff"
+  }
+ ]
+}

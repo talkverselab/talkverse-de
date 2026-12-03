@@ -1,0 +1,17 @@
+제목: 우산은 핑계
+장면: 비가 온다며 Jonas 가 우산을 들고 도서관으로 오겠다고 하는데, 비는 이미 그쳤다.
+1 B: Es regnet. Hast du einen Schirm? / 비 와. 우산 있어? / worried
+2 A: Nein. Ich sitze noch in der Bibliothek. / 아니. 아직 도서관에 있어. / neutral
+3 B: Lern ruhig weiter. Ich komme schnell vorbei. / 계속 공부해. 내가 얼른 들를게. / gentle
+4 A: Wegen mir? Im Regen? Wieso das denn? / 나 때문에? 빗속에? 왜? / surprised
+5 B: Mein Schirm ist alt, aber groß. / 내 우산 낡았지만 커. / neutral
+6 A: Jonas, hör mal. Es regnet gar nicht mehr. / 요나스, 있잖아. 비 이제 하나도 안 와. / amused
+7 B: Ich weiß. Ich wollte dich einfach sehen. / 알아. 그냥 널 보고 싶었어. / shy
+8 A: Dann komm trotzdem. Mit Schirm! / 그럼 그래도 와. 우산 들고! / cheerful
+표현: Lern ruhig weiter = Du musst jetzt nicht aufhören / 계속 공부해
+표현: Ich komme schnell vorbei = Ich bin gleich kurz bei dir / 얼른 들를게
+표현: hör mal = Ich muss dir etwas sagen / 있잖아
+표현: gar nicht mehr = jetzt überhaupt nicht / 이제 전혀 안
+받아쓰기: 3, 7
+반전: 7
+뺀 낱말: 없음

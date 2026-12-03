@@ -1,0 +1,24 @@
+제목: 슈니첼 품절
+장면: 대학 구내식당 줄에서 Lena 와 오늘 메뉴를 고른다.
+1 B: Beeil dich, {name}! Die Schlange wird jede Minute länger. / 서둘러, {name}! 줄이 일 분마다 길어지고 있어. / annoyed
+2 A: Beruhig dich, wir stehen doch schon. Was gibt es heute? / 진정해, 우리 이미 줄 섰잖아. 오늘 뭐 나와? / amused
+3 B: Da drüben hängt der Plan: Nudeln, Gemüsecurry oder Schnitzel. / 저쪽에 식단표 붙어 있어. 면, 채소 카레, 아니면 슈니첼. / neutral
+4 A: Ah, Schnitzel! Das kann ich mir heute leisten, oder? / 아, 슈니첼! 오늘은 그 정도 써도 되겠지? / excited
+5 B: Mit Studentenausweis drei Euro fünfzig. Der Preis gilt aber nur für uns. / 학생증 있으면 삼 유로 오십이야. 그 값은 우리한테만 해당되지만. / neutral
+6 A: Perfekt. Bisher hab ich hier immer nur Nudeln gegessen. / 완벽해. 지금까지 여기서 맨날 면만 먹었거든. / cheerful
+7 B: Mutig. Ich nehme das Curry, das gibt es immer. / 용감하네. 난 카레 먹을래, 그건 항상 있으니까. / teasing
+8 A: Was soll das heißen? Mach mir keinen Druck! / 그게 무슨 뜻이야? 부담 주지 마! / tsukkomi
+9 B: Nichts. Schau einfach mal auf das Schild da vorne. / 아무것도 아냐. 그냥 저 앞에 표지판 좀 봐. / amused
+10 A: Schnitzel ist aus? Ich hab mich doch so gefreut! / 슈니첼 다 떨어졌어? 얼마나 기대했는데! / sad
+11 B: Tja. Um halb zwei kämpfen hier alle um den Rest. / 뭐, 한 시 반에는 다들 남은 걸 두고 싸우거든. / teasing
+12 A: Du wirkst gar nicht überrascht. Wusstest du das? / 넌 하나도 안 놀란 것 같네. 알고 있었어? / annoyed
+13 B: Ich hab es geahnt. Nimm das Curry, das ist wirklich gut. / 짐작은 했지. 카레 먹어, 진짜 맛있어. / gentle
+14 A: Na gut. Aber morgen stehen wir um zwölf hier, ganz vorne! / 알았어. 근데 내일은 열두 시에 여기 서 있는 거야, 맨 앞에! / cheerful
+표현: Beeil dich = Mach bitte schneller / 서둘러
+표현: Was gibt es heute? = Welches Essen kann man heute bekommen? / 오늘 뭐 나와?
+표현: Das kann ich mir heute leisten = Dafür habe ich heute genug Geld / 오늘은 그 정도 써도 돼
+표현: Was soll das heißen? = Was meinst du damit? / 그게 무슨 뜻이야?
+표현: Schnitzel ist aus = Es gibt kein Schnitzel mehr / 슈니첼이 다 떨어졌어
+받아쓰기: 4, 8
+반전: 10
+뺀 낱말: Nachbar, Adresse, verändern, Motiv, informieren

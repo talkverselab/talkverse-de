@@ -1,0 +1,18 @@
+제목: 다음엔 같이
+장면: Lena 가 올린 바다 여행 사진에 댓글을 달다가 다음 여행에 같이 가자는 말을 듣는다.
+1 A: Wow, das Meer! Mit wem warst du dort? / 와, 바다다! 누구랑 갔어? / excited
+2 B: Mit meinen Eltern. Meine Freundin hatte nicht frei. / 부모님이랑. 내 친구는 휴가를 못 냈어. / neutral
+3 A: Schade. War es trotzdem schön? / 아쉽다. 그래도 좋았어? / gentle
+4 B: Sehr. Nur mein Vater hat ständig Fotos gemacht. / 엄청. 아빠가 계속 사진만 찍은 것만 빼면. / amused
+5 A: Ich hoffe, ich sehe das Meer auch mal. / 나도 언젠가 그 바다 봤으면 좋겠다. / shy
+6 B: Dann komm nächstes Mal einfach mit! / 그럼 다음엔 그냥 같이 가자! / cheerful
+7 A: Mit dir und deinen Eltern? Ernsthaft? / 너랑 너희 부모님이랑? 진심이야? / flustered
+8 B: Ohne Eltern. Nur wir und zwei Fahrräder. / 부모님 없이. 우리 둘이랑 자전거 두 대만. / teasing
+표현: Mit wem warst du dort? = Wer ist mit dir gefahren? / 누구랑 갔어?
+표현: hatte nicht frei = musste arbeiten / 휴가를 못 냈어
+표현: War es trotzdem schön? = Hat es dir auch so gefallen? / 그래도 좋았어?
+표현: Dann komm nächstes Mal einfach mit = Fahr beim nächsten Mal doch mit mir / 그럼 다음엔 그냥 같이 가자
+표현: Ernsthaft? = Ist das kein Witz? / 진심이야?
+받아쓰기: 1, 3
+반전: 6
+뺀 낱말: Doktor

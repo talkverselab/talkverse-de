@@ -1,0 +1,104 @@
+{
+ "id": "l1_n39",
+ "level": "L1",
+ "form": "짧은 채팅",
+ "title": "동시에 미안해",
+ "scene": "어제 다툰 Lena 에게 먼저 사과 문자를 보냈는데, 같은 순간 똑같은 문자가 도착한다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "Lena"
+ },
+ "register": "casual",
+ "twist": 2,
+ "dictation": [
+  1,
+  5
+ ],
+ "expressions": [
+  {
+   "de": "es tut mir leid",
+   "easy": "Ich möchte mich entschuldigen",
+   "ko": "미안해"
+  },
+  {
+   "de": "Das gibt's doch nicht",
+   "easy": "Das ist kaum zu glauben",
+   "ko": "이럴 수가 있나"
+  },
+  {
+   "de": "Das war nicht fair",
+   "easy": "Das war nicht richtig von mir",
+   "ko": "그건 옳지 않았어"
+  },
+  {
+   "de": "Wie immer",
+   "easy": "So bin ich jedes Mal",
+   "ko": "늘 그렇듯이"
+  },
+  {
+   "de": "Wieder gut?",
+   "easy": "Sind wir wieder Freunde?",
+   "ko": "이제 화해한 거지?"
+  }
+ ],
+ "dropped": [],
+ "words": [],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "es": "Lena, es tut mir leid wegen gestern.",
+   "ko": "레나, 어제 일은 미안해.",
+   "emotion": "sad"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "es": "{name}, es tut mir leid wegen gestern.",
+   "ko": "{name}, 어제 일은 미안해.",
+   "emotion": "sad"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "es": "Moment. Hast du das gerade auch geschrieben?",
+   "ko": "잠깐. 너도 방금 그걸 쓴 거야?",
+   "emotion": "surprised"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "es": "In derselben Sekunde. Das gibt's doch nicht!",
+   "ko": "똑같은 순간에. 이럴 수가 있나!",
+   "emotion": "amused"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "es": "Ich war gestern zu laut. Das war nicht fair.",
+   "ko": "내가 어제 목소리가 너무 컸어. 그건 옳지 않았어.",
+   "emotion": "shy"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "es": "Und ich war zu direkt. Wie immer.",
+   "ko": "그리고 난 너무 직설적이었어. 늘 그렇듯이.",
+   "emotion": "shy"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "es": "Wieder gut?",
+   "ko": "이제 화해한 거지?",
+   "emotion": "gentle"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "es": "Wieder gut. Kaffee um vier, und ich bin pünktlich.",
+   "ko": "화해했어. 네 시에 커피, 난 시간 맞춰 갈게.",
+   "emotion": "cheerful"
+  }
+ ]
+}
