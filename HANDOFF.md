@@ -16,6 +16,14 @@
 - 회화 단계 이름은 그대로(R1~R4 → L1~L4, R0·R5 는 번호 없이 한글 이름) — 편을 확정 구간으로 다시 나누는 일은 안 함.
 - 테스트 69개 통과(전 63), analyze 깨끗. 문서 `docs/DIALOGUE_RULES_de.md`·`docs/APP_STRATEGY_de.md` 의 옛 상한(81·280·822·1,500)은 안 고침.
 
+## 2026-12-03 밤 — 새 회화 앱 반영 · 빌드 39 (uk 전달 사용자 지시 「회화만 쓰고 마무리」)
+
+- **새 회화 110편을 앱·서버에 넣음**: `python3 tools/dialogue_to_app.py`(final → `assets/data/dialogues/R1~R3/<주제>/l?_n??.json`, 주제·이모지·성별 표 `data/drafts/dialogue/app_map_de.tsv`). 회화 174편(R0 14·R1 58·R2 44·R3 50·R4 4·R5 4), 무료 61(전에 무료이던 편은 그대로 — `free_episodes_de.py` 가 이미 무료인 편을 먼저 둠). 화면 목록 207(무료 84·유료 123). 서버 원고 rev 15. `check_dialogues.py` 는 `dictation` 이 있는 편을 새 규칙으로 본다.
+- **빌드**: Android Zealot 빌드 39 https://apps.talkverse.uk/8itFp/956 (PC 백업 끝) · iOS TestFlight 2612032030. `~/talkverse/BUILD_DONE.tsv`·`CONV_DONE.tsv` 에 적음. iOS 는 `LANG=en_US.UTF-8 LC_ALL=en_US.UTF-8 bash tools/ios_release.sh` — 로캘 없이 돌리면 pod install 이 인코딩 오류로 멈춘다.
+- **남은 것**: 새 편은 회화 목록에만 있고 정규과정 단계·시험(`assets/curriculum_de.json`)에는 안 넣음 · R2·R3 의 무료 다섯 편이 옛 편이라 잠긴 새 편 뒤에 놓임 · 새 편 독음 중 단어표 밖 낱말 약 900개는 규칙 생성(검수 전) · 새 편의 제목·뜻은 화면 언어 번역 없음(뜻풀이 추출을 다시 해야 함).
+- **음성**: 녹음으로 만들 줄 1,847개를 `~/talkverse/train/moss_pending/de.tsv` 에 표시만(목소리 미정 1,242 — 학습자 줄·옛 편). 며칠 뒤 사용자가 말하면 uk 가 모아 돌림. 그때까지 기기 음성.
+- 사용자 알림(푸시)은 보내지 않는다(12-03 밤) — 진행률 페이지 맨 위 두 줄(회화·빌드)을 바뀔 때마다 다시 올린다. 생성기의 `BUILD = (번호, 주소)`.
+
 ## 2026-12-03 밤 — 멈춤 (uk 전달 사용자 지시 「언어세션에 지금 하던 작업 다 멈추고」)
 
 - 모든 작업을 멈추고 다음 지시를 기다린다. 멈춘 지점: 아래 절의 일은 전부 커밋·푸시·서버 올리기까지 끝난 상태(57999bb, 서버 원고 rev 14). 돌고 있는 하위 에이전트·뒤 작업·빌드 없음.

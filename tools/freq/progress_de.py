@@ -246,7 +246,7 @@ out.append('<h1 style="margin-top:14px">앱 현황</h1><section><h2>무료 범�
            + H('마지막 빌드와 정할 것')
            + T('<th>무엇</th><th style="text-align:left">상태</th>',
                '<tr><th>안드로이드</th><td class="tx">빌드 39 (12월 3일) — 새 회화 110편, L0~L4 구간, 새 무료 범위, 화면 언어 20개가 들어감</td></tr>'
-               '<tr><th>iOS</th><td class="tx">시험 배포 올리는 중 (그 전 판은 11월 23일)</td></tr>')
+               '<tr><th>iOS</th><td class="tx">시험 배포 2612032030 (12월 3일) — 안드로이드 빌드 39 와 같은 판</td></tr>')
            + '<p style="margin-top:10px"><b>사용자가 정할 것</b></p><ul style="margin:6px 0 0 18px">'
              '<li>L3 낱말이 회화에 나온 정도가 목표(95%)에 많이 못 미칩니다. L3 보충 회화를 더 쓸지.</li>'
              '<li>L4 회화를 다섯 주제로 나누는 방법.</li>'
