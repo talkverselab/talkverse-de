@@ -72,12 +72,12 @@
   },
   {
    "page": "r1_culture_a1",
-   "tier": "free",
+   "tier": "pro",
    "title": "재킷 두고 왔어"
   },
   {
    "page": "r1_culture_a2",
-   "tier": "free",
+   "tier": "pro",
    "title": "슈페츨레 수업"
   },
   {
@@ -107,17 +107,17 @@
   },
   {
    "page": "r1_life_a1",
-   "tier": "free",
+   "tier": "pro",
    "title": "소금 좀 줄래?"
   },
   {
    "page": "r1_life_a2",
-   "tier": "free",
+   "tier": "pro",
    "title": "분홍 셔츠"
   },
   {
    "page": "r1_life_a3",
-   "tier": "free",
+   "tier": "pro",
    "title": "열쇠 어디 있어?"
   },
   {
@@ -137,12 +137,12 @@
   },
   {
    "page": "r1_love_a4",
-   "tier": "free",
+   "tier": "pro",
    "title": "나 찍어 줄래?"
   },
   {
    "page": "r1_study_a1",
-   "tier": "free",
+   "tier": "pro",
    "title": "그 소녀는 다스"
   },
   {
@@ -152,12 +152,12 @@
   },
   {
    "page": "r1_travel_a1",
-   "tier": "free",
+   "tier": "pro",
    "title": "여기서 내려!"
   },
   {
    "page": "r1_work_a1",
-   "tier": "free",
+   "tier": "pro",
    "title": "귀리 우유요"
   },
   {
@@ -172,17 +172,17 @@
   },
   {
    "page": "r2_friends_c1",
-   "tier": "pro",
+   "tier": "free",
    "title": "100번 버스는 양방향"
   },
   {
    "page": "r2_friends_c2",
-   "tier": "pro",
+   "tier": "free",
    "title": "보낼 데를 잘못"
   },
   {
    "page": "r2_friends_c3",
-   "tier": "pro",
+   "tier": "free",
    "title": "깜짝 파티 단톡"
   },
   {
@@ -197,12 +197,12 @@
   },
   {
    "page": "r2_chat_c1",
-   "tier": "pro",
+   "tier": "free",
    "title": "너랑 나"
   },
   {
    "page": "r2_love_b1",
-   "tier": "pro",
+   "tier": "free",
    "title": "마지막 손님"
   },
   {
@@ -232,7 +232,7 @@
   },
   {
    "page": "r3_friends_b1",
-   "tier": "pro",
+   "tier": "free",
    "title": "너희 둘, 내일 뭐 해?"
   },
   {
@@ -247,22 +247,22 @@
   },
   {
    "page": "r3_love_b1",
-   "tier": "pro",
+   "tier": "free",
    "title": "계산은 누가"
   },
   {
    "page": "r3_survival_b1",
-   "tier": "pro",
+   "tier": "free",
    "title": "둘이 먹을 열두 개"
   },
   {
    "page": "r3_survival_b2",
-   "tier": "pro",
+   "tier": "free",
    "title": "병이 안 들어가요"
   },
   {
    "page": "r3_survival_b3",
-   "tier": "pro",
+   "tier": "free",
    "title": "약국에서"
   },
   {
@@ -282,42 +282,42 @@
   },
   {
    "page": "r4_culture_b1",
-   "tier": "pro",
+   "tier": "free",
    "title": "나를 떠난 적 없는 브레첼"
   },
   {
    "page": "r4_life_b1",
-   "tier": "pro",
+   "tier": "free",
    "title": "규칙은 규칙이죠"
   },
   {
    "page": "r4_love_b1",
-   "tier": "pro",
+   "tier": "free",
    "title": "거의 음악"
   },
   {
    "page": "r4_work_b1",
-   "tier": "pro",
+   "tier": "free",
    "title": "나쁘지 않았어요"
   },
   {
    "page": "r5_culture_b1",
-   "tier": "pro",
+   "tier": "free",
    "title": "범인은 분리수거를 안 했다"
   },
   {
    "page": "r5_life_b1",
-   "tier": "pro",
+   "tier": "free",
    "title": "61번째 손님"
   },
   {
    "page": "r5_travel_b1",
-   "tier": "pro",
+   "tier": "free",
    "title": "10킬로라며"
   },
   {
    "page": "r5_work_b1",
-   "tier": "pro",
+   "tier": "free",
    "title": "브레첼 때문에요"
   },
   {

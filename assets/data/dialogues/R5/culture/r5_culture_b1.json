@@ -1,6 +1,7 @@
 {
  "id": "r5_culture_b1",
  "region": "R5",
+ "free": true,
  "island": "culture",
  "kind": "long",
  "title": "범인은 분리수거를 안 했다",

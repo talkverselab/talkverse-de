@@ -1,21 +1,43 @@
-/// 절벽구간 숫자 한 곳 — 절벽 단어 화면·앱 소개가 같이 쓴다(2026-11-07).
-/// 공식 경계(레마+품사 원 순위): 89 · 130 · 317 · 1,084(누적 55/60/70/80%).
-/// 앱 단어표는 같은 기본형을 합치고 이름을 뺀 목록이라 경계가 앞당겨진다 — `kWordCliffs`.
-const kRawCliffs = [89, 130, 317, 1084];
-const kWordCliffs = [81, 111, 280, 822];
+/// 절벽구간 숫자 한 곳 — 절벽 단어 화면·앱 소개가 같이 쓴다.
+/// 2026-12-02 확정(자주 쓰는 5,000 원형을 100%로 본 낱말 단위 다섯 단계): L0 1~70 · L1 71~399 · L2 400~720 · L3 721~1,444 · L4 1,445~2,504,
+/// 2,505위부터는 학습범위 밖. 단어표 `assets/data/freq/lang_de_top.csv` 는 tools/freq/app_wordlist_de.py 가 이 끝 순위로 만든다 — 바꾸면 둘을 같이.
+///
+/// 내부 키(CSV level)는 R1~R6 — 화면에는 나오지 않는다. R1(1~53)·R2(54~70)는 둘 다 화면 「L0」, R3~R6 = L1~L4.
+/// 옛 단어표(1,500, 끝 순위 81·111·280·822)에서 쓰던 R1~R5 키를 그대로 두고 L4 몫으로 R6 만 더했다. 낱말의 학습 기록
+/// (퀴즈 오답 `word_quiz_wrong`·외운 낱말 `memorized_words`)은 낱말 글자로 저장되므로 낱말이 다른 단계로 옮겨도 그대로 남는다.
+const kWordCliffs = [53, 70, 399, 720, 1444, 2504]; // R1~R6 의 끝 순위
 
-/// R5 상한. 단어표는 지금 `kWordListEnd` 까지만 있다(새 단어 작성 동결 — 풀리면 2,000위까지 채운다).
-const kWordCap = 2000;
-const kWordListEnd = 1500;
-const kWordListEndPct = 84; // 원 목록 약 1,950항목 누적
+/// 단어표 끝 = 학습범위 끝.
+const kWordListEnd = 2504;
+const kWordCap = kWordListEnd;
 
-/// 화면 표기(2026-12-01 사용자 「L0A L0B로 하고 그 다음은 L1 … 회화레벨도 L4까지만」, VI_STANDARD §1 — 기준 vi 579c4b4).
-/// 절벽 구간 키 R1~R5 → 화면 L0A·L0B·L1·L2·L3. 내부 키·CSV level 은 그대로.
-const kCliffNames = ['L0A', 'L0B', 'L1', 'L2', 'L3'];
+/// 화면 단계(L0~L4) — 이름 · 내부 키 · 끝 순위 · 그 순위까지의 누적 %(5,000 원형 분모, data/freq/progress_de.json).
+class CliffBand {
+  final String name;
+  final List<String> keys;
+  final int from, to, cumPct;
+  const CliffBand(this.name, this.keys, this.from, this.to, this.cumPct);
+  int get words => to - from + 1;
+}
+
+const kCliffBands = [
+  CliffBand('L0', ['R1', 'R2'], 1, 70, 60),
+  CliffBand('L1', ['R3'], 71, 399, 82),
+  CliffBand('L2', ['R4'], 400, 720, 87),
+  CliffBand('L3', ['R5'], 721, 1444, 93),
+  CliffBand('L4', ['R6'], 1445, 2504, 96),
+];
+
+/// 화면 표기(2026-12-03 사용자 확정 — 기준 vi 458595c 「L0A·L0B 구분을 없애 L0~L4 다섯 단계로」).
+/// 절벽 구간 키 R1~R6 → 화면 L0·L0·L1·L2·L3·L4. 화면에 L0A·L0B 는 쓰지 않는다. 내부 키·CSV level 은 그대로.
+const kCliffNames = ['L0', 'L0', 'L1', 'L2', 'L3', 'L4'];
 String cliffLabel(String key) {
-  final m = RegExp(r'^R([1-5])$').firstMatch(key);
+  final m = RegExp(r'^R([1-6])$').firstMatch(key);
   return m == null ? key : kCliffNames[int.parse(m.group(1)!) - 1];
 }
+
+/// 학습범위 밖 낱말의 내부 키 — 옛 단어표에 있던 낱말을 지우지 않고 뒤에 붙인 줄(낱말 풀이·퀴즈에는 나오고 절벽 단어 단계에는 안 든다).
+const kOutOfRange = 'X';
 
 /// 회화 단계 키 → 화면 글자. 회화 단계 이름은 L1~L4 뿐이라 R0(왕초보)·R5(절벽 밖)는 번호 없이 한글 이름만 쓴다
 /// (편을 다른 단계로 옮기는 것은 사용자 확정 뒤). 편 id(r1_)·경로(dialogues/R1/)·열람 기록 id 는 그대로.

@@ -4,12 +4,14 @@ import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:german_universe/data/entitlement.dart';
 import 'package:german_universe/data/purchase.dart';
+import 'package:german_universe/screens/curriculum_screen.dart';
+import 'package:german_universe/screens/dialogue_screen.dart';
 import 'package:german_universe/screens/paywall_screen.dart';
 import 'package:german_universe/services/curriculum_service.dart';
 import 'package:german_universe/services/dialogue_service.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
-/// 이용권 잠금 경계(PAYWALL_SPEC §5) — 1단계 열림 · 2단계 잠김 · 이용권 있으면 열림, 결제 화면은 상품을 못 받으면 「다시 시도」+닫기.
+/// 이용권 잠금 경계(PAYWALL_SPEC §5) — 커리큘럼 1단계 열림 · 2단계 잠김 · 회화는 편마다(free) · 이용권 있으면 열림, 결제 화면은 상품을 못 받으면 「다시 시도」+닫기.
 void main() {
   TestWidgetsFlutterBinding.ensureInitialized();
   final svc = CurriculumService.instance;
@@ -23,7 +25,7 @@ void main() {
     Entitlement.debugPremium = false;
   });
 
-  testWidgets('묶음 JSON rev 2 — 1단계 무료, 2단계 이상 잠김, 회화 R0·R1 무료·R2 이상 잠김, 문법 2스텝·언어감각 S5 까지', (t) async {
+  testWidgets('묶음 JSON — 커리큘럼 1단계 무료·2단계 이상 잠김, 문법 2스텝·언어감각 S5 까지', (t) async {
     await t.runAsync(() async {
       await DialogueService.instance.ensureLoaded();
       svc.fetchOverride = (_) async => null;
@@ -32,14 +34,12 @@ void main() {
       expect(svc.stageFree('1'), isTrue);
       expect(svc.stageFree('2'), isFalse);
       expect(svc.stageFree('5'), isFalse);
-      final r1 = DialogueService.instance.list(region: 'R1').first, r2 = DialogueService.instance.list(region: 'R2').first;
-      expect(svc.dialogueFree(r1), isTrue);
-      expect(svc.dialogueFree(r2), isFalse);
       expect(svc.freeSteps, 2);
       expect(svc.freeSenseLevels, 5); // 전 언어 S5 까지 무료(VI_STANDARD §3)
       expect(svc.plan!.rev, greaterThan(3)); // 서버 rev 3 보다 높아야 앱 값이 쓰인다
 
-      // 서버가 2단계도 무료로 바꾸면 그대로 따른다
+      // 서버가 2단계도 무료로 바꾸면 단계는 그대로 따른다
+      final r1 = DialogueService.instance.list(region: 'R1').first, r2 = DialogueService.instance.list(region: 'R2').first;
       svc.fetchOverride = (_) async => json.encode({
             'rev': 99,
             'freeSteps': 3,
@@ -50,9 +50,114 @@ void main() {
           });
       expect(await svc.refreshPlan(), isTrue);
       expect(svc.stageFree('2'), isTrue);
-      expect(svc.dialogueFree(r2), isTrue);
       expect(svc.freeSteps, 3);
     });
+  });
+
+  testWidgets('회화 무료 범위 — R0 전부 · R1 은 목록 차례로 앞 절반 · R2~R5 는 앞 다섯 편씩(편 파일의 free)', (t) async {
+    await t.runAsync(() async {
+      final ds = DialogueService.instance;
+      await ds.ensureLoaded();
+      svc.fetchOverride = (_) async => null;
+      await svc.ensureLoaded();
+      // 회화 목록이 보여 주는 차례: 주제 차례 → 파일 이름 순(DialogueListScreen)
+      List<Dialogue> shown(String region) => [for (final topic in ds.topicsOf(region)) ...ds.list(region: region, topic: topic)];
+      List<bool> free(String region) => [for (final d in shown(region)) svc.dialogueFree(d)];
+      List<bool> firstN(String region, int n) => [for (var i = 0; i < shown(region).length; i++) i < n];
+
+      expect(shown('R0'), isNotEmpty);
+      expect(free('R0').every((x) => x), isTrue);
+      expect(free('R1'), firstN('R1', shown('R1').length ~/ 2));
+      expect(free('R1').where((x) => x).length, 9); // 18편의 절반
+      for (final r in ['R2', 'R3', 'R4', 'R5']) {
+        expect(free(r), firstN(r, 5), reason: r);
+      }
+      expect(free('R2').where((x) => x).length, 5);
+      expect(free('R2').where((x) => !x).length, 9);
+      expect(ds.all.where(svc.dialogueFree).length - ds.list(region: 'L1').length, 41); // 64편 중 41편
+
+      // 편의 무료 여부는 커리큘럼 단계와 따로다 — 서버가 단계를 무료로 바꿔도 편의 free 표시가 기준
+      final lockedR2 = shown('R2').last;
+      svc.fetchOverride = (_) async => json.encode({
+            'rev': 99,
+            'stages': [
+              {'n': 1, 'free': true, 'dialogueIds': [shown('R1').last.id]},
+              {'n': 2, 'free': true, 'dialogueIds': [lockedR2.id]},
+            ],
+          });
+      expect(await svc.refreshPlan(), isTrue);
+      expect(svc.dialogueFree(lockedR2), isFalse);
+      expect(svc.dialogueFree(shown('R1').last), isFalse);
+
+      // 서버 원고로 온 편도 같은 칸을 읽는다
+      expect(DialogueService.parse({'id': 'x', 'free': true, 'turns': []}).free, isTrue);
+      expect(DialogueService.parse({'id': 'x', 'turns': []}).free, isFalse);
+    });
+  });
+
+  testWidgets('커리큘럼 코스도 같은 규칙 — 1단계(무료)에 든 R1 뒤 절반은 코스에서도 잠기고, 이용권이 있으면 전부 열린다', (t) async {
+    await t.runAsync(() async {
+      final ds = DialogueService.instance;
+      await ds.ensureLoaded();
+      svc.fetchOverride = (_) async => null;
+      await svc.ensureLoaded();
+      expect(svc.stageFree('1'), isTrue); // 단계는 그대로 무료(커리큘럼 JSON 안 바꿈)
+      final stage1 = svc.levelList('1');
+      expect(stage1.length, 32); // R0 14 + R1 18
+      final locked = stage1.where(svc.dialogueLocked).toList();
+      expect(locked.length, 9);
+      expect(locked.every((d) => d.region == 'R1' && !d.free), isTrue);
+      // 회화 목록의 잠금과 한 규칙
+      for (final d in stage1) {
+        expect(svc.dialogueLocked(d), !svc.dialogueFree(d), reason: d.id);
+      }
+      // 코스에 넣을 수 있는 편 = 잠기지 않은 23편, 「추천으로 채우기」도 거기서만 고른다
+      final open = svc.openList('1');
+      expect(open.length, 23);
+      final rec = recommend(open, const {}, const {}, 10);
+      expect(rec.length, 10);
+      expect(rec.any((id) => locked.any((d) => d.id == id)), isFalse);
+
+      Entitlement.debugPremium = true; // 평생 이용권
+      expect(stage1.any(svc.dialogueLocked), isFalse);
+      expect(svc.openList('1').length, 32);
+    });
+  });
+
+  testWidgets('편 화면이 스스로 막는다 — 잠긴 편은 본문 대신 「이용권 보기」, 이어 보기·열람 기록도 안 남는다. 무료 편·이용권은 그대로 열림', (t) async {
+    t.view.physicalSize = const Size(390, 844);
+    t.view.devicePixelRatio = 1;
+    addTearDown(t.view.reset);
+    late Dialogue locked, free;
+    await t.runAsync(() async {
+      await DialogueService.instance.ensureLoaded();
+      locked = DialogueService.instance.list(region: 'R1').firstWhere((d) => !d.free);
+      free = DialogueService.instance.list(region: 'R1').firstWhere((d) => d.free);
+    });
+    final before = DialogueService.instance.lastOpenedId;
+    // 목록을 거치지 않고 곧장 편 화면을 띄운다(커리큘럼·검색·링크로 들어온 것과 같다)
+    await t.pumpWidget(MaterialApp(home: DialogueScreen(dialogue: locked)));
+    await t.pump();
+    expect(find.byKey(const ValueKey('ep-lock-pass')), findsOneWidget);
+    expect(find.text(locked.turns.first.tl), findsNothing);
+    expect(DialogueService.instance.lastOpenedId, before); // 연 것으로 치지 않는다
+    // 커리큘럼 연습 화면도 같다
+    await t.pumpWidget(MaterialApp(home: CurriculumPracticeScreen(dialogue: locked)));
+    await t.pump();
+    expect(find.byKey(const ValueKey('ep-lock-pass')), findsOneWidget);
+    expect(find.text(locked.turns.first.tl), findsNothing);
+
+    await t.pumpWidget(MaterialApp(home: DialogueScreen(key: const ValueKey('free'), dialogue: free)));
+    await t.pump();
+    expect(find.byKey(const ValueKey('ep-lock-pass')), findsNothing);
+    expect(DialogueService.instance.lastOpenedId, free.id);
+
+    Entitlement.debugPremium = true;
+    await t.pumpWidget(MaterialApp(home: DialogueScreen(key: const ValueKey('paid'), dialogue: locked)));
+    await t.pump();
+    expect(find.byKey(const ValueKey('ep-lock-pass')), findsNothing);
+    expect(DialogueService.instance.lastOpenedId, locked.id);
+    await t.pumpWidget(const SizedBox());
   });
 
   testWidgets('잠긴 곳 gate — 이용권 없으면 결제 화면이 뜨고 false, 있으면 바로 true', (t) async {

@@ -1,6 +1,7 @@
 {
  "id": "r2_friends_c2",
  "region": "R2",
+ "free": true,
  "island": "friends",
  "kind": "chat",
  "title": "보낼 데를 잘못",

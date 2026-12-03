@@ -1,6 +1,7 @@
 {
  "id": "r3_survival_b1",
  "region": "R3",
+ "free": true,
  "island": "survival",
  "kind": "survival",
  "title": "둘이 먹을 열두 개",

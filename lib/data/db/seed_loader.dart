@@ -52,10 +52,11 @@ class SeedLoader {
     }
     final rows = const CsvToListConverter(eol: '\n', shouldParseNumbers: false).convert(raw);
     final batch = <Insertable<WordRow>>[];
-    // header: rank,word,reading,ko,en,pos,level,picturable (절벽 단어 1,500 — 자국 작품 자막 실측, 2026-11-03)
+    // header: rank,word,reading,ko,en,pos,level,picturable,ex (학습범위 2,504위 — tools/freq/app_wordlist_de.py, 2026-12-03)
     for (var i = 1; i < rows.length; i++) {
       final row = rows[i];
       if (row.length < 7) continue;
+      if (row.length > 8 && '${row[8]}'.trim().isNotEmpty) continue; // 가르치지 않는 낱말(ex)은 넣지 않는다
       final pos = '${row[5]}';
       batch.add(WordsCompanion.insert(
         rank: Value(int.tryParse('${row[0]}') ?? 0),

@@ -10,6 +10,7 @@ import 'package:flutter/services.dart' show rootBundle;
 import '../core/embed_env.dart';
 
 import '../core/prefs.dart';
+import '../data/entitlement.dart';
 import 'dialogue_service.dart';
 
 /// 토크버스 커리큘럼 — 전 언어 공통 기준(`~/talkverse/CURRICULUM_SPEC.md`, 2026-11-22).
@@ -432,13 +433,18 @@ class CurriculumService {
     return lv.isNotEmpty && lv.first == key;
   }
 
-  /// 회화 편이 무료인가 — 무료 단계에 든 편, 옛 L1 이야기. JSON 이 없으면 R0·R1.
-  bool dialogueFree(Dialogue d) {
-    if (d.region == 'L1') return true;
-    final p = plan;
-    if (p == null) return d.region == 'R0' || d.region == 'R1';
-    return p.stages.any((s) => s.free && s.dialogueIds.contains(d.id));
-  }
+  /// 회화 목록에서 이 편이 무료인가 — 편 파일에 `free` 가 붙은 편(2026-12-02 사용자 「L0 L1(반)은 무료, L2 L3 L4 는 5개씩만」,
+  /// 베트남어앱 12d7987 과 같은 방식: R0 전부 · R1 절반 · R2~R5 다섯 편씩 — tools/free_episodes_de.py)과 옛 L1 이야기.
+  /// 편 파일은 서버 원고(ScriptSync)로도 오므로 새 빌드 없이 바꿀 수 있다. 커리큘럼 단계의 무료 여부([stageFree])와는 따로다(단계 = 들어갈 수 있나, 편 = 열 수 있나).
+  bool dialogueFree(Dialogue d) => d.region == 'L1' || d.free;
+
+  /// 이 편이 지금 잠겼는가 — 이용권이 없고 무료 편도 아닐 때. 회화 목록과 커리큘럼 코스(편 고르기·연습·시험)가 이 한 규칙을 쓴다.
+  /// 단계가 무료([stageFree])여도 그 안의 편은 편마다 본다 — 1단계에 든 R1 뒤 절반은 코스에서도 잠긴다.
+  /// 앱의 회화 목록에 든 편만 본다 — 「내 맞춤 회화」로 만든 편은 여기 규칙이 아니다(그쪽 한도는 따로).
+  bool dialogueLocked(Dialogue d) => !Entitlement.premium && !dialogueFree(d) && DialogueService.instance.byId(d.id) != null;
+
+  /// 코스에 넣을 수 있는 편(잠기지 않은 편) — 추천으로 채우기가 쓴다.
+  List<Dialogue> openList([String? level]) => [for (final d in levelList(level)) if (!dialogueLocked(d)) d];
 
   int get freeSteps => plan?.freeSteps ?? 2;
   int get freeSenseLevels => plan?.freeSenseLevels ?? 5; // S5 까지 무료(전 언어 통일 2026-11-29)

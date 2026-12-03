@@ -1,6 +1,7 @@
 {
  "id": "r0_friends_a5",
  "region": "R0",
+ "free": true,
  "island": "friends",
  "kind": "short",
  "title": "오늘이야?",

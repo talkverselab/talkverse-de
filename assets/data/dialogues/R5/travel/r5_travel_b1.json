@@ -1,6 +1,7 @@
 {
  "id": "r5_travel_b1",
  "region": "R5",
+ "free": true,
  "island": "travel",
  "kind": "long",
  "title": "10킬로라며",

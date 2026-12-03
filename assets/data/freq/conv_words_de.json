@@ -1,10 +1,24 @@
 {
-"_meta": "회화 레마 중 절벽 단어표(2,000위) 밖이면서 단어장에 있는 것 · tools/conv_words.py",
+"_meta": "회화 레마 중 학습범위(절벽 단어표 2,504위) 밖이면서 단어장에 있는 것 · tools/conv_words.py",
 "words": [
 {
-"word": "Samstag",
-"rd": "잠스탁",
-"ko": "토요일",
+"word": "Daten",
+"rd": "다텐",
+"ko": "데이터",
+"pos": "noun-pl",
+"n": 3
+},
+{
+"word": "verdächtigen",
+"rd": "페어데히티겐",
+"ko": "의심하다",
+"pos": "verb",
+"n": 2
+},
+{
+"word": "Sitz",
+"rd": "지츠",
+"ko": "좌석",
 "pos": "noun-m",
 "n": 2
 },
@@ -16,20 +30,6 @@
 "n": 1
 },
 {
-"word": "Favorit",
-"rd": "파보리트",
-"ko": "가장 좋아하는 것",
-"pos": "noun-m",
-"n": 1
-},
-{
-"word": "Museum",
-"rd": "무제움",
-"ko": "박물관",
-"pos": "noun-n",
-"n": 1
-},
-{
 "word": "geradeaus",
 "rd": "게라데아우스",
 "ko": "직진",
@@ -37,10 +37,10 @@
 "n": 1
 },
 {
-"word": "Okay",
-"rd": "오케이",
-"ko": "오케이 · 알았어",
-"pos": "int",
+"word": "entspannen",
+"rd": "엔트슈파넨",
+"ko": "긴장을 풀다",
+"pos": "verb",
 "n": 1
 }
 ]

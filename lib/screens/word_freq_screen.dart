@@ -15,8 +15,9 @@ import '../services/tts_service.dart';
 import '../services/word_service.dart';
 import '../widgets/episode_play_pane.dart' show articleColor;
 
-/// 절벽 단어 — 빈도순 단어를 절벽구간(R1~R5)별 **20어 단원**으로, 단어는 **네모 타일**로 보여 준다(일본어앱 2026-11-07 개편).
-/// 위 버튼 「절벽구간 단어만 / 회화 단어 포함」 — 포함이면 회화에 나오지만 2,000위 밖인 단어(assets/data/freq/conv_words_de.json)가
+/// 절벽 단어 — 빈도순 단어를 단계(화면 L0~L4, 내부 키 R1~R6)별 **20어 단원**으로, 단어는 **네모 타일**로 보여 준다(일본어앱 2026-11-07 개편).
+/// 단계·끝 순위는 2026-12-02 확정값(lib/core/cliff.dart). 가르치지 않는 낱말(CSV ex)은 WordService 가 싣지 않아 여기에도 안 나온다 — 그래서 순위가 건너뛴다.
+/// 위 버튼 「절벽구간 단어만 / 회화 단어 포함」 — 포함이면 회화에 나오지만 단어표에 없는 단어(assets/data/freq/conv_words_de.json)가
 /// 「회화」 구간으로 뒤에 붙는다. 단어장·회화 목록은 화면에서만 합친다.
 class WordFreqScreen extends StatefulWidget {
   const WordFreqScreen({super.key});
@@ -33,14 +34,17 @@ class _WordFreqScreenState extends State<WordFreqScreen> {
   String _filter = 'ALL';
   String _query = '';
 
+  /// 화면 단계 이름 → 색. 칩·단원 이름표가 같이 쓴다.
   static const _colors = {
-    'R1': AppColors.beni,
-    'R2': AppColors.beniLight,
-    'R3': AppColors.kinDeep,
-    'R4': AppColors.matcha,
-    'R5': AppColors.muted,
+    'L0': AppColors.beni,
+    'L1': AppColors.beniLight,
+    'L2': AppColors.kinDeep,
+    'L3': AppColors.matcha,
+    'L4': AppColors.muted,
     'C': AppColors.ai,
   };
+  static String _bandOf(String level) => level == 'C' ? 'C' : cliffLabel(level);
+  static Color _colorOf(String level) => _colors[_bandOf(level)] ?? AppColors.sumi;
 
   @override
   void initState() {
@@ -54,6 +58,7 @@ class _WordFreqScreenState extends State<WordFreqScreen> {
       for (final e in WordService.instance.ranked)
         if (e.rank <= kWordCap) _Word(e.rank, e.word, e.reading, e.ko, e.article, e.level),
     ];
+    final inList = {for (final w in words) w.word.toLowerCase()};
     final conv = <_Word>[];
     try {
       final j = json.decode(await rootBundle.loadString(assetPath('assets/data/freq/conv_words_de.json'))) as Map<String, dynamic>;
@@ -61,6 +66,7 @@ class _WordFreqScreenState extends State<WordFreqScreen> {
       for (final w in (j['words'] as List).cast<Map<String, dynamic>>()) {
         n++;
         final word = w['word'] as String;
+        if (inList.contains(word.toLowerCase())) continue; // 단어표가 넓어져 이제 절벽 단어에 든 낱말은 「회화」에 다시 싣지 않는다
         conv.add(_Word(n, word, '${w['rd'] ?? ''}', '${w['ko'] ?? ''}', WordService.instance.lookup(word)?.article ?? '', 'C'));
       }
     } catch (_) {}
@@ -72,26 +78,32 @@ class _WordFreqScreenState extends State<WordFreqScreen> {
     });
   }
 
-  /// 구간 칩 이름 — 순위 범위는 단어표에서 잰다(단어표가 늘면 저절로 바뀐다).
+  /// 단계 칩 이름 — 화면 단계(L0~L4)와 그 순위 범위(확정 구간, cliff.dart).
   String _chip(String key) {
     if (key == 'ALL') return tr('전체');
     if (key == 'C') return tr('회화');
-    final r = _words.where((w) => w.level == key);
-    return r.isEmpty ? cliffLabel(key) : '${cliffLabel(key)} · ${r.first.rank}-${r.last.rank}';
+    final b = kCliffBands.firstWhere((b) => b.name == key);
+    return '${b.name} · ${b.from}-${b.to}';
   }
+
+  /// 낱말이 칩 [key](ALL · L0~L4 · C)에 드는가 — 내부 키 R1·R2 는 둘 다 L0.
+  static bool _inChip(_Word w, String key) => key == 'ALL' || _bandOf(w.level) == key;
 
   @override
   Widget build(BuildContext context) {
     final pool = _withConv ? [..._words, ..._conv] : _words;
     final q = _query.trim().toLowerCase();
     final shown = pool.where((w) {
-      if (_filter != 'ALL' && w.level != _filter) return false;
+      if (!_inChip(w, _filter)) return false;
       return q.isEmpty || w.word.toLowerCase().contains(q) || w.ko.contains(q) || w.reading.contains(q);
     }).toList();
-    final units = <List<_Word>>[
-      for (var i = 0; i < shown.length; i += kWordUnit) shown.sublist(i, (i + kWordUnit).clamp(0, shown.length)),
-    ];
-    final keys = ['ALL', 'R1', 'R2', 'R3', 'R4', 'R5', if (_withConv) 'C'];
+    // 단원은 단계 안에서 20어씩 — 단계가 바뀌면 새 단원(한 단원에 두 단계가 섞이지 않게).
+    final units = <List<_Word>>[];
+    for (final w in shown) {
+      if (units.isEmpty || units.last.length >= kWordUnit || _bandOf(units.last.first.level) != _bandOf(w.level)) units.add([]);
+      units.last.add(w);
+    }
+    final keys = ['ALL', for (final b in kCliffBands) b.name, if (_withConv) 'C'];
     final top = _words.isEmpty ? 0 : _words.last.rank;
     return Scaffold(
       backgroundColor: AppColors.washi,
@@ -159,7 +171,7 @@ class _WordFreqScreenState extends State<WordFreqScreen> {
                 child: ListView.builder(
                   padding: EdgeInsets.fromLTRB(12, 8, 12, 16 + bottomInset(context)),
                   itemCount: units.length,
-                  itemBuilder: (context, i) => _UnitBlock(index: i + 1, words: units[i], color: _colors[units[i].first.level] ?? AppColors.sumi),
+                  itemBuilder: (context, i) => _UnitBlock(index: i + 1, words: units[i], color: _colorOf(units[i].first.level)),
                 ),
               ),
             ]),
@@ -255,7 +267,7 @@ class _WordTile extends StatelessWidget {
               const SizedBox(width: 4),
               Expanded(child: KoReadingText(w.reading, textAlign: TextAlign.right, style: const TextStyle(fontSize: 9, color: AppColors.sumiLight))),
             ]),
-            Expanded(child: _WordArt(word: w.word, rank: conv ? null : w.rank)),
+            Expanded(child: _WordArt(word: w.word)), // 그림은 낱말로만 찾는다 — 그림 목록의 순위는 옛 단어표 순위라 새 순위로 찾으면 다른 낱말 그림이 나온다
             if (w.article.isNotEmpty) Text(w.article, style: TextStyle(fontSize: 9, height: 1.1, fontWeight: FontWeight.w800, color: articleColor(w.article))),
             FittedBox(fit: BoxFit.scaleDown, child: Text(w.word, style: const TextStyle(fontSize: 16, fontWeight: FontWeight.w800, color: AppColors.sumi))),
             if (w.ko.isNotEmpty) Text(w.ko, maxLines: 1, overflow: TextOverflow.ellipsis, textAlign: TextAlign.center, style: const TextStyle(fontSize: 10, color: AppColors.sumiLight)),
@@ -268,14 +280,13 @@ class _WordTile extends StatelessWidget {
 /// 단어 그림 — 있으면 그리고, 없으면 빈 칸.
 class _WordArt extends StatefulWidget {
   final String word;
-  final int? rank;
-  const _WordArt({required this.word, this.rank});
+  const _WordArt({required this.word});
   @override
   State<_WordArt> createState() => _WordArtState();
 }
 
 class _WordArtState extends State<_WordArt> {
-  late final Future<String?> _url = ArtService.instance.urlFor(widget.word, rank: widget.rank);
+  late final Future<String?> _url = ArtService.instance.urlFor(widget.word);
   @override
   Widget build(BuildContext context) => FutureBuilder<String?>(
         future: _url,
@@ -290,6 +301,6 @@ class _WordArtState extends State<_WordArt> {
 
 class _Word {
   final int rank;
-  final String word, reading, ko, article, level; // level: R1~R5 · C(회화 단어)
+  final String word, reading, ko, article, level; // level: 내부 키 R1~R6 · C(회화 단어)
   const _Word(this.rank, this.word, this.reading, this.ko, this.article, this.level);
 }

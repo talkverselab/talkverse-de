@@ -1,6 +1,7 @@
 {
  "id": "r0_life_a2",
  "region": "R0",
+ "free": true,
  "island": "life",
  "kind": "short",
  "title": "여보세요?",

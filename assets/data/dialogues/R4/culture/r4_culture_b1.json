@@ -1,6 +1,7 @@
 {
  "id": "r4_culture_b1",
  "region": "R4",
+ "free": true,
  "island": "culture",
  "kind": "long",
  "title": "나를 떠난 적 없는 브레첼",

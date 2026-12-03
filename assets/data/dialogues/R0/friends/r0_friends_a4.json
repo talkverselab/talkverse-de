@@ -1,6 +1,7 @@
 {
  "id": "r0_friends_a4",
  "region": "R0",
+ "free": true,
  "island": "friends",
  "kind": "short",
  "title": "안녕, 또 안녕",

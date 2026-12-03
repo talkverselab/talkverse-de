@@ -1,6 +1,7 @@
 {
  "id": "r4_love_b1",
  "region": "R4",
+ "free": true,
  "island": "love",
  "kind": "long",
  "title": "거의 음악",

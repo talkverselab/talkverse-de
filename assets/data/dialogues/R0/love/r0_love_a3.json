@@ -1,6 +1,7 @@
 {
  "id": "r0_love_a3",
  "region": "R0",
+ "free": true,
  "island": "love",
  "kind": "short",
  "title": "같이 쓸래?",

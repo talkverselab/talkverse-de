@@ -1,6 +1,7 @@
 {
  "id": "r0_friends_a3",
  "region": "R0",
+ "free": true,
  "island": "friends",
  "kind": "short",
  "title": "반만 줄게",

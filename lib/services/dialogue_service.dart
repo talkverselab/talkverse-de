@@ -101,6 +101,9 @@ class Dialogue {
   final List<DialogueTurn> turns;
   final String? art;
   final String? register; // 편 처음 말투 du | Sie — 없으면 배지 없음
+
+  /// 이용권 없이 열리는 편(편 파일의 `free`, tools/free_episodes_de.py). R0 전부 · R1 절반 · R2~R5 다섯 편씩 — 서버 원고로 바꿀 수 있다.
+  final bool free;
   const Dialogue({
     required this.id,
     required this.region,
@@ -114,6 +117,7 @@ class Dialogue {
     required this.turns,
     this.art,
     this.register,
+    this.free = false,
   });
 
   /// i 번째 턴(0부터)에서의 말투 — 편 처음 값에서 시작해 턴의 register 가 바꾼다.
@@ -228,6 +232,7 @@ class DialogueService {
             turns: turns,
             art: m['art'] as String?,
             register: _registerOf(m['register'] as String?),
+            free: m['free'] == true,
           ));
         } catch (_) {}
       }
@@ -282,6 +287,7 @@ class DialogueService {
         turns: ((m['turns'] as List?) ?? const []).map((t) => DialogueTurn.fromL1(t as Map<String, dynamic>)).toList(),
         art: m['art'] as String?,
         register: _registerOf(m['register'] as String?),
+        free: m['free'] == true,
       );
 
   Dialogue? byId(String id) => _all.where((d) => d.id == id).firstOrNull;

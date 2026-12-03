@@ -1,6 +1,7 @@
 {
  "id": "r0_friends_a1",
  "region": "R0",
+ "free": true,
  "island": "friends",
  "kind": "short",
  "title": "좋아, 고마워!",

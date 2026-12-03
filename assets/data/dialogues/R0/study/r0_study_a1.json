@@ -1,6 +1,7 @@
 {
  "id": "r0_study_a1",
  "region": "R0",
+ "free": true,
  "island": "study",
  "kind": "short",
  "title": "여기 비었어?",

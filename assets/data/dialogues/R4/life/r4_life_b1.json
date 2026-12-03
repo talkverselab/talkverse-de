@@ -1,6 +1,7 @@
 {
  "id": "r4_life_b1",
  "region": "R4",
+ "free": true,
  "island": "life",
  "kind": "long",
  "title": "규칙은 규칙이죠",

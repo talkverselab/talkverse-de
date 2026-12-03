@@ -1,6 +1,7 @@
 {
  "id": "r3_love_b1",
  "region": "R3",
+ "free": true,
  "island": "love",
  "kind": "long",
  "title": "계산은 누가",

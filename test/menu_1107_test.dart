@@ -47,15 +47,21 @@ void main() {
       await t.pump();
       await t.pump(const Duration(milliseconds: 100));
       expect(find.text('회화 1-6'), findsOneWidget);
-      expect(find.text('Samstag'), findsOneWidget);
+      expect(find.text('Apfelkuchen'), findsOneWidget); // 학습범위(2,504위) 밖의 회화 낱말
     });
 
     testWidgets('앱 소개 ${size.width.toInt()}폭 — 구간표, 넘침 없음', (t) async {
       await pumpAt(t, const AboutScreen(), size);
       await t.pump();
-      expect(find.text('1-81'), findsOneWidget);
-      expect(find.text('281-822'), findsOneWidget);
-      expect(find.text('823-1500'), findsOneWidget);
+      // 확정 구간 L0~L4(2026-12-02) — 화면에 L0A·L0B 는 없다
+      expect(find.text('1-70'), findsOneWidget);
+      expect(find.text('400-720'), findsOneWidget);
+      expect(find.text('1,445-2,504'), findsOneWidget);
+      for (final n in ['L0', 'L1', 'L2', 'L3', 'L4']) {
+        expect(find.text(n), findsOneWidget, reason: n);
+      }
+      expect(find.textContaining('L0A'), findsNothing);
+      expect(find.textContaining('L0B'), findsNothing);
     });
   }
 

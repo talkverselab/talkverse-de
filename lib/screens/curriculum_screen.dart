@@ -1,3 +1,4 @@
+import '../widgets/episode_lock_notice.dart';
 import 'package:flutter/material.dart';
 
 import '../core/l10n.dart';
@@ -67,7 +68,15 @@ class _CurriculumScreenState extends State<CurriculumScreen> {
     });
   }
 
+  /// 잠긴 편(이용권 없이 무료 편이 아닌 것)은 자물쇠 → 결제 화면. 회화 목록과 같은 규칙(CurriculumService.dialogueLocked).
+  Future<bool> _gate(Iterable<Dialogue> ds) async {
+    final ok = await Entitlement.gate(context, free: !ds.any(_svc.dialogueLocked));
+    if (mounted) setState(() {}); // 샀으면 자물쇠가 풀린다
+    return ok;
+  }
+
   Future<void> _practice(Dialogue d) async {
+    if (!await _gate([d]) || !mounted) return;
     await openFull(context, (_) => CurriculumPracticeScreen(dialogue: d));
     if (mounted) setState(() {});
   }
@@ -75,6 +84,7 @@ class _CurriculumScreenState extends State<CurriculumScreen> {
   Future<void> _exam() async {
     final c = _st.course!;
     final ds = [for (final id in c.dialogueIds) DialogueService.instance.byId(id)].whereType<Dialogue>().toList();
+    if (!await _gate(ds) || !mounted) return; // 무료 범위가 바뀌기 전에 시작한 코스에 잠긴 편이 들어 있을 때
     final per = examPerDialogue(ds.length);
     final seed = DateTime.now().millisecondsSinceEpoch;
     final qs = [for (final d in ds) ...buildQuestions(d, limit: per, pool: ds, seed: seed)]..shuffle();
@@ -360,7 +370,7 @@ class _CurriculumScreenState extends State<CurriculumScreen> {
           ),
         TextButton.icon(
           key: const ValueKey('cur-recommend'),
-          onPressed: () => setState(() => _picked.addAll(recommend(list, passed, _picked, _pickCount))),
+          onPressed: () => setState(() => _picked.addAll(recommend(_svc.openList(lv), passed, _picked, _pickCount))),
           icon: const Icon(Icons.auto_awesome, size: 16),
           label: Text(tr('추천으로 채우기')),
         ),
@@ -378,15 +388,21 @@ class _CurriculumScreenState extends State<CurriculumScreen> {
       for (final d in list)
         _card(
           selected: _picked.contains(d.id),
-          onTap: () => setState(() {
-            if (_picked.contains(d.id)) {
-              _picked.remove(d.id);
-            } else if (_picked.length < _pickCount) {
-              _picked.add(d.id);
-            }
-          }),
+          key: ValueKey('cur-ep-${d.id}'),
+          onTap: () async {
+            if (!await _gate([d]) || !mounted) return;
+            setState(() {
+              if (_picked.contains(d.id)) {
+                _picked.remove(d.id);
+              } else if (_picked.length < _pickCount) {
+                _picked.add(d.id);
+              }
+            });
+          },
           child: Row(children: [
-            Icon(_picked.contains(d.id) ? Icons.check_box : Icons.check_box_outline_blank, color: _picked.contains(d.id) ? AppColors.beni : AppColors.muted),
+            _svc.dialogueLocked(d)
+                ? Icon(Icons.lock_outline, key: ValueKey('cur-ep-lock-${d.id}'), color: AppColors.muted)
+                : Icon(_picked.contains(d.id) ? Icons.check_box : Icons.check_box_outline_blank, color: _picked.contains(d.id) ? AppColors.beni : AppColors.muted),
             const SizedBox(width: 8),
             Text(d.emoji, style: const TextStyle(fontSize: 20)),
             const SizedBox(width: 8),
@@ -487,15 +503,20 @@ class _CurriculumPracticeScreenState extends State<CurriculumPracticeScreen> {
 
   @override
   Widget build(BuildContext context) {
+    final locked = CurriculumService.instance.dialogueLocked(d); // 편 화면과 같은 규칙 — 연습 화면도 스스로 막는다
     return Scaffold(
       backgroundColor: AppColors.washi,
       appBar: AppBar(
         title: Text('${d.emoji} ${d.title}', style: const TextStyle(color: AppColors.sumi, fontWeight: FontWeight.w800, fontSize: 15)),
         actions: [
-          TextButton(onPressed: () => setState(() => _showKo = !_showKo), child: Text(_showKo ? tr('뜻 숨기기') : tr('뜻 보기'))),
+          if (!locked) TextButton(onPressed: () => setState(() => _showKo = !_showKo), child: Text(_showKo ? tr('뜻 숨기기') : tr('뜻 보기'))),
         ],
       ),
-      body: ListView(
+      body: locked
+          ? EpisodeLockNotice(onReturn: () {
+              if (mounted) setState(() {});
+            })
+          : ListView(
         padding: const EdgeInsets.fromLTRB(16, 8, 16, 16),
         children: [
           if (d.scene.isNotEmpty) Text(d.scene, style: const TextStyle(fontSize: 12.5, color: AppColors.muted)),

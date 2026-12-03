@@ -1,6 +1,7 @@
 {
  "id": "r3_friends_b1",
  "region": "R3",
+ "free": true,
  "island": "friends",
  "kind": "long",
  "title": "너희 둘, 내일 뭐 해?",

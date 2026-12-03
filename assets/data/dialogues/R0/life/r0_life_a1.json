@@ -1,6 +1,7 @@
 {
  "id": "r0_life_a1",
  "region": "R0",
+ "free": true,
  "island": "life",
  "kind": "short",
  "title": "열쇠가 두 개",

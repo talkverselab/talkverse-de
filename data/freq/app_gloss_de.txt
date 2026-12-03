@@ -1,0 +1,925 @@
+# 앱 단어표(assets/data/freq/lang_de_top.csv)에 넣을 손글 — 옛 단어표에 없던 낱말의 뜻·품사, 표제어 고침, 독음 고침.
+# 가르치지 않을 낱말은 여기 적지 않는다 — data/freq/exclude_extra_de.tsv(진행률 페이지와 같이 쓰는 한 곳).
+# 생성기 tools/freq/app_wordlist_de.py 가 읽는다. 고칠 것은 여기서 고치고 생성기를 다시 돌린다(CSV 를 손으로 고치지 않는다).
+# 줄 꼴(순위 낱말 = 빈도표 data/freq/de_lemma_freq_top20000.csv 의 그 순위 낱말과 같아야 한다):
+#   순위 낱말 >표제어              학습자에게 보일 꼴로 고침. 뜻은 옛 단어표의 그 표제어 것을 쓴다(같은 표제어가 앞 순위에 이미 있으면 생성기가 멈춘다 — exclude_extra_de.tsv 에 「겹침」으로 적을 것)
+#   순위 낱말 [>표제어] | 품사 | 뜻 | 영어 | 그림(Y/N) [| 독음]
+#   품사: m f n pl(명사 성·복수) v a av pr pp cj pt ij nu ar
+30 mir | pr | 나에게 | to me | N
+46 mich | pr | 나를 | me | N
+48 alle | pr | 모두 | everyone | N
+49 dich | pr | 너를 | you | N
+54 dir | pr | 너에게 | to you | N
+71 uns | pr | 우리를/우리에게 | us | N
+78 ihn | pr | 그를 | him | N
+84 ihnen | pr | 그들에게/당신에게 | to them | N
+89 Danke >danke
+94 na | ij | 자/글쎄 | well | N
+95 ihm | pr | 그에게 | to him | N
+100 hallo | ij | 안녕 | hello | N
+105 anderer >ander
+106 ach | ij | 아/저런 | oh | N
+111 euch | pr | 너희를/너희에게 | you all | N
+121 oh | ij | 오 | oh | N
+126 aller >all
+140 zwei | nu | 둘/2 | two | N
+157 einer | pr | 누군가/하나 | someone | N
+158 Hey >hey | ij | 이봐/안녕 | hey | N
+161 Leben | n | 삶/인생 | life | N
+162 Morgen | m | 아침 | morning | Y
+188 vieler >viel
+196 letzter >letzt
+213 okay >Okay
+230 erster >erste | nu | 첫 번째 | first | N
+233 drei | nu | 셋/3 | three | N
+234 leid | a | 유감인(Es tut mir leid) | sorry | N
+249 gerne >gern
+268 Mal | n | 번/회 | time | N
+278 Weg | m | 길 | way | Y
+283 Recht | n | 권리/법 | right | N
+295 keiner | pr | 아무도 | nobody | N
+310 Welt | f | 세계/세상 | world | Y
+311 Bitte | f | 부탁 | request | N
+319 nix | pr | 아무것도(입말) | nothing | N
+320 super | a | 최고의/아주 좋은 | great | N | 주퍼
+331 nächster >nächst
+368 aha | ij | 아하 | aha | N
+370 lieber | av | 차라리/더 기꺼이 | rather | N
+377 selber | av | 스스로/직접 | oneself | N
+388 seufzt >seufzen
+389 drauf | av | 그 위에/그것에 | on it | N
+400 alleine >allein
+436 vier | nu | 넷/4 | four | N
+444 Job | m | 일/일자리 | job | N | 좁
+466 Wiedersehe >Wiedersehen
+476 bestimmen | v | 정하다 | determine | N
+480 eh | av | 어차피 | anyway | N
+488 fünf | nu | 다섯/5 | five | N
+504 solcher >solch
+509 tja | ij | 글쎄/뭐 | well | N
+510 Baby | n | 아기 | baby | Y | 베이비
+516 Tschüss >tschüss | ij | 안녕(헤어질 때) | bye | N
+517 am | pp | ~에(an dem 의 줄임) | at the | N
+518 eur >euer
+529 willen | pp | ~을 위하여(um … willen) | for the sake of | N
+552 wen | pr | 누구를 | whom | N
+555 wem | pr | 누구에게 | to whom | N
+557 zehn | nu | 열/10 | ten | N
+559 Alter | n | 나이 | age | N
+573 Pass | m | 여권 | passport | Y
+579 zweiter >zweite
+581 cool | a | 멋진 | cool | N | 쿨
+584 Schluss | m | 끝 | end | N
+591 weniger | a | 더 적은 | less | N
+593 Tschüs >tschüss
+601 Ernst | m | 진지함/진심 | seriousness | N
+622 einiger >einige
+626 gute >gut
+628 Macht | f | 권력/힘 | power | N
+630 Oma | f | 할머니 | grandma | Y
+665 tote >Tote | m | 죽은 사람 | dead person | N
+698 Bier | n | 맥주 | beer | Y
+700 Laden | m | 가게 | shop | Y
+704 Hof | m | 마당/뜰 | yard | Y
+712 wow | ij | 와 | wow | N | 와우
+715 sechs | nu | 여섯/6 | six | N
+720 rum | av | 주위에/빙 둘러(입말) | around | N
+747 See | m | 호수 | lake | Y
+759 Mist | m | 젠장/거름 | darn | N
+764 viele >viel
+773 Opa | m | 할아버지 | grandpa | Y
+775 acht | nu | 여덟/8 | eight | N
+796 ciao | ij | 안녕(헤어질 때) | bye | N | 차오
+803 dank | pp | ~덕분에 | thanks to | N
+805 moin | ij | 안녕(북독일 인사) | hi | N
+806 ruhige >ruhig
+808 Rede | f | 연설/말 | speech | N
+813 Alibi | n | 알리바이 | alibi | N
+821 Kerl | m | 녀석 | guy | N
+841 verheiraten >verheiratet
+842 ran | av | 가까이/이리로(입말) | up close | N
+849 neue >neu
+853 Essen | n | 음식/식사 | food | Y
+855 Kapitän | m | 선장 | captain | Y
+856 arm | a | 가난한/불쌍한 | poor | N
+859 deine >dein
+861 meister >meist | a | 대부분의 | most | N
+887 Sorry >sorry | ij | 미안 | sorry | N | 소리
+890 schuld | a | 책임이 있는 | to blame | N
+893 Kripo | f | 형사 경찰(줄임말) | CID | N
+902 Idiot | m | 바보 | idiot | N
+907 mancher >manch
+908 sieben | nu | 일곱/7 | seven | N
+915 hey >hey
+922 Ruf | m | 평판/부름 | reputation | N
+929 Eins >eins | nu | 하나/1 | one | N
+933 schöne >schön
+934 baden | v | 목욕하다/수영하다 | bathe | Y
+951 verraten | v | 누설하다/배신하다 | betray | N
+953 Ehe | f | 결혼 생활 | marriage | N
+984 ah | ij | 아 | ah | N
+1005 Stress | m | 스트레스 | stress | N
+1006 Handyklingel >Handyklingeln
+1031 eins >eins
+1045 Fahrt | f | 운행/(차로 가는) 길 | ride | N
+1046 Dorf | n | 마을 | village | Y
+1060 ganze >ganz
+1066 Schloss | n | 성/자물쇠 | castle | Y
+1075 weiße >weiß
+1077 Party | f | 파티 | party | Y | 파티
+1086 öfter | av | 더 자주 | more often | N
+1113 Tat | f | 행위/범행 | deed | N
+1145 Erde | f | 땅/지구 | earth | Y
+1146 Paar | n | 한 쌍/커플 | couple | Y
+1168 dick | a | 뚱뚱한/두꺼운 | fat | Y
+1171 schick | a | 멋진/세련된 | chic | N
+1176 dritter >dritte
+1179 küssen | v | 키스하다 | kiss | Y
+1185 besonderer >besonder
+1202 Regel | f | 규칙 | rule | N
+1220 kleine >klein
+1221 Schlaf | m | 잠 | sleep | Y
+1232 Wolf | m | 늑대 | wolf | Y
+1237 deutsche >Deutsche | m | 독일 사람 | German person | N
+1240 gefällen >gefallen | v | 마음에 들다 | please | N
+1241 Schlag | m | 타격/한 대 | blow | N
+1243 räusperen >räuspern
+1250 Internet | n | 인터넷 | internet | Y | 인터넷
+1262 Kommissar | m | 형사/경위 | inspector | N
+1269 Willkommen >willkommen
+1271 Fingerabdrück >Fingerabdruck
+1275 Zahl | f | 숫자 | number | Y
+1285 Jungs >Junge
+1295 Strecke | f | 구간/노선 | route | N
+1305 Wert | m | 가치 | value | N
+1316 neun | nu | 아홉/9 | nine | N
+1321 Mutti | f | 엄마(애칭) | mom | N
+1336 Hose | f | 바지 | trousers | Y
+1339 scheiden | v | 헤어지다/이혼시키다 | divorce | N
+1342 Richtige >richtig
+1351 Englisch | n | 영어 | English | N
+1363 gewiß >gewiss
+1375 Geräusch | n | 소리/소음 | noise | N
+1382 Folge | f | 결과/(연속물의) 회 | consequence | N
+1385 Unterlage >Unterlagen
+1409 rau | a | 거친 | rough | N
+1410 Gewissen | n | 양심 | conscience | N
+1411 Gefallen | m | 부탁/호의 | favor | N
+1419 irgendwa >irgendwas
+1427 verschieden | a | 서로 다른/여러 | different | N
+1433 Griff | m | 손잡이/쥐기 | handle | N
+1437 Deutsch | n | 독일어 | German | N
+1449 drum | av | 그래서/그 둘레에 | that's why | N
+1468 Haut | f | 피부 | skin | Y
+1471 Wiederhör >Wiederhören
+1475 besondere >besonder
+1483 Patientin | f | 여자 환자 | female patient | N
+1492 checken | v | 확인하다/알아듣다(입말) | check | N | 체켄
+1497 Lüge | f | 거짓말 | lie | N
+1506 Fest | n | 축제/잔치 | festival | Y
+1513 Datum | n | 날짜 | date | N
+1515 Hupe | f | 경적 | horn | Y
+1516 Rose | f | 장미 | rose | Y
+1523 zwölf | nu | 열둘/12 | twelve | N
+1530 Fahrrad | n | 자전거 | bicycle | Y | 파라트
+1552 Graf | m | 백작 | count | N
+1557 dasselbe | pr | 같은 것 | the same | N
+1558 Betrieb | m | 회사/운영 | business | N
+1565 alte >alt
+1575 Wiederschaue >Wiederschauen
+1578 beruflich | a | 직업상의 | professional | N
+1582 Rat | m | 조언 | advice | N
+1587 Held | m | 영웅 | hero | Y
+1588 Bock | m | 숫염소/의욕(Bock haben) | billy goat | N
+1598 Laute >Laut | m | 소리 | sound | N
+1604 berühmt | a | 유명한 | famous | N
+1607 Umstand | m | 사정/상황 | circumstance | N
+1608 Dreck | m | 오물/더러운 것 | dirt | N
+1617 Zahn | m | 이/치아 | tooth | Y
+1620 zurückkommen | v | 돌아오다 | come back | N
+1623 rechter >recht
+1633 mitmachen | v | 함께하다/참여하다 | join in | N
+1635 einsam | a | 외로운 | lonely | N
+1639 gefallen >gefallen
+1642 billig | a | 싼 | cheap | N
+1648 heim | av | 집으로 | home | N
+1651 Kiste | f | 상자 | box | Y
+1670 Grad | m | 도(온도·각도) | degree | N
+1675 Konto | n | 계좌 | account | N
+1687 Melodie | f | 멜로디 | melody | N
+1688 ordentlich | a | 단정한/제대로 된 | tidy | N
+1698 rosa | a | 분홍색의 | pink | Y
+1708 Telefonklingel >Telefonklingeln
+1709 bedanken | v | 감사 인사를 하다 | thank | N
+1714 herrlich | a | 멋진/훌륭한 | wonderful | N
+1715 Deal | m | 거래 | deal | N | 딜
+1717 gesamt | a | 전체의 | entire | N
+1718 Reich | n | 제국/왕국 | empire | N
+1724 erwachsen | a | 어른이 된 | grown-up | N
+1727 merkwürdig | a | 이상한 | strange | N
+1731 Show | f | 쇼 | show | Y | 쇼
+1732 Lager | n | 창고/수용소 | warehouse | N
+1736 Lauf | m | 달리기/진행 | run | N
+1739 festnehmen | v | 체포하다 | arrest | N
+1743 Tablette | f | 알약 | pill | Y
+1744 Aua >aua | ij | 아야 | ouch | N
+1745 gnädig | a | 자비로운 | gracious | N
+1746 blind | a | 눈먼 | blind | N
+1747 Probe | f | 리허설/시험 | rehearsal | N
+1751 antworten | v | 대답하다 | answer | N
+1753 klug | a | 똑똑한 | clever | N
+1755 riesig | a | 거대한 | huge | N
+1758 Kleine | f | 꼬마(여자아이·애칭) | little one | N
+1760 Schaden | m | 손해/피해 | damage | N
+1775 anfassen | v | 만지다 | touch | Y
+1776 Mandant | m | 의뢰인 | client | N
+1780 Treppe | f | 계단 | stairs | Y
+1784 Herrschaft | f | 지배/(복수) 신사 숙녀 | rule | N
+1786 ehemalig | a | 이전의 | former | N
+1788 vertreten | v | 대리하다/대표하다 | represent | N
+1792 Mailbox | f | 음성 사서함 | voicemail | N | 메일복스
+1794 Konzert | n | 콘서트 | concert | Y
+1795 anstrengend | a | 힘든 | exhausting | N
+1800 Mami | f | 엄마(애칭) | mommy | N
+1804 regelmäßig | a | 규칙적인 | regular | N
+1808 Maul | n | (동물의) 입 | muzzle | N
+1810 golden | a | 금빛의/금으로 된 | golden | N
+1811 modern | a | 현대적인 | modern | N
+1813 Zigarette | f | 담배 | cigarette | Y
+1815 erschrecken | v | 놀라다/놀라게 하다 | frighten | N
+1818 illegal | a | 불법의 | illegal | N
+1821 Aktion | f | 행동/작전 | action | N
+1822 Wunde | f | 상처 | wound | N
+1827 erschlagen | v | 때려 죽이다 | strike dead | N
+1828 gemütlich | a | 아늑한 | cozy | N
+1829 Rad | n | 바퀴/자전거 | wheel | Y
+1830 Aufnahme | f | 녹음/촬영/받아들임 | recording | N
+1832 zuständig | a | 담당하는 | responsible | N
+1833 angenehm | a | 기분 좋은 | pleasant | N
+1834 Wohl | n | 안녕/건강(Zum Wohl 건배) | well-being | N
+1835 Russe | m | 러시아 사람 | Russian | N
+1836 betreffen | v | 관계되다 | concern | N
+1838 neugierig | a | 호기심 많은 | curious | N
+1841 Kredit | m | 대출 | loan | N
+1842 Kuss | m | 키스 | kiss | Y
+1847 trainieren | v | 훈련하다/운동하다 | train | Y | 트레니렌
+1849 politisch | a | 정치적인 | political | N
+1851 Achtziger | pl | 80년대 | the eighties | N
+1852 Netz | n | 그물/통신망 | net | N
+1853 Absicht | f | 의도 | intention | N
+1856 Maus | f | 쥐 | mouse | Y
+1858 elf | nu | 열하나/11 | eleven | N
+1859 Einladung | f | 초대 | invitation | N
+1865 Decke | f | 이불/천장 | blanket | Y
+1868 dicht | a | 빽빽한/촘촘한 | dense | N
+1871 Champagner | m | 샴페인 | champagne | Y | 샴파녀
+1874 leis >leise
+1876 Gas | n | 가스 | gas | N
+1878 Prüfung | f | 시험 | exam | N
+1880 Verein | m | 동호회/협회 | club | N
+1883 Ärztin | f | 여자 의사 | female doctor | Y
+1884 ertragen | v | 견디다 | bear | N
+1887 Kugel | f | 총알/공 | bullet | Y
+1888 Pflicht | f | 의무 | duty | N
+1892 Laune | f | 기분 | mood | N
+1895 klassisch | a | 고전적인 | classical | N
+1896 Stuhl | m | 의자 | chair | Y
+1897 konzentrieren | v | 집중하다 | concentrate | N
+1898 Kuche >Kuchen
+1899 Zucker | m | 설탕 | sugar | Y
+1900 wecken | v | 깨우다 | wake | N
+1905 Club | m | 클럽 | club | Y | 클룹
+1906 Akt | m | 막(연극)/행위 | act | N
+1907 stinken | v | 악취가 나다 | stink | N
+1910 Villa | f | 저택 | villa | Y | 빌라
+1911 finanziell | a | 재정적인 | financial | N
+1913 Keks | m | 과자/쿠키 | cookie | Y
+1914 Song | m | 노래 | song | N | 송
+1915 Besseres >besser
+1916 Krebs | m | 암/게 | cancer | N
+1917 Gräfin | f | 백작 부인 | countess | N
+1921 Reihe | f | 줄/차례 | row | N
+1922 Tatzeit | f | 범행 시각 | time of the crime | N
+1924 Flugzeug | n | 비행기 | airplane | Y
+1925 positiv | a | 긍정적인 | positive | N
+1926 wehtun | v | 아프다/아프게 하다 | hurt | N
+1927 schmeißen | v | 내던지다(입말) | chuck | N
+1928 Fieber | n | 열 | fever | N
+1929 null | nu | 영/0 | zero | N
+1930 Talent | n | 재능 | talent | N
+1931 ernsthaft | a | 진지한/진심으로 | seriously | N
+1932 sowas | pr | 그런 것(입말) | such a thing | N
+1935 Überfall | m | 습격/강도 | robbery | N
+1936 Erbe | n | 유산 | inheritance | N
+1938 Trick | m | 속임수/요령 | trick | N
+1939 verzweifelt | a | 절망한 | desperate | N
+1940 Sau | f | 암퇘지 | sow | Y
+1942 linker >link | a | 왼쪽의 | left | N
+1946 fit | a | 몸 상태가 좋은 | fit | N
+1949 stabil | a | 안정된 | stable | N
+1950 vertraut | a | 친숙한 | familiar | N
+1951 verbrennen | v | 태우다/타다 | burn | N
+1954 schnappen | v | 낚아채다/붙잡다 | grab | N
+1955 Bombe | f | 폭탄 | bomb | Y
+1956 Schrank | m | 장롱/옷장 | cupboard | Y
+1959 dreimal | av | 세 번 | three times | N
+1960 Kosten | pl | 비용 | costs | N
+1961 Regen | m | 비 | rain | Y
+1962 einsteigen | v | (차에) 타다 | get in | Y
+1964 Versicherung | f | 보험 | insurance | N
+1965 Hut | m | 모자 | hat | Y
+1966 Tschau >tschau | ij | 안녕(헤어질 때) | bye | N | 차우
+1968 Braut | f | 신부 | bride | Y
+1969 doppelt | a | 두 배의 | double | N
+1970 losgehen | v | 출발하다/시작되다 | set off | N
+1972 hell | a | 밝은 | bright | N
+1973 friedlich | a | 평화로운 | peaceful | N
+1974 mutig | a | 용감한 | brave | N
+1975 wenden | v | 돌리다/향하다 | turn | N
+1977 Revier | n | 관할 구역/경찰서 | precinct | N
+1978 unternehmen | v | (무엇을) 하다/시도하다 | undertake | N
+1980 vertragen | v | 견디다/사이좋게 지내다 | tolerate | N
+1981 Testament | n | 유언장 | will | N
+1982 Strafe | f | 벌 | punishment | N
+1983 extrem | a | 극단적인/몹시 | extreme | N
+1986 Ursache | f | 원인 | cause | N
+1987 bilden | v | 이루다/형성하다 | form | N
+1990 Kurs | m | 강좌/방향 | course | N
+1992 verlegen | v | 옮기다/(둔 곳을) 잊다 | relocate | N
+1994 Verfügung | f | 처분/명령(zur Verfügung 쓸 수 있게) | disposal | N
+1995 reißen | v | 찢다/잡아당기다 | tear | N
+1997 irre | a | 미친/굉장한 | crazy | N
+1999 Pistole | f | 권총 | pistol | Y
+2000 Nazi | m | 나치 | Nazi | N
+2001 übermorgen | av | 모레 | day after tomorrow | N
+2002 Westen | m | 서쪽 | west | N
+2003 schlau | a | 영리한 | smart | N
+2004 Beamter >Beamte | m | 공무원 | civil servant | N
+2005 vermuten | v | 추측하다 | suspect | N
+2006 Herein >herein
+2007 begrüßen | v | 맞이하다/인사하다 | greet | N
+2008 ablehnen | v | 거절하다 | refuse | N
+2009 Liebling | m | 자기/가장 좋아하는 것 | darling | N
+2012 Dieb | m | 도둑 | thief | Y
+2014 Kette | f | 사슬/목걸이 | chain | Y
+2015 international | a | 국제적인 | international | N
+2018 dahinter | av | 그 뒤에 | behind it | N
+2020 achten | v | 주의하다/존중하다 | pay attention | N
+2022 Mai | m | 5월 | May | N
+2025 Markt | m | 시장 | market | Y
+2029 entspannt | a | 편안한/느긋한 | relaxed | N
+2030 gestehen | v | 자백하다/고백하다 | confess | N
+2031 übernachten | v | 묵다 | stay overnight | N
+2032 Flughafen | m | 공항 | airport | Y
+2033 Pech | n | 불운 | bad luck | N
+2036 dauernd | av | 계속/끊임없이 | constantly | N
+2037 Summe | f | 금액/합계 | sum | N
+2039 einzige >einzig
+2041 versorgen | v | 돌보다/공급하다 | provide for | N
+2043 doof | a | 멍청한/짜증나는 | dumb | N
+2045 Ausbildung | f | 직업 교육 | training | N
+2046 Studium | n | 대학 공부 | studies | N
+2047 Abendessen | n | 저녁 식사 | dinner | Y
+2048 Schnaps | m | 독한 술 | schnapps | N
+2049 Brille | f | 안경 | glasses | Y
+2050 gemein | a | 못된/비열한 | mean | N
+2051 öffentlich | a | 공공의/공개적인 | public | N
+2052 braun | a | 갈색의 | brown | Y
+2053 Auftritt | m | 공연/등장 | performance | N
+2054 Jahrhundert | n | 세기(100년) | century | N
+2055 Grundstück | n | 땅/부지 | plot of land | N
+2056 geheim | a | 비밀의 | secret | N
+2057 anlegen | v | (돈을) 투자하다/(배를) 대다 | invest | N
+2059 Publikum | n | 관객 | audience | N
+2060 Genosse | m | 동지 | comrade | N
+2061 Fußball | m | 축구 | soccer | Y
+2062 unglücklich | a | 불행한 | unhappy | N
+2063 Ausweis | m | 신분증 | ID card | Y
+2065 Müll | m | 쓰레기 | garbage | Y
+2067 Hammer | m | 망치 | hammer | Y
+2069 eröffnen | v | 열다/개업하다 | open | N
+2070 sperren | v | 막다/차단하다 | block | N
+2071 Kreis | m | 원/동그라미 | circle | Y
+2072 Fakt | m | 사실 | fact | N
+2075 Fahrzeug | n | 차량 | vehicle | Y
+2076 Treffen | n | 만남/모임 | meeting | N
+2078 jahrelang | av | 여러 해 동안 | for years | N
+2079 anscheinend | av | 보아하니 | apparently | N
+2080 Toilette | f | 화장실 | toilet | Y | 토알레테
+2081 räumen | v | 치우다/비우다 | clear | N
+2082 naja | ij | 글쎄 뭐 | oh well | N
+2083 Hexe | f | 마녀 | witch | Y
+2084 nähern | v | 다가가다 | approach | N
+2085 Stimmung | f | 분위기/기분 | mood | N
+2086 Magen | m | 위(배) | stomach | N
+2088 wagen | v | 감히 ~하다 | dare | N
+2090 weggehen | v | 떠나다/나가다 | go away | N
+2093 Hauptmann | m | 대위 | captain (army) | N
+2094 Beerdigung | f | 장례식 | funeral | N
+2095 zugeben | v | 인정하다 | admit | N
+2096 dadurch | av | 그것 때문에/그렇게 해서 | thereby | N
+2097 freilich | av | 물론 | of course | N
+2098 Training | n | 훈련/운동 | training | N | 트레닝
+2099 Behandlung | f | 치료/대우 | treatment | N
+2100 Bär | m | 곰 | bear | Y
+2101 Katastrophe | f | 재앙 | catastrophe | N
+2102 Leiter | m | 책임자 | head | N
+2103 tauschen | v | 바꾸다/교환하다 | swap | N
+2104 verwenden | v | 사용하다 | use | N
+2106 anständig | a | 예의 바른/제대로 된 | decent | N
+2107 Mitglied | n | 회원 | member | N
+2108 Verbrechen | n | 범죄 | crime | N
+2109 Ware | f | 상품 | goods | N
+2110 Abschied | m | 작별 | farewell | N
+2111 fordern | v | 요구하다 | demand | N
+2112 Schreibtisch | m | 책상 | desk | Y
+2113 Strom | m | 전기/큰 강 | electricity | N
+2114 logisch | a | 논리적인/당연한 | logical | N
+2116 überlassen | v | 맡기다/넘겨주다 | leave to | N
+2117 Unglück | n | 불행/사고 | misfortune | N
+2118 Zweifel | m | 의심 | doubt | N
+2119 Großmutter | f | 할머니 | grandmother | Y
+2120 sozusagen | av | 말하자면 | so to speak | N
+2122 nerven | v | 짜증나게 하다 | annoy | N
+2124 schief | a | 비뚤어진 | crooked | N
+2126 Tour | f | 여행/순회 | tour | N | 투어
+2128 GmbH | f | 유한회사 | limited company | N | 게엠베하
+2129 Satz | m | 문장 | sentence | N
+2132 negativ | a | 부정적인 | negative | N
+2133 gleichzeitig | a | 동시의/동시에 | simultaneous | N
+2134 Stall | m | 외양간/마구간 | stable | Y
+2135 einziehen | v | 이사 들어오다 | move in | N
+2136 Empfang | m | 접수처/환영/수신 | reception | N
+2138 Gerät | n | 기기/장치 | device | Y
+2139 beantworten | v | (질문에) 답하다 | answer | N
+2140 Mahlzeit | f | 식사/(점심 인사) 맛있게 드세요 | meal | N
+2141 apropos | av | 그건 그렇고 | by the way | N | 아프로포
+2143 sichern | v | 확보하다/지키다 | secure | N
+2144 Wache | f | 경비/파출소 | guard | N
+2145 Unterschrift | f | 서명 | signature | Y
+2146 Sekretärin | f | 여자 비서 | secretary | N
+2149 wiedersehen | v | 다시 만나다 | see again | N
+2148 Fahndung | f | 수배 | manhunt | N
+2150 korrekt | a | 올바른 | correct | N
+2151 hervorragend | a | 뛰어난 | excellent | N
+2152 ärgern | v | 화나게 하다 | annoy | N
+2154 belasten | v | 부담을 주다 | burden | N
+2156 Fernseher | m | 텔레비전 | TV set | Y
+2159 Pfeife | f | 피리/파이프/호루라기 | pipe | Y
+2160 Werk | n | 작품/공장 | work | N
+2161 riskieren | v | 위험을 무릅쓰다 | risk | N
+2162 Brust | f | 가슴 | chest | N
+2163 bestens | av | 아주 잘 | very well | N
+2164 Schnauze | f | (동물의) 주둥이 | snout | N
+2165 Energie | f | 에너지 | energy | N
+2166 Schulter | f | 어깨 | shoulder | Y
+2167 heben | v | 들어 올리다 | lift | Y
+2168 hingehen | v | (그곳에) 가다 | go there | N
+2169 Enkel | m | 손자 | grandson | Y
+2170 Stand | m | 상태/가판대 | stand | N
+2171 tausend | nu | 천/1000 | thousand | N
+2172 absurd | a | 터무니없는 | absurd | N
+2173 platzen | v | 터지다 | burst | N
+2174 fantastisch | a | 환상적인 | fantastic | N
+2175 Verbrecher | m | 범죄자 | criminal | N
+2176 heitere >heiter
+2179 Pfiff | m | 휘파람 소리 | whistle | N
+2181 Brand | m | 화재 | fire | Y
+2182 Eisenbahn | f | 철도/기차 | railway | Y
+2183 Modell | n | 모델/모형 | model | N
+2184 Bau | m | 공사/건물 | construction | N
+2185 täuschen | v | 속이다 | deceive | N
+2186 übergeben | v | 넘겨주다 | hand over | N
+2187 Tipp | m | 조언/귀띔 | tip | N
+2188 Schmuck | m | 장신구 | jewelry | Y
+2189 erfinden | v | 발명하다/지어내다 | invent | N
+2190 Pizza | f | 피자 | pizza | Y | 피차
+2192 trocken | a | 마른 | dry | N
+2193 versetzen | v | 옮기다/전근시키다 | transfer | N
+2194 Sack | m | 자루 | sack | Y
+2195 Zettel | m | 쪽지 | note | Y
+2196 SMS | f | 문자 메시지 | text message | Y | 에스엠에스
+2197 höchstens | av | 기껏해야 | at most | N
+2200 lauter | av | 온통/순전히 | nothing but | N
+2201 Höhe | f | 높이 | height | N
+2202 Uniform | f | 제복 | uniform | Y | 우니폼
+2203 nackt | a | 벌거벗은 | naked | N
+2204 Schnee | m | 눈(내리는) | snow | Y
+2205 arabisch | a | 아랍의 | Arabic | N
+2206 beeindrucken | v | 감명을 주다 | impress | N
+2207 wiederkommen | v | 다시 오다 | come back | N
+2208 speziell | a | 특별한/특수한 | special | N
+2209 Parkplatz | m | 주차장 | parking lot | Y
+2211 Besitzer | m | 주인/소유자 | owner | N
+2212 Jäger | m | 사냥꾼 | hunter | Y
+2213 Anlage | f | 시설/설비 | facility | N
+2214 Offizier | m | 장교 | officer | N
+2215 Anteil | m | 몫/지분 | share | N
+2216 löschen | v | 지우다/(불을) 끄다 | delete | N
+2217 Material | n | 재료/자료 | material | N
+2219 emotional | a | 감정적인 | emotional | N
+2222 Baustelle | f | 공사장 | construction site | Y
+2223 Motorrad | n | 오토바이 | motorcycle | Y | 모토어라트
+2224 sorry >sorry
+2225 fressen | v | (동물이) 먹다 | eat (of animals) | Y
+2226 mies | a | 형편없는 | lousy | N
+2227 Amt | n | 관청/직책 | office | N
+2228 Fass | n | 통(술통) | barrel | Y
+2229 aussteigen | v | (차에서) 내리다 | get off | Y
+2231 Medizin | f | 의학/약 | medicine | N
+2232 Feld | n | 밭/들판 | field | Y
+2233 irgendwelcher >irgendwelche | pr | 어떤 ~이든/아무 | any | N
+2234 Miete | f | 집세 | rent | N
+2235 zurecht | av | 제대로(zurechtkommen 잘 해내다) | properly | N
+2237 Geständnis | n | 자백 | confession | N
+2238 Bereich | m | 영역/분야 | area | N
+2240 Anzug | m | 정장 | suit | Y
+2241 Not | f | 곤경/위급 | distress | N
+2242 aushalten | v | 견디다 | endure | N
+2243 Schutz | m | 보호 | protection | N
+2247 Uni | f | 대학(줄임말) | uni | Y
+2249 einbrechen | v | 침입하다 | break in | N
+2250 genial | a | 천재적인/끝내주는 | brilliant | N
+2251 belügen | v | (~에게) 거짓말하다 | lie to | N
+2252 fern | a | 먼 | far | N
+2253 genervt | a | 짜증난 | annoyed | N
+2255 umso | av | 그만큼 더 | all the more | N
+2256 knacken | v | (자물쇠·암호를) 따다/깨다 | crack | N
+2258 weiterhin | av | 계속해서/앞으로도 | still | N
+2259 harmlos | a | 해롭지 않은 | harmless | N
+2260 nützen | v | 쓸모 있다 | be of use | N
+2262 weich | a | 부드러운 | soft | N
+2263 indem | cj | ~함으로써 | by (doing) | N
+2265 Feier | f | 축하 행사/잔치 | celebration | Y
+2266 Mond | m | 달 | moon | Y
+2267 deiner >dein
+2268 Profi | m | 프로/전문가 | pro | N
+2269 fotografieren | v | 사진을 찍다 | photograph | Y
+2270 Schaf | n | 양 | sheep | Y
+2271 fair | a | 공정한 | fair | N | 페어
+2272 anhalten | v | 멈추다/세우다 | stop | N
+2273 abbrechen | v | 중단하다 | break off | N
+2274 ruinieren | v | 망치다 | ruin | N
+2277 knallen | v | 쾅 소리가 나다 | bang | N
+2279 unangenehm | a | 불쾌한/곤란한 | unpleasant | N
+2280 bereuen | v | 후회하다 | regret | N
+2281 Laptop | m | 노트북 | laptop | Y | 랩톱
+2282 Ferien | pl | 방학/휴가 | holidays | N
+2283 Lehrerin | f | 여자 선생님 | female teacher | Y
+2284 Hemd | n | 셔츠 | shirt | Y
+2286 verurteilen | v | 유죄 판결을 내리다/비난하다 | convict | N
+2287 Zugang | m | 접근/출입 | access | N
+2288 Hase | m | 토끼 | hare | Y
+2289 Suppe | f | 수프/국 | soup | Y
+2290 Trennung | f | 이별/분리 | separation | N
+2291 Kanzlei | f | 법률 사무소 | law office | N
+2293 buchen | v | 예약하다 | book | N
+2294 bestrafen | v | 벌주다 | punish | N
+2295 Unterstützung | f | 지원/도움 | support | N
+2298 Gegensatz | m | 반대/대조 | contrast | N
+2300 Rezept | n | 요리법/처방전 | recipe | N
+2301 anmelden | v | 등록하다/신청하다 | register | N
+2302 Figur | f | 몸매/인물/형상 | figure | N
+2303 Alarm | m | 경보 | alarm | N
+2304 genügen | v | 충분하다 | suffice | N
+2306 beliebt | a | 인기 있는 | popular | N
+2307 Beileid | n | 조의 | condolences | N
+2308 Amen | ij | 아멘 | amen | N
+2309 Partei | f | 정당 | party (political) | N
+2311 Osten | m | 동쪽 | east | N
+2312 entlang | pp | ~을 따라 | along | N
+2313 Gruß | m | 인사/안부 | greeting | N
+2316 hinlegen | v | 내려놓다/눕다 | lie down | N
+2318 Date | n | 데이트 | date | N | 데이트
+2319 Geschmack | m | 맛/취향 | taste | N
+2320 Ehefrau | f | 아내 | wife | Y
+2322 befürchten | v | 걱정하다/두려워하다 | fear | N
+2323 Klingel | f | 초인종 | doorbell | Y
+2324 angestellter >Angestellte | m | 직원 | employee | N
+2325 verstummen | v | 조용해지다/말을 멈추다 | fall silent | N
+2326 Abteilung | f | 부서 | department | N
+2327 Gebäude | n | 건물 | building | Y
+2328 fett | a | 기름진/뚱뚱한 | fat | N
+2329 überfallen | v | 습격하다 | attack | N
+2330 Bedingung | f | 조건 | condition | N
+2331 leises >leise
+2332 Sieg | m | 승리 | victory | N
+2333 Hahn | m | 수탉/수도꼭지 | rooster | Y
+2334 breit | a | 넓은 | wide | N
+2335 Glaube | m | 믿음/신앙 | faith | N
+2337 elektronisch | a | 전자의 | electronic | N
+2338 ungewöhnlich | a | 드문/특이한 | unusual | N
+2339 italienisch | a | 이탈리아의 | Italian | N
+2340 Diebstahl | m | 절도 | theft | N
+2341 Blutdruck | m | 혈압 | blood pressure | N
+2342 Wiese | f | 풀밭 | meadow | Y
+2343 Missverständnis | n | 오해 | misunderstanding | N
+2345 Papi | m | 아빠(애칭) | daddy | N
+2346 nachweisen | v | 증명하다/입증하다 | prove | N
+2348 befreundet | a | 친구 사이인 | friends with | N
+2349 Wolle | f | 양모/털실 | wool | Y
+2350 Pflanze | f | 식물 | plant | Y
+2351 verdächtige >Verdächtige | m | 용의자 | suspect | N
+2352 Glocke | f | 종 | bell | Y
+2353 spontan | a | 즉흥적인 | spontaneous | N
+2354 einzeln | a | 하나하나의/낱개의 | single | N
+2355 Halle | f | 홀/큰 건물 | hall | Y
+2356 lebendig | a | 살아 있는/생생한 | alive | N
+2358 Grüße >Gruß
+2359 Klavier | n | 피아노 | piano | Y
+2360 Leitung | f | 지도부/전선·배관/전화선 | management | N
+2363 schämen | v | 부끄러워하다 | be ashamed | N
+2364 jemander >jemand
+2366 Politik | f | 정치 | politics | N
+2367 definitiv | a | 확실한/분명히 | definite | N
+2368 Spiegel | m | 거울 | mirror | Y
+2369 vorläufig | a | 임시의/당분간 | provisional | N
+2370 Abstand | m | 거리/간격 | distance | N
+2371 momentan | a | 지금의/지금은 | at the moment | N
+2372 backen | v | (빵을) 굽다 | bake | Y
+2373 Mitternacht | f | 자정 | midnight | N
+2374 Klamotte >Klamotten | pl | 옷(입말) | clothes | Y
+2376 schwul | a | 동성애자의(남성) | gay | N
+2377 Herrgott | m | 하느님(감탄으로도) | Lord God | N
+2378 rechtzeitig | a | 제때의/제때에 | in time | N
+2379 Führerschein | m | 운전면허증 | driver's license | Y
+2380 Kamerad | m | 전우/동료 | comrade | N
+2381 Chaos | n | 혼란/엉망 | chaos | N | 카오스
+2382 Kleinigkeit | f | 사소한 것 | trifle | N
+2383 Süße | f | 자기야(여자를 부르는 애칭)/단맛 | sweetie | N
+2384 Abenteuer | n | 모험 | adventure | N
+2385 beschweren | v | 불평하다 | complain | N
+2386 Linie | f | 선/노선 | line | N
+2387 verdanken | v | ~덕분이다 | owe | N
+2388 wegnehmen | v | 빼앗다/치우다 | take away | N
+2389 umziehen | v | 이사하다/옷을 갈아입다 | move house | N
+2390 innen | av | 안에/안쪽에 | inside | N
+2392 nebenan | av | 옆집에/바로 옆에 | next door | N
+2393 Hauptkommissar | m | 경감 | chief inspector | N
+2394 aufklären | v | 밝혀내다/설명해 주다 | clear up | N
+2395 verteilen | v | 나누어 주다 | distribute | N
+2397 absehen | v | 예견하다/(von ~은) 제쳐 두다 | foresee | N
+2399 besitzen | v | 소유하다 | own | N
+2400 Gerücht | n | 소문 | rumor | N
+2402 Rache | f | 복수 | revenge | N
+2403 frühstücken | v | 아침을 먹다 | have breakfast | Y
+2404 anonym | a | 익명의 | anonymous | N
+2405 bekannte >Bekannte | m | 아는 사람 | acquaintance | N
+2406 kreischen | v | 비명을 지르다 | shriek | N
+2408 Zeugin | f | 여자 증인 | female witness | N
+2409 Stoff | m | 천/물질 | fabric | N
+2410 aua >aua
+2411 Größe | f | 크기/치수 | size | N
+2412 einig | a | 의견이 같은 | in agreement | N
+2413 Prinzip | n | 원칙 | principle | N
+2414 Oberin | f | 수녀원장 | mother superior | N
+2415 bewahren | v | 지키다/보존하다 | preserve | N
+2416 Knochen | m | 뼈 | bone | Y
+2418 gelb | a | 노란 | yellow | Y
+2419 durchsuchen | v | 수색하다 | search | N
+2420 außen | av | 밖에/바깥쪽에 | outside | N
+2421 verwandte >Verwandte | m | 친척 | relative | N
+2422 Fan | m | 팬 | fan | N | 펜
+2423 ausrichten | v | (말을) 전하다 | pass on | N
+2424 Kriminalpolizei | f | 형사 경찰 | criminal police | N
+2425 testen | v | 시험하다/검사하다 | test | N
+2426 Trottel | m | 멍청이 | fool | N
+2428 wobei | av | 그런데/그러면서 | whereby | N
+2430 Piepe >piepen
+2433 endgültig | a | 최종적인 | final | N
+2435 tödlich | a | 치명적인 | deadly | N
+2436 nächste >nächst
+2438 Sturm | m | 폭풍 | storm | Y
+2439 aufregend | a | 흥미진진한 | exciting | N
+2440 beleidigen | v | 모욕하다 | insult | N
+2441 Nachbarin | f | 여자 이웃 | female neighbor | N
+2442 verteidigen | v | 방어하다/변호하다 | defend | N
+2444 stattfinden | v | 열리다/개최되다 | take place | N
+2445 Schokolade | f | 초콜릿 | chocolate | Y
+2446 unruhig | a | 불안한/어수선한 | restless | N
+2447 Gesundheit | f | 건강 | health | N
+2448 regnen | v | 비가 오다 | rain | Y
+2449 Rock | m | 치마 | skirt | Y
+2450 draus | av | 그것으로부터(입말) | out of it | N
+2451 Tasse | f | 잔/컵 | cup | Y
+2452 durchaus | av | 충분히/전적으로 | absolutely | N
+2453 Kreuz | n | 십자가/허리 | cross | Y
+2454 Körperverletzung | f | 상해 | bodily harm | N
+2455 Lokal | n | 식당/술집 | pub | N
+2456 wurscht | a | 아무래도 좋은(입말) | all the same | N
+2457 medizinisch | a | 의학의 | medical | N
+2458 Kasse | f | 계산대 | checkout | Y
+2459 mittlerweile | av | 그사이에/이제는 | meanwhile | N
+2460 desto | av | 그만큼 더(je … desto) | the more | N
+2461 herrschen | v | 지배하다/(상태가) 계속되다 | rule | N
+2462 Zusammenhang | m | 관련/맥락 | connection | N
+2463 Staatsanwaltschaft | f | 검찰 | public prosecutor's office | N | 슈타츠안발트샤프트
+2465 Gutachten | n | 감정서/소견서 | expert report | N
+2466 zart | a | 여린/부드러운 | tender | N
+2467 Kneipe | f | 술집 | pub | Y
+2468 Protokoll | n | 조서/회의록 | record | N
+2469 Spruch | m | 격언/한마디 | saying | N
+2470 Schluck | m | 한 모금 | sip | N
+2471 Jugendamt | n | 청소년청 | youth welfare office | N
+2472 ansprechen | v | 말을 걸다 | speak to | N
+2473 garantieren | v | 보장하다 | guarantee | N
+2474 LKA | n | 주 범죄수사국 | state criminal police office | N | 엘카아
+2475 hässlich | a | 못생긴/추한 | ugly | N
+2476 Kabine | f | 칸/선실/탈의실 | cabin | N
+2478 frech | a | 건방진/버릇없는 | cheeky | N
+2479 Regierung | f | 정부 | government | N
+2483 Blatt | n | 잎/종이 한 장 | leaf | Y
+2484 spanisch | a | 스페인의 | Spanish | N
+2485 Oberst | m | 대령 | colonel | N
+2486 relativ | a | 비교적/상대적인 | relative | N
+2487 wandern | v | 걸어서 여행하다/등산하다 | hike | Y
+2488 treu | a | 충실한 | faithful | N
+2489 satt | a | 배부른 | full | N
+2490 dünn | a | 얇은/마른 | thin | N
+2491 aufwachsen | v | 자라다 | grow up | N
+2492 Notarzt | m | 응급 의사 | emergency doctor | N
+2493 Durchsage | f | 안내 방송 | announcement | N
+2494 pleite | a | 파산한/빈털터리인 | broke | N
+2495 weisen | v | 가리키다 | point | N
+2496 Zelle | f | 감방/세포 | cell | N
+2497 schalten | v | (스위치를) 켜다·끄다/전환하다 | switch | N
+2498 Vermögen | n | 재산 | fortune | N
+2499 Unterricht | m | 수업 | lessons | N
+2500 Tumor | m | 종양 | tumor | N
+2503 Herzinfarkt | m | 심근경색 | heart attack | N
+2504 Güte | f | 선량함/(Meine Güte! 세상에) | goodness | N
+# ── 독음 고침 ── `= 표제어 독음`. 규칙(tools/rd_de.py)이 옛 단어표의 적는 법과 다르게 내는 낱말만(모음 사이 l → ㄹㄹ, 앞가지 뒤 st·sp → 슈트·슈프, nk → ㅇ크, -lich, 겹자음 mm·nn 등).
+= euch 오이히
+= nix 닉스
+= bestimmen 베슈티멘
+= tja 탸
+= sechs 젝스
+= dank 당크
+= Alibi 알리비
+= Kommissar 코미사어
+= Deutsche 도이체
+= Englisch 엥글리슈
+= Patientin 파치엔틴
+= Melodie 멜로디
+= ordentlich 오어덴틀리히
+= herrlich 헤얼리히
+= erwachsen 에어박센
+= gnädig 그네디히
+= ehemalig 에에말리히
+= anstrengend 안슈트렝엔트
+= illegal 일레갈
+= gemütlich 게뮈틀리히
+= zuständig 추슈텐디히
+= angenehm 안게넴
+= politisch 폴리티슈
+= Absicht 압지히트
+= Pflicht 플리히트
+= finanziell 피난치엘
+= Tatzeit 타트차이트
+= Talent 탈렌트
+= ernsthaft 에언스트하프트
+= Überfall 위버팔
+= link 링크
+= Schrank 슈랑크
+= einsteigen 아인슈타이겐
+= losgehen 로스게엔
+= friedlich 프리틀리히
+= unternehmen 운터네멘
+= extrem 엑스트렘
+= Pistole 피스톨레
+= übermorgen 위버모어겐
+= ablehnen 압레넨
+= international 인터나치오날
+= entspannt 엔트슈판트
+= gestehen 게슈테엔
+= übernachten 위버나흐텐
+= dauernd 다우언트
+= öffentlich 외펜틀리히
+= Grundstück 그룬트슈튁
+= unglücklich 운글뤼클리히
+= eröffnen 에어외프넨
+= Hexe 헥세
+= nähern 네언
+= weggehen 베크게엔
+= Beerdigung 베에어디궁
+= Behandlung 베한들룽
+= anständig 안슈텐디히
+= Abschied 압시트
+= überlassen 위버라센
+= Unglück 운글뤽
+= Empfang 엠프팡
+= hervorragend 헤어포어라겐트
+= belasten 벨라스텐
+= hingehen 힌게엔
+= Enkel 엥켈
+= absurd 압주어트
+= übergeben 위버게벤
+= beeindrucken 베아인드루켄
+= wiederkommen 비더코멘
+= zurückkommen 추뤽코멘
+= speziell 슈페치엘
+= emotional 에모치오날
+= aussteigen 아우스슈타이겐
+= Geständnis 게슈텐트니스
+= weiterhin 바이터힌
+= abbrechen 압브레헨
+= unangenehm 운안게넴
+= Ferien 페리엔
+= verurteilen 페어우어타일렌
+= Kanzlei 칸츨라이
+= bestrafen 베슈트라펜
+= Unterstützung 운터슈튀충
+= Alarm 알람
+= beliebt 벨립트
+= Beileid 바일라이트
+= entlang 엔틀랑
+= Ehefrau 에에프라우
+= Ehe 에에
+= Angestellte 안게슈텔테
+= verstummen 페어슈투멘
+= Abteilung 압타일룽
+= überfallen 위버팔렌
+= elektronisch 엘렉트로니슈
+= ungewöhnlich 운게뵌리히
+= italienisch 이탈리에니슈
+= Diebstahl 딥슈탈
+= Missverständnis 미스페어슈텐트니스
+= Pflanze 플란체
+= einzeln 아인첼른
+= Politik 폴리티크
+= Abstand 압슈탄트
+= Umstand 움슈탄트
+= rechtzeitig 레히트차이티히
+= Führerschein 퓌러샤인
+= Kleinigkeit 클라이니히카이트
+= Linie 리니에
+= verteilen 페어타일렌
+= absehen 압제엔
+= frühstücken 프뤼슈튀켄
+= Kriminalpolizei 크리미날폴리차이
+= tödlich 퇴틀리히
+= beleidigen 벨라이디겐
+= Schokolade 쇼콜라데
+= unruhig 운루이히
+= durchaus 두어히아우스
+= Körperverletzung 쾨어퍼페어레충
+= mittlerweile 미틀러바일레
+= Zusammenhang 추자멘항
+= Gutachten 구트아흐텐
+= Jugendamt 유겐트암트
+= hässlich 헤슬리히
+= relativ 렐라티프
+= Notarzt 노트아어츠트
+= Unterricht 운터리히트
+= Herzinfarkt 헤어츠인파어크트
+= Revier 레비어
+= Klavier 클라비어
+= Verein 페어아인
+= Hauptkommissar 하우프트코미사어
+= Stimmung 슈티뭉
+= Summe 주메
+= Hammer 하머
+= verbrennen 페어브레넨
+= Trennung 트레눙
+= innen 이넨
+= Mitternacht 미터나흐트
+= dasselbe 다스젤베
+= bedanken 베당켄
+= Aktion 악치온
+= Akt 악트
+= stinken 슈팅켄
+= Keks 켁스
+= Krebs 크렙스
+= Reihe 라이에
+= Liebling 리플링
+= Abendessen 아벤트에센
+= Schnaps 슈납스
+= freilich 프라일리히
+= sichern 지헌
+= ärgern 에어건
+= Unterschrift 운터슈리프트
+= Baustelle 바우슈텔레
+= belügen 벨뤼겐
+= verdanken 페어당켄
+= ansprechen 안슈프레헨
+= aufwachsen 아우프박센
+= verraten 페어라텐
+= Tablette 타블레테
+= wiedersehen 비더제엔
+= Idiot 이디오트
+= Fakt 팍트
+= korrekt 코렉트
+= Katastrophe 카타스트로페
+= nackt 낙트
+= Protokoll 프로토콜
+= Lokal 로칼
+= Kredit 크레디트
+= Mandant 만단트
+= Publikum 푸블리쿰
+= Modell 모델
+= Material 마테리알
+= Offizier 오피치어
+= Medizin 메디친
+= medizinisch 메디치니슈
+= Energie 에네어기
+= Regen 레겐

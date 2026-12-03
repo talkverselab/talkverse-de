@@ -11,6 +11,7 @@ import '../services/curriculum_service.dart';
 import '../services/ko_reading.dart';
 import '../services/learner_prefs.dart';
 import '../services/tts_service.dart';
+import '../widgets/episode_lock_notice.dart';
 import '../widgets/episode_play_pane.dart';
 import '../widgets/spanish_decor.dart';
 import 'dialogue_card_screen.dart';
@@ -208,8 +209,18 @@ class _DialogueScreenState extends State<DialogueScreen> {
   @override
   void initState() {
     super.initState();
+    _logView();
+  }
+
+  /// 잠긴 편 — 본문 대신 안내를 보이고, 열람 기록·「이어 보기」도 남기지 않는다. 어느 길로 이 화면에 왔든 여기서 막힌다.
+  bool get _locked => CurriculumService.instance.dialogueLocked(d);
+  bool _logged = false;
+
+  void _logView() {
+    if (_locked || _logged) return;
+    _logged = true;
     DialogueService.instance.setLastOpened(d.id);
-    Usage.dialogue(d.id); // 열람 기록 — 잠긴 편은 gate 에서 막혀 여기 오지 않는다
+    Usage.dialogue(d.id);
   }
 
   @override
@@ -232,7 +243,7 @@ class _DialogueScreenState extends State<DialogueScreen> {
           Text('${tr(DialogueService.levelKo[d.region] ?? d.region)} · ${tr(DialogueService.topicKo[d.topic] ?? d.topic)} · ${d.turns.length}${tr('턴')}',
               style: const TextStyle(color: AppColors.muted, fontSize: 10, letterSpacing: 1)),
         ]),
-        actions: [
+        actions: _locked ? null : [
           const KoReadingToggleAction(),
           IconButton(
             tooltip: tr('그림 카드(글자 없이)'),
@@ -241,7 +252,11 @@ class _DialogueScreenState extends State<DialogueScreen> {
           ),
         ],
       ),
-      body: wide
+      body: _locked
+          ? EpisodeLockNotice(onReturn: () {
+              if (mounted) setState(_logView); // 샀으면 본문이 열리고 그때 열람 기록
+            })
+          : wide
           ? EpisodePlayPane(key: ValueKey(d.id), dialogue: d, autoPlay: false)
           : Column(children: [
               Padding(
@@ -357,10 +372,11 @@ class _Bubble extends StatelessWidget {
 }
 
 
-/// 회화 편 열기 — 무료 단계 밖의 편은 자물쇠 → 결제 화면(PAYWALL_SPEC §2·3, 무료 = 서버 커리큘럼 JSON 의 free 단계 편).
+/// 회화 편 열기(목록에서) — 잠긴 편은 바로 결제 화면으로. 편 화면도 스스로 잠금을 본다(다른 길로 들어와도 막힘).
+/// 무료 편이 아니면 자물쇠 → 결제 화면(PAYWALL_SPEC §2·3, 무료 = 편 파일에 free 가 붙은 편: R0 전부 · R1 절반 · R2~R5 다섯 편씩).
 Future<void> openDialogue(BuildContext context, Dialogue d) async {
   await CurriculumService.instance.ensureLoaded();
   if (!context.mounted) return;
-  if (!await Entitlement.gate(context, free: CurriculumService.instance.dialogueFree(d))) return;
+  if (!await Entitlement.gate(context, free: !CurriculumService.instance.dialogueLocked(d))) return;
   if (context.mounted) await openPane(context, (_) => DialogueScreen(dialogue: d));
 }

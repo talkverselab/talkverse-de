@@ -1,5 +1,21 @@
 # HANDOFF — talkverse-de (독일어유니버스)
 
+## 2026-12-03 확정 구간을 앱에 반영 + 새 무료 범위 (사용자 승인, 커밋·푸시·빌드·서버 올리기는 아직 안 함)
+
+- **절벽 단어 = L0~L4 다섯 단계**(화면에 L0A·L0B 없음): L0 1~70 · L1 71~399 · L2 400~720 · L3 721~1,444 · L4 1,445~2,504, 2,505위부터 학습범위 밖. 숫자 한 곳 `lib/core/cliff.dart`(`kCliffBands`·`kWordCliffs`).
+  내부 키는 그대로 R1~R5 + L4 몫 **R6**(R1 1~53·R2 54~70 둘 다 화면 L0). 낱말 학습 기록(퀴즈 오답·외운 낱말)은 낱말 글자로 저장돼 단계가 바뀌어도 남는다.
+- **단어표는 도구 출력**: `~/.venvs/de/bin/python tools/freq/app_wordlist_de.py` → `assets/data/freq/lang_de_top.csv`(2,504줄 + 학습범위 밖으로 남긴 옛 낱말 25줄, 칸 `ex` = 가르치지 않는 까닭). **CSV 를 손으로 고치지 말 것** — 뜻·표제어·제외·독음 고침은 `data/freq/app_gloss_de.txt`, 옛 뜻 원본은 `data/freq/app_wordlist_base_de.csv`, 제외 규칙은 `tools/freq/exclude_de.py`(진행률 페이지와 같이 씀).
+  가르침 2,151 · 제외 353(L0 69/1 · L1 293/36 · L2 274/47 · L3 611/113 · L4 904/156). 새로 쓴 뜻 682개와 독음은 **검수 전**. 규칙이 Musik(52위)을 음향 자막으로 빼는 것은 진행률 페이지와 같게 둔 것 — 살리려면 exclude_de.py 의 CUE.
+  앱은 ex 줄을 싣지 않는다(단어 화면·퀴즈·낱말 풀이·DB). `assets/data/version.json` db 5(단어 DB 다시 채움). 단어 그림은 낱말로만 찾는다(그림 목록의 순위가 옛 순위라서) — 그림 목록을 새 순위로 다시 내는 것은 uk.
+- **무료 범위**(vi 12d7987 방식, 편 파일의 `"free": true` — `python3 tools/free_episodes_de.py [--write]`): R0 14편 전부 · R1 18편 중 앞 9편 · R2·R3 앞 5편씩 · R4·R5 는 4편뿐이라 전부 = 64편 중 41편. 「앞」 = 회화 목록 차례(주제 차례 → 파일 이름). 잠금은 `CurriculumService.dialogueFree` = 편의 free.
+  **잠금은 편을 여는 화면이 직접 본다(12-03 저녁)** — `CurriculumService.dialogueLocked(d)` 한 규칙. 회화 편 화면(`DialogueScreen`)과 커리큘럼 연습 화면(`CurriculumPracticeScreen`)이 잠긴 편이면 본문 대신 자물쇠 + 「이용권 보기」(`widgets/episode_lock_notice.dart`)를 보이고 열람 기록·이어 보기를 남기지 않는다. 그래서 목록·커리큘럼·다른 길 어디로 와도 막힌다. 커리큘럼 편 고르기도 잠긴 편은 자물쇠(누르면 결제 화면), 「추천으로 채우기」는 열린 편에서만, 코스 시험도 잠긴 편이 있으면 결제 화면. 커리큘럼 1단계의 `free`·JSON·rev 는 그대로(단계 = 들어갈 수 있나, 편 = 열 수 있나) — 1단계 32편 중 열림 23 · 잠김 9. 「내 맞춤 회화」 편은 이 규칙 밖.
+  **제외 낱말은 한 곳** — `tools/freq/exclude_de.py`(규칙) + `data/freq/exclude_extra_de.tsv`(손으로 고른 295개: 순위·낱말·까닭). 앱 단어표 생성기와 진행률 도구가 같이 읽어 학습/제외 수가 같다(L0 69/1 · L1 293/36 · L2 274/47 · L3 611/113 · L4 904/156). `app_gloss_de.txt` 에는 이제 뜻·표제어·독음만. 같은 표제어가 앞 순위에 있으면 생성기가 멈춘다 → TSV 에 「겹침」으로 적는다.
+  **진행률 페이지는 L0 한 구간** — `progress_de.py` 에서 L0A·L0B 를 없앰(`progress_de.json` 의 ends = L0 70 · L1 399 · L2 720 · L3 1444 · L4 2504). 「레벨별 낱말 목표」 아래에 구간별 덮임 표(낱말 수 · 회화·문장에 나온 수 · %)를 넣음. 페이지를 다시 만들었으나 **아티팩트로는 아직 안 올림**.
+  화면 목록 `tool/usage_catalog.json` 97개: 무료 64 · 유료 33(전 55·42) — **uk 에 알려 올려야 함**.
+- **서버 원고는 아직 안 올림**: `python3 tools/script_publish.py` 가 바뀜 43(회화 41편의 free + 전부터 안 올라간 grammar/lesson1.json·sense_course.json)을 보여 준다. 올리면 rev 12.
+- 회화 단계 이름은 그대로(R1~R4 → L1~L4, R0·R5 는 번호 없이 한글 이름) — 편을 확정 구간으로 다시 나누는 일은 안 함.
+- 테스트 69개 통과(전 63), analyze 깨끗. 문서 `docs/DIALOGUE_RULES_de.md`·`docs/APP_STRATEGY_de.md` 의 옛 상한(81·280·822·1,500)은 안 고침.
+
 ## 2026-12-03 새 회화 프롬프트 — 섀도잉 구성 기준으로 처음부터 새로 씀 (전자책 세션이 전한 사용자 지시)
 
 - **새로 쓴 것**: 규칙 `docs/DIALOGUE_PROMPT_de.md`(작가가 방 첫 메시지로 한 번 읽음) · 편 계획 `data/drafts/dialogue/plan_de.tsv`(첫 묶음 30편 = L1·L2·L3 각 10편) · 편별 요청문 `data/drafts/dialogue/prompts/<편id>.md`(도구 `tools/dialogue_prompts.py`) · 넣을 낱말 `data/freq/words_todo_de.json`(`tools/freq/progress_de.py` 가 내보냄).

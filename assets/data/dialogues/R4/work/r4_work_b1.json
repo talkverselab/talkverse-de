@@ -1,6 +1,7 @@
 {
  "id": "r4_work_b1",
  "region": "R4",
+ "free": true,
  "island": "work",
  "kind": "long",
  "title": "나쁘지 않았어요",

@@ -1,6 +1,7 @@
 {
  "id": "r2_friends_c3",
  "region": "R2",
+ "free": true,
  "island": "friends",
  "kind": "chat",
  "title": "깜짝 파티 단톡",

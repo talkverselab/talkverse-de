@@ -1,6 +1,7 @@
 {
  "id": "r0_travel_a1",
  "region": "R0",
+ "free": true,
  "island": "travel",
  "kind": "short",
  "title": "여기야!",

@@ -1,6 +1,7 @@
 {
  "id": "r5_work_b1",
  "region": "R5",
+ "free": true,
  "island": "work",
  "kind": "long",
  "title": "브레첼 때문에요",

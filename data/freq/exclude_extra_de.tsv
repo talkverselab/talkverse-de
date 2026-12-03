@@ -1,0 +1,298 @@
+# 규칙(tools/freq/exclude_de.py)이 못 거르는, 가르치지 않을 낱말 — 손으로 고른 목록. 진행률 페이지와 앱 단어표가 같이 읽는다(exclude_de.make_why).
+# 칸: 순위<TAB>낱말(빈도표 data/freq/de_lemma_freq_top20000.csv 의 그 순위 낱말 그대로)<TAB>까닭
+# 까닭: 활용형 · 줄인 말·활용형 · 감탄음·조각 · 외국어 · 음향 자막 · 겹침(같은 표제어가 앞 순위에 있음) · 비속어·수위 · 옛 맞춤법 · 이름
+102	muss	활용형
+107	mussen	활용형
+134	komm	활용형
+148	willst	활용형
+150	hast	활용형
+177	sag	활용형
+183	lass	활용형
+188	vieler	겹침
+197	weißen	활용형
+203	mach	활용형
+213	okay	겹침
+238	Mhm	감탄음·조각
+249	gerne	겹침
+250	musst	활용형
+263	geh	활용형
+267	kannst	활용형
+279	wussen	활용형
+282	Scheiße	비속어·수위
+286	Nee	줄인 말·활용형
+302	bist	활용형
+358	hör	활용형
+359	kommn	활용형
+362	danke	겹침
+366	Los	겹침
+367	wirst	활용형
+390	könnsten	활용형
+395	kommsen	활용형
+398	ned	줄인 말·활용형
+400	alleine	겹침
+403	tut	활용형
+410	lässt	활용형
+418	gib	활용형
+433	glaub	활용형
+452	kannstn	활용형
+453	Halt	겹침
+461	Bisschen	겹침
+462	Ähm	감탄음·조각
+464	warst	활용형
+497	Schau	활용형
+519	Grüß	활용형
+527	wär	활용형
+531	siehst	활용형
+534	bin	활용형
+546	Klopfen	음향 자막
+553	euer	겹침
+571	guck	활용형
+574	habt	활용형
+593	Tschüs	겹침
+600	nimm	활용형
+606	wolltest	활용형
+618	brauch	활용형
+620	all	겹침
+621	hsen	감탄음·조각
+624	brauchsen	활용형
+626	gute	겹침
+676	wollt	활용형
+682	verdammen	비속어·수위
+689	bring	활용형
+690	Echt	겹침
+693	musstn	활용형
+703	grad	줄인 말·활용형
+717	nnen	감탄음·조각
+718	Jemand	겹침
+735	schaun	활용형
+753	werdn	활용형
+764	viele	겹침
+770	Bleib	활용형
+779	Arsch	비속어·수위
+786	hättest	활용형
+806	ruhige	겹침
+811	heut	줄인 말·활용형
+815	ben	감탄음·조각
+816	Jung	겹침
+823	siehen	활용형
+830	Kannst	활용형
+833	sieht	활용형
+835	Scheiß	비속어·수위
+836	solltest	활용형
+843	müssten	활용형
+849	neue	겹침
+859	deine	겹침
+867	bleibst	활용형
+868	würdest	활용형
+870	Warte	활용형
+873	Wart	활용형
+884	hol	활용형
+896	Fuck	비속어·수위
+915	hey	겹침
+917	kommst	활용형
+933	schöne	겹침
+942	ähm	감탄음·조각
+943	geil	비속어·수위
+950	Entschuldigen	겹침
+959	find	활용형
+966	Arschloch	비속어·수위
+969	stell	활용형
+995	vergiss	활용형
+1001	darfstn	활용형
+1015	zeig	활용형
+1022	Mach	활용형
+1029	sin	줄인 말·활용형
+1030	redest	활용형
+1031	eins	겹침
+1041	lasst	활용형
+1043	verdammt	비속어·수위
+1049	hörst	활용형
+1060	ganze	겹침
+1075	weiße	겹침
+1076	seh	활용형
+1096	nem	줄인 말·활용형
+1104	Setz	활용형
+1112	Meinst	활용형
+1125	ner	줄인 말·활용형
+1137	einige	겹침
+1143	ruf	활용형
+1154	wüssen	활용형
+1159	seid	활용형
+1160	hätt	활용형
+1173	kennst	활용형
+1180	Verstehe	활용형
+1192	Lady	외국어
+1195	Tschuldigung	줄인 말·활용형
+1196	Entschuldige	활용형
+1199	freu	활용형
+1208	weißt	활용형
+1217	möchtest	활용형
+1220	kleine	겹침
+1246	findest	활용형
+1247	erzähl	활용형
+1248	scheiße	비속어·수위
+1255	Glaub	활용형
+1265	Hau	활용형
+1274	gegessen	활용형
+1281	krieg	활용형
+1285	Jungs	겹침
+1288	Sex	비속어·수위
+1296	Stöhnen	음향 자막
+1300	gibst	활용형
+1310	willkommen	겹침
+1324	versteh	활용형
+1333	hattesben	활용형
+1341	verstehst	활용형
+1342	Richtige	겹침
+1344	fahr	활용형
+1345	Geh	활용형
+1364	ham	줄인 말·활용형
+1369	frag	활용형
+1371	verstehsen	활용형
+1377	sieh	활용형
+1379	ren	감탄음·조각
+1393	fällen	활용형
+1414	tte	감탄음·조각
+1415	daß	옛 맞춤법
+1418	magst	활용형
+1419	irgendwa	겹침
+1431	denk	활용형
+1434	leg	활용형
+1444	jaja	감탄음·조각
+1445	Fahr	활용형
+1461	könntest	활용형
+1475	besondere	겹침
+1488	angespannte	음향 자막
+1489	freut	활용형
+1495	hilfn	활용형
+1496	lachend	음향 자막
+1514	weiss	활용형
+1532	san	줄인 말·활용형
+1543	Sir	외국어
+1546	wärst	활용형
+1550	wart	활용형
+1555	Denk	활용형
+1565	alte	겹침
+1577	och	감탄음·조각
+1590	bleib	활용형
+1596	gekriegen	활용형
+1603	habe	활용형
+1606	müsst	활용형
+1610	guckn	활용형
+1613	ächzn	음향 자막
+1614	boah	감탄음·조각
+1623	rechter	겹침
+1626	könnte	활용형
+1630	grade	줄인 말·활용형
+1639	gefallen	겹침
+1645	pst	감탄음·조각
+1654	kriegst	활용형
+1656	fährst	활용형
+1660	geb	활용형
+1662	Schuß	옛 맞춤법
+1664	Klingeln	음향 자막
+1666	pass	활용형
+1680	entschuldige	활용형
+1686	verarschen	비속어·수위
+1704	lassn	활용형
+1706	gelogen	활용형
+1713	magen	활용형
+1716	spinnst	활용형
+1729	versuch	활용형
+1750	kennn	활용형
+1757	Fresse	비속어·수위
+1765	hattest	활용형
+1767	gehts	줄인 말·활용형
+1779	klingt	활용형
+1783	kenn	활용형
+1806	wusstesen	활용형
+1823	gab	활용형
+1831	ziehn	활용형
+1839	brauchst	활용형
+1857	bissch	감탄음·조각
+1864	ter	감탄음·조각
+1872	erinnerst	활용형
+1874	leis	겹침
+1875	wussten	활용형
+1882	lch	감탄음·조각
+1890	bringstn	활용형
+1893	bekommsen	활용형
+1902	scheiß	비속어·수위
+1941	denkst	활용형
+1947	chen	감탄음·조각
+1948	setz	활용형
+1958	mhm	감탄음·조각
+1967	abgehauen	활용형
+1971	nich	줄인 말·활용형
+1996	gefällt	활용형
+2011	herein	겹침
+2013	Brenner	이름
+2017	Leis	겹침
+2023	könnt	활용형
+2028	nimmst	활용형
+2035	hlen	감탄음·조각
+2039	einzige	겹침
+2040	Miss	외국어
+2066	wat	줄인 말·활용형
+2068	sollten	활용형
+2073	issen	감탄음·조각
+2074	hättesen	활용형
+2089	dat	줄인 말·활용형
+2091	stehn	활용형
+2092	beeil	활용형
+2115	gehst	활용형
+2123	such	활용형
+2131	sollst	활용형
+2142	yeah	외국어
+2147	Quietschen	음향 자막
+2155	zeign	활용형
+2158	beschissen	비속어·수위
+2177	ick	줄인 말·활용형
+2178	Popmusik	음향 자막
+2180	Schwarz	겹침
+2198	angelogen	활용형
+2210	Heil	비속어·수위
+2218	Frag	활용형
+2221	Monsieur	외국어
+2224	sorry	겹침
+2230	Rockmusik	음향 자막
+2236	nehmn	활용형
+2246	sprich	활용형
+2248	erzählst	활용형
+2254	Off	음향 자막
+2257	nimmsen	활용형
+2261	Madame	외국어
+2267	deiner	겹침
+2275	treibend	음향 자막
+2276	aufr	감탄음·조각
+2278	flüsternd	음향 자막
+2292	Ach	겹침
+2296	toi	감탄음·조각
+2297	hälten	활용형
+2299	schaff	활용형
+2314	dumpf	음향 자막
+2317	Bissl	줄인 말·활용형
+2321	bräuchte	활용형
+2331	leises	겹침
+2336	findestn	활용형
+2344	verstehn	활용형
+2347	nehm	활용형
+2357	lhr	감탄음·조각
+2358	Grüße	겹침
+2361	getragen	음향 자막
+2362	scheißegal	비속어·수위
+2364	jemander	겹침
+2375	fahrn	활용형
+2391	zieh	활용형
+2401	Passt	활용형
+2407	werd	활용형
+2410	aua	겹침
+2417	Türklopfe	음향 자막
+2429	schnauben	음향 자막
+2432	konntestn	활용형
+2434	ficken	비속어·수위
+2436	nächste	겹침
+2464	Untertitelung	음향 자막
+2481	Verstehen	겹침
+2482	verpiss	비속어·수위
+2502	Gratulier	활용형

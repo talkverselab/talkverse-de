@@ -1,6 +1,7 @@
 {
  "id": "r3_survival_b3",
  "region": "R3",
+ "free": true,
  "island": "survival",
  "kind": "long",
  "title": "약국에서",
