@@ -16,8 +16,6 @@ ROOT = Path(__file__).resolve().parents[2]
 MENU = Path.home() / 'talkverse/_shared/menu'
 HAN = re.compile('[가-힣]')
 PH = re.compile(r'\{\d+\}')
-# 같은 한국어라도 이 앱에서 뜻이 달라 표를 따르지 않는 문구(uk 에 알림): 「대상어」=배우는 말(표 en·ja 는 문법의 목적어), 「최상급」=가장 높은 난이도(표는 문법의 최상급)
-KEEP = {'대상어', '최상급'}
 
 
 def main():
@@ -34,7 +32,7 @@ def main():
         for part in ('s', 't'):
             for k, old in d.get(part, {}).items():
                 v = table.get(k)
-                if not v or v == old or k in KEEP: continue
+                if not v or v == old: continue
                 if sorted(PH.findall(k)) != sorted(PH.findall(v)) or HAN.search(v):
                     bad.append(k); continue
                 d[part][k] = v
