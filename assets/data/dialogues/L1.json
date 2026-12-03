@@ -14,7 +14,7 @@
  },
  "characters": {
   "A": {
-   "name": "Minjun",
+   "name": "Alex",
    "role": "",
    "gender": "male"
   },
@@ -30,14 +30,14 @@
    "id": "ep1",
    "title": "첫 인사",
    "emoji": "💕",
-   "scenario": "언어교환 앱에서 처음 말을 건다 — 레나는 민준의 메시지가 번역기 같다고 의심한다",
+   "scenario": "언어교류 앱에서 처음 말을 건다 — 레나는 알렉스의 메시지가 번역기 같다고 의심한다",
    "turns": [
     {
      "num": 1,
      "speaker": "A",
-     "es": "Hallo! Ich bin Minjun. Und du?",
-     "rd": "할로! 이히 빈 민윤. 운트 두?",
-     "ko": "안녕! 나는 민준이야. 너는?",
+     "es": "Hallo! Ich bin Alex. Und du?",
+     "rd": "할로! 이히 빈 알렉스. 운트 두?",
+     "ko": "안녕! 나는 알렉스야. 너는?",
      "note": "인사하고 이름과 상대를 묻기",
      "tags": [],
      "lemmas": [],
@@ -68,10 +68,10 @@
     {
      "num": 3,
      "speaker": "A",
-     "es": "Ich komme aus Korea. Ich lerne Deutsch.",
-     "rd": "이히 콤메 아우스 코레아. 이히 레어네 도이치.",
-     "ko": "나는 한국에서 왔어. 독일어를 배워.",
-     "note": "한국·독일어 학습을 짧게 넣음",
+     "es": "Ich komme aus dem Ausland. Ich lerne Deutsch.",
+     "rd": "이히 콤메 아우스 뎀 아우슬란트. 이히 레어네 도이치.",
+     "ko": "나는 외국에서 왔어. 독일어를 배워.",
+     "note": "출신·독일어 학습을 짧게 넣음",
      "tags": [],
      "lemmas": [
       [
@@ -803,7 +803,7 @@
    "id": "ep5",
    "title": "감정 말하기",
    "emoji": "💬",
-   "scenario": "영화를 보고 나서 마음을 전한다 — 슬픈 결말에 레나가 울었다는 걸 민준이 눈치챈다",
+   "scenario": "영화를 보고 나서 마음을 전한다 — 슬픈 결말에 레나가 울었다는 걸 알렉스가 눈치챈다",
    "turns": [
     {
      "num": 1,

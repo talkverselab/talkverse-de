@@ -25,8 +25,12 @@ String levelLabel(String key) {
   return m == null ? key : 'L${m.group(1)}';
 }
 
-/// 언어감각 급 id L1~L10 → 화면 S1~S10(S = 세션, VI_STANDARD §2). 내부 id·열람 기록 id 는 `L<n>` 그대로.
-String senseLabel(String id) {
+/// 언어감각 급 → 화면 S1~S10(S = 세션, VI_STANDARD §2). 내부 id·열람 기록 id 는 `L<n>` 그대로.
+/// 번호 = 원고에 놓인 차례([ids] = 화면에 보이는 급 id 를 차례대로, 1부터) — 서버 원고에서 차례를 바꾸거나
+/// 새 세션을 끼워도 번호가 차례대로 붙는다(베트남어앱 기준 2026-12-03). [ids] 가 없거나 거기 없는 id 면 id 의 숫자.
+String senseLabel(String id, [List<String> ids = const []]) {
+  final pos = ids.indexOf(id);
+  if (pos >= 0) return 'S${pos + 1}';
   final m = RegExp(r'^L(\d+)$').firstMatch(id);
   return m == null ? id : 'S${m.group(1)}';
 }

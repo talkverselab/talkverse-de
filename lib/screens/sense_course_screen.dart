@@ -47,6 +47,9 @@ class SenseCourse {
   @visibleForTesting
   static void clearCache() => _cache = null;
 
+  /// 화면에 보이는 급 id 를 원고 차례대로 — 세션 번호(`S<n>`)는 이 차례로 매긴다([senseLabel]).
+  static List<String> levelIds(Map<String, dynamic> d) => [for (final lv in (d['levels'] as List).cast<Map>()) '${lv['id']}'];
+
   static Future<Set<String>> done() async => ((await Prefs.getInstance()).getStringList(_kDoneKey) ?? const []).toSet();
 
   static Future<void> markDone(String id) async {
@@ -126,10 +129,11 @@ class _SenseCourseScreenState extends State<SenseCourseScreen> {
           style: const TextStyle(fontSize: 12, color: AppColors.muted)),
     ];
     var i = 0;
+    final ids = SenseCourse.levelIds(d);
     for (final lv in (d['levels'] as List).cast<Map<String, dynamic>>()) {
       children.add(Padding(
         padding: const EdgeInsets.fromLTRB(2, 18, 2, 8),
-        child: Text('${senseLabel(lv['id'] as String)}  ${lv['title']}',
+        child: Text('${senseLabel(lv['id'] as String, ids)}  ${lv['title']}',
             style: const TextStyle(fontSize: 14, fontWeight: FontWeight.w800, color: AppColors.sumi)),
       ));
       var n = 1;
@@ -190,6 +194,7 @@ class SenseLessonScreen extends StatefulWidget {
 
 class _SenseLessonScreenState extends State<SenseLessonScreen> {
   List<(Map<String, dynamic>, Map<String, dynamic>)>? _all;
+  List<String> _ids = const [];
 
   @override
   void initState() {
@@ -197,7 +202,10 @@ class _SenseLessonScreenState extends State<SenseLessonScreen> {
     SenseCourse.load().then((d) {
       if (!mounted) return;
       final all = SenseCourse.flat(d);
-      setState(() => _all = all);
+      setState(() {
+        _all = all;
+        _ids = SenseCourse.levelIds(d);
+      });
       if (widget.index < all.length) Usage.sense('${all[widget.index].$2['id']}');
     });
   }
@@ -241,7 +249,7 @@ class _SenseLessonScreenState extends State<SenseLessonScreen> {
     return Scaffold(
       backgroundColor: AppColors.washi,
       appBar: AppBar(
-        title: Text('${senseLabel(lv['id'] as String)} · ${isRef ? tr('참고') : trf('{0}회', [n])}  ${ls['title']}', overflow: TextOverflow.ellipsis),
+        title: Text('${senseLabel(lv['id'] as String, _ids)} · ${isRef ? tr('참고') : trf('{0}회', [n])}  ${ls['title']}', overflow: TextOverflow.ellipsis),
         actions: const [KoReadingToggleAction()],
       ),
       body: ListView(

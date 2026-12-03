@@ -10,6 +10,11 @@ void main() {
     expect([for (var i = 0; i <= 5; i++) levelLabel('R$i')], ['', 'L1', 'L2', 'L3', 'L4', '']);
   });
   test('언어감각 L<n> → S<n>', () => expect([senseLabel('L1'), senseLabel('L10')], ['S1', 'S10']));
+  test('언어감각 번호는 원고 차례 — 새 세션을 끼우거나 차례를 바꿔도 1부터 차례대로', () {
+    const ids = ['L1', 'L2b', 'L3', 'L2'];
+    expect([for (final id in ids) senseLabel(id, ids)], ['S1', 'S2', 'S3', 'S4']);
+    expect(senseLabel('L7', ids), 'S7'); // 목록에 없으면 id 의 숫자
+  });
   test('번역에 옛 구간 이름(R1~R5·L4)이 남지 않음 — 한·일·중 글자 옆도', () {
     final old = RegExp(r'(?<![A-Za-z0-9])(R[1-5]|L4)(?![0-9A-Za-z])');
     for (final d in [kDictEn, kDictJa, kDictZh]) {

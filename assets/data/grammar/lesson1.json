@@ -22,9 +22,9 @@
    "stage": 1,
    "examples": [
     {
-     "tl": "Ich bin Minjun.",
-     "rd": "이히 빈 민준.",
-     "ko": "나는 민준이야."
+     "tl": "Ich bin Alex.",
+     "rd": "이히 빈 알렉스.",
+     "ko": "나는 알렉스야."
     },
     {
      "tl": "Ich bin Student.",
@@ -75,9 +75,9 @@
      "ko": "어디에서 왔어?"
     },
     {
-     "tl": "Ich komme aus Korea.",
-     "rd": "이히 코메 아우스 코레아.",
-     "ko": "한국에서 왔어."
+     "tl": "Ich komme aus dem Ausland.",
+     "rd": "이히 코메 아우스 뎀 아우슬란트.",
+     "ko": "외국에서 왔어."
     },
     {
      "tl": "Sie kommt aus Berlin.",

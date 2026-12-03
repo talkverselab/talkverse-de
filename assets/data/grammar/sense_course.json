@@ -20,7 +20,7 @@
        "ko": "봐, {이|1} 가방 진짜 이쁘다."
       },
       {
-       "who": "Minjun",
+       "who": "Alex",
        "de": "Aber {der|1} Preis ist viel zu hoch.",
        "rd": "아버 데어 프라이스 이스트 필 추 호흐.",
        "ko": "근데 {그|1} 가격은 너무 비싸."
@@ -32,7 +32,7 @@
        "ko": "그럼 {책|1}? {그|2} 책은 오래됐어."
       },
       {
-       "who": "Minjun",
+       "who": "Alex",
        "de": "Ich mag wirklich {keine|1} alten Bücher.",
        "rd": "이히 마크 비어클리히 카이네 알텐 뷔허.",
        "ko": "나 진짜 {오래된 책들|1}은 안 좋아해."
@@ -44,7 +44,7 @@
        "ko": "여기 나를 위한 {예쁜|1} 목걸이 있어."
       },
       {
-       "who": "Minjun",
+       "who": "Alex",
        "de": "{Die|1} Kette sieht wirklich gut aus.",
        "rd": "디 케테 지트 비어클리히 구트 아우스.",
        "ko": "{그|1} 목걸이 진짜 잘 어울려."
@@ -56,7 +56,7 @@
        "ko": "아니면 저기 {그|1} 멋진 모자."
       },
       {
-       "who": "Minjun",
+       "who": "Alex",
        "de": "{Das|1} ist wirklich nicht mein Stil.",
        "rd": "다스 이스트 비어클리히 니히트 마인 슈틸.",
        "ko": "{그건|1} 진짜 내 스타일 아냐."
@@ -68,7 +68,7 @@
        "ko": "나 너를 위한 {이|1} 시계를 선물로 가져갈게."
       },
       {
-       "who": "Minjun",
+       "who": "Alex",
        "de": "Für mich? {Das|1} ist {ein|2} tolles Geschenk!",
        "rd": "퓌어 미히? 다스 이스트 아인 톨레스 게셴크!",
        "ko": "나를 위해? {그게|1} {멋진|2} 선물이야!"
@@ -145,21 +145,21 @@
      "sentences": [
       {
        "who": "Lena",
-       "de": "Jonas, das {ist|1} Minjun. Er {lernt|2} Deutsch hier.",
-       "rd": "요나스, 다스 이스트 민윤. 에어 레언트 도이치 히어.",
-       "ko": "조나스, 이 사람은 {민준|1}이야. 그는 여기서 독일어를 {배워|2}."
+       "de": "Jonas, das {ist|1} Alex. Er {lernt|2} Deutsch hier.",
+       "rd": "요나스, 다스 이스트 알렉스. 에어 레언트 도이치 히어.",
+       "ko": "조나스, 이 사람은 {알렉스|1}야. 그는 여기서 독일어를 {배워|2}."
       },
       {
        "who": "Jonas",
-       "de": "Hallo Minjun! Ich {bin|1} Jonas. Du {bist|2} der Neue.",
-       "rd": "할로 민윤! 이히 빈 요나스. 두 비스트 데어 노이에.",
-       "ko": "안녕 민준! 나는 {조나스|1}야. 너 {새로 온 사람|2}이지."
+       "de": "Hallo Alex! Ich {bin|1} Jonas. Du {bist|2} der Neue.",
+       "rd": "할로 알렉스! 이히 빈 요나스. 두 비스트 데어 노이에.",
+       "ko": "안녕 알렉스! 나는 {조나스|1}야. 너 {새로 온 사람|2}이지."
       },
       {
-       "who": "Minjun",
-       "de": "Ja, ich {komme|1} aus Seoul. Wir {haben|2} Spaß.",
-       "rd": "야, 이히 콤메 아우스 제오울. 비어 하벤 슈파스.",
-       "ko": "응, 나는 서울에서 {왔어|1}. 우리 {즐거워|2}."
+       "who": "Alex",
+       "de": "Ja, ich {komme|1} aus dem Ausland. Wir {haben|2} Spaß.",
+       "rd": "야, 이히 콤메 아우스 뎀 아우슬란트. 비어 하벤 슈파스.",
+       "ko": "응, 나는 외국에서 {왔어|1}. 우리 {즐거워|2}."
       },
       {
        "who": "Lena",
@@ -174,7 +174,7 @@
        "ko": "레나, 너 {눈|1} 정말 예뻐."
       },
       {
-       "who": "Minjun",
+       "who": "Alex",
        "de": "Sie {ist|1} meine Freundin. Wir {lernen|2} Deutsch.",
        "rd": "지 이스트 마이네 프로인딘. 비어 레어넨 도이치.",
        "ko": "그녀는 내 {여자친구|1}야. 우리 독일어를 {배워|2}."
@@ -192,7 +192,7 @@
        "ko": "응, 우리 같이 진짜 {많이 즐거워|1}."
       },
       {
-       "who": "Minjun",
+       "who": "Alex",
        "de": "Jonas, du {magst|1} Lena sehr, oder?",
        "rd": "요나스, 두 마크스트 레나 제어, 오더?",
        "ko": "조나스, 너 레나를 많이 {좋아해|1}, 그렇지?"
@@ -264,7 +264,7 @@
        "ko": "오늘 {우리|1} 정말 시간 많아."
       },
       {
-       "who": "Minjun",
+       "who": "Alex",
        "de": "Am Morgen {gehe|1} ich gerne joggen.",
        "rd": "암 모르겐 게 이히 게르네 요겐.",
        "ko": "아침에 {나는|1} 조깅 좋아해."
@@ -276,7 +276,7 @@
        "ko": "그럼 {우리|1} 공원에 가."
       },
       {
-       "who": "Minjun",
+       "who": "Alex",
        "de": "Später {essen|1} wir zusammen draußen.",
        "rd": "슈페터 에센 비어 추자멘 드라우센.",
        "ko": "나중에 {우리|1} 밖에서 같이 먹어."
@@ -288,7 +288,7 @@
        "ko": "오후에 {나는|1} 정말 자유야."
       },
       {
-       "who": "Minjun",
+       "who": "Alex",
        "de": "Dann {treffen|1} wir uns im Café.",
        "rd": "단 트레펜 비어 운스 임 카프é.",
        "ko": "그럼 {우리|1} 카페에서 만나."
@@ -300,7 +300,7 @@
        "ko": "오늘 저녁에 {우리|1} 멋지게 나가."
       },
       {
-       "who": "Minjun",
+       "who": "Alex",
        "de": "Am Samstag {bin|1} ich voll dabei.",
        "rd": "암 잠스탁 빈 이히 폴 다바이.",
        "ko": "토요일에 {나는|1} 완전히 함께해."
@@ -312,7 +312,7 @@
        "ko": "그럼 {그게|1} 진짜 데이트야."
       },
       {
-       "who": "Minjun",
+       "who": "Alex",
        "de": "Ja, heute {haben|1} wir unser Date.",
        "rd": "야, 호이테 하벤 비어 운저 다테.",
        "ko": "응, 오늘 {우리|1} 데이트해."
@@ -357,12 +357,12 @@
      "sentences": [
       {
        "who": "Lena",
-       "de": "Minjun, stehst du jetzt endlich {auf|1}?",
-       "rd": "민윤, 슈테스트 두 예츠트 엔틀리히 아우프?",
-       "ko": "민준, 너 지금 드디어 {일어나|1}?"
+       "de": "Alex, stehst du jetzt endlich {auf|1}?",
+       "rd": "알렉스, 슈테스트 두 예츠트 엔틀리히 아우프?",
+       "ko": "알렉스, 너 지금 드디어 {일어나|1}?"
       },
       {
-       "who": "Minjun",
+       "who": "Alex",
        "de": "Ja, ich stehe jetzt gerade {auf|1}.",
        "rd": "야, 이히 슈테 예츠트 게라데 아우프.",
        "ko": "응, 나 지금 바로 {일어나|1}."
@@ -374,7 +374,7 @@
        "ko": "나 너를 지금 특별히 {전화해|1}."
       },
       {
-       "who": "Minjun",
+       "who": "Alex",
        "de": "Danke, ich komme gleich {mit|1}.",
        "rd": "당케, 이히 콤메 글라이히 미트.",
        "ko": "고마워, 나 곧 {같이 가|1}."
@@ -386,7 +386,7 @@
        "ko": "우리 오늘 진짜 제시간에 {도착해|1}."
       },
       {
-       "who": "Minjun",
+       "who": "Alex",
        "de": "Dann kaufen wir vorher schnell {ein|1}.",
        "rd": "단 카우펜 비어 포어헤어 슈넬 아인.",
        "ko": "그럼 우리 먼저 빨리 {쇼핑해|1}."
@@ -398,7 +398,7 @@
        "ko": "너 지금 진짜 벌써 {일어나|1}?"
       },
       {
-       "who": "Minjun",
+       "who": "Alex",
        "de": "Ja, ich stehe sofort richtig {auf|1}.",
        "rd": "야, 이히 슈테 조포어트 리히티히 아우프.",
        "ko": "응, 나 바로 제대로 {일어나|1}."
@@ -410,7 +410,7 @@
        "ko": "그럼 나 박물관에 빨리 {전화해|1}."
       },
       {
-       "who": "Minjun",
+       "who": "Alex",
        "de": "Super, ich komme sehr gerne {mit|1}.",
        "rd": "주퍼, 이히 콤메 제어 게르네 미트.",
        "ko": "좋아, 나 아주 기꺼이 {같이 가|1}."
@@ -455,12 +455,12 @@
      "sentences": [
       {
        "who": "Lena",
-       "de": "Minjun, {kannst|1} du die schwere Kiste {tragen|2}?",
-       "rd": "민윤, 칸스트 두 디 슈베레 키스테 트라겐?",
-       "ko": "민준, 너 무거운 상자 {들|1} {수 있어|2}?"
+       "de": "Alex, {kannst|1} du die schwere Kiste {tragen|2}?",
+       "rd": "알렉스, 칸스트 두 디 슈베레 키스테 트라겐?",
+       "ko": "알렉스, 너 무거운 상자 {들|1} {수 있어|2}?"
       },
       {
-       "who": "Minjun",
+       "who": "Alex",
        "de": "Ja, ich {kann|1} das wirklich {tragen|2}.",
        "rd": "야, 이히 칸 다스 비어클리히 트라겐.",
        "ko": "응, 나 그거 진짜 {들|1} {수 있어|2}."
@@ -472,7 +472,7 @@
        "ko": "너 다 혼자 {할|1} {필요 없어|2}."
       },
       {
-       "who": "Minjun",
+       "who": "Alex",
        "de": "Ich {will|1} dir wirklich gerne {helfen|2}.",
        "rd": "이히 빌 디어 비어클리히 게르네 헬펜.",
        "ko": "나 너를 진짜 기꺼이 {돕고|1} {싶어|2}."
@@ -484,7 +484,7 @@
        "ko": "나 너한테 지금 뭔가 {물어봐도|1} {돼|2}?"
       },
       {
-       "who": "Minjun",
+       "who": "Alex",
        "de": "Ja, du {darfst|1} mich gerne {fragen|2}.",
        "rd": "야, 두 다어프스트 미히 게르네 프라겐.",
        "ko": "응, 너 나한테 기꺼이 {물어봐도|1} {돼|2}."
@@ -496,7 +496,7 @@
        "ko": "너 지금 휴식 {하고|1} {싶어|2}?"
       },
       {
-       "who": "Minjun",
+       "who": "Alex",
        "de": "Nein, ich {kann|1} das weiter {tragen|2}.",
        "rd": "나인, 이히 칸 다스 바이터 트라겐.",
        "ko": "아니, 나 그거 계속 {들|1} {수 있어|2}."
@@ -508,7 +508,7 @@
        "ko": "너 지금 진짜 조심 {해야|1} {해|2}."
       },
       {
-       "who": "Minjun",
+       "who": "Alex",
        "de": "Ich {will|1} das mit dir {schaffen|2}.",
        "rd": "이히 빌 다스 미트 디어 샤펜.",
        "ko": "나 너와 함께 그거 {해내고|1} {싶어|2}."
@@ -552,7 +552,7 @@
      "note": "4격 den·einen, mich·dich·ihn과 für + 4격을 문장으로 외우면 저절로 몸에 익어요.",
      "sentences": [
       {
-       "who": "Minjun",
+       "who": "Alex",
        "de": "Oh Lena, ich sehe {dich|1} wirklich hier.",
        "rd": "오 레나, 이히 제 디히 비어클리히 히어.",
        "ko": "오 레나, 나 여기서 진짜 {너|1}를 봐."
@@ -564,7 +564,7 @@
        "ko": "뭐 해 여기서? 너 {친구|1}를 찾아?"
       },
       {
-       "who": "Minjun",
+       "who": "Alex",
        "de": "Nein, ich kaufe ein Geschenk {für|1} {dich|2}.",
        "rd": "나인, 이히 카우페 아인 게셴크 퓌어 디히.",
        "ko": "아니, 나 {너|2}를 {위한|1} 선물 사."
@@ -576,7 +576,7 @@
        "ko": "나를 위해? 너 {나|1}를 완전히 놀라게 해."
       },
       {
-       "who": "Minjun",
+       "who": "Alex",
        "de": "Ja, ich nehme {den|1} Schal dort.",
        "rd": "야, 이히 네메 덴 샬 도어트.",
        "ko": "응, 나 저기 {그|1} 스카프 가져갈게."
@@ -588,7 +588,7 @@
        "ko": "{그|1} 스카프 나 정말 좋아해."
       },
       {
-       "who": "Minjun",
+       "who": "Alex",
        "de": "Ich kaufe {ihn|1} extra {für|2} dich.",
        "rd": "이히 카우페 인 엑스트라 퓌어 디히.",
        "ko": "나 {그것|1}을 특별히 {너|2}를 위해 사."
@@ -600,7 +600,7 @@
        "ko": "너 {나|1}를 진짜 행복하게 해."
       },
       {
-       "who": "Minjun",
+       "who": "Alex",
        "de": "Darf ich {einen|1} Kuss haben?",
        "rd": "다어프 이히 아이넨 쿠스 하벤?",
        "ko": "나 {키스|1} 하나 해도 돼?"
@@ -678,7 +678,7 @@
        "ko": "고마워, 그거 {나|1}한테 정말 마음에 들어."
       },
       {
-       "who": "Minjun",
+       "who": "Alex",
        "de": "Ich komme {zu|1} {dir|2}, Lena.",
        "rd": "이히 콤메 추 디어, 레나.",
        "ko": "나 {너|2}에게 {와|1}, 레나."
@@ -690,7 +690,7 @@
        "ko": "우리 {그녀|2}와 {같이|1} 가."
       },
       {
-       "who": "Minjun",
+       "who": "Alex",
        "de": "Der Schirm gefällt {ihr|1}.",
        "rd": "데어 시엄 게펠트 이어.",
        "ko": "그 우산 {그녀|1}에게 마음에 들어."
@@ -708,7 +708,7 @@
        "ko": "그거 {나|1}한테 속해."
       },
       {
-       "who": "Minjun",
+       "who": "Alex",
        "de": "{Bei|1} {dir|2} ist es sicher.",
        "rd": "바이 디어 이스트 에스 지허.",
        "ko": "{너|2} {옆|1}에 있으면 안전해."
@@ -720,7 +720,7 @@
        "ko": "{너|2}로부터 {도움|1}이 와."
       },
       {
-       "who": "Minjun",
+       "who": "Alex",
        "de": "Das gehört {ihr|1} wirklich.",
        "rd": "다스 게회어트 이어 비어클리히.",
        "ko": "그거 진짜 {그녀|1}에게 속해."
@@ -780,7 +780,7 @@
      "note": "현재완료 haben/sein + ge- 형태와 이동·변화는 sein을 문장으로 외우면 저절로 몸에 익어요.",
      "sentences": [
       {
-       "who": "Minjun",
+       "who": "Alex",
        "de": "Was {hast|1} du auf der Reise {gemacht|2}?",
        "rd": "바스 하스트 두 아우프 데어 라이제 게마흐트?",
        "ko": "여행에서 뭐 {했어|2}?"
@@ -792,7 +792,7 @@
        "ko": "나 파리로 {갔어|2}."
       },
       {
-       "who": "Minjun",
+       "who": "Alex",
        "de": "{Hast|1} du dort viel {gegessen|2}?",
        "rd": "하스트 두 도어트 필 게게센?",
        "ko": "거기서 많이 {먹었어|2}?"
@@ -804,7 +804,7 @@
        "ko": "응, 나 크루아상 많이 {먹었어|2}."
       },
       {
-       "who": "Minjun",
+       "who": "Alex",
        "de": "{Bist|1} du allein {gereist|2}?",
        "rd": "비스트 두 알라인 게라이스트?",
        "ko": "혼자 {여행했어|2}?"
@@ -816,7 +816,7 @@
        "ko": "아니, 나 친구들과 {갔어|2}."
       },
       {
-       "who": "Minjun",
+       "who": "Alex",
        "de": "Was {hast|1} du alles {gesehen|2}?",
        "rd": "바스 하스트 두 알레스 게젠?",
        "ko": "뭐 다 {봤어|2}?"
@@ -828,7 +828,7 @@
        "ko": "나 에펠탑 {봤어|2}."
       },
       {
-       "who": "Minjun",
+       "who": "Alex",
        "de": "{Bist|1} du schon {zurückgekommen|2}?",
        "rd": "비스트 두 숀 추뤼크게콤멘?",
        "ko": "벌써 {돌아왔어|2}?"
@@ -894,7 +894,7 @@
      "note": "weil·dass·wenn·ob 부문장에서 동사가 끝으로 가는 것을 문장으로 외우면 저절로 몸에 익어요.",
      "sentences": [
       {
-       "who": "Minjun",
+       "who": "Alex",
        "de": "Entschuldigung, {weil|1} ich den Bus {verpasst habe|2}.",
        "rd": "엔트슐디궁, 바일 이히 덴 부스 페어파스트 하베.",
        "ko": "미안, {왜냐하면|1} 버스를 {놓쳤거든|2}."
@@ -906,7 +906,7 @@
        "ko": "나 믿건대 {그게|1} 아니 {야|2}."
       },
       {
-       "who": "Minjun",
+       "who": "Alex",
        "de": "{Wenn|1} ich früher {gehe|2}, bin ich pünktlich.",
        "rd": "벤 이히 프뤼어 게, 빈 이히 퓡크틀리히.",
        "ko": "{만약|1} 내가 일찍 {가면|2}, 제시간이야."
@@ -918,7 +918,7 @@
        "ko": "{너|1} 진실 {말하는지|2}?"
       },
       {
-       "who": "Minjun",
+       "who": "Alex",
        "de": "Ich bin spät, {weil|1} ich Blumen {kaufe|2}.",
        "rd": "이히 빈 슈페트, 바일 이히 블루멘 카우페.",
        "ko": "나 늦었어, {왜냐하면|1} 꽃 {사거든|2}."
@@ -930,7 +930,7 @@
        "ko": "나 기뻐, {너|1} 꽃 {가져와서|2}."
       },
       {
-       "who": "Minjun",
+       "who": "Alex",
        "de": "{Wenn|1} du willst, {gebe|2} ich sie dir.",
        "rd": "벤 두 빌스트, 게베 이히 지 디어.",
        "ko": "{만약|1} 너 원하면, 나 그것 {줄게|2}."
@@ -942,7 +942,7 @@
        "ko": "나 알아, {너|1} 착하 {다는|2}."
       },
       {
-       "who": "Minjun",
+       "who": "Alex",
        "de": "{Ob|1} ich zu spät {bin|2}?",
        "rd": "옵 이히 추 슈페트 빈?",
        "ko": "{나|1} 너무 늦은 {지|2}?"
@@ -998,7 +998,7 @@
        "ko": "{자기소개|1} 짧게 할 수 있나요?"
       },
       {
-       "who": "Minjun",
+       "who": "Alex",
        "de": "Ja, ich {möchte|1} hier gerne arbeiten.",
        "rd": "야, 이히 뫼히테 히어 게르네 아어바이텐.",
        "ko": "네, 저는 여기서 기꺼이 {일하고 싶어요|1}."
@@ -1010,7 +1010,7 @@
        "ko": "{커피|1} 드시겠어요?"
       },
       {
-       "who": "Minjun",
+       "who": "Alex",
        "de": "Ja, ich {hätte gern|1} einen Kaffee.",
        "rd": "야, 이히 헤테 게른 아이넨 카페.",
        "ko": "네, 저는 커피 한 잔 {주세요|1}."
@@ -1022,7 +1022,7 @@
        "ko": "{내일|1} 시작할 수 있을까요?"
       },
       {
-       "who": "Minjun",
+       "who": "Alex",
        "de": "Ja, ich {könnte|1} das machen.",
        "rd": "야, 이히 쾬테 다스 마헨.",
        "ko": "네, 저는 그거 {할 수 있어요|1}."
@@ -1034,7 +1034,7 @@
        "ko": "{당신|1}은 레나의 남자친구예요."
       },
       {
-       "who": "Minjun",
+       "who": "Alex",
        "de": "Danke, {Sie|1} sind sehr freundlich.",
        "rd": "당케, 지 진트 제어 프로인틀리히.",
        "ko": "고마워요, {당신|1}은 매우 친절해요."
@@ -1046,7 +1046,7 @@
        "ko": "우리 이제 {반말|1} 해도 돼."
       },
       {
-       "who": "Minjun",
+       "who": "Alex",
        "de": "Super, {du|1} bist wirklich nett.",
        "rd": "주퍼, 두 비스트 비어클리히 네트.",
        "ko": "좋아, {너|1} 진짜 착해."

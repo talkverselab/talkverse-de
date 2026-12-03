@@ -224,6 +224,7 @@ class _SpeakingTestScreenState extends State<SpeakingTestScreen> {
   Timer? _timer;
   Timer? _delay;
   bool _disposed = false;
+  int _gen = 0; // 문장 차례 — 건너뛴 문장의 늦은 녹음 결과를 가려낸다
   String? _error;
 
   int get _seconds => _stageSeconds[widget.stage] ?? 10;
@@ -272,20 +273,27 @@ class _SpeakingTestScreenState extends State<SpeakingTestScreen> {
       _pass = false;
       _left = _seconds;
     });
+    _gen++;
     _delay = Timer(const Duration(milliseconds: 1200), _listen);
   }
 
   Future<void> _listen() async {
     if (_disposed) return;
+    final gen = _gen;
     final target = _turns[_i].es;
     final started = await SpeechService.instance.listen(
       maxFor: Duration(seconds: _seconds + 2),
       onResult: (words, isFinal) {
-        if (_disposed || _phase != _Phase.listening) return;
+        if (_disposed || gen != _gen || _phase != _Phase.listening) return;
         setState(() => _heard = words);
         if (SpeakMatch.pass(target, words)) _judge(true);
       },
     );
+    // 녹음이 켜지는 사이에 건너뛰었으면 이 문장의 녹음은 버린다
+    if (_disposed || gen != _gen || _phase != _Phase.ready) {
+      if (started && !_disposed) await SpeechService.instance.cancel();
+      return;
+    }
     if (!started) {
       setState(() {
         _phase = _Phase.error;
@@ -296,14 +304,14 @@ class _SpeakingTestScreenState extends State<SpeakingTestScreen> {
     setState(() => _phase = _Phase.listening);
     _timer = Timer.periodic(const Duration(seconds: 1), (t) async {
       if (_disposed) return t.cancel();
-      if (_phase != _Phase.listening) return t.cancel();
+      if (gen != _gen || _phase != _Phase.listening) return t.cancel();
       setState(() => _left--);
       if (_left <= 0) {
         t.cancel();
         await SpeechService.instance.stop();
         // 최종 결과가 늦게 올 수 있어 잠깐 기다린다.
         await Future.delayed(const Duration(milliseconds: 1200));
-        if (_phase == _Phase.listening) _judge(SpeakMatch.pass(target, _heard));
+        if (gen == _gen && _phase == _Phase.listening) _judge(SpeakMatch.pass(target, _heard));
       }
     });
   }
@@ -327,6 +335,24 @@ class _SpeakingTestScreenState extends State<SpeakingTestScreen> {
       _phase = _Phase.judged;
     });
     _delay = Timer(const Duration(milliseconds: 900), _next);
+  }
+
+  /// 건너뛰기 — 이 문장은 틀린 것으로 적고 바로 다음 문장으로(베트남어앱 기준).
+  Future<void> _skip() async {
+    if (_phase != _Phase.listening && _phase != _Phase.ready) return;
+    _timer?.cancel();
+    _delay?.cancel();
+    final turn = _turns[_i];
+    final heard = _heard;
+    _gen++; // 늦게 오는 인식 결과·녹음 시작을 막는다
+    setState(() {
+      _pass = false;
+      _phase = _Phase.judged;
+    });
+    await SpeechService.instance.cancel();
+    _results.add(_Result(turn, false, heard));
+    if (_disposed) return;
+    _next();
   }
 
   void _next() {
@@ -447,6 +473,17 @@ class _SpeakingTestScreenState extends State<SpeakingTestScreen> {
           Text(_heard.isEmpty ? ' ' : '「$_heard」',
               textAlign: TextAlign.center,
               style: const TextStyle(fontSize: 14, color: AppColors.tintaLight)),
+          const SizedBox(height: 6),
+          Center(
+            child: Visibility(
+              visible: !judged,
+              maintainSize: true,
+              maintainAnimation: true,
+              maintainState: true,
+              child: OutlinedButton.icon(
+                  key: const ValueKey('speak-skip'), onPressed: _skip, icon: const Icon(Icons.skip_next, size: 18), label: Text(tr('건너뛰기'))),
+            ),
+          ),
           const Spacer(),
         ],
       ),

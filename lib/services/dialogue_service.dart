@@ -253,7 +253,7 @@ class DialogueService {
         out.add(Dialogue(
           id: '${level}_${m['id']}',
           region: level,
-          topic: 'love', // 옛 L1 = 언어교환 앱에서 시작하는 이야기(원칙: 기존 연애 서사는 love 주제)
+          topic: 'love', // 옛 L1 = 언어교류 앱에서 시작하는 이야기(원칙: 기존 연애 서사는 love 주제)
           title: m['title'] as String? ?? m['id'] as String,
           emoji: m['emoji'] as String? ?? '💬',
           scene: m['scenario'] as String? ?? '',
