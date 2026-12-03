@@ -1,0 +1,570 @@
+{
+ "id": "l3_n30",
+ "region": "R3",
+ "island": "work",
+ "kind": "long",
+ "title": "못생긴 브레첼",
+ "emoji": "🥨",
+ "scene": "새벽 빵집에서 학습자가 Jonas 를 도와 처음으로 브레첼을 빚는다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Jonas"
+ },
+ "genders": {
+  "B": "male"
+ },
+ "register": "casual",
+ "twist": 11,
+ "twist_type": "reveal",
+ "flags": [],
+ "purpose": [
+  "work"
+ ],
+ "domain": [
+  "work"
+ ],
+ "expressions": [
+  "kaum fassen",
+  "Man gewöhnt sich dran",
+  "Wenn ich das gewusst hätte",
+  "Wegwerfen gibt's bei mir nicht",
+  "Echt jetzt?"
+ ],
+ "expression_notes": [
+  {
+   "de": "kaum fassen",
+   "easy": "fast nicht glauben können",
+   "ko": "믿기 어렵다"
+  },
+  {
+   "de": "Man gewöhnt sich dran",
+   "easy": "Nach einiger Zeit ist es normal.",
+   "ko": "익숙해져"
+  },
+  {
+   "de": "Wenn ich das gewusst hätte",
+   "easy": "Ich habe das leider nicht gewusst.",
+   "ko": "이럴 줄 알았으면"
+  },
+  {
+   "de": "Wegwerfen gibt's bei mir nicht",
+   "easy": "Ich werfe nie etwas weg.",
+   "ko": "난 버리는 법이 없어"
+  },
+  {
+   "de": "Echt jetzt?",
+   "easy": "Ist das wirklich wahr?",
+   "ko": "진짜야?"
+  }
+ ],
+ "dictation": [
+  3,
+  8
+ ],
+ "level": "3 그래머2",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "es": "Morgen. Schön, dass du da bist. Hier ist deine Schürze.",
+   "rd": "모르겐. 쇤, 다스 두 다 비스트. 히어 이스트 다이네 쉬어체.",
+   "ko": "안녕. 와 줘서 좋다. 여기 네 앞치마.",
+   "note": "",
+   "tags": [],
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "Morgen",
+     "Morgen",
+     "모르겐"
+    ],
+    [
+     "Schön",
+     "schön",
+     "쇤"
+    ],
+    [
+     "da",
+     "da",
+     "다"
+    ],
+    [
+     "Hier",
+     "hier",
+     "히어"
+    ],
+    [
+     "Schürze",
+     "Schürze",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "es": "Morgen, Jonas. Es ist halb vier. Ich kann es selbst kaum fassen.",
+   "rd": "모르겐, 요나스. 에스 이스트 할프 피어. 이히 칸 에스 젤프스트 카움 파센.",
+   "ko": "안녕, 요나스. 지금 세 시 반이야. 나도 안 믿겨.",
+   "note": "kaum fassen = 믿기 어렵다",
+   "tags": [],
+   "emotion": "tsukkomi",
+   "lemmas": [
+    [
+     "Morgen",
+     "Morgen",
+     "모르겐"
+    ],
+    [
+     "halb",
+     "halb",
+     "할프"
+    ],
+    [
+     "selbst",
+     "selbst",
+     "젤프스트"
+    ],
+    [
+     "kaum",
+     "kaum",
+     "카움"
+    ],
+    [
+     "fassen",
+     "fassen",
+     "파센"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "es": "Man gewöhnt sich dran. Fass mal den Teig an, der ist noch warm.",
+   "rd": "만 게뵌트 지히 드란. 파스 말 덴 타이크 안, 데어 이스트 노흐 바엄.",
+   "ko": "익숙해져. 반죽 한번 만져 봐, 아직 따뜻해.",
+   "note": "Man gewöhnt sich dran = 익숙해져",
+   "tags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "gewöhnt",
+     "gewöhnen",
+     "게뵈넨"
+    ],
+    [
+     "dran",
+     "dran",
+     "드란"
+    ],
+    [
+     "mal",
+     "mal",
+     "말"
+    ],
+    [
+     "Teig",
+     "Teig",
+     ""
+    ],
+    [
+     "noch",
+     "noch",
+     "노흐"
+    ],
+    [
+     "warm",
+     "warm",
+     "바엄"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "es": "Oh, der fühlt sich gut an. Und wie macht man daraus eine Brezel?",
+   "rd": "오, 데어 퓔트 지히 구트 안. 운트 비 마흐트 만 다라우스 아이네 브레첼?",
+   "ko": "오, 느낌 좋다. 이걸로 브레첼은 어떻게 만들어?",
+   "note": "",
+   "tags": [],
+   "emotion": "excited",
+   "lemmas": [
+    [
+     "fühlt",
+     "fühlen",
+     "퓔렌"
+    ],
+    [
+     "gut",
+     "gut",
+     "구트"
+    ],
+    [
+     "wie",
+     "wie",
+     "비"
+    ],
+    [
+     "macht",
+     "machen",
+     "마헨"
+    ],
+    [
+     "daraus",
+     "daraus",
+     "다라우스"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "es": "Rollen, drehen, andrücken. Nicht hauen, ganz sanft.",
+   "rd": "롤렌, 드레엔, 안드뤼켄. 니히트 하우엔, 간츠 잔프트.",
+   "ko": "굴리고, 꼬고, 눌러 붙여. 치지 말고, 아주 살살.",
+   "note": "",
+   "tags": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "Rollen",
+     "Rolle",
+     "롤레"
+    ],
+    [
+     "drehen",
+     "drehen",
+     "드레엔"
+    ],
+    [
+     "andrücken",
+     "andrücken",
+     ""
+    ],
+    [
+     "hauen",
+     "hauen",
+     "하우엔"
+    ],
+    [
+     "ganz",
+     "ganz",
+     "간츠"
+    ],
+    [
+     "sanft",
+     "sanft",
+     "잔프트"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "es": "So? Oh nein. Meine sieht furchtbar aus, wie ein Knoten.",
+   "rd": "조? 오 나인. 마이네 지트 푸어히트바어 아우스, 비 아인 크노텐.",
+   "ko": "이렇게? 아, 안 돼. 내 건 끔찍해, 그냥 매듭 같아.",
+   "note": "",
+   "tags": [],
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "So",
+     "so",
+     "조"
+    ],
+    [
+     "sieht",
+     "sehen",
+     "제엔"
+    ],
+    [
+     "furchtbar",
+     "furchtbar",
+     "푸어히트바어"
+    ],
+    [
+     "Knoten",
+     "Knoten",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "es": "Hm. Ja. Die ist besonders.",
+   "rd": "흠. 야. 디 이스트 베존더스.",
+   "ko": "음. 그래. 특별하긴 하네.",
+   "note": "",
+   "tags": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "besonders",
+     "besonders",
+     "베존더스"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "es": "Wenn ich das gewusst hätte, hätt ich vorher geübt.",
+   "rd": "벤 이히 다스 게부스트 헤테, 헤트 이히 포어헤어 게위프트.",
+   "ko": "이럴 줄 알았으면 미리 연습했을 텐데.",
+   "note": "Wenn ich das gewusst hätte = 이럴 줄 알았으면",
+   "tags": [],
+   "emotion": "sad",
+   "lemmas": [
+    [
+     "gewusst",
+     "wussen",
+     "부센"
+    ],
+    [
+     "hätt",
+     "hätt",
+     "헤트"
+    ],
+    [
+     "vorher",
+     "vorher",
+     "포어헤어"
+    ],
+    [
+     "geübt",
+     "üben",
+     "위벤"
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "es": "Egal. Wir backen sie trotzdem mit. Wegwerfen gibt's bei mir nicht.",
+   "rd": "에갈. 비어 바켄 지 트로츠뎀 미트. 베크베어펜 기프트스 바이 미어 니히트.",
+   "ko": "상관없어. 그래도 같이 굽자. 내 사전에 버리는 건 없어.",
+   "note": "Wegwerfen gibt's bei mir nicht = 난 버리는 법이 없어",
+   "tags": [],
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "Egal",
+     "egal",
+     "에갈"
+    ],
+    [
+     "backen",
+     "backen",
+     "바켄"
+    ],
+    [
+     "trotzdem",
+     "trotzdem",
+     "트로츠뎀"
+    ],
+    [
+     "Wegwerfen",
+     "wegwerfen",
+     ""
+    ],
+    [
+     "gibt's",
+     "gib",
+     "기프"
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "es": "Jonas, schau mal! Die erste Kundin zeigt genau auf meine Brezel.",
+   "rd": "요나스, 샤우 말! 디 에어스테 쿤딘 차이크트 게나우 아우프 마이네 브레첼.",
+   "ko": "요나스, 저기 봐! 첫 손님이 딱 내 브레첼을 가리켜.",
+   "note": "",
+   "tags": [],
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "schau",
+     "schaun",
+     "샤운"
+    ],
+    [
+     "mal",
+     "mal",
+     "말"
+    ],
+    [
+     "erste",
+     "erste",
+     "에어스테"
+    ],
+    [
+     "Kundin",
+     "Kundin",
+     ""
+    ],
+    [
+     "zeigt",
+     "zeigen",
+     "차이겐"
+    ],
+    [
+     "genau",
+     "genau",
+     "게나우"
+    ],
+    [
+     "Brezel",
+     "Brezel",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "es": "Sie hat gesagt, die sieht aus wie ein Herz. Verkauft.",
+   "rd": "지 하트 게자크트, 디 지트 아우스 비 아인 헤어츠. 페어카우프트.",
+   "ko": "하트처럼 생겼대. 팔렸어.",
+   "note": "",
+   "tags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "gesagt",
+     "sagen",
+     "자겐"
+    ],
+    [
+     "sieht",
+     "sehen",
+     "제엔"
+    ],
+    [
+     "Herz",
+     "Herz",
+     "헤어츠"
+    ],
+    [
+     "Verkauft",
+     "verkaufen",
+     "페어카우펜"
+    ]
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "es": "Echt jetzt? Meine kaputte Brezel war als erste weg?",
+   "rd": "에히트 예츠트? 마이네 카푸테 브레첼 바어 알스 에어스테 베크?",
+   "ko": "진짜야? 내 망가진 브레첼이 제일 먼저 나갔다고?",
+   "note": "Echt jetzt? = 진짜야?",
+   "tags": [],
+   "emotion": "excited",
+   "lemmas": [
+    [
+     "Echt",
+     "echt",
+     "에히트"
+    ],
+    [
+     "jetzt",
+     "jetzt",
+     "예츠트"
+    ],
+    [
+     "kaputte",
+     "kaputt",
+     "카푸트"
+    ],
+    [
+     "erste",
+     "erste",
+     "에어스테"
+    ],
+    [
+     "weg",
+     "weg",
+     "베크"
+    ]
+   ]
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "es": "Applaus für dich. Morgen machst du zehn Stück davon.",
+   "rd": "아플라우스 퓌어 디히. 모르겐 마흐스트 두 첸 슈튁 다폰.",
+   "ko": "박수 쳐 줄게. 내일은 그런 거 열 개 만들어.",
+   "note": "",
+   "tags": [],
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "Applaus",
+     "Applaus",
+     "아플라우스"
+    ],
+    [
+     "Morgen",
+     "Morgen",
+     "모르겐"
+    ],
+    [
+     "machst",
+     "machen",
+     "마헨"
+    ],
+    [
+     "Stück",
+     "Stück",
+     "슈튁"
+    ],
+    [
+     "davon",
+     "davon",
+     "다폰"
+    ]
+   ]
+  },
+  {
+   "num": 14,
+   "speaker": "A",
+   "es": "Morgen? Ich dachte, nach heute hab ich für immer Feierabend.",
+   "rd": "모르겐? 이히 다흐테, 나흐 호이테 합 이히 퓌어 이머 파이어아벤트.",
+   "ko": "내일? 난 오늘로 영원히 퇴근인 줄 알았는데.",
+   "note": "",
+   "tags": [],
+   "emotion": "tsukkomi",
+   "lemmas": [
+    [
+     "Morgen",
+     "Morgen",
+     "모르겐"
+    ],
+    [
+     "dachte",
+     "denken",
+     "뎅켄"
+    ],
+    [
+     "heute",
+     "heute",
+     "호이테"
+    ],
+    [
+     "immer",
+     "immer",
+     "이머"
+    ],
+    [
+     "Feierabend",
+     "Feierabend",
+     "파이어아벤트"
+    ]
+   ]
+  }
+ ]
+}

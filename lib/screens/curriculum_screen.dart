@@ -11,6 +11,7 @@ import '../services/curriculum_service.dart';
 import '../services/ko_reading.dart';
 import '../services/tts_service.dart';
 import '../services/dialogue_service.dart';
+import '../services/learner_prefs.dart';
 import '../widgets/spanish_decor.dart';
 
 /// 토크버스 커리큘럼 — 전 언어 공통 기준(`~/talkverse/CURRICULUM_SPEC.md`, 2026-11-22). 일본어앱 ceb91c3 을 옮김(2026-11-22) — 녹음 재생 대신 기기 TTS.
@@ -536,9 +537,9 @@ class _CurriculumPracticeScreenState extends State<CurriculumPracticeScreen> {
                   ),
                   Expanded(
                     child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-                      Text(t.tl, style: const TextStyle(fontSize: 16, color: AppColors.sumi, height: 1.4)),
-                      if (t.rd.isNotEmpty) KoReadingText(t.rd, style: const TextStyle(fontSize: 12, color: AppColors.muted)),
-                      if (_showKo && t.ko.isNotEmpty) Text(t.ko, style: const TextStyle(fontSize: 12.5, color: AppColors.muted)),
+                      Text(LearnerPrefs.fill(t.tl), style: const TextStyle(fontSize: 16, color: AppColors.sumi, height: 1.4)),
+                      if (t.rd.isNotEmpty) KoReadingText(LearnerPrefs.fill(t.rd, ko: true), style: const TextStyle(fontSize: 12, color: AppColors.muted)),
+                      if (_showKo && t.ko.isNotEmpty) Text(LearnerPrefs.fill(t.ko, ko: true), style: const TextStyle(fontSize: 12.5, color: AppColors.muted)),
                     ]),
                   ),
                   Icon(on ? Icons.volume_up : Icons.replay, size: 18, color: on ? AppColors.beni : AppColors.line),
@@ -667,15 +668,15 @@ class _CurriculumQuizScreenState extends State<CurriculumQuizScreen> {
       const SizedBox(height: 12),
       Text(q.kind == 'blank' ? tr('빈칸에 들어갈 말은?') : tr('뜻으로 맞는 것을 고르세요.'), style: const TextStyle(fontSize: 13, color: AppColors.sumiLight, fontWeight: FontWeight.w600)),
       const SizedBox(height: 8),
-      Text(q.prompt, style: const TextStyle(fontSize: 20, color: AppColors.sumi, height: 1.4, fontWeight: FontWeight.w600)),
-      if (q.hint.isNotEmpty) ...[const SizedBox(height: 4), Text(q.hint, style: const TextStyle(fontSize: 13, color: AppColors.muted))],
+      Text(LearnerPrefs.fill(q.prompt), style: const TextStyle(fontSize: 20, color: AppColors.sumi, height: 1.4, fontWeight: FontWeight.w600)),
+      if (q.hint.isNotEmpty) ...[const SizedBox(height: 4), Text(LearnerPrefs.fill(q.hint, ko: true), style: const TextStyle(fontSize: 13, color: AppColors.muted))],
       const SizedBox(height: 16),
       for (var k = 0; k < q.choices.length; k++)
         _card(
           onTap: _chosen == null ? () => _choose(k) : null,
           selected: _chosen != null && (k == q.answer || k == _chosen),
           child: Row(children: [
-            Expanded(child: Text(q.choices[k], style: const TextStyle(fontSize: 15, color: AppColors.sumi))),
+            Expanded(child: Text(LearnerPrefs.fill(q.choices[k], ko: q.kind != 'blank'), style: const TextStyle(fontSize: 15, color: AppColors.sumi))),
             if (_chosen != null && k == q.answer) const Icon(Icons.check_circle, color: AppColors.matcha),
             if (_chosen != null && k == _chosen && k != q.answer) const Icon(Icons.cancel, color: AppColors.fem),
           ]),
@@ -764,8 +765,9 @@ class _CurriculumHomeCardState extends State<CurriculumHomeCard> {
 /// 줄 읽기 — 녹음 재생이 아직 없어 기기 TTS(11-22 전 언어 지시). 말을 마칠 때까지 기다린다(최대 15초).
 Future<void> speakTurn(Dialogue d, DialogueTurn t) async {
   final tts = TtsService.instance;
-  await tts.speakAs(t.tl, gender: d.voiceGender(t.speaker));
-  for (var k = 0; k < 75 && tts.isSpeaking(t.tl); k++) {
+  final text = t.tl.replaceAll(RegExp(r'\([^)]*\)'), '').replaceAll(RegExp(r'\{[a-z_]+\}'), '').trim(); // {name} 자리는 읽지 않는다(회화 화면과 같게)
+  await tts.speakAs(text, gender: d.voiceGender(t.speaker));
+  for (var k = 0; k < 75 && tts.isSpeaking(text); k++) {
     await Future.delayed(const Duration(milliseconds: 200));
   }
 }

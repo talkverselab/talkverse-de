@@ -1,0 +1,664 @@
+{
+ "id": "l3_n35",
+ "region": "R3",
+ "island": "friends",
+ "kind": "long",
+ "title": "한 시간 일찍 온 손님",
+ "emoji": "🔔",
+ "scene": "친구들을 초대한 저녁, 부엌에서 Mia 와 학습자가 음식을 준비한다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Mia"
+ },
+ "genders": {
+  "B": "female"
+ },
+ "register": "casual",
+ "twist": 11,
+ "twist_type": "chaos",
+ "flags": [],
+ "purpose": [
+  "friends"
+ ],
+ "domain": [
+  "friends"
+ ],
+ "expressions": [
+  "Wie sieht's bei dir aus?",
+  "die Zeit wird knapp",
+  "Keine Panik",
+  "Das kann nicht sein",
+  "Was machen wir jetzt?"
+ ],
+ "expression_notes": [
+  {
+   "de": "Wie sieht's bei dir aus?",
+   "easy": "Wie weit bist du?",
+   "ko": "네 쪽은 어때?"
+  },
+  {
+   "de": "die Zeit wird knapp",
+   "easy": "Wir haben nicht mehr viel Zeit.",
+   "ko": "시간이 빠듯해"
+  },
+  {
+   "de": "Keine Panik",
+   "easy": "Bleib ruhig, alles ist gut.",
+   "ko": "당황하지 마"
+  },
+  {
+   "de": "Das kann nicht sein",
+   "easy": "Das ist unmöglich.",
+   "ko": "그럴 리가 없어"
+  },
+  {
+   "de": "Was machen wir jetzt?",
+   "easy": "Was sollen wir jetzt tun?",
+   "ko": "이제 어떡해?"
+  }
+ ],
+ "dictation": [
+  2,
+  10
+ ],
+ "level": "3 그래머2",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "es": "Okay, die Suppe kocht. Und der Salat? Wie sieht's bei dir aus?",
+   "rd": "오케이, 디 주페 코흐트. 운트 데어 자라트? 비 지트스 바이 디어 아우스?",
+   "ko": "좋아, 수프는 끓고 있어. 샐러드는? 네 쪽은 어때?",
+   "note": "Wie sieht's bei dir aus? = 네 쪽은 어때?",
+   "tags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "Okay",
+     "Okay",
+     "오케이"
+    ],
+    [
+     "Suppe",
+     "Suppe",
+     "주페"
+    ],
+    [
+     "kocht",
+     "kochen",
+     "코헨"
+    ],
+    [
+     "Salat",
+     "Salat",
+     ""
+    ],
+    [
+     "Wie",
+     "wie",
+     "비"
+    ],
+    [
+     "sieht's",
+     "siehen",
+     "지엔"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "es": "Fast fertig. Aber die Zeit wird knapp, oder?",
+   "rd": "파스트 페어티히. 아버 디 차이트 비어트 크나프, 오더?",
+   "ko": "거의 다 됐어. 근데 시간 빠듯하지 않아?",
+   "note": "die Zeit wird knapp = 시간이 빠듯해",
+   "tags": [],
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "Fast",
+     "fast",
+     "파스트"
+    ],
+    [
+     "fertig",
+     "fertig",
+     "페어티히"
+    ],
+    [
+     "Zeit",
+     "Zeit",
+     "차이트"
+    ],
+    [
+     "knapp",
+     "knapp",
+     "크나프"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "es": "Keine Panik, wir haben noch eine ganze Stunde. Probier mal.",
+   "rd": "카이네 파닉, 비어 하벤 노흐 아이네 간체 슈툰데. 프로비어 말.",
+   "ko": "당황하지 마, 아직 한 시간이나 남았어. 맛 좀 봐.",
+   "note": "Keine Panik = 당황하지 마",
+   "tags": [],
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "Panik",
+     "Panik",
+     "파닉"
+    ],
+    [
+     "haben",
+     "haben",
+     "하벤"
+    ],
+    [
+     "noch",
+     "noch",
+     "노흐"
+    ],
+    [
+     "ganze",
+     "ganz",
+     "간츠"
+    ],
+    [
+     "Stunde",
+     "Stunde",
+     "슈툰데"
+    ],
+    [
+     "Probier",
+     "probieren",
+     "프로비렌"
+    ],
+    [
+     "mal",
+     "mal",
+     "말"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "es": "Mmh, lecker! Wo hast du so gut kochen gelernt?",
+   "rd": "음, 레커! 보 하스트 두 조 구트 코헨 게레언트?",
+   "ko": "음, 맛있다! 요리를 어디서 이렇게 배웠어?",
+   "note": "",
+   "tags": [],
+   "emotion": "excited",
+   "lemmas": [
+    [
+     "lecker",
+     "lecker",
+     "레커"
+    ],
+    [
+     "Wo",
+     "wo",
+     "보"
+    ],
+    [
+     "so",
+     "so",
+     "조"
+    ],
+    [
+     "gut",
+     "gut",
+     "구트"
+    ],
+    [
+     "kochen",
+     "kochen",
+     "코헨"
+    ],
+    [
+     "gelernt",
+     "lernen",
+     "레어넨"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "es": "Durch Erfahrung. Ich hab schon viele Suppen verbrannt.",
+   "rd": "두어히 에어파룽. 이히 합 숀 피레 주펜 페어브란트.",
+   "ko": "경험이지. 수프 많이 태워 봤거든.",
+   "note": "",
+   "tags": [],
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "Erfahrung",
+     "Erfahrung",
+     "에어파룽"
+    ],
+    [
+     "schon",
+     "schon",
+     "숀"
+    ],
+    [
+     "Suppen",
+     "Suppe",
+     "주페"
+    ],
+    [
+     "verbrannt",
+     "verbrennen",
+     "페어브레넨"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "es": "Das beruhigt mich. Gefällt dir der Tisch so?",
+   "rd": "다스 베루이히트 미히. 게펠트 디어 데어 티슈 조?",
+   "ko": "그 말 들으니 안심이다. 식탁은 이 정도면 마음에 들어?",
+   "note": "",
+   "tags": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "beruhigt",
+     "beruhigen",
+     "베루이겐"
+    ],
+    [
+     "Gefällt",
+     "gefällt",
+     "게펠트"
+    ],
+    [
+     "Tisch",
+     "Tisch",
+     "티슈"
+    ],
+    [
+     "so",
+     "so",
+     "조"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "es": "Sehr. Nur die Küche sieht aus, als wäre hier ein Wolf durchgerannt.",
+   "rd": "제어. 누어 디 퀴헤 지트 아우스, 알스 베레 히어 아인 볼프 두어히게란트.",
+   "ko": "아주. 부엌만 늑대 한 마리가 휩쓸고 간 것 같네.",
+   "note": "",
+   "tags": [],
+   "emotion": "tsukkomi",
+   "lemmas": [
+    [
+     "Sehr",
+     "sehr",
+     "제어"
+    ],
+    [
+     "Nur",
+     "nur",
+     "누어"
+    ],
+    [
+     "Küche",
+     "Küche",
+     "퀴헤"
+    ],
+    [
+     "sieht",
+     "sehen",
+     "제엔"
+    ],
+    [
+     "hier",
+     "hier",
+     "히어"
+    ],
+    [
+     "Wolf",
+     "Wolf",
+     "볼프"
+    ],
+    [
+     "durchgerannt",
+     "durchgerannen",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "es": "Das räumen wir gleich auf. Wir haben ja Zeit.",
+   "rd": "다스 로이멘 비어 글라이히 아우프. 비어 하벤 야 차이트.",
+   "ko": "그건 금방 치우면 돼. 시간 있잖아.",
+   "note": "",
+   "tags": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "räumen",
+     "räumen",
+     "로이멘"
+    ],
+    [
+     "gleich",
+     "gleich",
+     "글라이히"
+    ],
+    [
+     "haben",
+     "haben",
+     "하벤"
+    ],
+    [
+     "ja",
+     "ja",
+     "야"
+    ],
+    [
+     "Zeit",
+     "Zeit",
+     "차이트"
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "es": "Moment. Hat es gerade geklingelt?",
+   "rd": "모멘트. 하트 에스 게라데 게클링엘트?",
+   "ko": "잠깐. 방금 초인종 울렸어?",
+   "note": "",
+   "tags": [],
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "Moment",
+     "Moment",
+     "모멘트"
+    ],
+    [
+     "gerade",
+     "gerade",
+     "게라데"
+    ],
+    [
+     "geklingelt",
+     "klingeln",
+     "클링엘른"
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "es": "Das kann nicht sein. Es ist doch erst sechs!",
+   "rd": "다스 칸 니히트 자인. 에스 이스트 도흐 에어스트 젝스!",
+   "ko": "그럴 리가 없어. 이제 여섯 시인데!",
+   "note": "Das kann nicht sein = 그럴 리가 없어",
+   "tags": [],
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "doch",
+     "doch",
+     "도흐"
+    ],
+    [
+     "erst",
+     "erst",
+     "에어스트"
+    ]
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "es": "Doch. Jonas steht unten, mit Blumen und einer Tüte Brezeln.",
+   "rd": "도흐. 요나스 슈테트 운텐, 미트 블루멘 운트 아이너 튀테 브레첼른.",
+   "ko": "맞아. 요나스가 아래에 서 있어, 꽃이랑 브레첼 한 봉지 들고.",
+   "note": "",
+   "tags": [],
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "steht",
+     "stehen",
+     "슈테엔"
+    ],
+    [
+     "unten",
+     "unten",
+     "운텐"
+    ],
+    [
+     "Blumen",
+     "Blume",
+     "블루메"
+    ],
+    [
+     "Tüte",
+     "Tüte",
+     ""
+    ],
+    [
+     "Brezeln",
+     "Brezel",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "es": "Eine Stunde zu früh! Und ich steh hier noch in der Jogginghose herum.",
+   "rd": "아이네 슈툰데 추 프뤼! 운트 이히 슈테 히어 노흐 인 데어 조깅호제 헤룸.",
+   "ko": "한 시간이나 일찍! 난 아직 추리닝 바지 입고 서 있는데.",
+   "note": "",
+   "tags": [],
+   "emotion": "shout",
+   "lemmas": [
+    [
+     "Stunde",
+     "Stunde",
+     "슈툰데"
+    ],
+    [
+     "früh",
+     "früh",
+     "프뤼"
+    ],
+    [
+     "steh",
+     "stehen",
+     "슈테엔"
+    ],
+    [
+     "hier",
+     "hier",
+     "히어"
+    ],
+    [
+     "noch",
+     "noch",
+     "노흐"
+    ],
+    [
+     "Jogginghose",
+     "Jogginghose",
+     ""
+    ],
+    [
+     "herum",
+     "herum",
+     "헤룸"
+    ]
+   ]
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "es": "Typisch deutsche Pünktlichkeit, nur ein bisschen übertrieben.",
+   "rd": "튀피슈 도이체 퓐크트리히카이트, 누어 아인 비스헨 위베어트리벤.",
+   "ko": "전형적인 독일식 시간 엄수네, 좀 지나치긴 하지만.",
+   "note": "",
+   "tags": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "Typisch",
+     "typisch",
+     "튀피슈"
+    ],
+    [
+     "deutsche",
+     "deutsch",
+     "도이치"
+    ],
+    [
+     "Pünktlichkeit",
+     "Pünktlichkeit",
+     ""
+    ],
+    [
+     "nur",
+     "nur",
+     "누어"
+    ],
+    [
+     "bisschen",
+     "bisschen",
+     "비스헨"
+    ],
+    [
+     "übertrieben",
+     "übertrieben",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 14,
+   "speaker": "A",
+   "es": "Was machen wir jetzt? Ich renne schnell ins Bad!",
+   "rd": "바스 마헨 비어 예츠트? 이히 레네 슈넬 인스 바트!",
+   "ko": "이제 어떡해? 나 얼른 욕실로 뛰어갈게!",
+   "note": "Was machen wir jetzt? = 이제 어떡해?",
+   "tags": [],
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "machen",
+     "machen",
+     "마헨"
+    ],
+    [
+     "jetzt",
+     "jetzt",
+     "예츠트"
+    ],
+    [
+     "schnell",
+     "schnell",
+     "슈넬"
+    ],
+    [
+     "Bad",
+     "baden",
+     "바덴"
+    ]
+   ]
+  },
+  {
+   "num": 15,
+   "speaker": "B",
+   "es": "Mach das. Ich geb ihm ein Messer, dann schneidet er das Brot.",
+   "rd": "마흐 다스. 이히 게프 임 아인 메서, 단 슈나이데트 에어 다스 브로트.",
+   "ko": "그렇게 해. 내가 칼을 쥐여 줄게, 빵은 걔가 썰면 돼.",
+   "note": "",
+   "tags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "geb",
+     "geb",
+     "게프"
+    ],
+    [
+     "Messer",
+     "Messer",
+     "메서"
+    ],
+    [
+     "dann",
+     "dann",
+     "단"
+    ],
+    [
+     "schneidet",
+     "schneiden",
+     "슈나이덴"
+    ],
+    [
+     "Brot",
+     "Brot",
+     "브로트"
+    ]
+   ]
+  },
+  {
+   "num": 16,
+   "speaker": "A",
+   "es": "Gute Idee. Wer zu früh kommt, muss eben mithelfen.",
+   "rd": "구테 이데. 베어 추 프뤼 콤트, 무스 에벤 미트헬펜.",
+   "ko": "좋은 생각이야. 일찍 온 사람은 거들어야지.",
+   "note": "",
+   "tags": [],
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "Gute",
+     "gut",
+     "구트"
+    ],
+    [
+     "Idee",
+     "Idee",
+     "이데"
+    ],
+    [
+     "früh",
+     "früh",
+     "프뤼"
+    ],
+    [
+     "kommt",
+     "kommen",
+     "코멘"
+    ],
+    [
+     "eben",
+     "eben",
+     "에벤"
+    ],
+    [
+     "mithelfen",
+     "mithelfen",
+     ""
+    ]
+   ]
+  }
+ ]
+}

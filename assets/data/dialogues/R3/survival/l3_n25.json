@@ -1,0 +1,615 @@
+{
+ "id": "l3_n25",
+ "region": "R3",
+ "island": "survival",
+ "kind": "long",
+ "title": "너무 예쁜 서명",
+ "emoji": "🏦",
+ "scene": "은행 창구에서 학습자가 처음으로 계좌를 만든다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Bankberater"
+ },
+ "genders": {
+  "B": "male"
+ },
+ "register": "polite",
+ "twist": 9,
+ "twist_type": "slip",
+ "flags": [],
+ "purpose": [
+  "survival"
+ ],
+ "domain": [
+  "survival"
+ ],
+ "expressions": [
+  "Was kann ich für Sie tun?",
+  "Ich würde gern ein Konto eröffnen",
+  "eine Sekunde",
+  "Wie peinlich",
+  "beim zweiten Mal klappt es"
+ ],
+ "expression_notes": [
+  {
+   "de": "Was kann ich für Sie tun?",
+   "easy": "Wie kann ich Ihnen helfen?",
+   "ko": "무엇을 도와드릴까요?"
+  },
+  {
+   "de": "Ich würde gern ein Konto eröffnen",
+   "easy": "Ich möchte ein neues Konto haben.",
+   "ko": "계좌를 만들고 싶어요"
+  },
+  {
+   "de": "eine Sekunde",
+   "easy": "Bitte warten Sie ganz kurz.",
+   "ko": "잠시만요"
+  },
+  {
+   "de": "Wie peinlich",
+   "easy": "Das ist mir unangenehm.",
+   "ko": "창피하네요"
+  },
+  {
+   "de": "beim zweiten Mal klappt es",
+   "easy": "Der zweite Versuch funktioniert.",
+   "ko": "두 번째에는 잘된다"
+  }
+ ],
+ "dictation": [
+  2,
+  12
+ ],
+ "level": "3 그래머2",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "es": "Guten Tag! Was kann ich für Sie tun?",
+   "rd": "구텐 탁! 바스 칸 이히 퓌어 지 툰?",
+   "ko": "안녕하세요! 무엇을 도와드릴까요?",
+   "note": "Was kann ich für Sie tun? = 무엇을 도와드릴까요?",
+   "tags": [],
+   "emotion": "polite",
+   "lemmas": [
+    [
+     "Guten",
+     "gut",
+     "구트"
+    ],
+    [
+     "Tag",
+     "Tag",
+     "탁"
+    ],
+    [
+     "tun",
+     "tun",
+     "툰"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "es": "Guten Tag. Ich würde gern ein Konto eröffnen.",
+   "rd": "구텐 탁. 이히 뷔어데 게언 아인 콘토 에어외프넨.",
+   "ko": "안녕하세요. 계좌를 만들고 싶은데요.",
+   "note": "Ich würde gern ein Konto eröffnen = 계좌를 만들고 싶어요",
+   "tags": [],
+   "emotion": "polite",
+   "lemmas": [
+    [
+     "Guten",
+     "gut",
+     "구트"
+    ],
+    [
+     "Tag",
+     "Tag",
+     "탁"
+    ],
+    [
+     "gern",
+     "gern",
+     "게언"
+    ],
+    [
+     "Konto",
+     "Konto",
+     "콘토"
+    ],
+    [
+     "eröffnen",
+     "eröffnen",
+     "에어외프넨"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "es": "Sehr gern. Haben Sie Ihren Ausweis und die Anmeldung dabei?",
+   "rd": "제어 게언. 하벤 지 이렌 아우스바이스 운트 디 안멜둥 다바이?",
+   "ko": "네, 좋습니다. 신분증이랑 전입신고서 가져오셨어요?",
+   "note": "",
+   "tags": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "Sehr",
+     "sehr",
+     "제어"
+    ],
+    [
+     "gern",
+     "gern",
+     "게언"
+    ],
+    [
+     "Ausweis",
+     "Ausweis",
+     "아우스바이스"
+    ],
+    [
+     "Anmeldung",
+     "anmelden",
+     "안멜덴"
+    ],
+    [
+     "dabei",
+     "dabei",
+     "다바이"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "es": "Ja, eine Sekunde. Ich habe mir extra eine Liste gemacht.",
+   "rd": "야, 아이네 제쿤데. 이히 하베 미어 엑스트라 아이네 리스테 게마흐트.",
+   "ko": "네, 잠시만요. 일부러 목록까지 만들어 왔어요.",
+   "note": "eine Sekunde = 잠시만요",
+   "tags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "Sekunde",
+     "Sekunde",
+     "제쿤데"
+    ],
+    [
+     "extra",
+     "extra",
+     "엑스트라"
+    ],
+    [
+     "Liste",
+     "Liste",
+     "리스테"
+    ],
+    [
+     "gemacht",
+     "machen",
+     "마헨"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "es": "Großartig, das ist ja alles komplett. Das würde ich gern öfter sehen.",
+   "rd": "그로스아어티히, 다스 이스트 야 알레스 콤플레트. 다스 뷔어데 이히 게언 외프터 제엔.",
+   "ko": "훌륭하네요, 하나도 안 빠졌어요. 이런 분을 더 자주 봤으면 좋겠어요.",
+   "note": "",
+   "tags": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "Großartig",
+     "großartig",
+     "그로스아어티히"
+    ],
+    [
+     "ja",
+     "ja",
+     "야"
+    ],
+    [
+     "komplett",
+     "komplett",
+     "콤플레트"
+    ],
+    [
+     "gern",
+     "gern",
+     "게언"
+    ],
+    [
+     "öfter",
+     "öfter",
+     "외프터"
+    ],
+    [
+     "sehen",
+     "sehen",
+     "제엔"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "es": "Ich wollte einfach nicht zweimal kommen müssen.",
+   "rd": "이히 볼테 아인파흐 니히트 츠바이말 코멘 뮈센.",
+   "ko": "그냥 두 번 오기 싫어서요.",
+   "note": "",
+   "tags": [],
+   "emotion": "shy",
+   "lemmas": [
+    [
+     "einfach",
+     "einfach",
+     "아인파흐"
+    ],
+    [
+     "zweimal",
+     "zweimal",
+     "츠바이말"
+    ],
+    [
+     "kommen",
+     "kommen",
+     "코멘"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "es": "Verständlich. Dann bitte hier unten noch unterschreiben.",
+   "rd": "페어스텐트리히. 단 비테 히어 운텐 노흐 운터슈라이벤.",
+   "ko": "그럴 만하죠. 그럼 여기 아래에 서명만 해 주세요.",
+   "note": "",
+   "tags": [],
+   "emotion": "polite",
+   "lemmas": [
+    [
+     "Verständlich",
+     "verständlich",
+     ""
+    ],
+    [
+     "Dann",
+     "dann",
+     "단"
+    ],
+    [
+     "bitte",
+     "bitte",
+     "비테"
+    ],
+    [
+     "hier",
+     "hier",
+     "히어"
+    ],
+    [
+     "unten",
+     "unten",
+     "운텐"
+    ],
+    [
+     "noch",
+     "noch",
+     "노흐"
+    ],
+    [
+     "unterschreiben",
+     "unterschreiben",
+     "운터슈라이벤"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "es": "So, fertig. Ich habe ganz langsam und ordentlich geschrieben.",
+   "rd": "조, 페어티히. 이히 하베 간츠 랑잠 운트 오어덴틀리히 게슈리벤.",
+   "ko": "자, 다 했어요. 아주 천천히 또박또박 썼어요.",
+   "note": "",
+   "tags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "So",
+     "so",
+     "조"
+    ],
+    [
+     "fertig",
+     "fertig",
+     "페어티히"
+    ],
+    [
+     "ganz",
+     "ganz",
+     "간츠"
+    ],
+    [
+     "langsam",
+     "langsam",
+     "랑잠"
+    ],
+    [
+     "ordentlich",
+     "ordentlich",
+     "오어덴틀리히"
+    ],
+    [
+     "geschrieben",
+     "schreiben",
+     "슈라이벤"
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "es": "Oh. Das ist wunderschön, aber Sie haben Ihren Namen in Druckbuchstaben geschrieben.",
+   "rd": "오. 다스 이스트 분더쇤, 아버 지 하벤 이렌 나멘 인 드루크부흐스타벤 게슈리벤.",
+   "ko": "아. 정말 예쁜데요, 이름을 정자체로 쓰셨네요.",
+   "note": "",
+   "tags": [],
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "wunderschön",
+     "wunderschön",
+     "분더쇤"
+    ],
+    [
+     "Namen",
+     "Name",
+     "나메"
+    ],
+    [
+     "Druckbuchstaben",
+     "Druckbuchstaben",
+     ""
+    ],
+    [
+     "geschrieben",
+     "schreiben",
+     "슈라이벤"
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "es": "Ist das falsch? Oben stand doch: Bitte in Druckbuchstaben.",
+   "rd": "이스트 다스 팔슈? 오벤 슈탄트 도흐: 비테 인 드루크부흐스타벤.",
+   "ko": "틀렸나요? 위에는 정자체로 쓰라고 돼 있었는데요.",
+   "note": "",
+   "tags": [],
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "falsch",
+     "falsch",
+     "팔슈"
+    ],
+    [
+     "Oben",
+     "oben",
+     "오벤"
+    ],
+    [
+     "stand",
+     "stehen",
+     "슈테엔"
+    ],
+    [
+     "doch",
+     "doch",
+     "도흐"
+    ],
+    [
+     "Bitte",
+     "bitte",
+     "비테"
+    ],
+    [
+     "Druckbuchstaben",
+     "Druckbuchstaben",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "es": "Oben ja. Hier unten brauche ich aber statt Druckbuchstaben Ihre richtige Unterschrift.",
+   "rd": "오벤 야. 히어 운텐 브라우헤 이히 아버 슈타트 드루크부흐스타벤 이레 리히티게 운터슈리프트.",
+   "ko": "위에는 그렇죠. 그런데 여기 아래에는 정자체 말고 진짜 서명이 필요해요.",
+   "note": "",
+   "tags": [],
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "Oben",
+     "oben",
+     "오벤"
+    ],
+    [
+     "ja",
+     "ja",
+     "야"
+    ],
+    [
+     "Hier",
+     "hier",
+     "히어"
+    ],
+    [
+     "unten",
+     "unten",
+     "운텐"
+    ],
+    [
+     "brauche",
+     "brauchen",
+     "브라우헨"
+    ],
+    [
+     "aber",
+     "aber",
+     "아버"
+    ],
+    [
+     "Druckbuchstaben",
+     "Druckbuchstaben",
+     ""
+    ],
+    [
+     "richtige",
+     "richtig",
+     "리히티히"
+    ],
+    [
+     "Unterschrift",
+     "Unterschrift",
+     "운터슈리프트"
+    ]
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "es": "Ach so! Wie peinlich. Kann ich ein neues Formular bekommen?",
+   "rd": "아흐 조! 비 파인리히. 칸 이히 아인 노이에스 포어무라어 베코멘?",
+   "ko": "아, 그렇군요! 창피하네요. 새 양식 하나 받을 수 있을까요?",
+   "note": "Wie peinlich = 창피하네요",
+   "tags": [],
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "so",
+     "so",
+     "조"
+    ],
+    [
+     "Wie",
+     "wie",
+     "비"
+    ],
+    [
+     "peinlich",
+     "peinlich",
+     "파인리히"
+    ],
+    [
+     "neues",
+     "neu",
+     "노이"
+    ],
+    [
+     "Formular",
+     "Formular",
+     ""
+    ],
+    [
+     "bekommen",
+     "bekommen",
+     "베코멘"
+    ]
+   ]
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "es": "Natürlich. Und geben Sie nicht auf, beim zweiten Mal klappt es immer.",
+   "rd": "나튀얼리히. 운트 게벤 지 니히트 아우프, 바임 츠바이텐 말 클라프트 에스 이머.",
+   "ko": "물론이죠. 포기하지 마세요, 두 번째에는 늘 잘되니까요.",
+   "note": "beim zweiten Mal klappt es = 두 번째에는 잘된다",
+   "tags": [],
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "Natürlich",
+     "natürlich",
+     "나튀얼리히"
+    ],
+    [
+     "geben",
+     "geben",
+     "게벤"
+    ],
+    [
+     "zweiten",
+     "zweite",
+     "츠바이테"
+    ],
+    [
+     "Mal",
+     "mal",
+     "말"
+    ],
+    [
+     "klappt",
+     "klappen",
+     "클라펜"
+    ],
+    [
+     "immer",
+     "immer",
+     "이머"
+    ]
+   ]
+  },
+  {
+   "num": 14,
+   "speaker": "A",
+   "es": "Danke. Diesmal schreibe ich so schnell, dass es niemand lesen kann.",
+   "rd": "당케. 디스말 슈라이베 이히 조 슈넬, 다스 에스 니만트 레젠 칸.",
+   "ko": "고맙습니다. 이번엔 아무도 못 읽게 빨리 쓸게요.",
+   "note": "",
+   "tags": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "Danke",
+     "danke",
+     "당케"
+    ],
+    [
+     "Diesmal",
+     "diesmal",
+     "디스말"
+    ],
+    [
+     "schreibe",
+     "schreiben",
+     "슈라이벤"
+    ],
+    [
+     "so",
+     "so",
+     "조"
+    ],
+    [
+     "schnell",
+     "schnell",
+     "슈넬"
+    ],
+    [
+     "lesen",
+     "lesen",
+     "레젠"
+    ]
+   ]
+  }
+ ]
+}

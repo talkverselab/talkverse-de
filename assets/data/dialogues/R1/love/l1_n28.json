@@ -1,0 +1,317 @@
+{
+ "id": "l1_n28",
+ "region": "R1",
+ "free": true,
+ "island": "love",
+ "kind": "chat",
+ "title": "다음 커피로 갚아",
+ "emoji": "☕",
+ "scene": "Mia 가 일하는 카페에 돈 없이 앉아 버린 학습자가 대신 내 달라고 문자한다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Mia"
+ },
+ "genders": {
+  "B": "female"
+ },
+ "register": "casual",
+ "twist": 8,
+ "twist_type": "emotion",
+ "flags": [
+  "romance"
+ ],
+ "purpose": [
+  "love",
+  "chat"
+ ],
+ "domain": [
+  "love"
+ ],
+ "expressions": [
+  "Schon gemacht",
+  "weiß Bescheid",
+  "Ich geb's dir bald zurück",
+  "das machen wir anders",
+  "geht auf dich"
+ ],
+ "expression_notes": [
+  {
+   "de": "Schon gemacht",
+   "easy": "Das ist bereits erledigt",
+   "ko": "벌써 했어"
+  },
+  {
+   "de": "weiß Bescheid",
+   "easy": "ist schon informiert",
+   "ko": "알고 있어"
+  },
+  {
+   "de": "Ich geb's dir bald zurück",
+   "easy": "Du bekommst das Geld in kurzer Zeit wieder",
+   "ko": "곧 갚을게"
+  },
+  {
+   "de": "das machen wir anders",
+   "easy": "Ich habe eine andere Idee",
+   "ko": "우린 다르게 하자"
+  },
+  {
+   "de": "geht auf dich",
+   "easy": "du bezahlst",
+   "ko": "네가 사"
+  }
+ ],
+ "dictation": [
+  5,
+  8
+ ],
+ "level": "1 관사·격·활용 골격",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "es": "Mia, ich sitze in deinem Café. Ohne Geld!",
+   "rd": "미아, 이히 지체 인 다이넴 카페. 오네 겔트!",
+   "ko": "미아, 나 너희 카페에 앉아 있어. 돈 없이!",
+   "note": "",
+   "tags": [],
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "Mia",
+     "en",
+     "엔"
+    ],
+    [
+     "sitze",
+     "sitzen",
+     "지첸"
+    ],
+    [
+     "Café",
+     "Café",
+     ""
+    ],
+    [
+     "Geld",
+     "Geld",
+     "겔트"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "es": "Schläfst du noch? Fast wie damals im Kino!",
+   "rd": "슐레프스트 두 노흐? 파스트 비 다말스 임 키노!",
+   "ko": "아직 자는 거야? 그때 영화관이랑 거의 똑같네!",
+   "note": "",
+   "tags": [],
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "noch",
+     "noch",
+     "노흐"
+    ],
+    [
+     "Fast",
+     "fast",
+     "파스트"
+    ],
+    [
+     "damals",
+     "damals",
+     "다말스"
+    ],
+    [
+     "Kino",
+     "Kino",
+     "키노"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "es": "Ich weiß. Kannst du bitte für mich zahlen?",
+   "rd": "이히 바이스. 칸스트 두 비테 퓌어 미히 찰렌?",
+   "ko": "알아. 나 대신 좀 내 줄 수 있어?",
+   "note": "",
+   "tags": [],
+   "emotion": "shy",
+   "lemmas": [
+    [
+     "weiß",
+     "wissen",
+     "비센"
+    ],
+    [
+     "Kannst",
+     "kannst",
+     "칸스트"
+    ],
+    [
+     "bitte",
+     "bitte",
+     "비테"
+    ],
+    [
+     "zahlen",
+     "zahlen",
+     "찰렌"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "es": "Schon gemacht. Mein Kollege weiß Bescheid.",
+   "rd": "숀 게마흐트. 마인 콜레게 바이스 베샤이트.",
+   "ko": "벌써 했어. 내 동료한테 말해 놨어.",
+   "note": "Schon gemacht = 벌써 했어 · weiß Bescheid = 알고 있어",
+   "tags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "Schon",
+     "schon",
+     "숀"
+    ],
+    [
+     "gemacht",
+     "machen",
+     "마헨"
+    ],
+    [
+     "Kollege",
+     "Kollege",
+     "콜레게"
+    ],
+    [
+     "weiß",
+     "wissen",
+     "비센"
+    ],
+    [
+     "Bescheid",
+     "Bescheid",
+     "베샤이트"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "es": "Danke! Ich geb's dir bald zurück.",
+   "rd": "당케! 이히 게프스 디어 발트 추뤽.",
+   "ko": "고마워! 곧 갚을게.",
+   "note": "Ich geb's dir bald zurück = 곧 갚을게",
+   "tags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "Danke",
+     "danke",
+     "당케"
+    ],
+    [
+     "geb's",
+     "geben",
+     "게벤"
+    ],
+    [
+     "bald",
+     "bald",
+     "발트"
+    ],
+    [
+     "zurück",
+     "zurück",
+     "추뤽"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "es": "Nee, das machen wir anders.",
+   "rd": "네, 다스 마헨 비어 안더스.",
+   "ko": "아니, 우린 다르게 하자.",
+   "note": "das machen wir anders = 우린 다르게 하자",
+   "tags": [],
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "Nee",
+     "Nee",
+     "네"
+    ],
+    [
+     "machen",
+     "machen",
+     "마헨"
+    ],
+    [
+     "anders",
+     "anders",
+     "안더스"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "es": "Wie denn?",
+   "rd": "비 덴?",
+   "ko": "어떻게?",
+   "note": "",
+   "tags": [],
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "Wie",
+     "wie",
+     "비"
+    ],
+    [
+     "denn",
+     "denn",
+     "덴"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "es": "Der nächste Kaffee geht auf dich. Mit mir zusammen!",
+   "rd": "데어 네히스테 카페 게트 아우프 디히. 미트 미어 추자멘!",
+   "ko": "다음 커피는 네가 사. 나랑 같이!",
+   "note": "geht auf dich = 네가 사",
+   "tags": [],
+   "emotion": "shy",
+   "lemmas": [
+    [
+     "nächste",
+     "nächst",
+     "네히스트"
+    ],
+    [
+     "Kaffee",
+     "Kaffee",
+     "카페"
+    ],
+    [
+     "geht",
+     "gehen",
+     "게엔"
+    ],
+    [
+     "zusammen",
+     "zusammen",
+     "추자멘"
+    ]
+   ]
+  }
+ ]
+}

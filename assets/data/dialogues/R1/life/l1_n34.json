@@ -1,0 +1,328 @@
+{
+ "id": "l1_n34",
+ "region": "R1",
+ "island": "life",
+ "kind": "chat",
+ "title": "말없이 고친 사람",
+ "emoji": "🔧",
+ "scene": "고장 났던 욕실 문이 멀쩡해져서 Felix 에게 물었는데, 고친 사람은 따로 있었다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Felix"
+ },
+ "genders": {
+  "B": "male"
+ },
+ "register": "casual",
+ "twist": 6,
+ "twist_type": "reveal",
+ "flags": [],
+ "purpose": [
+  "life",
+  "chat"
+ ],
+ "domain": [
+  "life"
+ ],
+ "expressions": [
+  "geht wieder",
+  "lieber nicht",
+  "kein Wort gesagt",
+  "Falsch gedacht"
+ ],
+ "expression_notes": [
+  {
+   "de": "geht wieder",
+   "easy": "funktioniert jetzt wieder",
+   "ko": "다시 돼"
+  },
+  {
+   "de": "lieber nicht",
+   "easy": "Das mache ich nicht so gern",
+   "ko": "안 하는 편이 좋아"
+  },
+  {
+   "de": "kein Wort gesagt",
+   "easy": "gar nichts erzählt",
+   "ko": "한마디도 안 했어"
+  },
+  {
+   "de": "Falsch gedacht",
+   "easy": "Meine Idee war nicht richtig",
+   "ko": "잘못 생각했네"
+  }
+ ],
+ "dictation": [
+  2,
+  5
+ ],
+ "level": "1 관사·격·활용 골격",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "es": "Felix, die Badtür geht wieder! Hast du das gemacht?",
+   "rd": "페리크스, 디 바트튀어 게트 비더! 하스트 두 다스 게마흐트?",
+   "ko": "펠릭스, 욕실 문이 다시 돼! 네가 고쳤어?",
+   "note": "geht wieder = 다시 돼",
+   "tags": [],
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "Badtür",
+     "baden",
+     "바덴"
+    ],
+    [
+     "geht",
+     "gehen",
+     "게엔"
+    ],
+    [
+     "wieder",
+     "wieder",
+     "비더"
+    ],
+    [
+     "Hast",
+     "hast",
+     "하스트"
+    ],
+    [
+     "gemacht",
+     "machen",
+     "마헨"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "es": "Nein. Ich mache so was lieber nicht selber.",
+   "rd": "나인. 이히 마헤 조 바스 리버 니히트 젤버.",
+   "ko": "아니. 난 그런 건 직접 안 하는 편이야.",
+   "note": "lieber nicht = 안 하는 편이 좋아",
+   "tags": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "mache",
+     "machen",
+     "마헨"
+    ],
+    [
+     "so",
+     "so",
+     "조"
+    ],
+    [
+     "lieber",
+     "lieber",
+     "리버"
+    ],
+    [
+     "selber",
+     "selber",
+     "젤버"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "es": "Komisch. Kommt manchmal jemand in unsere Wohnung?",
+   "rd": "코미슈. 콤트 만히말 예만트 인 운제레 보눙?",
+   "ko": "이상하네. 가끔 우리 집에 누가 들어와?",
+   "note": "",
+   "tags": [],
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "Komisch",
+     "komisch",
+     "코미슈"
+    ],
+    [
+     "Kommt",
+     "kommen",
+     "코멘"
+    ],
+    [
+     "manchmal",
+     "manchmal",
+     "만히말"
+    ],
+    [
+     "Wohnung",
+     "Wohnung",
+     "보눙"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "es": "Nur Jonas. Er war gestern kurz oben bei uns.",
+   "rd": "누어 요나스. 에어 바어 게스턴 쿠어츠 오벤 바이 운스.",
+   "ko": "요나스뿐이야. 어제 잠깐 우리 집에 올라왔었어.",
+   "note": "",
+   "tags": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "Nur",
+     "nur",
+     "누어"
+    ],
+    [
+     "gestern",
+     "gestern",
+     "게스턴"
+    ],
+    [
+     "kurz",
+     "kurz",
+     "쿠어츠"
+    ],
+    [
+     "oben",
+     "oben",
+     "오벤"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "es": "Jonas? Er hat aber kein Wort gesagt.",
+   "rd": "요나스? 에어 하트 아버 카인 보어트 게자크트.",
+   "ko": "요나스? 근데 한마디도 안 했잖아.",
+   "note": "kein Wort gesagt = 한마디도 안 했어",
+   "tags": [],
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "hat",
+     "haben",
+     "하벤"
+    ],
+    [
+     "aber",
+     "aber",
+     "아버"
+    ],
+    [
+     "Wort",
+     "Wort",
+     "보어트"
+    ],
+    [
+     "gesagt",
+     "sagen",
+     "자겐"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "es": "Typisch. Er sieht was Kaputtes und repariert es einfach.",
+   "rd": "튀피슈. 에어 지트 바스 카푸테스 운트 레파리어트 에스 아인파흐.",
+   "ko": "걔답네. 고장 난 걸 보면 그냥 고쳐 놓지.",
+   "note": "",
+   "tags": [],
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "Typisch",
+     "typisch",
+     "튀피슈"
+    ],
+    [
+     "sieht",
+     "sehen",
+     "제엔"
+    ],
+    [
+     "Kaputtes",
+     "kaputt",
+     "카푸트"
+    ],
+    [
+     "repariert",
+     "reparieren",
+     "레파리렌"
+    ],
+    [
+     "einfach",
+     "einfach",
+     "아인파흐"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "es": "Und ich dachte, du warst es. Falsch gedacht!",
+   "rd": "운트 이히 다흐테, 두 바어스트 에스. 팔슈 게다흐트!",
+   "ko": "난 너인 줄 알았는데. 잘못 생각했네!",
+   "note": "Falsch gedacht = 잘못 생각했네",
+   "tags": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "dachte",
+     "denken",
+     "뎅켄"
+    ],
+    [
+     "warst",
+     "warst",
+     "바어스트"
+    ],
+    [
+     "Falsch",
+     "falsch",
+     "팔슈"
+    ],
+    [
+     "gedacht",
+     "denken",
+     "뎅켄"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "es": "Wir schulden ihm eine große Tüte Brezeln.",
+   "rd": "비어 슐덴 임 아이네 그로세 튀테 브레첼른.",
+   "ko": "우리 걔한테 브레첼 큰 봉지 하나 빚졌다.",
+   "note": "",
+   "tags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "schulden",
+     "schulden",
+     "슐덴"
+    ],
+    [
+     "große",
+     "groß",
+     "그로스"
+    ],
+    [
+     "Tüte",
+     "Tüte",
+     ""
+    ],
+    [
+     "Brezeln",
+     "Brezel",
+     ""
+    ]
+   ]
+  }
+ ]
+}

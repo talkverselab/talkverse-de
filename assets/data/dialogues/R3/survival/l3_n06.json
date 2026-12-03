@@ -1,0 +1,544 @@
+{
+ "id": "l3_n06",
+ "region": "R3",
+ "island": "survival",
+ "kind": "long",
+ "title": "가장 센 약",
+ "emoji": "💊",
+ "scene": "약국에서 감기약을 사려는데 약사가 뜻밖의 처방을 한다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Apothekerin"
+ },
+ "genders": {
+  "B": "female"
+ },
+ "register": "polite",
+ "twist": 7,
+ "twist_type": "reveal",
+ "flags": [],
+ "purpose": [
+  "survival"
+ ],
+ "domain": [
+  "survival"
+ ],
+ "expressions": [
+  "Was kann ich für Sie tun?",
+  "der Hals tut weh",
+  "Ehrlich gesagt",
+  "falls es schlimmer wird"
+ ],
+ "expression_notes": [
+  {
+   "de": "Was kann ich für Sie tun?",
+   "easy": "Wie kann ich Ihnen helfen?",
+   "ko": "뭘 도와드릴까요?"
+  },
+  {
+   "de": "der Hals tut weh",
+   "easy": "Ich habe Schmerzen im Hals",
+   "ko": "목이 아파요"
+  },
+  {
+   "de": "Ehrlich gesagt",
+   "easy": "Ich sage Ihnen die Wahrheit",
+   "ko": "솔직히 말하면"
+  },
+  {
+   "de": "falls es schlimmer wird",
+   "easy": "wenn es Ihnen schlechter geht",
+   "ko": "더 심해지면"
+  }
+ ],
+ "dictation": [
+  4,
+  7
+ ],
+ "level": "3 그래머2",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "es": "Moin! Was kann ich für Sie tun?",
+   "rd": "모인! 바스 칸 이히 퓌어 지 툰?",
+   "ko": "안녕하세요! 뭘 도와드릴까요?",
+   "note": "Was kann ich für Sie tun? = 뭘 도와드릴까요?",
+   "tags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "tun",
+     "tun",
+     "툰"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "es": "Moin. Ich bin seit gestern erkältet und hätte gern das stärkste Mittel.",
+   "rd": "모인. 이히 빈 자이트 게스턴 에어켈테트 운트 헤테 게언 다스 슈테어크스테 미텔.",
+   "ko": "안녕하세요. 어제부터 감기에 걸려서요, 제일 센 약으로 주세요.",
+   "note": "",
+   "tags": [],
+   "emotion": "sad",
+   "lemmas": [
+    [
+     "gestern",
+     "gestern",
+     "게스턴"
+    ],
+    [
+     "erkältet",
+     "erkälten",
+     ""
+    ],
+    [
+     "gern",
+     "gern",
+     "게언"
+    ],
+    [
+     "stärkste",
+     "stark",
+     "슈타어크"
+    ],
+    [
+     "Mittel",
+     "Mittel",
+     "미텔"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "es": "Oh je. Haben Sie Fieber oder nur Husten und Schnupfen?",
+   "rd": "오 예. 하벤 지 피버 오더 누어 후스텐 운트 슈누펜?",
+   "ko": "저런. 열이 있나요, 아니면 기침이랑 콧물만 있나요?",
+   "note": "",
+   "tags": [],
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "Oh",
+     "oh",
+     "오"
+    ],
+    [
+     "je",
+     "je",
+     "예"
+    ],
+    [
+     "Fieber",
+     "Fieber",
+     "피버"
+    ],
+    [
+     "nur",
+     "nur",
+     "누어"
+    ],
+    [
+     "Husten",
+     "husten",
+     "후스텐"
+    ],
+    [
+     "Schnupfen",
+     "Schnupfe",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "es": "Kein Fieber. Aber die Nase läuft, und der Hals tut weh.",
+   "rd": "카인 피버. 아버 디 나제 로이프트, 운트 데어 할스 투트 베.",
+   "ko": "열은 없어요. 근데 콧물이 나고 목이 아파요.",
+   "note": "der Hals tut weh = 목이 아파요",
+   "tags": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "Fieber",
+     "Fieber",
+     "피버"
+    ],
+    [
+     "Nase",
+     "Nase",
+     "나제"
+    ],
+    [
+     "läuft",
+     "laufen",
+     "라우펜"
+    ],
+    [
+     "Hals",
+     "Hals",
+     "할스"
+    ],
+    [
+     "tut",
+     "tun",
+     "툰"
+    ],
+    [
+     "weh",
+     "weh",
+     "베"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "es": "Dann ist es vermutlich nur eine normale Erkältung.",
+   "rd": "단 이스트 에스 페어무틀리히 누어 아이네 노어마레 에어켈퉁.",
+   "ko": "그럼 아마 그냥 보통 감기일 거예요.",
+   "note": "",
+   "tags": [],
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "Dann",
+     "dann",
+     "단"
+    ],
+    [
+     "vermutlich",
+     "vermutlich",
+     "페어무틀리히"
+    ],
+    [
+     "nur",
+     "nur",
+     "누어"
+    ],
+    [
+     "normale",
+     "normal",
+     "노어말"
+    ],
+    [
+     "Erkältung",
+     "Erkältung",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "es": "Und was nehme ich da am besten? Ich muss morgen fit sein.",
+   "rd": "운트 바스 네메 이히 다 암 베스텐? 이히 무스 모르겐 피트 자인.",
+   "ko": "그럼 뭘 먹는 게 제일 좋을까요? 내일은 멀쩡해야 하거든요.",
+   "note": "",
+   "tags": [],
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "nehme",
+     "nehmen",
+     "네멘"
+    ],
+    [
+     "da",
+     "da",
+     "다"
+    ],
+    [
+     "besten",
+     "gut",
+     "구트"
+    ],
+    [
+     "muss",
+     "muss",
+     "무스"
+    ],
+    [
+     "morgen",
+     "Morgen",
+     "모르겐"
+    ],
+    [
+     "fit",
+     "fit",
+     "피트"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "es": "Ehrlich gesagt: Tee mit Honig und heute früh ins Bett.",
+   "rd": "에얼리히 게자크트: 테 미트 호니히 운트 호이테 프뤼 인스 베트.",
+   "ko": "솔직히 말씀드리면, 꿀 넣은 차 마시고 오늘 일찍 주무세요.",
+   "note": "Ehrlich gesagt = 솔직히 말하면",
+   "tags": [],
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "Ehrlich",
+     "ehrlich",
+     "에얼리히"
+    ],
+    [
+     "gesagt",
+     "sagen",
+     "자겐"
+    ],
+    [
+     "Tee",
+     "Tee",
+     "테"
+    ],
+    [
+     "Honig",
+     "Ho",
+     "호"
+    ],
+    [
+     "heute",
+     "heute",
+     "호이테"
+    ],
+    [
+     "früh",
+     "früh",
+     "프뤼"
+    ],
+    [
+     "Bett",
+     "Bett",
+     "베트"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "es": "Keine Tabletten? Das ist ja eine Überraschung.",
+   "rd": "카이네 타블레텐? 다스 이스트 야 아이네 위버라슝.",
+   "ko": "알약은 없어요? 이건 좀 놀랍네요.",
+   "note": "",
+   "tags": [],
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "Tabletten",
+     "Tablette",
+     "타블레테"
+    ],
+    [
+     "ja",
+     "ja",
+     "야"
+    ],
+    [
+     "Überraschung",
+     "Überraschung",
+     "위버라슝"
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "es": "Die brauchen Sie nicht. Ihr Körper schafft das allein, wenn Sie sich ausruhen.",
+   "rd": "디 브라우헨 지 니히트. 이어 쾨어퍼 샤프트 다스 알라인, 벤 지 지히 아우스루엔.",
+   "ko": "필요 없어요. 푹 쉬시면 몸이 알아서 이겨 내요.",
+   "note": "",
+   "tags": [],
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "brauchen",
+     "brauchen",
+     "브라우헨"
+    ],
+    [
+     "Körper",
+     "Körper",
+     "쾨어퍼"
+    ],
+    [
+     "schafft",
+     "schaffen",
+     "샤펜"
+    ],
+    [
+     "allein",
+     "allein",
+     "알라인"
+    ],
+    [
+     "ausruhen",
+     "ausruhen",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "es": "Und ich dachte, Sie wollen mir etwas verkaufen.",
+   "rd": "운트 이히 다흐테, 지 볼렌 미어 에트바스 페어카우펜.",
+   "ko": "저는 뭔가 파시려는 줄 알았는데요.",
+   "note": "",
+   "tags": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "dachte",
+     "denken",
+     "뎅켄"
+    ],
+    [
+     "verkaufen",
+     "verkaufen",
+     "페어카우펜"
+    ]
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "es": "Kein schlechter Gedanke, aber Schlaf ist die beste Medizin.",
+   "rd": "카인 슐레히터 게당케, 아버 슐라프 이스트 디 베스테 메디친.",
+   "ko": "나쁜 생각은 아니지만, 잠이 제일 좋은 약이에요.",
+   "note": "",
+   "tags": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "schlechter",
+     "schlecht",
+     "슐레히트"
+    ],
+    [
+     "Gedanke",
+     "Gedanke",
+     "게당케"
+    ],
+    [
+     "Schlaf",
+     "Schlaf",
+     "슐라프"
+    ],
+    [
+     "beste",
+     "gut",
+     "구트"
+    ],
+    [
+     "Medizin",
+     "Medizin",
+     "메디친"
+    ]
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "es": "Na gut. Darf ich wenigstens einen Film schauen?",
+   "rd": "나 구트. 다어프 이히 베니히스텐스 아이넨 필름 샤우엔?",
+   "ko": "알겠어요. 영화 한 편 정도는 봐도 되죠?",
+   "note": "",
+   "tags": [],
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "gut",
+     "gut",
+     "구트"
+    ],
+    [
+     "wenigstens",
+     "wenigstens",
+     "베니히스텐스"
+    ],
+    [
+     "Film",
+     "Film",
+     "필름"
+    ],
+    [
+     "schauen",
+     "schauen",
+     "샤우엔"
+    ]
+   ]
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "es": "Einen ruhigen, ja. Und kommen Sie wieder hierher, falls es schlimmer wird.",
+   "rd": "아이넨 루이겐, 야. 운트 코멘 지 비더 히어헤어, 팔스 에스 슐리머 비어트.",
+   "ko": "잔잔한 걸로요. 그리고 더 심해지면 다시 이리로 오세요.",
+   "note": "falls es schlimmer wird = 더 심해지면",
+   "tags": [],
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "ruhigen",
+     "ruhig",
+     "루이히"
+    ],
+    [
+     "kommen",
+     "kommen",
+     "코멘"
+    ],
+    [
+     "wieder",
+     "wieder",
+     "비더"
+    ],
+    [
+     "hierher",
+     "hierher",
+     "히어헤어"
+    ],
+    [
+     "schlimmer",
+     "schlimm",
+     "슐림"
+    ]
+   ]
+  },
+  {
+   "num": 14,
+   "speaker": "A",
+   "es": "Mache ich. Vielen Dank für den ehrlichen Rat!",
+   "rd": "마헤 이히. 피렌 당크 퓌어 덴 에어리헨 라트!",
+   "ko": "그럴게요. 솔직한 조언 정말 감사합니다!",
+   "note": "",
+   "tags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "Mache",
+     "machen",
+     "마헨"
+    ],
+    [
+     "ehrlichen",
+     "ehrlich",
+     "에얼리히"
+    ],
+    [
+     "Rat",
+     "Rat",
+     "라트"
+    ]
+   ]
+  }
+ ]
+}

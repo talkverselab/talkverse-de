@@ -1,0 +1,580 @@
+{
+ "id": "l3_n01",
+ "region": "R3",
+ "island": "survival",
+ "kind": "long",
+ "title": "왕의 빵",
+ "emoji": "🥖",
+ "scene": "아침 빵집에서 처음 주문하다가 빵 이름을 잘못 말한다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Verkäuferin"
+ },
+ "genders": {
+  "B": "female"
+ },
+ "register": "polite",
+ "twist": 10,
+ "twist_type": "slip",
+ "flags": [],
+ "purpose": [
+  "survival"
+ ],
+ "domain": [
+  "survival"
+ ],
+ "expressions": [
+  "Was darf es sein?",
+  "Ich hätte gern",
+  "Was kosten die",
+  "Mein Fehler!",
+  "Vertrauen Sie mir"
+ ],
+ "expression_notes": [
+  {
+   "de": "Was darf es sein?",
+   "easy": "Was möchten Sie kaufen?",
+   "ko": "뭐 드릴까요?"
+  },
+  {
+   "de": "Ich hätte gern",
+   "easy": "Ich möchte bitte haben",
+   "ko": "~ 주세요"
+  },
+  {
+   "de": "Was kosten die",
+   "easy": "Wie viel muss ich dafür bezahlen?",
+   "ko": "그거 얼마예요?"
+  },
+  {
+   "de": "Mein Fehler!",
+   "easy": "Ich habe das falsch gemacht.",
+   "ko": "제 실수예요!"
+  },
+  {
+   "de": "Vertrauen Sie mir",
+   "easy": "Sie können mir glauben",
+   "ko": "저를 믿으세요"
+  }
+ ],
+ "dictation": [
+  6,
+  12
+ ],
+ "level": "3 그래머2",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "es": "Guten Morgen! Heute ist es aber wirklich kalt, nicht wahr?",
+   "rd": "구텐 모르겐! 호이테 이스트 에스 아버 비어클리히 칼트, 니히트 바어?",
+   "ko": "좋은 아침이에요! 오늘 정말 춥네요, 그렇죠?",
+   "note": "",
+   "tags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "Guten",
+     "gut",
+     "구트"
+    ],
+    [
+     "Morgen",
+     "Morgen",
+     "모르겐"
+    ],
+    [
+     "Heute",
+     "heute",
+     "호이테"
+    ],
+    [
+     "aber",
+     "aber",
+     "아버"
+    ],
+    [
+     "wirklich",
+     "wirklich",
+     "비어클리히"
+    ],
+    [
+     "kalt",
+     "kalt",
+     "칼트"
+    ],
+    [
+     "wahr",
+     "wahr",
+     "바어"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "es": "Morgen! Ja, und ich muss dringend etwas frühstücken.",
+   "rd": "모르겐! 야, 운트 이히 무스 드링엔트 에트바스 프뤼슈튀켄.",
+   "ko": "안녕하세요! 네, 그래서 급하게 아침을 좀 먹어야 해요.",
+   "note": "",
+   "tags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "Morgen",
+     "Morgen",
+     "모르겐"
+    ],
+    [
+     "muss",
+     "muss",
+     "무스"
+    ],
+    [
+     "dringend",
+     "dringend",
+     "드링엔트"
+    ],
+    [
+     "frühstücken",
+     "frühstücken",
+     "프뤼슈튀켄"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "es": "Da sind Sie genau richtig. Was darf es sein?",
+   "rd": "다 진트 지 게나우 리히티히. 바스 다어프 에스 자인?",
+   "ko": "그럼 딱 맞게 오셨어요. 뭐 드릴까요?",
+   "note": "Was darf es sein? = 뭐 드릴까요?",
+   "tags": [],
+   "emotion": "polite",
+   "lemmas": [
+    [
+     "Da",
+     "da",
+     "다"
+    ],
+    [
+     "genau",
+     "genau",
+     "게나우"
+    ],
+    [
+     "richtig",
+     "richtig",
+     "리히티히"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "es": "Welche Art Brötchen gibt es denn heute?",
+   "rd": "벨헤 아어트 브뢰트헨 깁트 에스 덴 호이테?",
+   "ko": "오늘은 어떤 종류의 빵이 있어요?",
+   "note": "",
+   "tags": [],
+   "emotion": "polite",
+   "lemmas": [
+    [
+     "Art",
+     "Art",
+     "아어트"
+    ],
+    [
+     "Brötchen",
+     "Brötchen",
+     ""
+    ],
+    [
+     "gibt",
+     "geben",
+     "게벤"
+    ],
+    [
+     "denn",
+     "denn",
+     "덴"
+    ],
+    [
+     "heute",
+     "heute",
+     "호이테"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "es": "Schauen Sie: Wir haben Mohn, Sesam und Körner. Die Körnerbrötchen sind besonders gesund.",
+   "rd": "샤우엔 지: 비어 하벤 몬, 제잠 운트 쾨어너. 디 쾨어네어브뢰트헨 진트 베존더스 게준트.",
+   "ko": "여기 보세요, 양귀비씨, 참깨, 곡물이 있어요. 곡물빵이 특히 건강에 좋아요.",
+   "note": "",
+   "tags": [],
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "Schauen",
+     "schauen",
+     "샤우엔"
+    ],
+    [
+     "haben",
+     "haben",
+     "하벤"
+    ],
+    [
+     "Sesam",
+     "Sesam",
+     ""
+    ],
+    [
+     "Körner",
+     "Korn",
+     ""
+    ],
+    [
+     "Körnerbrötchen",
+     "Körnerbrötchen",
+     ""
+    ],
+    [
+     "besonders",
+     "besonders",
+     "베존더스"
+    ],
+    [
+     "gesund",
+     "gesund",
+     "게준트"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "es": "Ich hätte gern zwei Königsbrötchen.",
+   "rd": "이히 헤테 게언 츠바이 쾨니크스브뢰트헨.",
+   "ko": "왕빵 두 개 주세요.",
+   "note": "Ich hätte gern = ~ 주세요",
+   "tags": [],
+   "emotion": "polite",
+   "lemmas": [
+    [
+     "gern",
+     "gern",
+     "게언"
+    ],
+    [
+     "Königsbrötchen",
+     "Königsbrötche",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "es": "Königsbrötchen? Oh, Sie meinen bestimmt die Kaiserbrötchen hier!",
+   "rd": "쾨니크스브뢰트헨? 오, 지 마이넨 베슈팀트 디 카이제어브뢰트헨 히어!",
+   "ko": "왕빵이요? 아, 분명 여기 황제빵 말씀이시군요!",
+   "note": "",
+   "tags": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "Königsbrötchen",
+     "Königsbrötche",
+     ""
+    ],
+    [
+     "meinen",
+     "meinen",
+     "마이넨"
+    ],
+    [
+     "bestimmt",
+     "bestimmen",
+     "베슈티멘"
+    ],
+    [
+     "Kaiserbrötchen",
+     "Kaiserbrötche",
+     ""
+    ],
+    [
+     "hier",
+     "hier",
+     "히어"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "es": "Genau, die sehen gut aus. Was kosten die Brötchen?",
+   "rd": "게나우, 디 제엔 구트 아우스. 바스 코스텐 디 브뢰트헨?",
+   "ko": "맞아요, 맛있어 보이네요. 그 빵은 얼마예요?",
+   "note": "Was kosten die = 그거 얼마예요?",
+   "tags": [],
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "Genau",
+     "genau",
+     "게나우"
+    ],
+    [
+     "sehen",
+     "sehen",
+     "제엔"
+    ],
+    [
+     "gut",
+     "gut",
+     "구트"
+    ],
+    [
+     "kosten",
+     "kosten",
+     "코스텐"
+    ],
+    [
+     "Brötchen",
+     "Brötchen",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "es": "Fünfzig Cent pro Stück, also ein Euro. Probieren Sie doch direkt eines!",
+   "rd": "퓐프치히 센트 프로 슈튁, 알조 아인 오이로. 프로비렌 지 도흐 디렉트 아이네스!",
+   "ko": "한 개에 오십 센트, 그러니까 일 유로예요. 바로 하나 드셔 보세요!",
+   "note": "",
+   "tags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "Stück",
+     "Stück",
+     "슈튁"
+    ],
+    [
+     "also",
+     "also",
+     "알조"
+    ],
+    [
+     "Euro",
+     "Euro",
+     "오이로"
+    ],
+    [
+     "Probieren",
+     "probieren",
+     "프로비렌"
+    ],
+    [
+     "doch",
+     "doch",
+     "도흐"
+    ],
+    [
+     "direkt",
+     "direkt",
+     "디렉트"
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "es": "Mmh, lecker! Ich wollte eigentlich lieber Körnerbrötchen.",
+   "rd": "음, 레커! 이히 볼테 아이겐틀리히 리버 쾨어네어브뢰트헨.",
+   "ko": "음, 맛있다! 사실은 곡물빵을 사고 싶었거든요.",
+   "note": "",
+   "tags": [],
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "lecker",
+     "lecker",
+     "레커"
+    ],
+    [
+     "eigentlich",
+     "eigentlich",
+     "아이겐틀리히"
+    ],
+    [
+     "lieber",
+     "lieb",
+     "립"
+    ],
+    [
+     "Körnerbrötchen",
+     "Körnerbrötchen",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "es": "Echt? Weil Sie König sagten, habe ich an Kaiser gedacht.",
+   "rd": "에히트? 바일 지 쾨니히 자크텐, 하베 이히 안 카이저 게다흐트.",
+   "ko": "정말요? 왕이라고 하셔서 황제를 떠올렸죠.",
+   "note": "",
+   "tags": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "Echt",
+     "echt",
+     "에히트"
+    ],
+    [
+     "König",
+     "König",
+     "쾨니히"
+    ],
+    [
+     "sagten",
+     "sagen",
+     "자겐"
+    ],
+    [
+     "Kaiser",
+     "Kaiser",
+     "카이저"
+    ],
+    [
+     "gedacht",
+     "denken",
+     "뎅켄"
+    ]
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "es": "Mein Fehler! Aber die gebe ich jetzt nicht für eine Million wieder her.",
+   "rd": "마인 페얼러! 아버 디 게베 이히 예츠트 니히트 퓌어 아이네 밀리온 비더 헤어.",
+   "ko": "제 실수예요! 그래도 이건 이제 백만 유로를 줘도 안 돌려드려요.",
+   "note": "Mein Fehler! = 제 실수예요!",
+   "tags": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "Fehler",
+     "Fehler",
+     "페얼러"
+    ],
+    [
+     "gebe",
+     "geben",
+     "게벤"
+    ],
+    [
+     "jetzt",
+     "jetzt",
+     "예츠트"
+    ],
+    [
+     "Million",
+     "Million",
+     "밀리온"
+    ],
+    [
+     "wieder",
+     "wieder",
+     "비더"
+    ],
+    [
+     "her",
+     "her",
+     "헤어"
+    ]
+   ]
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "es": "Vertrauen Sie mir: Die esse ich persönlich auch jeden Morgen.",
+   "rd": "페어트라우엔 지 미어: 디 에세 이히 페어죈리히 아우흐 예덴 모르겐.",
+   "ko": "저를 믿으세요. 저도 개인적으로 매일 아침 이걸 먹어요.",
+   "note": "Vertrauen Sie mir = 저를 믿으세요",
+   "tags": [],
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "Vertrauen",
+     "vertrauen",
+     "페어트라우엔"
+    ],
+    [
+     "esse",
+     "essen",
+     "에센"
+    ],
+    [
+     "persönlich",
+     "persönlich",
+     "페어죈리히"
+    ],
+    [
+     "auch",
+     "auch",
+     "아우흐"
+    ],
+    [
+     "Morgen",
+     "Morgen",
+     "모르겐"
+    ]
+   ]
+  },
+  {
+   "num": 14,
+   "speaker": "A",
+   "es": "Dann komme ich morgen wieder für zwei Königsbrötchen!",
+   "rd": "단 코메 이히 모르겐 비더 퓌어 츠바이 쾨니크스브뢰트헨!",
+   "ko": "그럼 내일 왕빵 두 개 사러 또 올게요!",
+   "note": "",
+   "tags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "Dann",
+     "dann",
+     "단"
+    ],
+    [
+     "komme",
+     "kommen",
+     "코멘"
+    ],
+    [
+     "morgen",
+     "Morgen",
+     "모르겐"
+    ],
+    [
+     "wieder",
+     "wieder",
+     "비더"
+    ],
+    [
+     "Königsbrötchen",
+     "Königsbrötche",
+     ""
+    ]
+   ]
+  }
+ ]
+}

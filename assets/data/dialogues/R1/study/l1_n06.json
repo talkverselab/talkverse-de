@@ -1,0 +1,338 @@
+{
+ "id": "l1_n06",
+ "region": "R1",
+ "island": "study",
+ "kind": "chat",
+ "title": "몰래 배우는 중",
+ "emoji": "🤫",
+ "scene": "언어교류 앱에서 Mia 의 말이 너무 빨라 다시 써 달라고 하자 Mia 도 비밀을 털어놓는다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Mia"
+ },
+ "genders": {
+  "B": "female"
+ },
+ "register": "casual",
+ "twist": 7,
+ "twist_type": "reveal",
+ "flags": [],
+ "purpose": [
+  "study",
+  "chat"
+ ],
+ "domain": [
+  "study"
+ ],
+ "expressions": [
+  "noch mal langsam",
+  "Ach so!",
+  "Das passiert mir auch",
+  "Wieso das denn?"
+ ],
+ "expression_notes": [
+  {
+   "de": "noch mal langsam",
+   "easy": "bitte ein zweites Mal und nicht so schnell",
+   "ko": "천천히 다시"
+  },
+  {
+   "de": "Ach so!",
+   "easy": "Jetzt verstehe ich es",
+   "ko": "아 그렇구나!"
+  },
+  {
+   "de": "Das passiert mir auch",
+   "easy": "Bei mir ist es genauso",
+   "ko": "나도 그래"
+  },
+  {
+   "de": "Wieso das denn?",
+   "easy": "Warum ist das so?",
+   "ko": "왜?"
+  }
+ ],
+ "dictation": [
+  2,
+  5
+ ],
+ "level": "1 관사·격·활용 골격",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "es": "Ich fahr gleich zur Probe und hab kein Geld dabei!",
+   "rd": "이히 파어 글라이히 추어 프로베 운트 합 카인 겔트 다바이!",
+   "ko": "나 곧 연습 가는데 돈을 안 갖고 왔어!",
+   "note": "",
+   "tags": [],
+   "emotion": "excited",
+   "lemmas": [
+    [
+     "fahr",
+     "fahr",
+     "파어"
+    ],
+    [
+     "gleich",
+     "gleich",
+     "글라이히"
+    ],
+    [
+     "Probe",
+     "Probe",
+     "프로베"
+    ],
+    [
+     "hab",
+     "hab",
+     "합"
+    ],
+    [
+     "Geld",
+     "Geld",
+     "겔트"
+    ],
+    [
+     "dabei",
+     "dabei",
+     "다바이"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "es": "Zu schnell, Mia! Schreib das bitte noch mal langsam.",
+   "rd": "추 슈넬, 미아! 슈라이프 다스 비테 노흐 말 랑잠.",
+   "ko": "너무 빨라, 미아! 그거 천천히 다시 써 줘.",
+   "note": "noch mal langsam = 천천히 다시",
+   "tags": [],
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "schnell",
+     "schnell",
+     "슈넬"
+    ],
+    [
+     "Mia",
+     "en",
+     "엔"
+    ],
+    [
+     "Schreib",
+     "schreiben",
+     "슈라이벤"
+    ],
+    [
+     "bitte",
+     "bitte",
+     "비테"
+    ],
+    [
+     "noch",
+     "noch",
+     "노흐"
+    ],
+    [
+     "mal",
+     "mal",
+     "말"
+    ],
+    [
+     "langsam",
+     "langsam",
+     "랑잠"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "es": "Sorry! Ich fahre zur Probe. Mein Geld ist zu Hause.",
+   "rd": "소리! 이히 파레 추어 프로베. 마인 겔트 이스트 추 하우제.",
+   "ko": "미안! 나 연습하러 가. 돈은 집에 있어.",
+   "note": "",
+   "tags": [],
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "fahre",
+     "fahren",
+     "파렌"
+    ],
+    [
+     "Probe",
+     "Probe",
+     "프로베"
+    ],
+    [
+     "Geld",
+     "Geld",
+     "겔트"
+    ],
+    [
+     "Hause",
+     "Haus",
+     "하우스"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "es": "Ach so! Danke. Neue Wörter sind schwer für mich.",
+   "rd": "아흐 조! 당케. 노이에 뵈어터 진트 슈베어 퓌어 미히.",
+   "ko": "아 그렇구나! 고마워. 새 낱말이 나한테는 어려워.",
+   "note": "Ach so! = 아 그렇구나!",
+   "tags": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "so",
+     "so",
+     "조"
+    ],
+    [
+     "Danke",
+     "danke",
+     "당케"
+    ],
+    [
+     "Neue",
+     "neu",
+     "노이"
+    ],
+    [
+     "Wörter",
+     "Wort",
+     "보어트"
+    ],
+    [
+     "schwer",
+     "schwer",
+     "슈베어"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "es": "Ich weiß. Das passiert mir auch jeden Tag.",
+   "rd": "이히 바이스. 다스 파시어트 미어 아우흐 예덴 탁.",
+   "ko": "알아. 나도 매일 그래.",
+   "note": "Das passiert mir auch = 나도 그래",
+   "tags": [],
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "weiß",
+     "wissen",
+     "비센"
+    ],
+    [
+     "passiert",
+     "passieren",
+     "파시렌"
+    ],
+    [
+     "auch",
+     "auch",
+     "아우흐"
+    ],
+    [
+     "Tag",
+     "Tag",
+     "탁"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "es": "Dir? Wieso das denn?",
+   "rd": "디어? 비조 다스 덴?",
+   "ko": "네가? 왜?",
+   "note": "Wieso das denn? = 왜?",
+   "tags": [],
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "Wieso",
+     "wieso",
+     "비조"
+    ],
+    [
+     "denn",
+     "denn",
+     "덴"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "es": "Ich lerne heimlich deine Sprache. Großes Geheimnis!",
+   "rd": "이히 레어네 하임리히 다이네 슈프라헤. 그로세스 게하임니스!",
+   "ko": "나 몰래 네 나라 말 배우고 있어. 큰 비밀이야!",
+   "note": "",
+   "tags": [],
+   "emotion": "shy",
+   "lemmas": [
+    [
+     "lerne",
+     "lernen",
+     "레어넨"
+    ],
+    [
+     "heimlich",
+     "heimlich",
+     "하임리히"
+    ],
+    [
+     "Sprache",
+     "Sprache",
+     "슈프라헤"
+    ],
+    [
+     "Großes",
+     "groß",
+     "그로스"
+    ],
+    [
+     "Geheimnis",
+     "Geheimnis",
+     "게하임니스"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "es": "Echt? Dann sind wir beide Anfänger!",
+   "rd": "에히트? 단 진트 비어 바이데 안펭어!",
+   "ko": "진짜? 그럼 우리 둘 다 초보네!",
+   "note": "",
+   "tags": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "Echt",
+     "echt",
+     "에히트"
+    ],
+    [
+     "Dann",
+     "dann",
+     "단"
+    ],
+    [
+     "Anfänger",
+     "Anfänger",
+     ""
+    ]
+   ]
+  }
+ ]
+}

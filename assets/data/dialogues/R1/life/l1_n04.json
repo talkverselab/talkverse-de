@@ -1,0 +1,308 @@
+{
+ "id": "l1_n04",
+ "region": "R1",
+ "island": "life",
+ "kind": "chat",
+ "title": "우유 도둑",
+ "emoji": "🥛",
+ "scene": "룸메이트 Felix 가 냉장고 우유가 없어졌다고 따지다가 범인이 자기였다는 걸 깨닫는다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Felix"
+ },
+ "genders": {
+  "B": "male"
+ },
+ "register": "casual",
+ "twist": 5,
+ "twist_type": "reveal",
+ "flags": [],
+ "purpose": [
+  "life",
+  "chat"
+ ],
+ "domain": [
+  "life"
+ ],
+ "expressions": [
+  "Ich nicht",
+  "Das ist die Regel",
+  "Stimmt",
+  "Erwischt"
+ ],
+ "expression_notes": [
+  {
+   "de": "Ich nicht",
+   "easy": "Das war nicht ich",
+   "ko": "난 아니야"
+  },
+  {
+   "de": "Das ist die Regel",
+   "easy": "So haben wir es abgemacht",
+   "ko": "그게 규칙이야"
+  },
+  {
+   "de": "Stimmt",
+   "easy": "Ja, das ist richtig",
+   "ko": "맞다"
+  },
+  {
+   "de": "Erwischt",
+   "easy": "Du hast mich ertappt",
+   "ko": "들켰네"
+  }
+ ],
+ "dictation": [
+  3,
+  5
+ ],
+ "level": "1 관사·격·활용 골격",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "es": "{name}, wer hat meine Milch genommen?",
+   "rd": "{name}, 베어 하트 마이네 밀히 게노멘?",
+   "ko": "{name}, 내 우유 누가 가져갔어?",
+   "note": "",
+   "tags": [],
+   "emotion": "annoyed",
+   "lemmas": [
+    [
+     "Milch",
+     "Milch",
+     "밀히"
+    ],
+    [
+     "genommen",
+     "nehmen",
+     "네멘"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "es": "Ich nicht. Ich war den ganzen Tag weg.",
+   "rd": "이히 니히트. 이히 바어 덴 간첸 탁 베크.",
+   "ko": "난 아니야. 하루 종일 밖에 있었어.",
+   "note": "Ich nicht = 난 아니야",
+   "tags": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "ganzen",
+     "ganz",
+     "간츠"
+    ],
+    [
+     "Tag",
+     "Tag",
+     "탁"
+    ],
+    [
+     "weg",
+     "weg",
+     "베크"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "es": "Jeder darf nur seine Sachen nehmen. Das ist die Regel!",
+   "rd": "예더 다어프 누어 자이네 자헨 네멘. 다스 이스트 디 레겔!",
+   "ko": "각자 자기 것만 가져가는 거야. 그게 규칙이잖아!",
+   "note": "Das ist die Regel = 그게 규칙이야",
+   "tags": [],
+   "emotion": "stiff",
+   "lemmas": [
+    [
+     "nur",
+     "nur",
+     "누어"
+    ],
+    [
+     "Sachen",
+     "Sache",
+     "자헤"
+    ],
+    [
+     "nehmen",
+     "nehmen",
+     "네멘"
+    ],
+    [
+     "Regel",
+     "Regel",
+     "레겔"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "es": "Und dein Kakao gestern Abend? Zwei große Tassen?",
+   "rd": "운트 다인 카카오 게스턴 아벤트? 츠바이 그로세 타센?",
+   "ko": "그럼 어젯밤 네 코코아는? 큰 잔으로 두 잔?",
+   "note": "",
+   "tags": [],
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "Kakao",
+     "Kakao",
+     ""
+    ],
+    [
+     "gestern",
+     "gestern",
+     "게스턴"
+    ],
+    [
+     "Abend",
+     "Abend",
+     "아벤트"
+    ],
+    [
+     "große",
+     "groß",
+     "그로스"
+    ],
+    [
+     "Tassen",
+     "Tasse",
+     "타세"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "es": "Oh. Stimmt. Damit war die Milch leer.",
+   "rd": "오. 슈팀트. 다미트 바어 디 밀히 레어.",
+   "ko": "아. 맞다. 그걸로 우유가 다 떨어졌네.",
+   "note": "Stimmt = 맞다",
+   "tags": [],
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "Stimmt",
+     "stimmen",
+     "슈티멘"
+    ],
+    [
+     "Damit",
+     "damit",
+     "다미트"
+    ],
+    [
+     "Milch",
+     "Milch",
+     "밀히"
+    ],
+    [
+     "leer",
+     "leer",
+     "레어"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "es": "Aha! Der Dieb bist du selbst.",
+   "rd": "아하! 데어 디프 비스트 두 젤프스트.",
+   "ko": "아하! 도둑은 너 자신이네.",
+   "note": "",
+   "tags": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "Aha",
+     "aha",
+     "아하"
+    ],
+    [
+     "Dieb",
+     "Dieb",
+     "디프"
+    ],
+    [
+     "selbst",
+     "selbst",
+     "젤프스트"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "es": "Erwischt. Ich kaufe neue, bleib du zu Hause.",
+   "rd": "에어비슈트. 이히 카우페 노이에, 블라이프 두 추 하우제.",
+   "ko": "들켰네. 내가 새로 사 올게, 넌 집에 있어.",
+   "note": "Erwischt = 들켰네",
+   "tags": [],
+   "emotion": "shy",
+   "lemmas": [
+    [
+     "Erwischt",
+     "erwischen",
+     "에어비셴"
+    ],
+    [
+     "kaufe",
+     "kaufen",
+     "카우펜"
+    ],
+    [
+     "neue",
+     "neu",
+     "노이"
+    ],
+    [
+     "bleib",
+     "Bleib",
+     "블라이프"
+    ],
+    [
+     "Hause",
+     "Haus",
+     "하우스"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "es": "Gut. Und bring mir bitte auch Kakao mit!",
+   "rd": "구트. 운트 브링 미어 비테 아우흐 카카오 미트!",
+   "ko": "좋아. 내 코코아도 좀 사다 줘!",
+   "note": "",
+   "tags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "Gut",
+     "gut",
+     "구트"
+    ],
+    [
+     "bitte",
+     "bitte",
+     "비테"
+    ],
+    [
+     "auch",
+     "auch",
+     "아우흐"
+    ],
+    [
+     "Kakao",
+     "Kakao",
+     ""
+    ]
+   ]
+  }
+ ]
+}

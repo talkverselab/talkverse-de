@@ -1,0 +1,554 @@
+{
+ "id": "l3_n10",
+ "region": "R3",
+ "island": "survival",
+ "kind": "long",
+ "title": "나눠서 주세요",
+ "emoji": "🍰",
+ "scene": "식당에서 친구와 식사를 마치고 후식과 계산서를 부탁한다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Kellner"
+ },
+ "genders": {
+  "B": "male"
+ },
+ "register": "polite",
+ "twist": 8,
+ "twist_type": "chaos",
+ "flags": [],
+ "purpose": [
+  "survival"
+ ],
+ "domain": [
+  "survival"
+ ],
+ "expressions": [
+  "Hat es Ihnen geschmeckt?",
+  "Zusammen oder getrennt?",
+  "Ich bin gleich wieder da",
+  "jeder zahlt für sich"
+ ],
+ "expression_notes": [
+  {
+   "de": "Hat es Ihnen geschmeckt?",
+   "easy": "War das Essen gut für Sie?",
+   "ko": "맛있게 드셨어요?"
+  },
+  {
+   "de": "Zusammen oder getrennt?",
+   "easy": "Zahlt einer alles oder jeder für sich?",
+   "ko": "같이 계산하세요, 따로 하세요?"
+  },
+  {
+   "de": "Ich bin gleich wieder da",
+   "easy": "Ich komme in einem Moment zurück",
+   "ko": "금방 다시 올게요"
+  },
+  {
+   "de": "jeder zahlt für sich",
+   "easy": "Jede Person bezahlt nur ihr eigenes Essen",
+   "ko": "각자 자기 것만 내요"
+  }
+ ],
+ "dictation": [
+  5,
+  12
+ ],
+ "level": "3 그래머2",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "es": "Hat es Ihnen geschmeckt?",
+   "rd": "하트 에스 이넨 게슈메크트?",
+   "ko": "맛있게 드셨어요?",
+   "note": "Hat es Ihnen geschmeckt? = 맛있게 드셨어요?",
+   "tags": [],
+   "emotion": "polite",
+   "lemmas": [
+    [
+     "geschmeckt",
+     "schmecken",
+     "슈메켄"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "es": "Ja, absolut! Ihr Koch ist ein Meister, nur die Suppe war sehr heiß.",
+   "rd": "야, 압졸루트! 이어 코흐 이스트 아인 마이스터, 누어 디 주페 바어 제어 하이스.",
+   "ko": "네, 정말로요! 요리사분이 장인이시네요, 수프가 아주 뜨겁긴 했지만요.",
+   "note": "",
+   "tags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "absolut",
+     "absolut",
+     "압졸루트"
+    ],
+    [
+     "Koch",
+     "Koch",
+     "코흐"
+    ],
+    [
+     "Meister",
+     "Meister",
+     "마이스터"
+    ],
+    [
+     "nur",
+     "nur",
+     "누어"
+    ],
+    [
+     "Suppe",
+     "Suppe",
+     "주페"
+    ],
+    [
+     "sehr",
+     "sehr",
+     "제어"
+    ],
+    [
+     "heiß",
+     "heiß",
+     "하이스"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "es": "Das freut mich. Darf es noch ein Nachtisch sein?",
+   "rd": "다스 프로이트 미히. 다어프 에스 노흐 아인 나흐티슈 자인?",
+   "ko": "다행이네요. 후식도 드릴까요?",
+   "note": "",
+   "tags": [],
+   "emotion": "polite",
+   "lemmas": [
+    [
+     "freut",
+     "freuen",
+     "프로이엔"
+    ],
+    [
+     "noch",
+     "noch",
+     "노흐"
+    ],
+    [
+     "Nachtisch",
+     "Nachtisch",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "es": "Oh ja. Wir hätten gern den Apfelkuchen und dann die Rechnung.",
+   "rd": "오 야. 비어 헤텐 게언 덴 아펠쿠헨 운트 단 디 레히눙.",
+   "ko": "좋아요. 사과 케이크 하나랑, 그다음에 계산서 주세요.",
+   "note": "",
+   "tags": [],
+   "emotion": "polite",
+   "lemmas": [
+    [
+     "Oh",
+     "oh",
+     "오"
+    ],
+    [
+     "ja",
+     "ja",
+     "야"
+    ],
+    [
+     "gern",
+     "gern",
+     "게언"
+    ],
+    [
+     "Apfelkuchen",
+     "Apfelkuchen",
+     "아펠쿠헨"
+    ],
+    [
+     "dann",
+     "dann",
+     "단"
+    ],
+    [
+     "Rechnung",
+     "Rechnung",
+     "레히눙"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "es": "Sehr gern. Zusammen oder getrennt?",
+   "rd": "제어 게언. 추자멘 오더 게트렌트?",
+   "ko": "알겠습니다. 같이 계산하세요, 따로 하세요?",
+   "note": "Zusammen oder getrennt? = 같이 계산하세요, 따로 하세요?",
+   "tags": [],
+   "emotion": "polite",
+   "lemmas": [
+    [
+     "Sehr",
+     "sehr",
+     "제어"
+    ],
+    [
+     "gern",
+     "gern",
+     "게언"
+    ],
+    [
+     "Zusammen",
+     "zusammen",
+     "추자멘"
+    ],
+    [
+     "getrennt",
+     "trennen",
+     "트렌넨"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "es": "Äh, das müssen wir kurz besprechen … geteilt, bitte.",
+   "rd": "에, 다스 뮈센 비어 쿠어츠 베슈프레헨 … 게타일트, 비테.",
+   "ko": "어, 잠깐 상의 좀 하고요… 나눠서요.",
+   "note": "",
+   "tags": [],
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "Äh",
+     "äh",
+     "에"
+    ],
+    [
+     "kurz",
+     "kurz",
+     "쿠어츠"
+    ],
+    [
+     "besprechen",
+     "besprechen",
+     "베슈프레헨"
+    ],
+    [
+     "geteilt",
+     "teilen",
+     "타일렌"
+    ],
+    [
+     "bitte",
+     "bitte",
+     "비테"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "es": "Geteilt, alles klar. Ich bin gleich wieder da.",
+   "rd": "게타일트, 알레스 클라어. 이히 빈 글라이히 비더 다.",
+   "ko": "나눠서요, 알겠습니다. 금방 다시 올게요.",
+   "note": "Ich bin gleich wieder da = 금방 다시 올게요",
+   "tags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "Geteilt",
+     "teilen",
+     "타일렌"
+    ],
+    [
+     "klar",
+     "klar",
+     "클라어"
+    ],
+    [
+     "gleich",
+     "gleich",
+     "글라이히"
+    ],
+    [
+     "wieder",
+     "wieder",
+     "비더"
+    ],
+    [
+     "da",
+     "da",
+     "다"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "es": "Entschuldigung, warum bringen Sie einen Kuchen mit zwei Gabeln und nur eine Rechnung?",
+   "rd": "엔트슐디궁, 바룸 브링엔 지 아이넨 쿠헨 미트 츠바이 가벨른 운트 누어 아이네 레히눙?",
+   "ko": "저기요, 왜 케이크 하나에 포크 두 개, 계산서는 하나만 가져오셨어요?",
+   "note": "",
+   "tags": [],
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "Entschuldigung",
+     "Entschuldigung",
+     "엔트슐디궁"
+    ],
+    [
+     "bringen",
+     "bringen",
+     "브링엔"
+    ],
+    [
+     "Kuchen",
+     "Kuchen",
+     "쿠헨"
+    ],
+    [
+     "Gabeln",
+     "gab",
+     "가프"
+    ],
+    [
+     "nur",
+     "nur",
+     "누어"
+    ],
+    [
+     "Rechnung",
+     "Rechnung",
+     "레히눙"
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "es": "Sie haben doch geteilt gesagt. Also teilen Sie sich den Kuchen, oder?",
+   "rd": "지 하벤 도흐 게타일트 게자크트. 알조 타일렌 지 지히 덴 쿠헨, 오더?",
+   "ko": "나눠서라고 하셨잖아요. 그러니까 케이크를 나눠 드시는 거죠?",
+   "note": "",
+   "tags": [],
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "doch",
+     "doch",
+     "도흐"
+    ],
+    [
+     "geteilt",
+     "teilen",
+     "타일렌"
+    ],
+    [
+     "gesagt",
+     "sagen",
+     "자겐"
+    ],
+    [
+     "Also",
+     "also",
+     "알조"
+    ],
+    [
+     "teilen",
+     "teilen",
+     "타일렌"
+    ],
+    [
+     "Kuchen",
+     "Kuchen",
+     "쿠헨"
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "es": "Oh nein! Ich meinte, jeder zahlt für sich.",
+   "rd": "오 나인! 이히 마인테, 예더 찰트 퓌어 지히.",
+   "ko": "아, 아니에요! 각자 자기 것만 낸다는 뜻이었어요.",
+   "note": "jeder zahlt für sich = 각자 자기 것만 내요",
+   "tags": [],
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "meinte",
+     "meinen",
+     "마이넨"
+    ],
+    [
+     "zahlt",
+     "zahlen",
+     "찰렌"
+    ]
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "es": "Ach, getrennt! Das Wort erwischt fast jeden am Anfang.",
+   "rd": "아흐, 게트렌트! 다스 보어트 에어비슈트 파스트 예덴 암 안팡.",
+   "ko": "아, 따로요! 그 말은 처음에 거의 다들 헷갈려요.",
+   "note": "",
+   "tags": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "getrennt",
+     "trennen",
+     "트렌넨"
+    ],
+    [
+     "Wort",
+     "Wort",
+     "보어트"
+    ],
+    [
+     "erwischt",
+     "erwischen",
+     "에어비셴"
+    ],
+    [
+     "fast",
+     "fast",
+     "파스트"
+    ],
+    [
+     "Anfang",
+     "Anfang",
+     "안팡"
+    ]
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "es": "Getrennt, genau. Würden Sie die Rechnung bitte noch einmal machen?",
+   "rd": "게트렌트, 게나우. 뷔어덴 지 디 레히눙 비테 노흐 아인말 마헨?",
+   "ko": "따로, 맞아요. 계산서를 다시 한 번 해 주시겠어요?",
+   "note": "",
+   "tags": [],
+   "emotion": "polite",
+   "lemmas": [
+    [
+     "genau",
+     "genau",
+     "게나우"
+    ],
+    [
+     "Rechnung",
+     "Rechnung",
+     "레히눙"
+    ],
+    [
+     "bitte",
+     "bitte",
+     "비테"
+    ],
+    [
+     "noch",
+     "noch",
+     "노흐"
+    ],
+    [
+     "einmal",
+     "einmal",
+     "아인말"
+    ],
+    [
+     "machen",
+     "machen",
+     "마헨"
+    ]
+   ]
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "es": "Natürlich. Und der Kuchen bleibt, wie er ist, mit zwei Gabeln.",
+   "rd": "나튀얼리히. 운트 데어 쿠헨 블라이프트, 비 에어 이스트, 미트 츠바이 가벨른.",
+   "ko": "물론이죠. 케이크는 그대로 둘게요, 포크 두 개랑요.",
+   "note": "",
+   "tags": [],
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "Natürlich",
+     "natürlich",
+     "나튀얼리히"
+    ],
+    [
+     "Kuchen",
+     "Kuchen",
+     "쿠헨"
+    ],
+    [
+     "bleibt",
+     "bleiben",
+     "블라이벤"
+    ],
+    [
+     "Gabeln",
+     "gab",
+     "가프"
+    ]
+   ]
+  },
+  {
+   "num": 14,
+   "speaker": "A",
+   "es": "Einverstanden. Der schmeckt geteilt sowieso besser.",
+   "rd": "아인페어슈탄덴. 데어 슈메크트 게타일트 조비조 베서.",
+   "ko": "좋아요. 어차피 나눠 먹어야 더 맛있죠.",
+   "note": "",
+   "tags": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "Einverstanden",
+     "einverstanden",
+     "아인페어슈탄덴"
+    ],
+    [
+     "schmeckt",
+     "schmecken",
+     "슈메켄"
+    ],
+    [
+     "geteilt",
+     "teilen",
+     "타일렌"
+    ],
+    [
+     "sowieso",
+     "sowieso",
+     "조비조"
+    ],
+    [
+     "besser",
+     "gut",
+     "구트"
+    ]
+   ]
+  }
+ ]
+}

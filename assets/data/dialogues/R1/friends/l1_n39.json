@@ -1,0 +1,290 @@
+{
+ "id": "l1_n39",
+ "region": "R1",
+ "free": true,
+ "island": "friends",
+ "kind": "chat",
+ "title": "동시에 미안해",
+ "emoji": "🤝",
+ "scene": "어제 다툰 Lena 에게 먼저 사과 문자를 보냈는데, 같은 순간 똑같은 문자가 도착한다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Lena"
+ },
+ "genders": {
+  "B": "female"
+ },
+ "register": "casual",
+ "twist": 2,
+ "twist_type": "emotion",
+ "flags": [],
+ "purpose": [
+  "friends",
+  "chat"
+ ],
+ "domain": [
+  "friends"
+ ],
+ "expressions": [
+  "es tut mir leid",
+  "Das gibt's doch nicht",
+  "Das war nicht fair",
+  "Wie immer",
+  "Wieder gut?"
+ ],
+ "expression_notes": [
+  {
+   "de": "es tut mir leid",
+   "easy": "Ich möchte mich entschuldigen",
+   "ko": "미안해"
+  },
+  {
+   "de": "Das gibt's doch nicht",
+   "easy": "Das ist kaum zu glauben",
+   "ko": "이럴 수가 있나"
+  },
+  {
+   "de": "Das war nicht fair",
+   "easy": "Das war nicht richtig von mir",
+   "ko": "그건 옳지 않았어"
+  },
+  {
+   "de": "Wie immer",
+   "easy": "So bin ich jedes Mal",
+   "ko": "늘 그렇듯이"
+  },
+  {
+   "de": "Wieder gut?",
+   "easy": "Sind wir wieder Freunde?",
+   "ko": "이제 화해한 거지?"
+  }
+ ],
+ "dictation": [
+  1,
+  5
+ ],
+ "level": "1 관사·격·활용 골격",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "es": "Lena, es tut mir leid wegen gestern.",
+   "rd": "레나, 에스 투트 미어 라이트 베겐 게스턴.",
+   "ko": "레나, 어제 일은 미안해.",
+   "note": "es tut mir leid = 미안해",
+   "tags": [],
+   "emotion": "sad",
+   "lemmas": [
+    [
+     "tut",
+     "tun",
+     "툰"
+    ],
+    [
+     "leid",
+     "leid",
+     "라이트"
+    ],
+    [
+     "gestern",
+     "gestern",
+     "게스턴"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "es": "{name}, es tut mir leid wegen gestern.",
+   "rd": "{name}, 에스 투트 미어 라이트 베겐 게스턴.",
+   "ko": "{name}, 어제 일은 미안해.",
+   "note": "es tut mir leid = 미안해",
+   "tags": [],
+   "emotion": "sad",
+   "lemmas": [
+    [
+     "tut",
+     "tun",
+     "툰"
+    ],
+    [
+     "leid",
+     "leid",
+     "라이트"
+    ],
+    [
+     "gestern",
+     "gestern",
+     "게스턴"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "es": "Moment. Hast du das gerade auch geschrieben?",
+   "rd": "모멘트. 하스트 두 다스 게라데 아우흐 게슈리벤?",
+   "ko": "잠깐. 너도 방금 그걸 쓴 거야?",
+   "note": "",
+   "tags": [],
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "Moment",
+     "Moment",
+     "모멘트"
+    ],
+    [
+     "gerade",
+     "gerade",
+     "게라데"
+    ],
+    [
+     "auch",
+     "auch",
+     "아우흐"
+    ],
+    [
+     "geschrieben",
+     "schreiben",
+     "슈라이벤"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "es": "In derselben Sekunde. Das gibt's doch nicht!",
+   "rd": "인 데어젤벤 제쿤데. 다스 기프트스 도흐 니히트!",
+   "ko": "똑같은 순간에. 이럴 수가 있나!",
+   "note": "Das gibt's doch nicht = 이럴 수가 있나",
+   "tags": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "Sekunde",
+     "Sekunde",
+     "제쿤데"
+    ],
+    [
+     "gibt's",
+     "gib",
+     "기프"
+    ],
+    [
+     "doch",
+     "doch",
+     "도흐"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "es": "Ich war gestern zu laut. Das war nicht fair.",
+   "rd": "이히 바어 게스턴 추 라우트. 다스 바어 니히트 페어.",
+   "ko": "내가 어제 목소리가 너무 컸어. 그건 옳지 않았어.",
+   "note": "Das war nicht fair = 그건 옳지 않았어",
+   "tags": [],
+   "emotion": "shy",
+   "lemmas": [
+    [
+     "gestern",
+     "gestern",
+     "게스턴"
+    ],
+    [
+     "laut",
+     "laut",
+     "라우트"
+    ],
+    [
+     "fair",
+     "fair",
+     "페어"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "es": "Und ich war zu direkt. Wie immer.",
+   "rd": "운트 이히 바어 추 디렉트. 비 이머.",
+   "ko": "그리고 난 너무 직설적이었어. 늘 그렇듯이.",
+   "note": "Wie immer = 늘 그렇듯이",
+   "tags": [],
+   "emotion": "shy",
+   "lemmas": [
+    [
+     "direkt",
+     "direkt",
+     "디렉트"
+    ],
+    [
+     "Wie",
+     "wie",
+     "비"
+    ],
+    [
+     "immer",
+     "immer",
+     "이머"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "es": "Wieder gut?",
+   "rd": "비더 구트?",
+   "ko": "이제 화해한 거지?",
+   "note": "Wieder gut? = 이제 화해한 거지?",
+   "tags": [],
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "Wieder",
+     "wieder",
+     "비더"
+    ],
+    [
+     "gut",
+     "gut",
+     "구트"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "es": "Wieder gut. Kaffee um vier, und ich bin pünktlich.",
+   "rd": "비더 구트. 카페 움 피어, 운트 이히 빈 퓡크틀리히.",
+   "ko": "화해했어. 네 시에 커피, 난 시간 맞춰 갈게.",
+   "note": "Wieder gut? = 이제 화해한 거지?",
+   "tags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "Wieder",
+     "wieder",
+     "비더"
+    ],
+    [
+     "gut",
+     "gut",
+     "구트"
+    ],
+    [
+     "Kaffee",
+     "Kaffee",
+     "카페"
+    ],
+    [
+     "pünktlich",
+     "pünktlich",
+     "퓡크틀리히"
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,111 @@
+id	island	emoji	twist_type	kind	flags	speaker_b	gender_b
+l1_n01	friends	🏢	reveal	chat		Lena	female
+l1_n02	love	☕	emotion	chat	romance	Mia	female
+l1_n03	love	🥨	emotion	chat	romance	Jonas	male
+l1_n04	life	🥛	reveal	chat		Felix	male
+l1_n05	friends	🚲	emotion	chat		Lena	female
+l1_n06	study	🤫	reveal	chat		Mia	female
+l1_n07	friends	⏰	chaos	chat		Lena	female
+l1_n08	love	☂️	emotion	chat	romance	Jonas	male
+l1_n09	culture	🥁	reveal	chat		Mia	female
+l1_n10	life	🔑	chaos	chat		Felix	male
+l1_n11	study	📖	emotion	chat	romance	Lena	female
+l1_n12	love	💇	emotion	chat	romance	Mia	female
+l1_n13	friends	🛋️	emotion	chat		Jonas	male
+l1_n14	life	📦	reveal	chat		Felix	male
+l1_n15	friends	🍽️	reveal	chat		Lena	female
+l1_n16	love	☕	reveal	chat	romance	Mia	female
+l1_n17	travel	🧭	reveal	chat		Jonas	male
+l1_n18	life	🍳	chaos	chat		Felix	male
+l1_n19	study	🗣️	reveal	chat		Lena	female
+l1_n20	love	🍵	emotion	chat	romance	Mia	female
+l1_n21	friends	🎁	emotion	chat		Jonas	male
+l1_n22	life	🚪	reveal	chat		Felix	male
+l1_n23	study	📝	emotion	chat		Lena	female
+l1_n24	love	💘	reveal	chat	romance	Mia	female
+l1_n25	friends	📸	reveal	chat		Jonas	male
+l1_n26	life	🎧	reveal	chat		Felix	male
+l1_n27	study	💭	emotion	chat		Lena	female
+l1_n28	love	☕	emotion	chat	romance	Mia	female
+l1_n29	life	🐈	reveal	chat		Jonas	male
+l1_n30	life	🪴	chaos	chat		Felix	male
+l1_n31	travel	🚆	emotion	chat		Lena	female
+l1_n32	friends	👋	reveal	chat		Mia	female
+l1_n33	love	💭	emotion	chat	romance	Jonas	male
+l1_n34	life	🔧	reveal	chat		Felix	male
+l1_n35	travel	🌊	emotion	chat		Lena	female
+l1_n36	love	💌	reveal	chat	romance	Mia	female
+l1_n37	work	💶	emotion	chat		Jonas	male
+l1_n38	life	🛏️	emotion	chat		Felix	male
+l1_n39	friends	🤝	emotion	chat		Lena	female
+l1_n40	love	🎆	emotion	chat	romance	Mia	female
+l2_n01	love	☕	emotion	chat	romance	Mia	female
+l2_n02	love	🥨	emotion	chat	romance	Jonas	male
+l2_n03	love	📍	reveal	chat	romance	Mia	female
+l2_n04	friends	💬	reveal	chat		Lena	female
+l2_n05	love	🎁	reveal	long	romance	Jonas	male
+l2_n06	love	📞	emotion	long	romance	Mia	female
+l2_n07	love	📱	emotion	chat	romance	Mia	female
+l2_n08	culture	🎬	emotion	long	romance	Jonas	male
+l2_n09	friends	👀	slip	chat		Lena	female
+l2_n10	love	🎂	reveal	chat	romance	Mia	female
+l2_n11	love	🌧️	emotion	long	romance	Jonas	male
+l2_n12	culture	🥁	emotion	long	romance	Mia	female
+l2_n13	love	📸	emotion	chat	romance	Mia	female
+l2_n14	life	🍳	chaos	long	romance	Jonas	male
+l2_n15	friends	💌	chaos	chat		Lena	female
+l2_n16	love	☕	slip	chat	romance	Mia	female
+l2_n17	life	🍲	emotion	long	romance	Jonas	male
+l2_n18	love	🍂	emotion	long	romance	Mia	female
+l2_n19	love	🧤	emotion	long	romance	Jonas	male
+l2_n20	love	🧳	slip	chat	romance	Mia	female
+l2_n21	friends	🎉	reveal	chat		Lena	female
+l2_n22	love	📞	reveal	long	romance	Jonas	male
+l2_n23	love	👪	reveal	chat	romance	Mia	female
+l2_n24	love	✨	emotion	long	romance	Jonas	male
+l2_n25	love	💘	reveal	long	romance	Mia	female
+l2_n26	travel	🌙	emotion	long	romance	Jonas	male
+l2_n27	friends	🖼️	reveal	chat		Lena	female
+l2_n28	love	📅	reveal	chat	romance	Mia	female
+l2_n29	life	🐈	reveal	chat	romance	Jonas	male
+l2_n30	travel	🎫	reveal	long	romance	Mia	female
+l3_n01	survival	🥖	slip	long		Verkäuferin	female
+l3_n02	life	♻️	reveal	long		Felix	male
+l3_n03	travel	🚆	reveal	long		Bahnangestellte	female
+l3_n04	study	📚	slip	long		Lena	female
+l3_n05	work	☕	reveal	long	duzen	Herr Wagner	male
+l3_n06	survival	💊	reveal	long		Apothekerin	female
+l3_n07	life	🧊	chaos	long		Mia	female
+l3_n08	life	🎸	reveal	long		Frau Becker	female
+l3_n09	friends	💡	reveal	long		Jonas	male
+l3_n10	survival	🍰	chaos	long		Kellner	male
+l3_n11	friends	🚲	reveal	long		Lena	female
+l3_n12	survival	🗂️	emotion	long		Sachbearbeiterin	female
+l3_n13	work	☕	reveal	long		Mia	female
+l3_n14	survival	🩺	slip	long		Ärztin	female
+l3_n15	life	🧹	chaos	long		Felix	male
+l3_n16	culture	⚽	slip	long		Jonas	male
+l3_n17	life	🏠	reveal	long		Vermieter	male
+l3_n18	study	🍽️	chaos	long		Lena	female
+l3_n19	survival	📦	reveal	long		Postangestellte	female
+l3_n20	life	🍾	reveal	long		Mia	female
+l3_n21	work	📎	reveal	long		Herr Wagner	male
+l3_n22	travel	⛺	slip	long		Jonas	male
+l3_n23	survival	👕	reveal	long		Verkäuferin	female
+l3_n24	study	🎤	emotion	long		Lena	female
+l3_n25	survival	🏦	slip	long		Bankberater	male
+l3_n26	life	🍞	chaos	long		Felix	male
+l3_n27	life	🍎	emotion	long		Frau Becker	female
+l3_n28	travel	🏔️	reveal	long		Mia	female
+l3_n29	travel	🚌	emotion	long		Busfahrer	male
+l3_n30	work	🥨	reveal	long		Jonas	male
+l3_n31	survival	✂️	slip	long		Friseurin	female
+l3_n32	study	📋	reveal	long		Lena	female
+l3_n33	life	🧺	reveal	long		Felix	male
+l3_n34	culture	🖼️	emotion	long		Kassierer	male
+l3_n35	friends	🔔	chaos	long		Mia	female
+l3_n36	survival	👛	reveal	long		Polizistin	female
+l3_n37	friends	🏡	emotion	long		Jonas	male
+l3_n38	work	🏖️	reveal	long		Herr Wagner	male
+l3_n39	life	🛋️	chaos	long		Lena	female
+l3_n40	love	🎇	emotion	long	romance	Mia	female

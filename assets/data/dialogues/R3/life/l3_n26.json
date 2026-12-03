@@ -1,0 +1,506 @@
+{
+ "id": "l3_n26",
+ "region": "R3",
+ "island": "life",
+ "kind": "long",
+ "title": "한밤의 토스트",
+ "emoji": "🍞",
+ "scene": "한밤중 셰어하우스에서 화재경보기가 울려 학습자가 Felix 를 깨운다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Felix"
+ },
+ "genders": {
+  "B": "male"
+ },
+ "register": "casual",
+ "twist": 6,
+ "twist_type": "chaos",
+ "flags": [],
+ "purpose": [
+  "life"
+ ],
+ "domain": [
+  "life"
+ ],
+ "expressions": [
+  "Was ist das für ein",
+  "bleib ruhig",
+  "mitten in der Nacht",
+  "Das passiert mir echt selten",
+  "endlich Ruhe"
+ ],
+ "expression_notes": [
+  {
+   "de": "Was ist das für ein",
+   "easy": "Welche Art von Sache ist das?",
+   "ko": "이건 무슨 ~야?"
+  },
+  {
+   "de": "bleib ruhig",
+   "easy": "Hab keine Panik.",
+   "ko": "진정해"
+  },
+  {
+   "de": "mitten in der Nacht",
+   "easy": "sehr spät, wenn alle schlafen",
+   "ko": "한밤중에"
+  },
+  {
+   "de": "Das passiert mir echt selten",
+   "easy": "Das mache ich fast nie.",
+   "ko": "나 이런 일 거의 없어"
+  },
+  {
+   "de": "endlich Ruhe",
+   "easy": "Jetzt ist es wieder still.",
+   "ko": "드디어 조용하다"
+  }
+ ],
+ "dictation": [
+  4,
+  8
+ ],
+ "level": "3 그래머2",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "es": "Felix! Wach auf! Was ist das für ein schrecklicher Ton?",
+   "rd": "페리크스! 바흐 아우프! 바스 이스트 다스 퓌어 아인 슈레크리허 톤?",
+   "ko": "펠릭스! 일어나! 이 끔찍한 소리 뭐야?",
+   "note": "Was ist das für ein = 이건 무슨 ~야?",
+   "tags": [],
+   "emotion": "shout",
+   "lemmas": [
+    [
+     "schrecklicher",
+     "schrecklich",
+     "슈레클리히"
+    ],
+    [
+     "Ton",
+     "Ton",
+     "톤"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "es": "Ich bin wach. Das ist der Rauchmelder, glaub ich.",
+   "rd": "이히 빈 바흐. 다스 이스트 데어 라우흐멜더, 글라우프 이히.",
+   "ko": "깨어 있어. 화재경보기인 것 같아.",
+   "note": "",
+   "tags": [],
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "wach",
+     "wach",
+     "바흐"
+    ],
+    [
+     "Rauchmelder",
+     "Rauchmelder",
+     ""
+    ],
+    [
+     "glaub",
+     "glaub",
+     "글라우프"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "es": "Brennt es? Sollen wir rüber zu den Nachbarn laufen?",
+   "rd": "브렌트 에스? 졸렌 비어 뤼버 추 덴 나흐바언 라우펜?",
+   "ko": "불났어? 옆집으로 건너가야 해?",
+   "note": "",
+   "tags": [],
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "Brennt",
+     "brennen",
+     "브레넨"
+    ],
+    [
+     "rüber",
+     "rüber",
+     "뤼버"
+    ],
+    [
+     "Nachbarn",
+     "Nachbar",
+     "나흐바어"
+    ],
+    [
+     "laufen",
+     "laufen",
+     "라우펜"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "es": "Nein, nein, bleib ruhig. Es brennt nichts, es ist nur ein bisschen Rauch.",
+   "rd": "나인, 나인, 블라이프 루이히. 에스 브렌트 니히츠, 에스 이스트 누어 아인 비스헨 라우흐.",
+   "ko": "아니, 아니, 진정해. 불은 안 났어, 연기가 좀 난 것뿐이야.",
+   "note": "bleib ruhig = 진정해",
+   "tags": [],
+   "emotion": "stiff",
+   "lemmas": [
+    [
+     "bleib",
+     "Bleib",
+     "블라이프"
+    ],
+    [
+     "ruhig",
+     "ruhig",
+     "루이히"
+    ],
+    [
+     "brennt",
+     "brennen",
+     "브레넨"
+    ],
+    [
+     "nur",
+     "nur",
+     "누어"
+    ],
+    [
+     "bisschen",
+     "bissch",
+     "비스히"
+    ],
+    [
+     "Rauch",
+     "rauchen",
+     "라우헨"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "es": "Ein bisschen Rauch? Wovon denn, mitten in der Nacht?",
+   "rd": "아인 비스헨 라우흐? 보폰 덴, 미텐 인 데어 나흐트?",
+   "ko": "연기가 좀? 뭐 때문에, 이 한밤중에?",
+   "note": "mitten in der Nacht = 한밤중에",
+   "tags": [],
+   "emotion": "tsukkomi",
+   "lemmas": [
+    [
+     "bisschen",
+     "bissch",
+     "비스히"
+    ],
+    [
+     "Rauch",
+     "rauchen",
+     "라우헨"
+    ],
+    [
+     "Wovon",
+     "wovon",
+     "보폰"
+    ],
+    [
+     "denn",
+     "denn",
+     "덴"
+    ],
+    [
+     "mitten",
+     "mitten",
+     "미텐"
+    ],
+    [
+     "Nacht",
+     "Nacht",
+     "나흐트"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "es": "Na ja. Ich hatte Hunger und wollte mir schnell einen Toast machen.",
+   "rd": "나 야. 이히 하테 훙어 운트 볼테 미어 슈넬 아이넨 토스트 마헨.",
+   "ko": "그게. 배가 고파서 토스트 하나만 얼른 구우려고 했어.",
+   "note": "",
+   "tags": [],
+   "emotion": "shy",
+   "lemmas": [
+    [
+     "ja",
+     "ja",
+     "야"
+    ],
+    [
+     "hatte",
+     "haben",
+     "하벤"
+    ],
+    [
+     "schnell",
+     "schnell",
+     "슈넬"
+    ],
+    [
+     "Toast",
+     "Toast",
+     ""
+    ],
+    [
+     "machen",
+     "machen",
+     "마헨"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "es": "Was zum Teufel? Der ist ja komplett schwarz!",
+   "rd": "바스 춤 토이펠? 데어 이스트 야 콤플레트 슈바어츠!",
+   "ko": "이게 대체 뭐야? 완전히 새까맣잖아!",
+   "note": "",
+   "tags": [],
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "Teufel",
+     "Teufel",
+     "토이펠"
+    ],
+    [
+     "ja",
+     "ja",
+     "야"
+    ],
+    [
+     "komplett",
+     "komplett",
+     "콤플레트"
+    ],
+    [
+     "schwarz",
+     "schwarz",
+     "슈바어츠"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "es": "Ich hab mich kurz hingesetzt und bin eingeschlafen. Das passiert mir echt selten.",
+   "rd": "이히 합 미히 쿠어츠 힌게제츠트 운트 빈 아인게슐라펜. 다스 파시어트 미어 에히트 젤텐.",
+   "ko": "잠깐 앉았다가 잠들어 버렸어. 나 이런 일 진짜 드물어.",
+   "note": "Das passiert mir echt selten = 나 이런 일 거의 없어",
+   "tags": [],
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "kurz",
+     "kurz",
+     "쿠어츠"
+    ],
+    [
+     "hingesetzt",
+     "hinsetzen",
+     ""
+    ],
+    [
+     "eingeschlafen",
+     "eingeschlafen",
+     ""
+    ],
+    [
+     "passiert",
+     "passieren",
+     "파시렌"
+    ],
+    [
+     "echt",
+     "echt",
+     "에히트"
+    ],
+    [
+     "selten",
+     "selten",
+     "젤텐"
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "es": "Mach das Fenster auf, ich drück den Knopf. So, endlich Ruhe.",
+   "rd": "마흐 다스 펜스터 아우프, 이히 드뤼크 덴 크노프. 조, 엔틀리히 루에.",
+   "ko": "창문 열어, 내가 버튼 누를게. 자, 드디어 조용하네.",
+   "note": "endlich Ruhe = 드디어 조용하다",
+   "tags": [],
+   "emotion": "annoyed",
+   "lemmas": [
+    [
+     "Fenster",
+     "Fenster",
+     "펜스터"
+    ],
+    [
+     "drück",
+     "drücken",
+     "드뤼켄"
+    ],
+    [
+     "Knopf",
+     "Knopf",
+     ""
+    ],
+    [
+     "So",
+     "so",
+     "조"
+    ],
+    [
+     "endlich",
+     "endlich",
+     "엔틀리히"
+    ],
+    [
+     "Ruhe",
+     "Ruhe",
+     "루에"
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "es": "Danke. Morgen entschuldige ich mich selbstverständlich im ganzen Haus.",
+   "rd": "당케. 모르겐 엔치울디게 이히 미히 젤프스트페어슈텐틀리히 임 간첸 하우스.",
+   "ko": "고마워. 내일 당연히 건물 사람들한테 다 사과할게.",
+   "note": "",
+   "tags": [],
+   "emotion": "polite",
+   "lemmas": [
+    [
+     "Danke",
+     "danke",
+     "당케"
+    ],
+    [
+     "Morgen",
+     "Morgen",
+     "모르겐"
+    ],
+    [
+     "entschuldige",
+     "entschuldigen",
+     "엔트슐디겐"
+    ],
+    [
+     "selbstverständlich",
+     "selbstverständlich",
+     "젤프스트페어슈텐틀리히"
+    ],
+    [
+     "ganzen",
+     "ganz",
+     "간츠"
+    ],
+    [
+     "Haus",
+     "Haus",
+     "하우스"
+    ]
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "es": "Gute Idee. Und schreib bitte eine neue Regel an den Kühlschrank.",
+   "rd": "구테 이데. 운트 슈라이프 비테 아이네 노이에 레겔 안 덴 퀼슈란크.",
+   "ko": "좋은 생각이야. 그리고 냉장고에 새 규칙 하나 써 붙여.",
+   "note": "",
+   "tags": [],
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "Gute",
+     "gut",
+     "구트"
+    ],
+    [
+     "Idee",
+     "Idee",
+     "이데"
+    ],
+    [
+     "schreib",
+     "schreiben",
+     "슈라이벤"
+    ],
+    [
+     "bitte",
+     "bitte",
+     "비테"
+    ],
+    [
+     "neue",
+     "neu",
+     "노이"
+    ],
+    [
+     "Regel",
+     "Regel",
+     "레겔"
+    ],
+    [
+     "Kühlschrank",
+     "Kühlschrank",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "es": "Kein Toast nach Mitternacht. Die Regel hab ich verdient.",
+   "rd": "카인 토스트 나흐 미터나흐트. 디 레겔 합 이히 페어딘트.",
+   "ko": "자정 넘으면 토스트 금지. 그 규칙은 내가 자초했네.",
+   "note": "",
+   "tags": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "Toast",
+     "Toast",
+     ""
+    ],
+    [
+     "Mitternacht",
+     "Mitternacht",
+     "미터나흐트"
+    ],
+    [
+     "Regel",
+     "Regel",
+     "레겔"
+    ],
+    [
+     "verdient",
+     "verdienen",
+     "페어디넨"
+    ]
+   ]
+  }
+ ]
+}

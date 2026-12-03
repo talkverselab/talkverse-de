@@ -83,9 +83,11 @@ flutter:
     - assets/data/dialogues/R2/love/
     - assets/data/dialogues/R2/study/
     - assets/data/dialogues/R2/travel/
+    - assets/data/dialogues/R3/culture/
     - assets/data/dialogues/R3/friends/
     - assets/data/dialogues/R3/life/
     - assets/data/dialogues/R3/love/
+    - assets/data/dialogues/R3/study/
     - assets/data/dialogues/R3/survival/
     - assets/data/dialogues/R3/travel/
     - assets/data/dialogues/R3/work/

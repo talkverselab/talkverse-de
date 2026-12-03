@@ -1,0 +1,412 @@
+{
+ "id": "l2_n27",
+ "region": "R2",
+ "island": "friends",
+ "kind": "chat",
+ "title": "대답 대신 사진",
+ "emoji": "🖼️",
+ "scene": "Lena 가 채팅으로 둘이 사귀는 거냐고 묻는다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Lena"
+ },
+ "genders": {
+  "B": "female"
+ },
+ "register": "casual",
+ "twist": 7,
+ "twist_type": "reveal",
+ "flags": [],
+ "purpose": [
+  "friends",
+  "chat"
+ ],
+ "domain": [
+  "friends"
+ ],
+ "expressions": [
+  "Kurze Frage",
+  "Wie kommst du denn darauf?",
+  "hatte ich recht",
+  "Seit wann?"
+ ],
+ "expression_notes": [
+  {
+   "de": "Kurze Frage",
+   "easy": "Ich möchte nur schnell etwas fragen",
+   "ko": "짧게 하나만 물어볼게"
+  },
+  {
+   "de": "Wie kommst du denn darauf?",
+   "easy": "Warum denkst du das?",
+   "ko": "왜 그런 생각을 해?"
+  },
+  {
+   "de": "hatte ich recht",
+   "easy": "meine Idee war richtig",
+   "ko": "내 말이 맞았네"
+  },
+  {
+   "de": "Seit wann?",
+   "easy": "Wann hat das angefangen?",
+   "ko": "언제부터?"
+  }
+ ],
+ "dictation": [
+  2,
+  9
+ ],
+ "level": "2 챗 실전",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "es": "Kurze Frage, ich will nicht stören. Seid ihr zwei jetzt zusammen?",
+   "rd": "쿠어체 프라게, 이히 빌 니히트 슈퇴렌. 자이트 이어 츠바이 예츠트 추자멘?",
+   "ko": "짧게 물어볼게, 방해하려는 건 아니고. 너희 둘 이제 사귀어?",
+   "note": "Kurze Frage = 짧게 하나만 물어볼게",
+   "tags": [],
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "Kurze",
+     "kurz",
+     "쿠어츠"
+    ],
+    [
+     "Frage",
+     "Frage",
+     "프라게"
+    ],
+    [
+     "stören",
+     "stören",
+     "슈퇴렌"
+    ],
+    [
+     "jetzt",
+     "jetzt",
+     "예츠트"
+    ],
+    [
+     "zusammen",
+     "zusammen",
+     "추자멘"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "es": "Wer, wir? Wie kommst du denn darauf?",
+   "rd": "베어, 비어? 비 콤스트 두 덴 다라우프?",
+   "ko": "누구, 우리? 왜 그런 생각을 해?",
+   "note": "Wie kommst du denn darauf? = 왜 그런 생각을 해?",
+   "tags": [],
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "Wie",
+     "wie",
+     "비"
+    ],
+    [
+     "kommst",
+     "kommsen",
+     "콤젠"
+    ],
+    [
+     "denn",
+     "denn",
+     "덴"
+    ],
+    [
+     "darauf",
+     "darauf",
+     "다라우프"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "es": "Ihr scheint nur noch zu zweit unterwegs zu sein.",
+   "rd": "이어 샤인트 누어 노흐 추 츠바이트 운터벡스 추 자인.",
+   "ko": "요즘 너희 둘만 붙어 다니는 것 같던데.",
+   "note": "",
+   "tags": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "scheint",
+     "scheinen",
+     "샤이넨"
+    ],
+    [
+     "nur",
+     "nur",
+     "누어"
+    ],
+    [
+     "noch",
+     "noch",
+     "노흐"
+    ],
+    [
+     "zweit",
+     "zwei",
+     "츠바이"
+    ],
+    [
+     "unterwegs",
+     "unterwegs",
+     "운터벡스"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "es": "Wir hatten letzte Woche sogar Streit. Wegen einer Pizza.",
+   "rd": "비어 하텐 레츠테 보헤 조가어 슈트라이트. 베겐 아이너 피차.",
+   "ko": "우리 지난주엔 싸우기까지 했어. 피자 때문에.",
+   "note": "",
+   "tags": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "letzte",
+     "letzt",
+     "레츠트"
+    ],
+    [
+     "Woche",
+     "Woche",
+     "보헤"
+    ],
+    [
+     "sogar",
+     "sogar",
+     "조가어"
+    ],
+    [
+     "Streit",
+     "Streit",
+     "슈트라이트"
+    ],
+    [
+     "Pizza",
+     "Pizza",
+     "피차"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "es": "Streit wegen Pizza? Das klingt schon sehr nach Paar.",
+   "rd": "슈트라이트 베겐 피차? 다스 클링트 숀 제어 나흐 파어.",
+   "ko": "피자 때문에 싸워? 그거 완전 커플 같은데.",
+   "note": "",
+   "tags": [],
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "Streit",
+     "Streit",
+     "슈트라이트"
+    ],
+    [
+     "Pizza",
+     "Pizza",
+     "피차"
+    ],
+    [
+     "klingt",
+     "klingen",
+     "클링엔"
+    ],
+    [
+     "schon",
+     "schon",
+     "숀"
+    ],
+    [
+     "sehr",
+     "sehr",
+     "제어"
+    ],
+    [
+     "Paar",
+     "paar",
+     "파어"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "es": "Warte kurz. Ich schick dir was.",
+   "rd": "바어테 쿠어츠. 이히 시크 디어 바스.",
+   "ko": "잠깐만. 뭐 하나 보낼게.",
+   "note": "",
+   "tags": [],
+   "emotion": "shy",
+   "lemmas": [
+    [
+     "Warte",
+     "Wart",
+     "바어트"
+    ],
+    [
+     "kurz",
+     "kurz",
+     "쿠어츠"
+    ],
+    [
+     "schick",
+     "schick",
+     "시크"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "es": "Ein Foto? Zwei Hände und ein Brief mit Herz. Moment!",
+   "rd": "아인 포토? 츠바이 헨데 운트 아인 브리프 미트 헤어츠. 모멘트!",
+   "ko": "사진? 손 두 개랑 하트 그려진 편지네. 잠깐!",
+   "note": "",
+   "tags": [],
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "Foto",
+     "Foto",
+     "포토"
+    ],
+    [
+     "Hände",
+     "Hand",
+     "한트"
+    ],
+    [
+     "Brief",
+     "Brief",
+     "브리프"
+    ],
+    [
+     "Herz",
+     "Herz",
+     "헤어츠"
+    ],
+    [
+     "Moment",
+     "Moment",
+     "모멘트"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "es": "Erkennst du die zweite Person?",
+   "rd": "에어켄스트 두 디 츠바이테 페어존?",
+   "ko": "다른 한 사람 누군지 알아보겠어?",
+   "note": "",
+   "tags": [],
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "Erkennst",
+     "erkennen",
+     "에어켄넨"
+    ],
+    [
+     "zweite",
+     "zweite",
+     "츠바이테"
+    ],
+    [
+     "Person",
+     "Person",
+     "페어존"
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "es": "Den Ring kenn ich! Also hatte ich recht. Seit wann?",
+   "rd": "덴 링 켄 이히! 알조 하테 이히 레히트. 자이트 반?",
+   "ko": "그 반지 알아! 그러니까 내 말이 맞았네. 언제부터?",
+   "note": "hatte ich recht = 내 말이 맞았네 · Seit wann? = 언제부터?",
+   "tags": [],
+   "emotion": "excited",
+   "lemmas": [
+    [
+     "Ring",
+     "Ring",
+     "링"
+    ],
+    [
+     "Also",
+     "also",
+     "알조"
+    ],
+    [
+     "hatte",
+     "haben",
+     "하벤"
+    ],
+    [
+     "recht",
+     "Recht",
+     "레히트"
+    ],
+    [
+     "wann",
+     "wann",
+     "반"
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "es": "Seit gestern. Hoffentlich bist du nicht sauer, weil ich nichts gesagt hab.",
+   "rd": "자이트 게스턴. 호펜틀리히 비스트 두 니히트 자우어, 바일 이히 니히츠 게자크트 합.",
+   "ko": "어제부터. 말 안 했다고 화난 건 아니었으면 좋겠다.",
+   "note": "",
+   "tags": [],
+   "emotion": "shy",
+   "lemmas": [
+    [
+     "gestern",
+     "gestern",
+     "게스턴"
+    ],
+    [
+     "Hoffentlich",
+     "hoffentlich",
+     "호펜틀리히"
+    ],
+    [
+     "sauer",
+     "sauer",
+     "자우어"
+    ],
+    [
+     "gesagt",
+     "sagen",
+     "자겐"
+    ],
+    [
+     "hab",
+     "hab",
+     "합"
+    ]
+   ]
+  }
+ ]
+}

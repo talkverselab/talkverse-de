@@ -5,6 +5,8 @@
 --align-rd: rd 에서 단어장에 있는 낱말을 단어장 독음으로 맞춘다(낱말 수가 본문과 같아야 한다).
 --fix-rd: 비어 있는 rd 만 tools/rd_de.py 로 채운다(작성자가 쓴 독음은 덮지 않는다).
 독음에서 단어장 낱말이 단어장 독음과 다르면 경고로 알린다. 오류가 0 이어야 다음 단계로 간다.
+새 회화(편에 `dictation` 이 있는 편 — docs/DIALOGUE_PROMPT_de.md, tools/dialogue_to_app.py)는 그 규칙으로 본다: 줄 수 L1 8 · L2 8~12 · L3 12~16,
+한 줄 10·14·18단어, 핵심 표현 3~5개가 대사에 있고 풀이(expression_notes)가 달렸는지, 받아쓰기 2줄. 옛 규칙의 표현 풀·레벨 0~2 단수 제한은 보지 않는다.
 """
 import csv
 import glob
@@ -24,6 +26,8 @@ LOW = ('R0', 'R1', 'R2')   # 굴절어 전략 A3·A4: 레벨 0~2 는 단수·du 
 RD = {}
 ALIGN_SKIP = {'band', 'zug'}   # zug: 단어장 「축」은 오기, 추크   # 단어장 독음과 뜻이 다른 낱말(Band 밴드=벤트, 단어장은 책 권=반트)
 CHAT_WORDS = 8
+NEW_TURNS = {'R1': (8, 8), 'R2': (8, 12), 'R3': (12, 16)}   # 새 회화(섀도잉 구성, 2026-12-03)
+NEW_WORDS = {'R1': 10, 'R2': 14, 'R3': 18}
 TWISTS = {'chaos', 'slip', 'reveal', 'emotion', 'ignore'}
 REQ = ('id', 'region', 'island', 'kind', 'title', 'emoji', 'scene', 'speakers', 'register', 'twist', 'twist_type', 'expressions', 'turns')
 W = r"[A-Za-zÄÖÜäöüß]+"
@@ -90,7 +94,8 @@ def main():
         lv, eid = ep['region'], ep['id']
         if os.path.basename(f) != eid + '.json':
             msg.append('파일 이름과 id 다름')
-        lo, hi = TURNS.get(lv, (1, 99))
+        new = 'dictation' in ep   # 새 회화 규칙으로 보는 편
+        lo, hi = (NEW_TURNS if new else TURNS).get(lv, (1, 99))
         turns = ep['turns']
         if not lo <= len(turns) <= hi:
             msg.append(f'턴 수 {len(turns)}(기준 {lo}~{hi})')
@@ -104,9 +109,23 @@ def main():
             msg.append('num 순서')
         whole = ' '.join(t.get('es', '') for t in turns).lower()
         hits = sum(1 for e in POOL if re.search(r'(?<![a-zäöüß])' + re.escape(e) + r'(?![a-zäöüß])', whole))
-        if POOL and hits < 2:
+        if POOL and hits < 2 and not new:
             msg.append(f'표현 풀 {hits}개(최소 2)')
         wmax = CHAT_WORDS if ep['kind'] == 'chat' and lv in ('R0', 'R1') else WORDS.get(lv, 99)
+        if new:
+            wmax = NEW_WORDS.get(lv, 99)
+            ex = ep['expressions']
+            if not 3 <= len(ex) <= 5:
+                msg.append(f'핵심 표현 {len(ex)}개(3~5)')
+            lost = [x for x in ex if x.strip(' .!?…').lower() not in whole]
+            if lost:
+                msg.append(f'대사에 없는 핵심 표현 {lost}')
+            notes = ep.get('expression_notes') or []
+            if [x.get('de') for x in notes] != ex or not all(x.get('easy') and x.get('ko') for x in notes):
+                msg.append('expression_notes 가 expressions 와 다르거나 풀이가 빔')
+            dic = ep['dictation']
+            if len(dic) != 2 or not all(isinstance(x, int) and 1 <= x <= len(turns) for x in dic):
+                msg.append(f'받아쓰기 줄 {dic}')
         changed = False
         all_emo = set()
         for t in turns:
@@ -143,7 +162,7 @@ def main():
                     t['rd'] = ''.join(parts)
                 else:
                     msg.append(f'{t["num"]}번 rd 낱말 수 {len(idx)} ≠ 본문 {len(ws)}')
-            if lv in LOW and t['speaker'] != '_':
+            if lv in LOW and t['speaker'] != '_' and not new:
                 bad_w = [x for x in re.findall(W, es)[1:] if x == 'Sie'] + [x for x in re.findall(W, es) if x.lower() in ('wir', 'ihr', 'uns', 'euch', 'unser', 'unsere', 'euer', 'eure')]
                 if bad_w:
                     msg.append(f'{t["num"]}번 레벨 0~2 에 복수·존댓말 {bad_w}')
@@ -152,7 +171,8 @@ def main():
             low = re.findall(W, es.lower())
             if ep['register'] == 'polite' and t['speaker'] in ('A', 'B') and ('du' in low or 'dir' in low or 'dich' in low) and not ep.get('duzen'):
                 msg.append(f'{t["num"]}번 polite 편에 du')
-            if ep['register'] in ('casual', 'chat') and 'Sie' in re.findall(W, es)[1:] and not ep.get('duzen'):
+            # 문장 첫머리의 Sie(그녀·그들)는 존댓말이 아니다 — 새 회화는 문장 가운데 Sie 만 본다
+            if ep['register'] in ('casual', 'chat') and (re.search(r'(?<=[a-zäöüß,;] )Sie\b', es) if new else 'Sie' in re.findall(W, es)[1:]) and not ep.get('duzen'):
                 msg.append(f'{t["num"]}번 casual 편에 Sie?')
         if all_emo == {'neutral'}:
             msg.append('감정이 neutral 뿐')

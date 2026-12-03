@@ -1,0 +1,635 @@
+{
+ "id": "l3_n34",
+ "region": "R3",
+ "island": "culture",
+ "kind": "long",
+ "title": "나 혼자 박물관",
+ "emoji": "🖼️",
+ "scene": "문 닫기 십 분 전 박물관 매표소에 학습자가 숨을 헐떡이며 도착한다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Kassierer"
+ },
+ "genders": {
+  "B": "male"
+ },
+ "register": "polite",
+ "twist": 8,
+ "twist_type": "emotion",
+ "flags": [],
+ "purpose": [
+  "culture"
+ ],
+ "domain": [
+  "culture"
+ ],
+ "expressions": [
+  "Lohnt sich das überhaupt noch?",
+  "besser als nichts",
+  "Das ist aber sehr nett von Ihnen",
+  "für sich allein",
+  "Versprochen"
+ ],
+ "expression_notes": [
+  {
+   "de": "Lohnt sich das überhaupt noch?",
+   "easy": "Ist es jetzt nicht zu spät dafür?",
+   "ko": "지금 해도 의미가 있을까요?"
+  },
+  {
+   "de": "besser als nichts",
+   "easy": "Ein bisschen ist auch gut.",
+   "ko": "없는 것보단 낫다"
+  },
+  {
+   "de": "Das ist aber sehr nett von Ihnen",
+   "easy": "Vielen Dank, Sie sind sehr freundlich.",
+   "ko": "정말 친절하시네요"
+  },
+  {
+   "de": "für sich allein",
+   "easy": "ohne andere Leute",
+   "ko": "혼자 차지해서"
+  },
+  {
+   "de": "Versprochen",
+   "easy": "Ich mache das ganz sicher so.",
+   "ko": "약속할게요"
+  }
+ ],
+ "dictation": [
+  3,
+  7
+ ],
+ "level": "3 그래머2",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "es": "Guten Abend. Ist das Museum noch geöffnet?",
+   "rd": "구텐 아벤트. 이스트 다스 무제움 노흐 게외프네트?",
+   "ko": "안녕하세요. 박물관 아직 열려 있나요?",
+   "note": "",
+   "tags": [],
+   "emotion": "polite",
+   "lemmas": [
+    [
+     "Guten",
+     "gut",
+     "구트"
+    ],
+    [
+     "Abend",
+     "Abend",
+     "아벤트"
+    ],
+    [
+     "Museum",
+     "Museum",
+     "무제움"
+    ],
+    [
+     "noch",
+     "noch",
+     "노흐"
+    ],
+    [
+     "geöffnet",
+     "öffnen",
+     "외프넨"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "es": "Guten Abend. Ja, aber nur noch zehn Minuten. Wir schließen um sechs.",
+   "rd": "구텐 아벤트. 야, 아버 누어 노흐 첸 미누텐. 비어 슐리센 움 젝스.",
+   "ko": "안녕하세요. 네, 그런데 십 분 남았어요. 여섯 시에 닫거든요.",
+   "note": "",
+   "tags": [],
+   "emotion": "polite",
+   "lemmas": [
+    [
+     "Guten",
+     "gut",
+     "구트"
+    ],
+    [
+     "Abend",
+     "Abend",
+     "아벤트"
+    ],
+    [
+     "nur",
+     "nur",
+     "누어"
+    ],
+    [
+     "noch",
+     "noch",
+     "노흐"
+    ],
+    [
+     "Minuten",
+     "Minute",
+     "미누테"
+    ],
+    [
+     "schließen",
+     "schließen",
+     "슐리센"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "es": "Oh nein. Mein Bus hatte Verspätung. Lohnt sich das überhaupt noch?",
+   "rd": "오 나인. 마인 부스 하테 페어스페퉁. 론트 지히 다스 위버하우프트 노흐?",
+   "ko": "아, 이런. 버스가 늦었어요. 지금 들어가도 의미가 있을까요?",
+   "note": "Lohnt sich das überhaupt noch? = 지금 해도 의미가 있을까요?",
+   "tags": [],
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "Bus",
+     "Bus",
+     "부스"
+    ],
+    [
+     "hatte",
+     "haben",
+     "하벤"
+    ],
+    [
+     "Verspätung",
+     "Verspätung",
+     ""
+    ],
+    [
+     "Lohnt",
+     "lohnen",
+     "로넨"
+    ],
+    [
+     "überhaupt",
+     "überhaupt",
+     "위버하우프트"
+    ],
+    [
+     "noch",
+     "noch",
+     "노흐"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "es": "Einen Augenblick. Für die ganze Ausstellung reicht es nicht, das stimmt.",
+   "rd": "아이넨 아우겐블리크. 퓌어 디 간체 아우스텔룽 라이히트 에스 니히트, 다스 슈팀트.",
+   "ko": "잠시만요. 전시를 다 보기엔 모자라죠, 맞아요.",
+   "note": "",
+   "tags": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "Augenblick",
+     "Augenblick",
+     "아우겐블리크"
+    ],
+    [
+     "ganze",
+     "ganz",
+     "간츠"
+    ],
+    [
+     "Ausstellung",
+     "Ausstellung",
+     ""
+    ],
+    [
+     "reicht",
+     "reichen",
+     "라이헨"
+    ],
+    [
+     "stimmt",
+     "stimmen",
+     "슈티멘"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "es": "Schade. Ich war so gespannt auf die alten Landkarten.",
+   "rd": "샤데. 이히 바어 조 게슈판트 아우프 디 알텐 란트카어텐.",
+   "ko": "아쉽네요. 옛날 지도를 정말 기대했거든요.",
+   "note": "",
+   "tags": [],
+   "emotion": "sad",
+   "lemmas": [
+    [
+     "Schade",
+     "schade",
+     "샤데"
+    ],
+    [
+     "so",
+     "so",
+     "조"
+    ],
+    [
+     "gespannt",
+     "gespannt",
+     "게슈판트"
+    ],
+    [
+     "alten",
+     "alt",
+     "알트"
+    ],
+    [
+     "Landkarten",
+     "Landkart",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "es": "Die Landkarten? Die hängen in einem kleinen Raum gleich hier vorne.",
+   "rd": "디 란트카어텐? 디 헹엔 인 아이넴 클라이넨 라움 글라이히 히어 포어네.",
+   "ko": "지도요? 그건 바로 여기 앞 작은 방에 걸려 있어요.",
+   "note": "",
+   "tags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "Landkarten",
+     "Landkart",
+     ""
+    ],
+    [
+     "hängen",
+     "hängen",
+     "헹엔"
+    ],
+    [
+     "kleinen",
+     "klein",
+     "클라인"
+    ],
+    [
+     "Raum",
+     "Raum",
+     "라움"
+    ],
+    [
+     "gleich",
+     "gleich",
+     "글라이히"
+    ],
+    [
+     "hier",
+     "hier",
+     "히어"
+    ],
+    [
+     "vorne",
+     "vorne",
+     "포어네"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "es": "Dann hätte ich gern ein Ticket. Zehn Minuten sind besser als nichts.",
+   "rd": "단 헤테 이히 게언 아인 티켓. 첸 미누텐 진트 베서 알스 니히츠.",
+   "ko": "그럼 표 한 장 주세요. 십 분이라도 없는 것보단 낫죠.",
+   "note": "besser als nichts = 없는 것보단 낫다",
+   "tags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "Dann",
+     "dann",
+     "단"
+    ],
+    [
+     "gern",
+     "gern",
+     "게언"
+    ],
+    [
+     "Ticket",
+     "Ticket",
+     ""
+    ],
+    [
+     "Minuten",
+     "Minute",
+     "미누테"
+    ],
+    [
+     "besser",
+     "gut",
+     "구트"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "es": "Passen Sie auf: Für zehn Minuten nehme ich kein Geld. Gehen Sie einfach rein.",
+   "rd": "파센 지 아우프: 퓌어 첸 미누텐 네메 이히 카인 겔트. 게엔 지 아인파흐 라인.",
+   "ko": "이렇게 하죠. 십 분에 돈은 안 받을게요. 그냥 들어가세요.",
+   "note": "",
+   "tags": [],
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "Passen",
+     "passen",
+     "파센"
+    ],
+    [
+     "Minuten",
+     "Minute",
+     "미누테"
+    ],
+    [
+     "nehme",
+     "nehmen",
+     "네멘"
+    ],
+    [
+     "Geld",
+     "Geld",
+     "겔트"
+    ],
+    [
+     "Gehen",
+     "gehen",
+     "게엔"
+    ],
+    [
+     "einfach",
+     "einfach",
+     "아인파흐"
+    ],
+    [
+     "rein",
+     "rein",
+     "라인"
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "es": "Wirklich? Das ist aber sehr nett von Ihnen.",
+   "rd": "비어클리히? 다스 이스트 아버 제어 네트 폰 이넨.",
+   "ko": "정말요? 정말 친절하시네요.",
+   "note": "Das ist aber sehr nett von Ihnen = 정말 친절하시네요",
+   "tags": [],
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "Wirklich",
+     "wirklich",
+     "비어클리히"
+    ],
+    [
+     "aber",
+     "aber",
+     "아버"
+    ],
+    [
+     "sehr",
+     "sehr",
+     "제어"
+    ],
+    [
+     "nett",
+     "nett",
+     "네트"
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "es": "Außer Ihnen ist sowieso niemand mehr da. Sie haben alles für sich allein.",
+   "rd": "아우서 이넨 이스트 조비조 니만트 메어 다. 지 하벤 알레스 퓌어 지히 알라인.",
+   "ko": "어차피 손님 말고는 아무도 없어요. 전부 혼자 차지하시는 거예요.",
+   "note": "für sich allein = 혼자 차지해서",
+   "tags": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "sowieso",
+     "sowieso",
+     "조비조"
+    ],
+    [
+     "mehr",
+     "mehr",
+     "메어"
+    ],
+    [
+     "da",
+     "da",
+     "다"
+    ],
+    [
+     "haben",
+     "haben",
+     "하벤"
+    ],
+    [
+     "allein",
+     "allein",
+     "알라인"
+    ]
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "es": "Ein ganzes Museum nur für mich. Das muss ich nutzen.",
+   "rd": "아인 간체스 무제움 누어 퓌어 미히. 다스 무스 이히 누첸.",
+   "ko": "박물관 하나가 통째로 제 거라니. 이 기회는 놓치면 안 되죠.",
+   "note": "",
+   "tags": [],
+   "emotion": "excited",
+   "lemmas": [
+    [
+     "ganzes",
+     "ganz",
+     "간츠"
+    ],
+    [
+     "Museum",
+     "Museum",
+     "무제움"
+    ],
+    [
+     "nur",
+     "nur",
+     "누어"
+    ],
+    [
+     "muss",
+     "muss",
+     "무스"
+    ],
+    [
+     "nutzen",
+     "nutzen",
+     "누첸"
+    ]
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "es": "Aber bitte nichts anfassen. Sonst taucht hier sofort mein Kollege auf.",
+   "rd": "아버 비테 니히츠 안파센. 존스트 타우흐트 히어 조포어트 마인 콜레게 아우프.",
+   "ko": "대신 아무것도 만지지 마세요. 안 그러면 제 동료가 바로 나타나요.",
+   "note": "",
+   "tags": [],
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "bitte",
+     "bitte",
+     "비테"
+    ],
+    [
+     "anfassen",
+     "anfassen",
+     "안파센"
+    ],
+    [
+     "Sonst",
+     "sonst",
+     "존스트"
+    ],
+    [
+     "taucht",
+     "tauchen",
+     "타우헨"
+    ],
+    [
+     "hier",
+     "hier",
+     "히어"
+    ],
+    [
+     "sofort",
+     "sofort",
+     "조포어트"
+    ],
+    [
+     "Kollege",
+     "Kollege",
+     "콜레게"
+    ]
+   ]
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "es": "Versprochen. Ich schaue nur, ganz leise.",
+   "rd": "페어스프로헨. 이히 샤우에 누어, 간츠 라이제.",
+   "ko": "약속할게요. 조용히 보기만 할게요.",
+   "note": "Versprochen = 약속할게요",
+   "tags": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "Versprochen",
+     "versprochen",
+     ""
+    ],
+    [
+     "schaue",
+     "schauen",
+     "샤우엔"
+    ],
+    [
+     "nur",
+     "nur",
+     "누어"
+    ],
+    [
+     "ganz",
+     "ganz",
+     "간츠"
+    ],
+    [
+     "leise",
+     "leise",
+     "라이제"
+    ]
+   ]
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "es": "Viel Spaß. Und kommen Sie an irgendeinem ruhigen Tag wieder, dann zeige ich Ihnen den Rest.",
+   "rd": "필 슈파스. 운트 코멘 지 안 이어겐트아이넴 루이겐 탁 비더, 단 차이게 이히 이넨 덴 레스트.",
+   "ko": "즐겁게 보세요. 한가한 날 아무 때나 또 오세요, 나머지도 보여 드릴게요.",
+   "note": "",
+   "tags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "Spaß",
+     "Spaß",
+     "슈파스"
+    ],
+    [
+     "kommen",
+     "kommen",
+     "코멘"
+    ],
+    [
+     "ruhigen",
+     "ruhig",
+     "루이히"
+    ],
+    [
+     "Tag",
+     "Tag",
+     "탁"
+    ],
+    [
+     "wieder",
+     "wieder",
+     "비더"
+    ],
+    [
+     "dann",
+     "dann",
+     "단"
+    ],
+    [
+     "zeige",
+     "zeigen",
+     "차이겐"
+    ],
+    [
+     "Rest",
+     "Rest",
+     "레스트"
+    ]
+   ]
+  }
+ ]
+}

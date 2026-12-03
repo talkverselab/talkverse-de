@@ -1,0 +1,570 @@
+{
+ "id": "l3_n18",
+ "region": "R3",
+ "island": "study",
+ "kind": "long",
+ "title": "슈니첼 품절",
+ "emoji": "🍽️",
+ "scene": "대학 구내식당 줄에서 Lena 와 오늘 메뉴를 고른다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Lena"
+ },
+ "genders": {
+  "B": "female"
+ },
+ "register": "casual",
+ "twist": 10,
+ "twist_type": "chaos",
+ "flags": [],
+ "purpose": [
+  "study"
+ ],
+ "domain": [
+  "study"
+ ],
+ "expressions": [
+  "Beeil dich",
+  "Was gibt es heute?",
+  "Das kann ich mir heute leisten",
+  "Was soll das heißen?",
+  "Schnitzel ist aus"
+ ],
+ "expression_notes": [
+  {
+   "de": "Beeil dich",
+   "easy": "Mach bitte schneller",
+   "ko": "서둘러"
+  },
+  {
+   "de": "Was gibt es heute?",
+   "easy": "Welches Essen kann man heute bekommen?",
+   "ko": "오늘 뭐 나와?"
+  },
+  {
+   "de": "Das kann ich mir heute leisten",
+   "easy": "Dafür habe ich heute genug Geld",
+   "ko": "오늘은 그 정도 써도 돼"
+  },
+  {
+   "de": "Was soll das heißen?",
+   "easy": "Was meinst du damit?",
+   "ko": "그게 무슨 뜻이야?"
+  },
+  {
+   "de": "Schnitzel ist aus",
+   "easy": "Es gibt kein Schnitzel mehr",
+   "ko": "슈니첼이 다 떨어졌어"
+  }
+ ],
+ "dictation": [
+  4,
+  8
+ ],
+ "level": "3 그래머2",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "es": "Beeil dich, {name}! Die Schlange wird jede Minute länger.",
+   "rd": "베일 디히, {name}! 디 슐랑에 비어트 예데 미누테 렝어.",
+   "ko": "서둘러, {name}! 줄이 일 분마다 길어지고 있어.",
+   "note": "Beeil dich = 서둘러",
+   "tags": [],
+   "emotion": "annoyed",
+   "lemmas": [
+    [
+     "Beeil",
+     "beeil",
+     "베일"
+    ],
+    [
+     "Schlange",
+     "Schlange",
+     ""
+    ],
+    [
+     "Minute",
+     "Minute",
+     "미누테"
+    ],
+    [
+     "länger",
+     "lang",
+     "랑"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "es": "Beruhig dich, wir stehen doch schon. Was gibt es heute?",
+   "rd": "베루이히 디히, 비어 슈테엔 도흐 숀. 바스 깁트 에스 호이테?",
+   "ko": "진정해, 우리 이미 줄 섰잖아. 오늘 뭐 나와?",
+   "note": "Was gibt es heute? = 오늘 뭐 나와?",
+   "tags": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "Beruhig",
+     "beruhigen",
+     "베루이겐"
+    ],
+    [
+     "stehen",
+     "stehen",
+     "슈테엔"
+    ],
+    [
+     "doch",
+     "doch",
+     "도흐"
+    ],
+    [
+     "schon",
+     "schon",
+     "숀"
+    ],
+    [
+     "gibt",
+     "geben",
+     "게벤"
+    ],
+    [
+     "heute",
+     "heute",
+     "호이테"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "es": "Da drüben hängt der Plan: Nudeln, Gemüsecurry oder Schnitzel.",
+   "rd": "다 드뤼벤 헹트 데어 플란: 누델른, 게뮈제커리 오더 슈니첼.",
+   "ko": "저쪽에 식단표 붙어 있어. 면, 채소 카레, 아니면 슈니첼.",
+   "note": "",
+   "tags": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "Da",
+     "da",
+     "다"
+    ],
+    [
+     "drüben",
+     "drüben",
+     "드뤼벤"
+    ],
+    [
+     "hängt",
+     "hängen",
+     "헹엔"
+    ],
+    [
+     "Plan",
+     "Plan",
+     "플란"
+    ],
+    [
+     "Nudeln",
+     "Nudeln",
+     ""
+    ],
+    [
+     "Gemüsecurry",
+     "Gemüsecurry",
+     ""
+    ],
+    [
+     "Schnitzel",
+     "Schnitzel",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "es": "Ah, Schnitzel! Das kann ich mir heute leisten, oder?",
+   "rd": "아, 슈니첼! 다스 칸 이히 미어 호이테 라이스텐, 오더?",
+   "ko": "아, 슈니첼! 오늘은 그 정도 써도 되겠지?",
+   "note": "Das kann ich mir heute leisten = 오늘은 그 정도 써도 돼",
+   "tags": [],
+   "emotion": "excited",
+   "lemmas": [
+    [
+     "Ah",
+     "Ah",
+     "아"
+    ],
+    [
+     "Schnitzel",
+     "Schnitzel",
+     ""
+    ],
+    [
+     "heute",
+     "heute",
+     "호이테"
+    ],
+    [
+     "leisten",
+     "leisten",
+     "라이스텐"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "es": "Mit Studentenausweis drei Euro fünfzig. Der Preis gilt aber nur für uns.",
+   "rd": "미트 슈투덴텐아우스바이스 드라이 오이로 퓐프치히. 데어 프라이스 길트 아버 누어 퓌어 운스.",
+   "ko": "학생증 있으면 삼 유로 오십이야. 그 값은 우리한테만 해당되지만.",
+   "note": "",
+   "tags": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "Studentenausweis",
+     "Studentenausweis",
+     ""
+    ],
+    [
+     "Euro",
+     "Euro",
+     "오이로"
+    ],
+    [
+     "Preis",
+     "Preis",
+     "프라이스"
+    ],
+    [
+     "gilt",
+     "gelten",
+     "겔텐"
+    ],
+    [
+     "aber",
+     "aber",
+     "아버"
+    ],
+    [
+     "nur",
+     "nur",
+     "누어"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "es": "Perfekt. Bisher hab ich hier immer nur Nudeln gegessen.",
+   "rd": "페어펙트. 비스헤어 합 이히 히어 이머 누어 누델른 게게센.",
+   "ko": "완벽해. 지금까지 여기서 맨날 면만 먹었거든.",
+   "note": "",
+   "tags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "Perfekt",
+     "perfekt",
+     "페어펙트"
+    ],
+    [
+     "Bisher",
+     "bisher",
+     "비스헤어"
+    ],
+    [
+     "hier",
+     "hier",
+     "히어"
+    ],
+    [
+     "immer",
+     "immer",
+     "이머"
+    ],
+    [
+     "nur",
+     "nur",
+     "누어"
+    ],
+    [
+     "Nudeln",
+     "Nudel",
+     ""
+    ],
+    [
+     "gegessen",
+     "gegessen",
+     "게게센"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "es": "Mutig. Ich nehme das Curry, das gibt es immer.",
+   "rd": "무티히. 이히 네메 다스 커리, 다스 깁트 에스 이머.",
+   "ko": "용감하네. 난 카레 먹을래, 그건 항상 있으니까.",
+   "note": "",
+   "tags": [],
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "Mutig",
+     "mutig",
+     "무티히"
+    ],
+    [
+     "nehme",
+     "nehmen",
+     "네멘"
+    ],
+    [
+     "gibt",
+     "geben",
+     "게벤"
+    ],
+    [
+     "immer",
+     "immer",
+     "이머"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "es": "Was soll das heißen? Mach mir keinen Druck!",
+   "rd": "바스 졸 다스 하이센? 마흐 미어 카이넨 드루크!",
+   "ko": "그게 무슨 뜻이야? 부담 주지 마!",
+   "note": "Was soll das heißen? = 그게 무슨 뜻이야?",
+   "tags": [],
+   "emotion": "tsukkomi",
+   "lemmas": [
+    [
+     "heißen",
+     "heißen",
+     "하이센"
+    ],
+    [
+     "Druck",
+     "Druck",
+     "드루크"
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "es": "Nichts. Schau einfach mal auf das Schild da vorne.",
+   "rd": "니히츠. 샤우 아인파흐 말 아우프 다스 실트 다 포어네.",
+   "ko": "아무것도 아냐. 그냥 저 앞에 표지판 좀 봐.",
+   "note": "",
+   "tags": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "Schau",
+     "Schau",
+     "샤우"
+    ],
+    [
+     "einfach",
+     "einfach",
+     "아인파흐"
+    ],
+    [
+     "mal",
+     "mal",
+     "말"
+    ],
+    [
+     "Schild",
+     "Schild",
+     ""
+    ],
+    [
+     "da",
+     "da",
+     "다"
+    ],
+    [
+     "vorne",
+     "vorne",
+     "포어네"
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "es": "Schnitzel ist aus? Ich hab mich doch so gefreut!",
+   "rd": "슈니첼 이스트 아우스? 이히 합 미히 도흐 조 게프로이트!",
+   "ko": "슈니첼 다 떨어졌어? 얼마나 기대했는데!",
+   "note": "Schnitzel ist aus = 슈니첼이 다 떨어졌어",
+   "tags": [],
+   "emotion": "sad",
+   "lemmas": [
+    [
+     "Schnitzel",
+     "Schnitzel",
+     ""
+    ],
+    [
+     "doch",
+     "doch",
+     "도흐"
+    ],
+    [
+     "so",
+     "so",
+     "조"
+    ],
+    [
+     "gefreut",
+     "freuen",
+     "프로이엔"
+    ]
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "es": "Tja. Um halb zwei kämpfen hier alle um den Rest.",
+   "rd": "탸. 움 할프 츠바이 켐펜 히어 알레 움 덴 레스트.",
+   "ko": "뭐, 한 시 반에는 다들 남은 걸 두고 싸우거든.",
+   "note": "",
+   "tags": [],
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "halb",
+     "halb",
+     "할프"
+    ],
+    [
+     "kämpfen",
+     "kämpfen",
+     "켐펜"
+    ],
+    [
+     "hier",
+     "hier",
+     "히어"
+    ],
+    [
+     "Rest",
+     "Rest",
+     "레스트"
+    ]
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "es": "Du wirkst gar nicht überrascht. Wusstest du das?",
+   "rd": "두 비어크스트 가어 니히트 위베라슈트. 부스테스트 두 다스?",
+   "ko": "넌 하나도 안 놀란 것 같네. 알고 있었어?",
+   "note": "",
+   "tags": [],
+   "emotion": "annoyed",
+   "lemmas": [
+    [
+     "wirkst",
+     "wirken",
+     "비어켄"
+    ],
+    [
+     "gar",
+     "gar",
+     "가어"
+    ],
+    [
+     "überrascht",
+     "überraschen",
+     "위버라셴"
+    ],
+    [
+     "Wusstest",
+     "wusstesen",
+     "부스테젠"
+    ]
+   ]
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "es": "Ich hab es geahnt. Nimm das Curry, das ist wirklich gut.",
+   "rd": "이히 합 에스 게안트. 님 다스 커리, 다스 이스트 비어클리히 구트.",
+   "ko": "짐작은 했지. 카레 먹어, 진짜 맛있어.",
+   "note": "",
+   "tags": [],
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "geahnt",
+     "ahnen",
+     "아넨"
+    ],
+    [
+     "wirklich",
+     "wirklich",
+     "비어클리히"
+    ],
+    [
+     "gut",
+     "gut",
+     "구트"
+    ]
+   ]
+  },
+  {
+   "num": 14,
+   "speaker": "A",
+   "es": "Na gut. Aber morgen stehen wir um zwölf hier, ganz vorne!",
+   "rd": "나 구트. 아버 모르겐 슈테엔 비어 움 츠뵐프 히어, 간츠 포어네!",
+   "ko": "알았어. 근데 내일은 열두 시에 여기 서 있는 거야, 맨 앞에!",
+   "note": "",
+   "tags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "gut",
+     "gut",
+     "구트"
+    ],
+    [
+     "morgen",
+     "Morgen",
+     "모르겐"
+    ],
+    [
+     "stehen",
+     "stehen",
+     "슈테엔"
+    ],
+    [
+     "hier",
+     "hier",
+     "히어"
+    ],
+    [
+     "ganz",
+     "ganz",
+     "간츠"
+    ],
+    [
+     "vorne",
+     "vorne",
+     "포어네"
+    ]
+   ]
+  }
+ ]
+}

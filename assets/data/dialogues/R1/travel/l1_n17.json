@@ -1,0 +1,283 @@
+{
+ "id": "l1_n17",
+ "region": "R1",
+ "island": "travel",
+ "kind": "chat",
+ "title": "뒤를 돌아봐",
+ "emoji": "🧭",
+ "scene": "시장을 못 찾아 헤매며 Jonas 에게 문자를 보내는데, Jonas 는 바로 뒤에 서 있다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Jonas"
+ },
+ "genders": {
+  "B": "male"
+ },
+ "register": "casual",
+ "twist": 6,
+ "twist_type": "reveal",
+ "flags": [],
+ "purpose": [
+  "travel",
+  "chat"
+ ],
+ "domain": [
+  "travel"
+ ],
+ "expressions": [
+  "Wo bist du?",
+  "Auf jeden Fall",
+  "Dreh dich mal um",
+  "Da bist du ja"
+ ],
+ "expression_notes": [
+  {
+   "de": "Wo bist du?",
+   "easy": "An welchem Ort bist du jetzt?",
+   "ko": "어디야?"
+  },
+  {
+   "de": "Auf jeden Fall",
+   "easy": "Ganz sicher",
+   "ko": "어쨌든, 확실히"
+  },
+  {
+   "de": "Dreh dich mal um",
+   "easy": "Schau bitte hinter dich",
+   "ko": "뒤 좀 돌아봐"
+  },
+  {
+   "de": "Da bist du ja",
+   "easy": "Jetzt sehe ich dich endlich",
+   "ko": "여기 있었네"
+  }
+ ],
+ "dictation": [
+  5,
+  6
+ ],
+ "level": "1 관사·격·활용 골격",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "es": "Jonas, Hilfe! Ich finde den Markt nicht. Wo bist du?",
+   "rd": "요나스, 힐페! 이히 핀데 덴 마어크트 니히트. 보 비스트 두?",
+   "ko": "요나스, 도와줘! 시장을 못 찾겠어. 어디야?",
+   "note": "Wo bist du? = 어디야?",
+   "tags": [],
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "Hilfe",
+     "Hilfe",
+     "힐페"
+    ],
+    [
+     "finde",
+     "finden",
+     "핀덴"
+    ],
+    [
+     "Markt",
+     "Markt",
+     "마어크트"
+    ],
+    [
+     "Wo",
+     "wo",
+     "보"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "es": "Am Markt. Was sagt dein Handy?",
+   "rd": "암 마어크트. 바스 자크트 다인 헨디?",
+   "ko": "시장이야. 휴대폰엔 뭐라고 나와?",
+   "note": "",
+   "tags": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "Markt",
+     "Markt",
+     "마어크트"
+    ],
+    [
+     "sagt",
+     "sagen",
+     "자겐"
+    ],
+    [
+     "Handy",
+     "Handy",
+     "헨디"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "es": "Der Akku ist fast leer. Ich bin ganz allein hier.",
+   "rd": "데어 아쿠 이스트 파스트 레어. 이히 빈 간츠 알라인 히어.",
+   "ko": "배터리가 거의 없어. 여기 나 혼자야.",
+   "note": "",
+   "tags": [],
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "fast",
+     "fast",
+     "파스트"
+    ],
+    [
+     "leer",
+     "leer",
+     "레어"
+    ],
+    [
+     "ganz",
+     "ganz",
+     "간츠"
+    ],
+    [
+     "allein",
+     "allein",
+     "알라인"
+    ],
+    [
+     "hier",
+     "hier",
+     "히어"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "es": "Was siehst du?",
+   "rd": "바스 지스트 두?",
+   "ko": "뭐가 보여?",
+   "note": "",
+   "tags": [],
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "siehst",
+     "siehen",
+     "지엔"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "es": "Eine Apotheke. Auf jeden Fall keinen Markt!",
+   "rd": "아이네 아포테케. 아우프 예덴 팔 카이넨 마어크트!",
+   "ko": "약국. 어쨌든 시장은 아니야!",
+   "note": "Auf jeden Fall = 어쨌든, 확실히",
+   "tags": [],
+   "emotion": "annoyed",
+   "lemmas": [
+    [
+     "Apotheke",
+     "Apotheke",
+     ""
+    ],
+    [
+     "Fall",
+     "Fall",
+     "팔"
+    ],
+    [
+     "Markt",
+     "Markt",
+     "마어크트"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "es": "Dreh dich mal um.",
+   "rd": "드레 디히 말 움.",
+   "ko": "뒤 좀 돌아봐.",
+   "note": "Dreh dich mal um = 뒤 좀 돌아봐",
+   "tags": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "mal",
+     "mal",
+     "말"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "es": "Da bist du ja! Das passiert mir jede Woche.",
+   "rd": "다 비스트 두 야! 다스 파시어트 미어 예데 보헤.",
+   "ko": "여기 있었네! 나 매주 이래.",
+   "note": "Da bist du ja = 여기 있었네",
+   "tags": [],
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "Da",
+     "da",
+     "다"
+    ],
+    [
+     "ja",
+     "ja",
+     "야"
+    ],
+    [
+     "passiert",
+     "passieren",
+     "파시렌"
+    ],
+    [
+     "Woche",
+     "Woche",
+     "보헤"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "es": "Ich hole dich gerne ab. Selbst im Regen.",
+   "rd": "이히 호레 디히 게어네 압. 젤프스트 임 레겐.",
+   "ko": "내가 기꺼이 데리러 갈게. 비가 와도.",
+   "note": "",
+   "tags": [],
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "hole",
+     "holen",
+     "홀렌"
+    ],
+    [
+     "gerne",
+     "gern",
+     "게언"
+    ],
+    [
+     "Selbst",
+     "selbst",
+     "젤프스트"
+    ],
+    [
+     "Regen",
+     "Regen",
+     "레겐"
+    ]
+   ]
+  }
+ ]
+}

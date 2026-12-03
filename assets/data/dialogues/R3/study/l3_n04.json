@@ -1,0 +1,550 @@
+{
+ "id": "l3_n04",
+ "region": "R3",
+ "island": "study",
+ "kind": "long",
+ "title": "시험은 언제?",
+ "emoji": "📚",
+ "scene": "대학 도서관, 시험 전날이라고 믿고 Lena 옆자리에 앉는다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Lena"
+ },
+ "genders": {
+  "B": "female"
+ },
+ "register": "casual",
+ "twist": 7,
+ "twist_type": "slip",
+ "flags": [],
+ "purpose": [
+  "study"
+ ],
+ "domain": [
+  "study"
+ ],
+ "expressions": [
+  "Da bist du ja endlich!",
+  "Im Ernst?",
+  "Schau mal in den Plan",
+  "Gute Entscheidung"
+ ],
+ "expression_notes": [
+  {
+   "de": "Da bist du ja endlich!",
+   "easy": "Du kommst spät, ich habe gewartet.",
+   "ko": "이제야 왔네!"
+  },
+  {
+   "de": "Im Ernst?",
+   "easy": "Ist das wirklich wahr?",
+   "ko": "진짜야?"
+  },
+  {
+   "de": "Schau mal in den Plan",
+   "easy": "Sieh bitte im Plan nach",
+   "ko": "일정표 좀 봐"
+  },
+  {
+   "de": "Gute Entscheidung",
+   "easy": "Das ist eine gute Idee",
+   "ko": "좋은 결정이야"
+  }
+ ],
+ "dictation": [
+  4,
+  7
+ ],
+ "level": "3 그래머2",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "es": "Da bist du ja endlich! Ich warte schon seit acht Uhr und hab dir einen Platz gesichert.",
+   "rd": "다 비스트 두 야 엔틀리히! 이히 바어테 숀 자이트 아흐트 우어 운트 합 디어 아이넨 플라츠 게지헤어트.",
+   "ko": "이제야 왔네! 나 여덟 시부터 기다리면서 네 자리 맡아 놨어.",
+   "note": "Da bist du ja endlich! = 이제야 왔네!",
+   "tags": [],
+   "emotion": "annoyed",
+   "lemmas": [
+    [
+     "Da",
+     "da",
+     "다"
+    ],
+    [
+     "ja",
+     "ja",
+     "야"
+    ],
+    [
+     "endlich",
+     "endlich",
+     "엔틀리히"
+    ],
+    [
+     "warte",
+     "warten",
+     "바어텐"
+    ],
+    [
+     "schon",
+     "schon",
+     "숀"
+    ],
+    [
+     "Uhr",
+     "Uhr",
+     "우어"
+    ],
+    [
+     "Platz",
+     "Platz",
+     "플라츠"
+    ],
+    [
+     "gesichert",
+     "sichern",
+     "지헌"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "es": "Danke, du bist echt ein Traum. Ich habe fast gar nicht geschlafen.",
+   "rd": "당케, 두 비스트 에히트 아인 트라움. 이히 하베 파스트 가어 니히트 게슐라펜.",
+   "ko": "고마워, 넌 진짜 최고야. 나 거의 한숨도 못 잤어.",
+   "note": "",
+   "tags": [],
+   "emotion": "sad",
+   "lemmas": [
+    [
+     "Danke",
+     "danke",
+     "당케"
+    ],
+    [
+     "echt",
+     "echt",
+     "에히트"
+    ],
+    [
+     "Traum",
+     "Traum",
+     "트라움"
+    ],
+    [
+     "fast",
+     "fast",
+     "파스트"
+    ],
+    [
+     "gar",
+     "gar",
+     "가어"
+    ],
+    [
+     "geschlafen",
+     "schlafen",
+     "슐라펜"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "es": "Geh ans Fenster, da ist das Licht besser.",
+   "rd": "게 안스 펜스터, 다 이스트 다스 리히트 베서.",
+   "ko": "창가로 가, 거기가 더 밝아.",
+   "note": "",
+   "tags": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "Fenster",
+     "Fenster",
+     "펜스터"
+    ],
+    [
+     "da",
+     "da",
+     "다"
+    ],
+    [
+     "Licht",
+     "Licht",
+     "리히트"
+    ],
+    [
+     "besser",
+     "gut",
+     "구트"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "es": "Bist du bereit für morgen? Ich hab ständig Panik, dass ich alles vergesse.",
+   "rd": "비스트 두 베라이트 퓌어 모르겐? 이히 합 슈텐디히 파닉, 다스 이히 알레스 페어게세.",
+   "ko": "넌 내일 준비 됐어? 난 다 까먹을까 봐 계속 겁나.",
+   "note": "",
+   "tags": [],
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "bereit",
+     "bereit",
+     "베라이트"
+    ],
+    [
+     "morgen",
+     "Morgen",
+     "모르겐"
+    ],
+    [
+     "ständig",
+     "ständig",
+     "슈텐디히"
+    ],
+    [
+     "Panik",
+     "Panik",
+     "파닉"
+    ],
+    [
+     "vergesse",
+     "vergessen",
+     "페어게센"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "es": "Für morgen? Was ist denn da los?",
+   "rd": "퓌어 모르겐? 바스 이스트 덴 다 로스?",
+   "ko": "내일? 내일 무슨 일 있는데?",
+   "note": "",
+   "tags": [],
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "morgen",
+     "Morgen",
+     "모르겐"
+    ],
+    [
+     "denn",
+     "denn",
+     "덴"
+    ],
+    [
+     "da",
+     "da",
+     "다"
+    ],
+    [
+     "los",
+     "los",
+     "로스"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "es": "Na, die Prüfung! Warum sonst sitzen wir denn hier?",
+   "rd": "나, 디 프뤼풍! 바룸 존스트 지첸 비어 덴 히어?",
+   "ko": "시험이지! 아니면 우리가 왜 여기 앉아 있겠어?",
+   "note": "",
+   "tags": [],
+   "emotion": "tsukkomi",
+   "lemmas": [
+    [
+     "Prüfung",
+     "Prüfung",
+     "프뤼풍"
+    ],
+    [
+     "Warum",
+     "warum",
+     "바룸"
+    ],
+    [
+     "sonst",
+     "sonst",
+     "존스트"
+    ],
+    [
+     "sitzen",
+     "sitzen",
+     "지첸"
+    ],
+    [
+     "denn",
+     "denn",
+     "덴"
+    ],
+    [
+     "hier",
+     "hier",
+     "히어"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "es": "{name}, die Prüfung ist erst nächste Woche. Schau mal in den Plan.",
+   "rd": "{name}, 디 프뤼풍 이스트 에어스트 네히스테 보헤. 샤우 말 인 덴 플란.",
+   "ko": "{name}, 시험은 다음 주에나 있어. 일정표 좀 봐.",
+   "note": "Schau mal in den Plan = 일정표 좀 봐",
+   "tags": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "Prüfung",
+     "Prüfung",
+     "프뤼풍"
+    ],
+    [
+     "erst",
+     "erst",
+     "에어스트"
+    ],
+    [
+     "nächste",
+     "nächst",
+     "네히스트"
+    ],
+    [
+     "Woche",
+     "Woche",
+     "보헤"
+    ],
+    [
+     "Schau",
+     "Schau",
+     "샤우"
+    ],
+    [
+     "mal",
+     "mal",
+     "말"
+    ],
+    [
+     "Plan",
+     "Plan",
+     "플란"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "es": "Im Ernst? Ich hab die komplette Nacht gelernt!",
+   "rd": "임 에언스트? 이히 합 디 콤플레테 나흐트 게레언트!",
+   "ko": "진짜야? 나 밤을 꼬박 새워 공부했는데!",
+   "note": "Im Ernst? = 진짜야?",
+   "tags": [],
+   "emotion": "shout",
+   "lemmas": [
+    [
+     "Ernst",
+     "Ernst",
+     "에언스트"
+    ],
+    [
+     "komplette",
+     "komplett",
+     "콤플레트"
+    ],
+    [
+     "Nacht",
+     "Nacht",
+     "나흐트"
+    ],
+    [
+     "gelernt",
+     "lernen",
+     "레어넨"
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "es": "Tja. Dann hast du jetzt halt einen Vorsprung von einer Woche.",
+   "rd": "탸. 단 하스트 두 예츠트 할트 아이넨 포어스프룽 폰 아이너 보헤.",
+   "ko": "뭐, 그럼 넌 이제 일주일 앞서가는 거네.",
+   "note": "",
+   "tags": [],
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "Dann",
+     "dann",
+     "단"
+    ],
+    [
+     "jetzt",
+     "jetzt",
+     "예츠트"
+    ],
+    [
+     "halt",
+     "halt",
+     "할트"
+    ],
+    [
+     "Vorsprung",
+     "Vorsprung",
+     ""
+    ],
+    [
+     "Woche",
+     "Woche",
+     "보헤"
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "es": "Und weshalb bist du dann schon seit acht Uhr da?",
+   "rd": "운트 베스할프 비스트 두 단 숀 자이트 아흐트 우어 다?",
+   "ko": "그럼 너는 왜 여덟 시부터 와 있는 건데?",
+   "note": "",
+   "tags": [],
+   "emotion": "tsukkomi",
+   "lemmas": [
+    [
+     "weshalb",
+     "weshalb",
+     ""
+    ],
+    [
+     "dann",
+     "dann",
+     "단"
+    ],
+    [
+     "schon",
+     "schon",
+     "숀"
+    ],
+    [
+     "Uhr",
+     "Uhr",
+     "우어"
+    ],
+    [
+     "da",
+     "da",
+     "다"
+    ]
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "es": "Ich lerne immer früh. Bleib einfach hier, wir lernen gemeinsam weiter.",
+   "rd": "이히 레어네 이머 프뤼. 블라이프 아인파흐 히어, 비어 레어넨 게마인잠 바이터.",
+   "ko": "난 원래 일찍 공부해. 그냥 여기 있어, 같이 계속 공부하자.",
+   "note": "",
+   "tags": [],
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "lerne",
+     "lernen",
+     "레어넨"
+    ],
+    [
+     "immer",
+     "immer",
+     "이머"
+    ],
+    [
+     "früh",
+     "früh",
+     "프뤼"
+    ],
+    [
+     "einfach",
+     "einfach",
+     "아인파흐"
+    ],
+    [
+     "hier",
+     "hier",
+     "히어"
+    ],
+    [
+     "lernen",
+     "lernen",
+     "레어넨"
+    ],
+    [
+     "gemeinsam",
+     "gemeinsam",
+     "게마인잠"
+    ],
+    [
+     "weiter",
+     "weiter",
+     "바이터"
+    ]
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "es": "Gute Entscheidung. Aber erst hole ich mir einen Kaffee, egal wie er schmeckt.",
+   "rd": "구테 엔트샤이둥. 아버 에어스트 호레 이히 미어 아이넨 카페, 에갈 비 에어 슈메크트.",
+   "ko": "좋은 결정이야. 근데 먼저 커피부터 가져올게, 맛이 어떻든.",
+   "note": "Gute Entscheidung = 좋은 결정이야",
+   "tags": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "Gute",
+     "gut",
+     "구트"
+    ],
+    [
+     "Entscheidung",
+     "Entscheidung",
+     "엔트샤이둥"
+    ],
+    [
+     "erst",
+     "erst",
+     "에어스트"
+    ],
+    [
+     "hole",
+     "hol",
+     "홀"
+    ],
+    [
+     "Kaffee",
+     "Kaffee",
+     "카페"
+    ],
+    [
+     "egal",
+     "egal",
+     "에갈"
+    ],
+    [
+     "schmeckt",
+     "schmecken",
+     "슈메켄"
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,629 @@
+{
+ "id": "l3_n02",
+ "region": "R3",
+ "island": "life",
+ "kind": "long",
+ "title": "요거트 통의 범인",
+ "emoji": "♻️",
+ "scene": "셰어하우스 부엌에서 Felix 가 분리수거 규칙을 알려 준다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Felix"
+ },
+ "genders": {
+  "B": "male"
+ },
+ "register": "casual",
+ "twist": 11,
+ "twist_type": "reveal",
+ "flags": [],
+ "purpose": [
+  "life"
+ ],
+ "domain": [
+  "life"
+ ],
+ "expressions": [
+  "Zum Beispiel",
+  "Moment mal",
+  "das war ich",
+  "Niemand ist perfekt"
+ ],
+ "expression_notes": [
+  {
+   "de": "Zum Beispiel",
+   "easy": "Ich zeige es an einer Sache",
+   "ko": "예를 들면"
+  },
+  {
+   "de": "Moment mal",
+   "easy": "Warte bitte kurz",
+   "ko": "잠깐만"
+  },
+  {
+   "de": "das war ich",
+   "easy": "Ich habe das gemacht",
+   "ko": "내가 그랬어"
+  },
+  {
+   "de": "Niemand ist perfekt",
+   "easy": "Jeder macht manchmal Fehler",
+   "ko": "완벽한 사람은 없어"
+  }
+ ],
+ "dictation": [
+  3,
+  12
+ ],
+ "level": "3 그래머2",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "es": "{name}, hast du kurz Zeit? Ich erklär dir mal, wie das mit dem Müll in der Küche läuft.",
+   "rd": "{name}, 하스트 두 쿠어츠 차이트? 이히 에어클레어 디어 말, 비 다스 미트 뎀 뮐 인 데어 퀴헤 로이프트.",
+   "ko": "{name}, 잠깐 시간 돼? 부엌 쓰레기를 어떻게 하는지 좀 설명해 줄게.",
+   "note": "",
+   "tags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "kurz",
+     "kurz",
+     "쿠어츠"
+    ],
+    [
+     "Zeit",
+     "Zeit",
+     "차이트"
+    ],
+    [
+     "erklär",
+     "erklären",
+     "에어클레렌"
+    ],
+    [
+     "mal",
+     "mal",
+     "말"
+    ],
+    [
+     "Müll",
+     "Müll",
+     "뮐"
+    ],
+    [
+     "Küche",
+     "Küche",
+     "퀴헤"
+    ],
+    [
+     "läuft",
+     "laufen",
+     "라우펜"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "es": "Klar. Man hat mir gesagt, dass du da sehr hart bist.",
+   "rd": "클라어. 만 하트 미어 게자크트, 다스 두 다 제어 하어트 비스트.",
+   "ko": "그럼. 너 그 부분은 아주 엄격하다고 들었어.",
+   "note": "",
+   "tags": [],
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "Klar",
+     "klar",
+     "클라어"
+    ],
+    [
+     "gesagt",
+     "sagen",
+     "자겐"
+    ],
+    [
+     "da",
+     "da",
+     "다"
+    ],
+    [
+     "sehr",
+     "sehr",
+     "제어"
+    ],
+    [
+     "hart",
+     "hart",
+     "하어트"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "es": "Nicht hart, nur gründlich. Zum Beispiel: Plastik kommt in Gelb, Papier in Blau.",
+   "rd": "니히트 하어트, 누어 그륀트리히. 춤 바이슈필: 플라스티크 콤트 인 겔프, 파피어 인 블라우.",
+   "ko": "엄격한 게 아니라 꼼꼼한 거야. 예를 들면 플라스틱은 노랑, 종이는 파랑에 넣어.",
+   "note": "Zum Beispiel = 예를 들면",
+   "tags": [],
+   "emotion": "stiff",
+   "lemmas": [
+    [
+     "hart",
+     "hart",
+     "하어트"
+    ],
+    [
+     "nur",
+     "nur",
+     "누어"
+    ],
+    [
+     "gründlich",
+     "gründlich",
+     ""
+    ],
+    [
+     "Beispiel",
+     "Beispiel",
+     "바이슈필"
+    ],
+    [
+     "Plastik",
+     "Plastik",
+     ""
+    ],
+    [
+     "kommt",
+     "kommen",
+     "코멘"
+    ],
+    [
+     "Papier",
+     "Papier",
+     "파피어"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "es": "Und das Glas hier? Kommt der Deckel mit rein oder nicht?",
+   "rd": "운트 다스 글라스 히어? 콤트 데어 데켈 미트 라인 오더 니히트?",
+   "ko": "그럼 이 유리병은? 뚜껑도 같이 넣어, 아니야?",
+   "note": "",
+   "tags": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "Glas",
+     "Glas",
+     "글라스"
+    ],
+    [
+     "hier",
+     "hier",
+     "히어"
+    ],
+    [
+     "Kommt",
+     "kommen",
+     "코멘"
+    ],
+    [
+     "Deckel",
+     "decken",
+     "데켄"
+    ],
+    [
+     "rein",
+     "rein",
+     "라인"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "es": "Ohne! Den Deckel drehst du ab und wirfst ihn in den gelben Sack.",
+   "rd": "오네! 덴 데켈 드레스트 두 압 운트 비어프스트 인 인 덴 겔벤 자크.",
+   "ko": "빼고! 뚜껑은 돌려서 빼고 노란 봉투에 버려.",
+   "note": "",
+   "tags": [],
+   "emotion": "stiff",
+   "lemmas": [
+    [
+     "Deckel",
+     "decken",
+     "데켄"
+    ],
+    [
+     "drehst",
+     "drehen",
+     "드레엔"
+    ],
+    [
+     "wirfst",
+     "wir",
+     "비어"
+    ],
+    [
+     "gelben",
+     "gelb",
+     "겔프"
+    ],
+    [
+     "Sack",
+     "Sack",
+     "자크"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "es": "Alles klar. Und wo kommt der Biomüll hin?",
+   "rd": "알레스 클라어. 운트 보 콤트 데어 비오뮐 힌?",
+   "ko": "알았어. 그럼 음식물 쓰레기는 어디에 버려?",
+   "note": "",
+   "tags": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "klar",
+     "klar",
+     "클라어"
+    ],
+    [
+     "wo",
+     "wo",
+     "보"
+    ],
+    [
+     "kommt",
+     "kommen",
+     "코멘"
+    ],
+    [
+     "Biomüll",
+     "Biomüll",
+     ""
+    ],
+    [
+     "hin",
+     "hin",
+     "힌"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "es": "Der gehört in den braunen Eimer. Aber bitte keine Plastiktüten, das ist echt wichtig.",
+   "rd": "데어 게회어트 인 덴 브라우넨 아이머. 아버 비테 카이네 플라스티크튀텐, 다스 이스트 에히트 비히티히.",
+   "ko": "그건 갈색 통에 넣어. 근데 비닐봉지는 안 돼, 그게 진짜 중요해.",
+   "note": "",
+   "tags": [],
+   "emotion": "stiff",
+   "lemmas": [
+    [
+     "gehört",
+     "gehören",
+     "게회렌"
+    ],
+    [
+     "braunen",
+     "braun",
+     "브라운"
+    ],
+    [
+     "Eimer",
+     "Ei",
+     "아이"
+    ],
+    [
+     "bitte",
+     "bitte",
+     "비테"
+    ],
+    [
+     "Plastiktüten",
+     "Plastiktüt",
+     ""
+    ],
+    [
+     "echt",
+     "echt",
+     "에히트"
+    ],
+    [
+     "wichtig",
+     "wichtig",
+     "비히티히"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "es": "Moment mal. Warum liegt denn ein Joghurtbecher im Papiermüll?",
+   "rd": "모멘트 말. 바룸 리크트 덴 아인 요구어트베허 임 파피어뮐?",
+   "ko": "잠깐만. 왜 요거트 통이 종이 쓰레기에 들어 있어?",
+   "note": "Moment mal = 잠깐만",
+   "tags": [],
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "Moment",
+     "Moment",
+     "모멘트"
+    ],
+    [
+     "mal",
+     "mal",
+     "말"
+    ],
+    [
+     "Warum",
+     "warum",
+     "바룸"
+    ],
+    [
+     "liegt",
+     "liegen",
+     "리겐"
+    ],
+    [
+     "denn",
+     "denn",
+     "덴"
+    ],
+    [
+     "Joghurtbecher",
+     "Joghurtbecher",
+     ""
+    ],
+    [
+     "Papiermüll",
+     "Papiermüll",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "es": "Zeig her! Das war sicher … oh je.",
+   "rd": "차이히 헤어! 다스 바어 지허 … 오 예.",
+   "ko": "이리 줘 봐! 그건 분명히… 아, 이런.",
+   "note": "",
+   "tags": [],
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "Zeig",
+     "zeig",
+     "차이히"
+    ],
+    [
+     "her",
+     "her",
+     "헤어"
+    ],
+    [
+     "sicher",
+     "sicher",
+     "지허"
+    ],
+    [
+     "je",
+     "je",
+     "예"
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "es": "Erdbeerjoghurt. Den mag hier doch nur einer, richtig?",
+   "rd": "에어트베어요구어트. 덴 마크 히어 도흐 누어 아이너, 리히티히?",
+   "ko": "딸기 요거트네. 이거 좋아하는 사람 여기 한 명뿐이잖아, 맞지?",
+   "note": "",
+   "tags": [],
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "hier",
+     "hier",
+     "히어"
+    ],
+    [
+     "doch",
+     "doch",
+     "도흐"
+    ],
+    [
+     "nur",
+     "nur",
+     "누어"
+    ],
+    [
+     "richtig",
+     "richtig",
+     "리히티히"
+    ]
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "es": "Na gut, das war ich. Wie dumm, ich war gestern einfach total müde.",
+   "rd": "나 구트, 다스 바어 이히. 비 둠, 이히 바어 게스턴 아인파흐 토탈 뮈데.",
+   "ko": "그래, 내가 그랬어. 바보 같이, 어제 그냥 완전 피곤했어.",
+   "note": "das war ich = 내가 그랬어",
+   "tags": [],
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "gut",
+     "gut",
+     "구트"
+    ],
+    [
+     "Wie",
+     "wie",
+     "비"
+    ],
+    [
+     "dumm",
+     "dumm",
+     "둠"
+    ],
+    [
+     "gestern",
+     "gestern",
+     "게스턴"
+    ],
+    [
+     "einfach",
+     "einfach",
+     "아인파흐"
+    ],
+    [
+     "total",
+     "total",
+     "토탈"
+    ],
+    [
+     "müde",
+     "müde",
+     "뮈데"
+    ]
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "es": "Kein Problem, ich bin dir nicht böse. Niemand ist perfekt.",
+   "rd": "카인 프로블렘, 이히 빈 디어 니히트 뵈제. 니만트 이스트 페어펙트.",
+   "ko": "괜찮아, 화 안 났어. 완벽한 사람은 없잖아.",
+   "note": "Niemand ist perfekt = 완벽한 사람은 없어",
+   "tags": [],
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "Problem",
+     "Problem",
+     "프로블렘"
+    ],
+    [
+     "böse",
+     "böse",
+     "뵈제"
+    ],
+    [
+     "perfekt",
+     "perfekt",
+     "페어펙트"
+    ]
+   ]
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "es": "Das passiert mir jedenfalls nie wieder. Interessiert dich der Rest überhaupt noch?",
+   "rd": "다스 파시어트 미어 예덴팔스 니 비더. 인테레시어트 디히 데어 레스트 위버하우프트 노흐?",
+   "ko": "어쨌든 다시는 안 그럴게. 나머지 설명, 아직 궁금하긴 해?",
+   "note": "",
+   "tags": [],
+   "emotion": "shy",
+   "lemmas": [
+    [
+     "passiert",
+     "passieren",
+     "파시렌"
+    ],
+    [
+     "jedenfalls",
+     "jedenfalls",
+     "예덴팔스"
+    ],
+    [
+     "nie",
+     "nie",
+     "니"
+    ],
+    [
+     "wieder",
+     "wieder",
+     "비더"
+    ],
+    [
+     "Interessiert",
+     "interessiert",
+     "인테레시어트"
+    ],
+    [
+     "dich",
+     "dich",
+     "디히"
+    ],
+    [
+     "Rest",
+     "Rest",
+     "레스트"
+    ],
+    [
+     "überhaupt",
+     "überhaupt",
+     "위버하우프트"
+    ],
+    [
+     "noch",
+     "noch",
+     "노흐"
+    ]
+   ]
+  },
+  {
+   "num": 14,
+   "speaker": "A",
+   "es": "Klar. Jetzt hör ich dir erst recht zu, Herr Müllprofi.",
+   "rd": "클라어. 예츠트 회어 이히 디어 에어스트 레히트 추, 헤어 뮐프로피.",
+   "ko": "그럼. 이제 오히려 더 열심히 들을게, 쓰레기 박사님.",
+   "note": "",
+   "tags": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "Klar",
+     "klar",
+     "클라어"
+    ],
+    [
+     "Jetzt",
+     "jetzt",
+     "예츠트"
+    ],
+    [
+     "erst",
+     "erst",
+     "에어스트"
+    ],
+    [
+     "recht",
+     "Recht",
+     "레히트"
+    ],
+    [
+     "Herr",
+     "Herr",
+     "헤어"
+    ]
+   ]
+  }
+ ]
+}

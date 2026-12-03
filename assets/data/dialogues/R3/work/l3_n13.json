@@ -1,0 +1,485 @@
+{
+ "id": "l3_n13",
+ "region": "R3",
+ "island": "work",
+ "kind": "long",
+ "title": "첫 손님",
+ "emoji": "☕",
+ "scene": "Mia 가 일하는 카페에서 처음으로 주문을 받아 보기 직전이다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Mia"
+ },
+ "genders": {
+  "B": "female"
+ },
+ "register": "casual",
+ "twist": 8,
+ "twist_type": "reveal",
+ "flags": [],
+ "purpose": [
+  "work"
+ ],
+ "domain": [
+  "work"
+ ],
+ "expressions": [
+  "Was, wenn",
+  "Dann fragst du einfach nach",
+  "Ich bleibe in deiner Nähe",
+  "wie immer"
+ ],
+ "expression_notes": [
+  {
+   "de": "Was, wenn",
+   "easy": "Was passiert, wenn",
+   "ko": "~하면 어떡해?"
+  },
+  {
+   "de": "Dann fragst du einfach nach",
+   "easy": "Bitte die Person, es noch einmal zu sagen",
+   "ko": "그럼 그냥 다시 물어봐"
+  },
+  {
+   "de": "Ich bleibe in deiner Nähe",
+   "easy": "Ich bin nicht weit weg von dir",
+   "ko": "내가 근처에 있을게"
+  },
+  {
+   "de": "wie immer",
+   "easy": "so wie jedes Mal",
+   "ko": "늘 그렇듯이"
+  }
+ ],
+ "dictation": [
+  5,
+  12
+ ],
+ "level": "3 그래머2",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "es": "Hey {name}, bist du bereit? Gleich nimmst du deine erste Bestellung auf.",
+   "rd": "헤이 {name}, 비스트 두 베라이트? 글라이히 님스트 두 다이네 에어스테 베스텔룽 아우프.",
+   "ko": "야 {name}, 준비됐어? 곧 네 첫 주문을 받는 거야.",
+   "note": "",
+   "tags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "bereit",
+     "bereit",
+     "베라이트"
+    ],
+    [
+     "Gleich",
+     "gleich",
+     "글라이히"
+    ],
+    [
+     "nimmst",
+     "nimmst",
+     "님스트"
+    ],
+    [
+     "erste",
+     "erste",
+     "에어스테"
+    ],
+    [
+     "Bestellung",
+     "bestellen",
+     "베슈텔렌"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "es": "Ich bin wahnsinnig nervös. Was, wenn ich alles falsch verstehe?",
+   "rd": "이히 빈 반진니히 네어뵈스. 바스, 벤 이히 알레스 팔슈 페어스테?",
+   "ko": "나 미치게 떨려. 다 잘못 알아들으면 어떡해?",
+   "note": "Was, wenn = ~하면 어떡해?",
+   "tags": [],
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "wahnsinnig",
+     "wahnsinnig",
+     "반진니히"
+    ],
+    [
+     "nervös",
+     "nervös",
+     "네어뵈스"
+    ],
+    [
+     "falsch",
+     "falsch",
+     "팔슈"
+    ],
+    [
+     "verstehe",
+     "verstehen",
+     "페어슈테엔"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "es": "Solange du lächelst, ist alles gut. Manche Gäste merken das gar nicht.",
+   "rd": "졸랑에 두 레헬스트, 이스트 알레스 구트. 만헤 게스테 메어켄 다스 가어 니히트.",
+   "ko": "웃고만 있으면 다 괜찮아. 어떤 손님들은 눈치도 못 채.",
+   "note": "",
+   "tags": [],
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "lächelst",
+     "lächelen",
+     ""
+    ],
+    [
+     "gut",
+     "gut",
+     "구트"
+    ],
+    [
+     "Gäste",
+     "Gast",
+     "가스트"
+    ],
+    [
+     "merken",
+     "merken",
+     "메어켄"
+    ],
+    [
+     "gar",
+     "gar",
+     "가어"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "es": "Und wenn jemand ganz schnell spricht?",
+   "rd": "운트 벤 예만트 간츠 슈넬 슈프리히트?",
+   "ko": "누가 엄청 빨리 말하면?",
+   "note": "",
+   "tags": [],
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "ganz",
+     "ganz",
+     "간츠"
+    ],
+    [
+     "schnell",
+     "schnell",
+     "슈넬"
+    ],
+    [
+     "spricht",
+     "sprechen",
+     "슈프레헨"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "es": "Dann fragst du einfach nach. Ich bleibe in deiner Nähe.",
+   "rd": "단 프라크스트 두 아인파흐 나흐. 이히 블라이베 인 다이너 네에.",
+   "ko": "그럼 그냥 다시 물어봐. 내가 근처에 있을게.",
+   "note": "Dann fragst du einfach nach = 그럼 그냥 다시 물어봐 · Ich bleibe in deiner Nähe = 내가 근처에 있을게",
+   "tags": [],
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "Dann",
+     "dann",
+     "단"
+    ],
+    [
+     "fragst",
+     "fragen",
+     "프라겐"
+    ],
+    [
+     "einfach",
+     "einfach",
+     "아인파흐"
+    ],
+    [
+     "bleibe",
+     "bleiben",
+     "블라이벤"
+    ],
+    [
+     "Nähe",
+     "Nähe",
+     "네에"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "es": "Okay. Oh Himmel, da setzt sich schon jemand an Tisch sieben!",
+   "rd": "오케이. 오 힘멜, 다 제츠트 지히 숀 예만트 안 티슈 지벤!",
+   "ko": "알았어. 맙소사, 벌써 누가 칠 번 테이블에 앉아!",
+   "note": "",
+   "tags": [],
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "Okay",
+     "Okay",
+     "오케이"
+    ],
+    [
+     "Himmel",
+     "Himmel",
+     "힘멜"
+    ],
+    [
+     "da",
+     "da",
+     "다"
+    ],
+    [
+     "setzt",
+     "setzen",
+     "제첸"
+    ],
+    [
+     "schon",
+     "schon",
+     "숀"
+    ],
+    [
+     "Tisch",
+     "Tisch",
+     "티슈"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "es": "Schau doch mal genau hin. Den kennst du.",
+   "rd": "샤우 도흐 말 게나우 힌. 덴 켄스트 두.",
+   "ko": "잘 좀 봐 봐. 네가 아는 사람이야.",
+   "note": "",
+   "tags": [],
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "Schau",
+     "Schau",
+     "샤우"
+    ],
+    [
+     "doch",
+     "doch",
+     "도흐"
+    ],
+    [
+     "mal",
+     "mal",
+     "말"
+    ],
+    [
+     "genau",
+     "genau",
+     "게나우"
+    ],
+    [
+     "hin",
+     "hin",
+     "힌"
+    ],
+    [
+     "kennst",
+     "kennen",
+     "케넨"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "es": "Das ist ja Jonas! Hast du ihm etwa Bescheid gesagt?",
+   "rd": "다스 이스트 야 요나스! 하스트 두 임 에트바 베샤이트 게자크트?",
+   "ko": "요나스잖아! 설마 네가 알려 준 거야?",
+   "note": "",
+   "tags": [],
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "ja",
+     "ja",
+     "야"
+    ],
+    [
+     "Hast",
+     "hast",
+     "하스트"
+    ],
+    [
+     "etwa",
+     "etwa",
+     "에트바"
+    ],
+    [
+     "Bescheid",
+     "Bescheid",
+     "베샤이트"
+    ],
+    [
+     "gesagt",
+     "sagen",
+     "자겐"
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "es": "Vielleicht. Er wollte unbedingt dein erster Gast sein.",
+   "rd": "필라이히트. 에어 볼테 운베딩트 다인 에어스터 가스트 자인.",
+   "ko": "아마도. 꼭 네 첫 손님이 되고 싶대.",
+   "note": "",
+   "tags": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "Vielleicht",
+     "vielleicht",
+     "필라이히트"
+    ],
+    [
+     "unbedingt",
+     "unbedingt",
+     "운베딩트"
+    ],
+    [
+     "erster",
+     "erste",
+     "에어스테"
+    ],
+    [
+     "Gast",
+     "Gast",
+     "가스트"
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "es": "Wie süß. Und ich weiß sogar schon, was er nimmt.",
+   "rd": "비 쥐스. 운트 이히 바이스 조가어 숀, 바스 에어 님트.",
+   "ko": "귀엽네. 게다가 난 걔가 뭘 시킬지도 벌써 알아.",
+   "note": "",
+   "tags": [],
+   "emotion": "shy",
+   "lemmas": [
+    [
+     "Wie",
+     "wie",
+     "비"
+    ],
+    [
+     "süß",
+     "süß",
+     "쥐스"
+    ],
+    [
+     "weiß",
+     "wissen",
+     "비센"
+    ],
+    [
+     "sogar",
+     "sogar",
+     "조가어"
+    ],
+    [
+     "schon",
+     "schon",
+     "숀"
+    ],
+    [
+     "nimmt",
+     "nehmen",
+     "네멘"
+    ]
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "es": "Na, was denn?",
+   "rd": "나, 바스 덴?",
+   "ko": "그래, 뭔데?",
+   "note": "",
+   "tags": [],
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "denn",
+     "denn",
+     "덴"
+    ]
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "es": "Eine Brezel und ein Glas Apfelschorle, wie immer. Ich geh dann mal!",
+   "rd": "아이네 브레첼 운트 아인 글라스 아펠쇼어레, 비 이머. 이히 게 단 말!",
+   "ko": "브레첼 하나랑 사과 탄산 주스 한 잔, 늘 그렇듯이. 그럼 나 간다!",
+   "note": "wie immer = 늘 그렇듯이",
+   "tags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "Brezel",
+     "Brezel",
+     ""
+    ],
+    [
+     "Glas",
+     "Glas",
+     "글라스"
+    ],
+    [
+     "immer",
+     "immer",
+     "이머"
+    ],
+    [
+     "geh",
+     "geh",
+     "게"
+    ],
+    [
+     "dann",
+     "dann",
+     "단"
+    ],
+    [
+     "mal",
+     "mal",
+     "말"
+    ]
+   ]
+  }
+ ]
+}

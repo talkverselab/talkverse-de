@@ -1,0 +1,560 @@
+{
+ "id": "l3_n11",
+ "region": "R3",
+ "island": "friends",
+ "kind": "long",
+ "title": "바람 빠진 바퀴",
+ "emoji": "🚲",
+ "scene": "문 닫힌 자전거 가게 앞, Lena 의 자전거 바퀴에 바람이 빠졌다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Lena"
+ },
+ "genders": {
+  "B": "female"
+ },
+ "register": "casual",
+ "twist": 10,
+ "twist_type": "reveal",
+ "flags": [],
+ "purpose": [
+  "friends"
+ ],
+ "domain": [
+  "friends"
+ ],
+ "expressions": [
+  "So ein Mist!",
+  "Lass mich kurz nachdenken",
+  "Echt jetzt?",
+  "das ging ja schnell",
+  "Gern geschehen"
+ ],
+ "expression_notes": [
+  {
+   "de": "So ein Mist!",
+   "easy": "Das ist sehr ärgerlich.",
+   "ko": "아, 진짜 짜증 나!"
+  },
+  {
+   "de": "Lass mich kurz nachdenken",
+   "easy": "Ich brauche einen Moment zum Überlegen",
+   "ko": "잠깐 생각 좀 해 볼게"
+  },
+  {
+   "de": "Echt jetzt?",
+   "easy": "Ist das wirklich wahr?",
+   "ko": "진짜?"
+  },
+  {
+   "de": "das ging ja schnell",
+   "easy": "Das war in kurzer Zeit fertig",
+   "ko": "금방 됐네"
+  },
+  {
+   "de": "Gern geschehen",
+   "easy": "Bitte, das habe ich gern gemacht",
+   "ko": "천만에"
+  }
+ ],
+ "dictation": [
+  6,
+  14
+ ],
+ "level": "3 그래머2",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "es": "So ein Mist! Der Laden hat zu, und mein Reifen ist platt.",
+   "rd": "조 아인 미스트! 데어 라덴 하트 추, 운트 마인 라이펜 이스트 플라트.",
+   "ko": "아, 진짜! 가게는 닫았고 내 바퀴는 바람이 빠졌어.",
+   "note": "So ein Mist! = 아, 진짜 짜증 나!",
+   "tags": [],
+   "emotion": "annoyed",
+   "lemmas": [
+    [
+     "So",
+     "so",
+     "조"
+    ],
+    [
+     "Mist",
+     "Mist",
+     "미스트"
+    ],
+    [
+     "Laden",
+     "Laden",
+     "라덴"
+    ],
+    [
+     "hat",
+     "haben",
+     "하벤"
+    ],
+    [
+     "Reifen",
+     "Reifen",
+     "라이펜"
+    ],
+    [
+     "platt",
+     "platt",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "es": "Oh nein. Was ist denn passiert?",
+   "rd": "오 나인. 바스 이스트 덴 파시어트?",
+   "ko": "저런. 무슨 일이 있었는데?",
+   "note": "",
+   "tags": [],
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "denn",
+     "denn",
+     "덴"
+    ],
+    [
+     "passiert",
+     "passieren",
+     "파시렌"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "es": "Ich hab nicht aufgepasst und bin über Glas gefahren.",
+   "rd": "이히 합 니히트 아우프게파스트 운트 빈 위버 글라스 게파렌.",
+   "ko": "조심을 안 해서 유리 조각 위로 지나갔어.",
+   "note": "",
+   "tags": [],
+   "emotion": "annoyed",
+   "lemmas": [
+    [
+     "aufgepasst",
+     "aufpassen",
+     "아우프파센"
+    ],
+    [
+     "Glas",
+     "Glas",
+     "글라스"
+    ],
+    [
+     "gefahren",
+     "fahren",
+     "파렌"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "es": "Im Fenster hängt ein Zettel: Heute geschlossen.",
+   "rd": "임 펜스터 헹트 아인 체텔: 호이테 게슐로센.",
+   "ko": "창문에 쪽지가 붙어 있네. 오늘 휴무래.",
+   "note": "",
+   "tags": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "Fenster",
+     "Fenster",
+     "펜스터"
+    ],
+    [
+     "hängt",
+     "hängen",
+     "헹엔"
+    ],
+    [
+     "Zettel",
+     "Zettel",
+     "체텔"
+    ],
+    [
+     "Heute",
+     "heute",
+     "호이테"
+    ],
+    [
+     "geschlossen",
+     "schließen",
+     "슐리센"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "es": "Na super. Und ich hab in zwanzig Minuten Dienst in der Bibliothek.",
+   "rd": "나 주퍼. 운트 이히 합 인 츠반치히 미누텐 딘스트 인 데어 비블리오테크.",
+   "ko": "잘됐네, 진짜. 나 이십 분 뒤에 도서관 근무인데.",
+   "note": "",
+   "tags": [],
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "super",
+     "super",
+     "주퍼"
+    ],
+    [
+     "Minuten",
+     "Minute",
+     "미누테"
+    ],
+    [
+     "Dienst",
+     "Dienst",
+     "딘스트"
+    ],
+    [
+     "Bibliothek",
+     "Bibliothek",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "es": "Lass mich kurz nachdenken. Hast du Flickzeug dabei?",
+   "rd": "라스 미히 쿠어츠 나흐뎅켄. 하스트 두 플리크초이크 다바이?",
+   "ko": "잠깐 생각 좀 해 볼게. 펑크 수리 도구 갖고 있어?",
+   "note": "Lass mich kurz nachdenken = 잠깐 생각 좀 해 볼게",
+   "tags": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "kurz",
+     "kurz",
+     "쿠어츠"
+    ],
+    [
+     "nachdenken",
+     "nachdenken",
+     "나흐뎅켄"
+    ],
+    [
+     "Flickzeug",
+     "Flickzeug",
+     ""
+    ],
+    [
+     "dabei",
+     "dabei",
+     "다바이"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "es": "Ja, in der Tasche. Aber ich hab das Zeug noch nie benutzt.",
+   "rd": "야, 인 데어 타셰. 아버 이히 합 다스 초이크 노흐 니 베누츠트.",
+   "ko": "응, 가방에 있어. 근데 그거 한 번도 써 본 적 없어.",
+   "note": "",
+   "tags": [],
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "Tasche",
+     "Tasche",
+     "타셰"
+    ],
+    [
+     "Zeug",
+     "Zeug",
+     "초이크"
+    ],
+    [
+     "noch",
+     "noch",
+     "노흐"
+    ],
+    [
+     "nie",
+     "nie",
+     "니"
+    ],
+    [
+     "benutzt",
+     "benutzen",
+     "베누첸"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "es": "Du? Du fährst doch jeden Tag Fahrrad!",
+   "rd": "두? 두 페어스트 도흐 예덴 탁 파라트!",
+   "ko": "네가? 너 매일 자전거 타잖아!",
+   "note": "",
+   "tags": [],
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "fährst",
+     "fährst",
+     "페어스트"
+    ],
+    [
+     "doch",
+     "doch",
+     "도흐"
+    ],
+    [
+     "Tag",
+     "Tag",
+     "탁"
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "es": "Sorry, sonst macht das immer mein Bruder.",
+   "rd": "소리, 존스트 마흐트 다스 이머 마인 브루더.",
+   "ko": "미안, 보통은 항상 우리 오빠가 해 줘.",
+   "note": "",
+   "tags": [],
+   "emotion": "shy",
+   "lemmas": [
+    [
+     "sonst",
+     "sonst",
+     "존스트"
+    ],
+    [
+     "macht",
+     "machen",
+     "마헨"
+    ],
+    [
+     "immer",
+     "immer",
+     "이머"
+    ],
+    [
+     "Bruder",
+     "Bruder",
+     "브루더"
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "es": "Dann hol es mal raus. Ich hab das früher oft gemacht.",
+   "rd": "단 홀 에스 말 라우스. 이히 합 다스 프뤼어 오프트 게마흐트.",
+   "ko": "그럼 꺼내 봐. 나 예전에 그거 자주 했어.",
+   "note": "",
+   "tags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "Dann",
+     "dann",
+     "단"
+    ],
+    [
+     "hol",
+     "hol",
+     "홀"
+    ],
+    [
+     "mal",
+     "mal",
+     "말"
+    ],
+    [
+     "raus",
+     "raus",
+     "라우스"
+    ],
+    [
+     "früher",
+     "früh",
+     "프뤼"
+    ],
+    [
+     "oft",
+     "oft",
+     "오프트"
+    ],
+    [
+     "gemacht",
+     "machen",
+     "마헨"
+    ]
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "es": "Echt jetzt? Du kannst Reifen flicken?",
+   "rd": "에히트 예츠트? 두 칸스트 라이펜 플리켄?",
+   "ko": "진짜? 너 펑크 때울 줄 알아?",
+   "note": "Echt jetzt? = 진짜?",
+   "tags": [],
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "Echt",
+     "echt",
+     "에히트"
+    ],
+    [
+     "jetzt",
+     "jetzt",
+     "예츠트"
+    ],
+    [
+     "kannst",
+     "kannstn",
+     "칸스튼"
+    ],
+    [
+     "Reifen",
+     "Reifen",
+     "라이펜"
+    ],
+    [
+     "flicken",
+     "flicken",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "es": "Klar. Stell das Rad neben den Baum und halt es fest.",
+   "rd": "클라어. 슈텔 다스 라트 네벤 덴 바움 운트 할트 에스 페스트.",
+   "ko": "그럼. 자전거를 나무 옆에 세우고 꽉 잡아.",
+   "note": "",
+   "tags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "Klar",
+     "klar",
+     "클라어"
+    ],
+    [
+     "Stell",
+     "stell",
+     "슈텔"
+    ],
+    [
+     "Rad",
+     "Rad",
+     "라트"
+    ],
+    [
+     "Baum",
+     "Baum",
+     "바움"
+    ],
+    [
+     "halt",
+     "halt",
+     "할트"
+    ],
+    [
+     "fest",
+     "fest",
+     "페스트"
+    ]
+   ]
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "es": "Wow, das ging ja schnell. Ich bin echt beeindruckt.",
+   "rd": "와우, 다스 깅 야 슈넬. 이히 빈 에히트 베아인드루크트.",
+   "ko": "와, 진짜 금방 했네. 나 정말 감탄했어.",
+   "note": "das ging ja schnell = 금방 됐네",
+   "tags": [],
+   "emotion": "excited",
+   "lemmas": [
+    [
+     "ging",
+     "gehen",
+     "게엔"
+    ],
+    [
+     "ja",
+     "ja",
+     "야"
+    ],
+    [
+     "schnell",
+     "schnell",
+     "슈넬"
+    ],
+    [
+     "echt",
+     "echt",
+     "에히트"
+    ],
+    [
+     "beeindruckt",
+     "beeindrucken",
+     "베아인드루켄"
+    ]
+   ]
+  },
+  {
+   "num": 14,
+   "speaker": "A",
+   "es": "Gern geschehen. Dafür bringst du mir morgen einen Kaffee mit.",
+   "rd": "게언 게셰엔. 다퓌어 브링스트 두 미어 모르겐 아이넨 카페 미트.",
+   "ko": "천만에. 대신 내일 나한테 커피 한 잔 사 와.",
+   "note": "Gern geschehen = 천만에",
+   "tags": [],
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "Gern",
+     "gern",
+     "게언"
+    ],
+    [
+     "geschehen",
+     "geschehen",
+     "게셰엔"
+    ],
+    [
+     "Dafür",
+     "dafür",
+     "다퓌어"
+    ],
+    [
+     "bringst",
+     "bringen",
+     "브링엔"
+    ],
+    [
+     "morgen",
+     "Morgen",
+     "모르겐"
+    ],
+    [
+     "Kaffee",
+     "Kaffee",
+     "카페"
+    ]
+   ]
+  }
+ ]
+}

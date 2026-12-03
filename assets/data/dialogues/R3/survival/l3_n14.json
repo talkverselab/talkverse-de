@@ -1,0 +1,595 @@
+{
+ "id": "l3_n14",
+ "region": "R3",
+ "island": "survival",
+ "kind": "long",
+ "title": "그 낱말이 뭐더라",
+ "emoji": "🩺",
+ "scene": "병원 진료실에서 아픈 곳의 이름을 몰라 몸짓으로 설명한다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Ärztin"
+ },
+ "genders": {
+  "B": "female"
+ },
+ "register": "polite",
+ "twist": 7,
+ "twist_type": "slip",
+ "flags": [],
+ "purpose": [
+  "survival"
+ ],
+ "domain": [
+  "survival"
+ ],
+ "expressions": [
+  "Was führt Sie zu mir?",
+  "ich kenne das Wort nicht",
+  "Tut es weh, wenn ich hier drücke?",
+  "Auf den ersten Blick",
+  "Zum Glück!"
+ ],
+ "expression_notes": [
+  {
+   "de": "Was führt Sie zu mir?",
+   "easy": "Warum kommen Sie heute zu mir?",
+   "ko": "어디가 불편해서 오셨어요?"
+  },
+  {
+   "de": "ich kenne das Wort nicht",
+   "easy": "Ich weiß nicht, wie das heißt",
+   "ko": "그 낱말을 모르겠어요"
+  },
+  {
+   "de": "Tut es weh, wenn ich hier drücke?",
+   "easy": "Haben Sie Schmerzen, wenn ich hier fest anfasse?",
+   "ko": "여기 누르면 아파요?"
+  },
+  {
+   "de": "Auf den ersten Blick",
+   "easy": "wenn man es nur kurz ansieht",
+   "ko": "얼핏 봐서는"
+  },
+  {
+   "de": "Zum Glück!",
+   "easy": "Wie gut, da bin ich froh.",
+   "ko": "다행이다!"
+  }
+ ],
+ "dictation": [
+  4,
+  11
+ ],
+ "level": "3 그래머2",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "es": "Guten Tag. Was führt Sie zu mir?",
+   "rd": "구텐 탁. 바스 퓌어트 지 추 미어?",
+   "ko": "안녕하세요. 어디가 불편해서 오셨어요?",
+   "note": "Was führt Sie zu mir? = 어디가 불편해서 오셨어요?",
+   "tags": [],
+   "emotion": "polite",
+   "lemmas": [
+    [
+     "Guten",
+     "gut",
+     "구트"
+    ],
+    [
+     "Tag",
+     "Tag",
+     "탁"
+    ],
+    [
+     "führt",
+     "führen",
+     "퓌렌"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "es": "Guten Tag, Frau Doktor. Ich habe seit gestern Schmerzen, hier.",
+   "rd": "구텐 탁, 프라우 독토어. 이히 하베 자이트 게스턴 슈메어첸, 히어.",
+   "ko": "안녕하세요, 선생님. 어제부터 여기가 아파요.",
+   "note": "",
+   "tags": [],
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "Guten",
+     "gut",
+     "구트"
+    ],
+    [
+     "Tag",
+     "Tag",
+     "탁"
+    ],
+    [
+     "Frau",
+     "Frau",
+     "프라우"
+    ],
+    [
+     "gestern",
+     "gestern",
+     "게스턴"
+    ],
+    [
+     "Schmerzen",
+     "Schmerz",
+     "슈메어츠"
+    ],
+    [
+     "hier",
+     "hier",
+     "히어"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "es": "Am Arm? Zeigen Sie bitte mit dem Finger genau auf den Punkt.",
+   "rd": "암 아엄? 차이겐 지 비테 미트 뎀 핑어 게나우 아우프 덴 풍크트.",
+   "ko": "팔이요? 손가락으로 그 지점을 정확히 짚어 보세요.",
+   "note": "",
+   "tags": [],
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "Arm",
+     "Arm",
+     "아엄"
+    ],
+    [
+     "Zeigen",
+     "zeigen",
+     "차이겐"
+    ],
+    [
+     "bitte",
+     "bitte",
+     "비테"
+    ],
+    [
+     "Finger",
+     "Finger",
+     "핑어"
+    ],
+    [
+     "genau",
+     "genau",
+     "게나우"
+    ],
+    [
+     "Punkt",
+     "Punkt",
+     "풍크트"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "es": "Nicht direkt am Arm. Hier, wo man ihn beugt, ich kenne das Wort nicht.",
+   "rd": "니히트 디렉트 암 아엄. 히어, 보 만 인 보이크트, 이히 케네 다스 보어트 니히트.",
+   "ko": "딱 팔은 아니고요. 여기, 팔을 굽히는 데요, 낱말을 모르겠어요.",
+   "note": "ich kenne das Wort nicht = 그 낱말을 모르겠어요",
+   "tags": [],
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "direkt",
+     "direkt",
+     "디렉트"
+    ],
+    [
+     "Arm",
+     "Arm",
+     "아엄"
+    ],
+    [
+     "Hier",
+     "hier",
+     "히어"
+    ],
+    [
+     "beugt",
+     "be",
+     "베"
+    ],
+    [
+     "kenne",
+     "kennen",
+     "케넨"
+    ],
+    [
+     "Wort",
+     "Wort",
+     "보어트"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "es": "Meinen Sie das Handgelenk?",
+   "rd": "마이넨 지 다스 한트게렌크?",
+   "ko": "손목 말씀이세요?",
+   "note": "",
+   "tags": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "Meinen",
+     "meinen",
+     "마이넨"
+    ],
+    [
+     "Handgelenk",
+     "Handgelenk",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "es": "Nein, höher. Das Ding in der Mitte, das beim Tennis wehtut.",
+   "rd": "나인, 회어. 다스 딩 인 데어 미테, 다스 바임 테니스 베투트.",
+   "ko": "아니요, 더 위요. 가운데 있는 거, 테니스 칠 때 아픈 데요.",
+   "note": "",
+   "tags": [],
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "höher",
+     "hoch",
+     "호흐"
+    ],
+    [
+     "Ding",
+     "Ding",
+     "딩"
+    ],
+    [
+     "Mitte",
+     "Mitte",
+     "미테"
+    ],
+    [
+     "Tennis",
+     "Tennis",
+     ""
+    ],
+    [
+     "wehtut",
+     "wehtun",
+     "베툰"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "es": "Ach, der Ellbogen! Das haben Sie wunderbar erklärt.",
+   "rd": "아흐, 데어 엘보겐! 다스 하벤 지 분더바어 에어클레어트.",
+   "ko": "아, 팔꿈치요! 아주 훌륭하게 설명하셨어요.",
+   "note": "",
+   "tags": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "Ellbogen",
+     "Ellbogen",
+     ""
+    ],
+    [
+     "wunderbar",
+     "wunderbar",
+     "분더바어"
+    ],
+    [
+     "erklärt",
+     "erklären",
+     "에어클레렌"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "es": "Ellbogen, genau! Das Wort vergesse ich jetzt nie mehr.",
+   "rd": "엘보겐, 게나우! 다스 보어트 페어게세 이히 예츠트 니 메어.",
+   "ko": "팔꿈치, 맞아요! 이 낱말은 이제 절대 안 잊겠어요.",
+   "note": "",
+   "tags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "Ellbogen",
+     "Ellbogen",
+     ""
+    ],
+    [
+     "genau",
+     "genau",
+     "게나우"
+    ],
+    [
+     "Wort",
+     "Wort",
+     "보어트"
+    ],
+    [
+     "vergesse",
+     "vergessen",
+     "페어게센"
+    ],
+    [
+     "jetzt",
+     "jetzt",
+     "예츠트"
+    ],
+    [
+     "nie",
+     "nie",
+     "니"
+    ],
+    [
+     "mehr",
+     "mehr",
+     "메어"
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "es": "Ich überprüfe das kurz. Die Farbe ist normal, aber er ist etwas dick.",
+   "rd": "이히 위베어프뤼페 다스 쿠어츠. 디 파어베 이스트 노어말, 아버 에어 이스트 에트바스 디크.",
+   "ko": "잠깐 확인해 볼게요. 색은 정상인데 조금 부었네요.",
+   "note": "",
+   "tags": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "überprüfe",
+     "überprüfen",
+     "위버프뤼펜"
+    ],
+    [
+     "kurz",
+     "kurz",
+     "쿠어츠"
+    ],
+    [
+     "Farbe",
+     "Farbe",
+     "파어베"
+    ],
+    [
+     "normal",
+     "normal",
+     "노어말"
+    ],
+    [
+     "etwas",
+     "etwas",
+     "에트바스"
+    ],
+    [
+     "dick",
+     "dick",
+     "디크"
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "es": "Ich bin gestern bei dem starken Wind vom Fahrrad gefallen.",
+   "rd": "이히 빈 게스턴 바이 뎀 슈타어켄 빈트 폼 파라트 게팔렌.",
+   "ko": "어제 바람이 세게 불 때 자전거에서 넘어졌어요.",
+   "note": "",
+   "tags": [],
+   "emotion": "sad",
+   "lemmas": [
+    [
+     "gestern",
+     "gestern",
+     "게스턴"
+    ],
+    [
+     "starken",
+     "stark",
+     "슈타어크"
+    ],
+    [
+     "Wind",
+     "Wind",
+     "빈트"
+    ],
+    [
+     "Fahrrad",
+     "Fahrrad",
+     "파라트"
+    ],
+    [
+     "gefallen",
+     "fallen",
+     "팔렌"
+    ]
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "es": "Offenbar genau auf den Ellbogen. Tut es weh, wenn ich hier drücke?",
+   "rd": "오펜바어 게나우 아우프 덴 엘보겐. 투트 에스 베, 벤 이히 히어 드뤼케?",
+   "ko": "딱 팔꿈치로 떨어지셨나 보네요. 여기 누르면 아파요?",
+   "note": "Tut es weh, wenn ich hier drücke? = 여기 누르면 아파요?",
+   "tags": [],
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "Offenbar",
+     "offenbar",
+     "오펜바어"
+    ],
+    [
+     "genau",
+     "genau",
+     "게나우"
+    ],
+    [
+     "Ellbogen",
+     "Ellbogen",
+     ""
+    ],
+    [
+     "Tut",
+     "tut",
+     "투트"
+    ],
+    [
+     "weh",
+     "weh",
+     "베"
+    ],
+    [
+     "hier",
+     "hier",
+     "히어"
+    ],
+    [
+     "drücke",
+     "drücken",
+     "드뤼켄"
+    ]
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "es": "Au, ja! Müssen Sie etwa operieren?",
+   "rd": "아우, 야! 뮈센 지 에트바 오페리렌?",
+   "ko": "아야, 네! 설마 수술해야 하나요?",
+   "note": "",
+   "tags": [],
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "Au",
+     "Au",
+     "아우"
+    ],
+    [
+     "etwa",
+     "etwa",
+     "에트바"
+    ],
+    [
+     "operieren",
+     "operieren",
+     "오페리렌"
+    ]
+   ]
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "es": "Aber nein. Auf den ersten Blick ist nichts gebrochen, Sie brauchen nur Ruhe.",
+   "rd": "아버 나인. 아우프 덴 에어스텐 블리크 이스트 니히츠 게브로헨, 지 브라우헨 누어 루에.",
+   "ko": "아니에요. 얼핏 봐서는 부러진 데는 없고, 쉬기만 하면 돼요.",
+   "note": "Auf den ersten Blick = 얼핏 봐서는",
+   "tags": [],
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "ersten",
+     "erste",
+     "에어스테"
+    ],
+    [
+     "Blick",
+     "Blick",
+     "블리크"
+    ],
+    [
+     "gebrochen",
+     "brechen",
+     "브레헨"
+    ],
+    [
+     "brauchen",
+     "brauchen",
+     "브라우헨"
+    ],
+    [
+     "nur",
+     "nur",
+     "누어"
+    ],
+    [
+     "Ruhe",
+     "Ruhe",
+     "루에"
+    ]
+   ]
+  },
+  {
+   "num": 14,
+   "speaker": "A",
+   "es": "Zum Glück! Dann bin ich jetzt stolz auf mein neues Wort und meinen Ellbogen.",
+   "rd": "춤 글뤽! 단 빈 이히 예츠트 슈톨츠 아우프 마인 노이에스 보어트 운트 마이넨 엘보겐.",
+   "ko": "다행이다! 그럼 이제 새로 배운 낱말도 제 팔꿈치도 자랑스럽네요.",
+   "note": "Zum Glück! = 다행이다!",
+   "tags": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "Glück",
+     "Glück",
+     "글뤽"
+    ],
+    [
+     "Dann",
+     "dann",
+     "단"
+    ],
+    [
+     "jetzt",
+     "jetzt",
+     "예츠트"
+    ],
+    [
+     "stolz",
+     "stolz",
+     "슈톨츠"
+    ],
+    [
+     "neues",
+     "neu",
+     "노이"
+    ],
+    [
+     "Wort",
+     "Wort",
+     "보어트"
+    ],
+    [
+     "Ellbogen",
+     "Ellbogen",
+     ""
+    ]
+   ]
+  }
+ ]
+}

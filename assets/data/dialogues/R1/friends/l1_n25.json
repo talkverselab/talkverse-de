@@ -1,0 +1,273 @@
+{
+ "id": "l1_n25",
+ "region": "R1",
+ "free": true,
+ "island": "friends",
+ "kind": "chat",
+ "title": "사진 속 아이",
+ "emoji": "📸",
+ "scene": "Jonas 가 올린 어릴 때 사진에 댓글을 다는데, 옆에 있는 아이가 아는 사람이다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Jonas"
+ },
+ "genders": {
+  "B": "male"
+ },
+ "register": "casual",
+ "twist": 5,
+ "twist_type": "reveal",
+ "flags": [],
+ "purpose": [
+  "friends",
+  "chat"
+ ],
+ "domain": [
+  "friends"
+ ],
+ "expressions": [
+  "Bist du das links?",
+  "Ist das etwa",
+  "schon damals",
+  "Die Welt ist klein"
+ ],
+ "expression_notes": [
+  {
+   "de": "Bist du das links?",
+   "easy": "Ist die Person auf der linken Seite du?",
+   "ko": "왼쪽이 너야?"
+  },
+  {
+   "de": "Ist das etwa",
+   "easy": "Kann es wirklich sein, dass das",
+   "ko": "혹시 ~야?"
+  },
+  {
+   "de": "schon damals",
+   "easy": "auch früher, vor langer Zeit",
+   "ko": "그때도 이미"
+  },
+  {
+   "de": "Die Welt ist klein",
+   "easy": "Man trifft überall Leute, die man kennt",
+   "ko": "세상 좁다"
+  }
+ ],
+ "dictation": [
+  4,
+  7
+ ],
+ "level": "1 관사·격·활용 골격",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "es": "Bist du das links? Ich sterbe, so süß!",
+   "rd": "비스트 두 다스 링크스? 이히 슈테어베, 조 쥐스!",
+   "ko": "왼쪽이 너야? 나 죽겠다, 너무 귀여워!",
+   "note": "Bist du das links? = 왼쪽이 너야?",
+   "tags": [],
+   "emotion": "excited",
+   "lemmas": [
+    [
+     "links",
+     "links",
+     "링크스"
+    ],
+    [
+     "sterbe",
+     "sterben",
+     "슈테어벤"
+    ],
+    [
+     "so",
+     "so",
+     "조"
+    ],
+    [
+     "süß",
+     "süß",
+     "쥐스"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "es": "Ja. Ich war fünf.",
+   "rd": "야. 이히 바어 퓐프.",
+   "ko": "응. 다섯 살 때야.",
+   "note": "",
+   "tags": [],
+   "emotion": "shy",
+   "lemmas": []
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "es": "Und wer ist das Kind neben dir?",
+   "rd": "운트 베어 이스트 다스 킨트 네벤 디어?",
+   "ko": "그럼 네 옆에 있는 애는 누구야?",
+   "note": "",
+   "tags": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "Kind",
+     "Kind",
+     "킨트"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "es": "Rate. Du triffst sie jede Woche.",
+   "rd": "라테. 두 트리프스트 지 예데 보헤.",
+   "ko": "맞혀 봐. 네가 매주 만나는 애야.",
+   "note": "",
+   "tags": [],
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "Rate",
+     "raten",
+     "라텐"
+    ],
+    [
+     "triffst",
+     "triffst",
+     ""
+    ],
+    [
+     "Woche",
+     "Woche",
+     "보헤"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "es": "Nein! Ist das etwa Mia?",
+   "rd": "나인! 이스트 다스 에트바 미아?",
+   "ko": "설마! 혹시 미아야?",
+   "note": "Ist das etwa = 혹시 ~야?",
+   "tags": [],
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "etwa",
+     "etwa",
+     "에트바"
+    ],
+    [
+     "Mia",
+     "en",
+     "엔"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "es": "Ja. Sie hat schon damals getrommelt. Auf Töpfen.",
+   "rd": "야. 지 하트 숀 다말스 게트로멜트. 아우프 퇴펜.",
+   "ko": "응. 그때도 벌써 드럼을 쳤어. 냄비로.",
+   "note": "schon damals = 그때도 이미",
+   "tags": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "schon",
+     "schon",
+     "숀"
+    ],
+    [
+     "damals",
+     "damals",
+     "다말스"
+    ],
+    [
+     "getrommelt",
+     "trommeln",
+     ""
+    ],
+    [
+     "Töpfen",
+     "Topf",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "es": "Die Welt ist klein! Nun verstehe ich euch endlich.",
+   "rd": "디 벨트 이스트 클라인! 눈 페어스테 이히 오이히 엔틀리히.",
+   "ko": "세상 좁다! 이제야 너희를 알겠어.",
+   "note": "Die Welt ist klein = 세상 좁다",
+   "tags": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "Welt",
+     "Welt",
+     "벨트"
+    ],
+    [
+     "klein",
+     "klein",
+     "클라인"
+    ],
+    [
+     "Nun",
+     "nun",
+     "눈"
+    ],
+    [
+     "verstehe",
+     "verstehen",
+     "페어슈테엔"
+    ],
+    [
+     "endlich",
+     "endlich",
+     "엔틀리히"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "es": "Fertig mit Lachen? Jetzt will ich dein Kinderfoto.",
+   "rd": "페어티히 미트 라헨? 예츠트 빌 이히 다인 킨데어포토.",
+   "ko": "다 웃었어? 이제 네 어릴 때 사진 보고 싶다.",
+   "note": "",
+   "tags": [],
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "Fertig",
+     "fertig",
+     "페어티히"
+    ],
+    [
+     "Lachen",
+     "lachen",
+     "라헨"
+    ],
+    [
+     "Jetzt",
+     "jetzt",
+     "예츠트"
+    ],
+    [
+     "Kinderfoto",
+     "Kinderfoto",
+     ""
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,605 @@
+{
+ "id": "l3_n27",
+ "region": "R3",
+ "island": "life",
+ "kind": "long",
+ "title": "소포와 사과 케이크",
+ "emoji": "🍎",
+ "scene": "이웃 Frau Becker 가 학습자가 대신 받아 둔 소포를 찾으러 문 앞에 왔다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Frau Becker"
+ },
+ "genders": {
+  "B": "female"
+ },
+ "register": "polite",
+ "twist": 13,
+ "twist_type": "emotion",
+ "flags": [],
+ "purpose": [
+  "life"
+ ],
+ "domain": [
+  "life"
+ ],
+ "expressions": [
+  "Was ist denn da drin?",
+  "Das würden Sie tun?",
+  "Das wäre doch nicht nötig gewesen",
+  "das bleibt mein Geheimnis",
+  "das ist mir eine Ehre"
+ ],
+ "expression_notes": [
+  {
+   "de": "Was ist denn da drin?",
+   "easy": "Was liegt in dem Paket?",
+   "ko": "안에 뭐가 들었어요?"
+  },
+  {
+   "de": "Das würden Sie tun?",
+   "easy": "Wollen Sie mir wirklich helfen?",
+   "ko": "그래 주시겠어요?"
+  },
+  {
+   "de": "Das wäre doch nicht nötig gewesen",
+   "easy": "Sie mussten mir nichts schenken.",
+   "ko": "안 그러셔도 되는데요"
+  },
+  {
+   "de": "das bleibt mein Geheimnis",
+   "easy": "Das sage ich niemandem.",
+   "ko": "그건 비밀이에요"
+  },
+  {
+   "de": "das ist mir eine Ehre",
+   "easy": "Ich freue mich sehr über die Einladung.",
+   "ko": "영광이에요"
+  }
+ ],
+ "dictation": [
+  8,
+  11
+ ],
+ "level": "3 그래머2",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "es": "Guten Abend! Ich habe gehört, Sie haben mein Paket angenommen.",
+   "rd": "구텐 아벤트! 이히 하베 게회어트, 지 하벤 마인 파케트 안게노멘.",
+   "ko": "안녕하세요! 제 소포를 받아 주셨다고 들었어요.",
+   "note": "",
+   "tags": [],
+   "emotion": "polite",
+   "lemmas": [
+    [
+     "Guten",
+     "gut",
+     "구트"
+    ],
+    [
+     "Abend",
+     "Abend",
+     "아벤트"
+    ],
+    [
+     "gehört",
+     "gehören",
+     "게회렌"
+    ],
+    [
+     "Paket",
+     "Paket",
+     ""
+    ],
+    [
+     "angenommen",
+     "annehmen",
+     "안네멘"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "es": "Guten Abend, Frau Becker. Ja, einen Moment, es steht hier im Flur.",
+   "rd": "구텐 아벤트, 프라우 베커. 야, 아이넨 모멘트, 에스 슈테트 히어 임 플루어.",
+   "ko": "안녕하세요, 베커 부인. 네, 잠시만요, 여기 현관에 있어요.",
+   "note": "",
+   "tags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "Guten",
+     "gut",
+     "구트"
+    ],
+    [
+     "Abend",
+     "Abend",
+     "아벤트"
+    ],
+    [
+     "Frau",
+     "Frau",
+     "프라우"
+    ],
+    [
+     "Moment",
+     "Moment",
+     "모멘트"
+    ],
+    [
+     "steht",
+     "stehen",
+     "슈테엔"
+    ],
+    [
+     "hier",
+     "hier",
+     "히어"
+    ],
+    [
+     "Flur",
+     "Flur",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "es": "Das ist wirklich nett. Der Bote wartet ja nie, das macht mich jedes Mal wütend.",
+   "rd": "다스 이스트 비어클리히 네트. 데어 보테 바어테트 야 니, 다스 마흐트 미히 예데스 말 뷔텐트.",
+   "ko": "정말 고마워요. 배달원이 기다려 주질 않아서 매번 화가 나요.",
+   "note": "",
+   "tags": [],
+   "emotion": "annoyed",
+   "lemmas": [
+    [
+     "wirklich",
+     "wirklich",
+     "비어클리히"
+    ],
+    [
+     "nett",
+     "nett",
+     "네트"
+    ],
+    [
+     "Bote",
+     "ben",
+     "벤"
+    ],
+    [
+     "wartet",
+     "warten",
+     "바어텐"
+    ],
+    [
+     "ja",
+     "ja",
+     "야"
+    ],
+    [
+     "nie",
+     "nie",
+     "니"
+    ],
+    [
+     "macht",
+     "machen",
+     "마헨"
+    ],
+    [
+     "Mal",
+     "mal",
+     "말"
+    ],
+    [
+     "wütend",
+     "wütend",
+     "뷔텐트"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "es": "Das kenne ich. Vorsicht, es ist schwer wie ein Koffer. Was ist denn da drin?",
+   "rd": "다스 케네 이히. 포어지히트, 에스 이스트 슈베어 비 아인 코퍼. 바스 이스트 덴 다 드린?",
+   "ko": "저도 알아요. 조심하세요, 여행 가방만큼 무거워요. 안에 뭐가 들었어요?",
+   "note": "Was ist denn da drin? = 안에 뭐가 들었어요?",
+   "tags": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "kenne",
+     "kennen",
+     "케넨"
+    ],
+    [
+     "Vorsicht",
+     "Vorsicht",
+     "포어지히트"
+    ],
+    [
+     "schwer",
+     "schwer",
+     "슈베어"
+    ],
+    [
+     "Koffer",
+     "Koffer",
+     "코퍼"
+    ],
+    [
+     "denn",
+     "denn",
+     "덴"
+    ],
+    [
+     "da",
+     "da",
+     "다"
+    ],
+    [
+     "drin",
+     "drin",
+     "드린"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "es": "Eine Maschine, mit der man Nudeln machen kann. Das war ein alter Wunsch von mir.",
+   "rd": "아이네 마시네, 미트 데어 만 누델른 마헨 칸. 다스 바어 아인 알터 분슈 폰 미어.",
+   "ko": "국수 만드는 기계예요. 오래전부터 갖고 싶었거든요.",
+   "note": "",
+   "tags": [],
+   "emotion": "shy",
+   "lemmas": [
+    [
+     "Maschine",
+     "Maschine",
+     "마시네"
+    ],
+    [
+     "Nudeln",
+     "Nudel",
+     ""
+    ],
+    [
+     "machen",
+     "machen",
+     "마헨"
+    ],
+    [
+     "alter",
+     "alt",
+     "알트"
+    ],
+    [
+     "Wunsch",
+     "Wunsch",
+     "분슈"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "es": "Wie schön! Soll ich Ihnen das Paket nach oben tragen?",
+   "rd": "비 쇤! 졸 이히 이넨 다스 파케트 나흐 오벤 트라겐?",
+   "ko": "멋지네요! 소포를 위층까지 들어다 드릴까요?",
+   "note": "",
+   "tags": [],
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "Wie",
+     "wie",
+     "비"
+    ],
+    [
+     "schön",
+     "schön",
+     "쇤"
+    ],
+    [
+     "Paket",
+     "Paket",
+     ""
+    ],
+    [
+     "oben",
+     "oben",
+     "오벤"
+    ],
+    [
+     "tragen",
+     "tragen",
+     "트라겐"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "es": "Das würden Sie tun? Dann habe ich aber auch etwas für Sie.",
+   "rd": "다스 뷔어덴 지 툰? 단 하베 이히 아버 아우흐 에트바스 퓌어 지.",
+   "ko": "그래 주시겠어요? 그럼 저도 드릴 게 있어요.",
+   "note": "Das würden Sie tun? = 그래 주시겠어요?",
+   "tags": [],
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "tun",
+     "tun",
+     "툰"
+    ],
+    [
+     "Dann",
+     "dann",
+     "단"
+    ],
+    [
+     "aber",
+     "aber",
+     "아버"
+    ],
+    [
+     "auch",
+     "auch",
+     "아우흐"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "es": "Für mich? Das wäre doch nicht nötig gewesen.",
+   "rd": "퓌어 미히? 다스 베레 도흐 니히트 뇌티히 게베젠.",
+   "ko": "저한테요? 안 그러셔도 되는데요.",
+   "note": "Das wäre doch nicht nötig gewesen = 안 그러셔도 되는데요",
+   "tags": [],
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "doch",
+     "doch",
+     "도흐"
+    ],
+    [
+     "nötig",
+     "nötig",
+     "뇌티히"
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "es": "Doch, doch. Ein Stück Apfelkuchen, heute Nachmittag gebacken.",
+   "rd": "도흐, 도흐. 아인 슈튁 아펠쿠헨, 호이테 나흐미타크 게바켄.",
+   "ko": "아니에요. 사과 케이크 한 조각이에요, 오늘 오후에 구웠어요.",
+   "note": "",
+   "tags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "Stück",
+     "Stück",
+     "슈튁"
+    ],
+    [
+     "Apfelkuchen",
+     "Apfelkuchen",
+     "아펠쿠헨"
+    ],
+    [
+     "heute",
+     "heute",
+     "호이테"
+    ],
+    [
+     "Nachmittag",
+     "Nachmittag",
+     "나흐미타크"
+    ],
+    [
+     "gebacken",
+     "backen",
+     "바켄"
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "es": "Der riecht ja wunderbar. Verraten Sie mir das Rezept?",
+   "rd": "데어 리히트 야 분더바어. 페어라텐 지 미어 다스 레체프트?",
+   "ko": "냄새가 정말 좋네요. 만드는 법 알려 주실래요?",
+   "note": "",
+   "tags": [],
+   "emotion": "excited",
+   "lemmas": [
+    [
+     "riecht",
+     "riechen",
+     "리헨"
+    ],
+    [
+     "ja",
+     "ja",
+     "야"
+    ],
+    [
+     "wunderbar",
+     "wunderbar",
+     "분더바어"
+    ],
+    [
+     "Verraten",
+     "verraten",
+     "페어라텐"
+    ],
+    [
+     "Rezept",
+     "Rezept",
+     "레체프트"
+    ]
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "es": "Nein, das bleibt mein Geheimnis. Aber ich habe eine bessere Idee.",
+   "rd": "나인, 다스 블라이프트 마인 게하임니스. 아버 이히 하베 아이네 베세레 이데.",
+   "ko": "아니요, 그건 제 비밀이에요. 대신 더 좋은 생각이 있어요.",
+   "note": "das bleibt mein Geheimnis = 그건 비밀이에요",
+   "tags": [],
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "bleibt",
+     "bleiben",
+     "블라이벤"
+    ],
+    [
+     "Geheimnis",
+     "Geheimnis",
+     "게하임니스"
+    ],
+    [
+     "bessere",
+     "gut",
+     "구트"
+    ],
+    [
+     "Idee",
+     "Idee",
+     "이데"
+    ]
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "es": "Ach ja? Was meinen Sie?",
+   "rd": "아흐 야? 바스 마이넨 지?",
+   "ko": "그래요? 어떤 건데요?",
+   "note": "",
+   "tags": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "ja",
+     "ja",
+     "야"
+    ],
+    [
+     "meinen",
+     "meinen",
+     "마이넨"
+    ]
+   ]
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "es": "Kommen Sie am Sonntag zum Essen. Dann probieren wir die neue Maschine zusammen aus.",
+   "rd": "코멘 지 암 존탁 춤 에센. 단 프로비렌 비어 디 노이에 마시네 추자멘 아우스.",
+   "ko": "일요일에 식사하러 오세요. 새 기계를 같이 써 봐요.",
+   "note": "",
+   "tags": [],
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "Kommen",
+     "kommen",
+     "코멘"
+    ],
+    [
+     "Sonntag",
+     "Sonntag",
+     "존탁"
+    ],
+    [
+     "Essen",
+     "essen",
+     "에센"
+    ],
+    [
+     "Dann",
+     "dann",
+     "단"
+    ],
+    [
+     "probieren",
+     "probieren",
+     "프로비렌"
+    ],
+    [
+     "neue",
+     "neu",
+     "노이"
+    ],
+    [
+     "Maschine",
+     "Maschine",
+     "마시네"
+    ],
+    [
+     "zusammen",
+     "zusammen",
+     "추자멘"
+    ]
+   ]
+  },
+  {
+   "num": 14,
+   "speaker": "A",
+   "es": "Sehr gern, das ist mir eine Ehre! Ich bringe dann den Nachtisch mit.",
+   "rd": "제어 게언, 다스 이스트 미어 아이네 에레! 이히 브링에 단 덴 나흐티슈 미트.",
+   "ko": "좋죠, 영광이에요! 그럼 디저트는 제가 가져갈게요.",
+   "note": "das ist mir eine Ehre = 영광이에요",
+   "tags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "Sehr",
+     "sehr",
+     "제어"
+    ],
+    [
+     "gern",
+     "gern",
+     "게언"
+    ],
+    [
+     "Ehre",
+     "Ehre",
+     "에레"
+    ],
+    [
+     "bringe",
+     "bringen",
+     "브링엔"
+    ],
+    [
+     "dann",
+     "dann",
+     "단"
+    ],
+    [
+     "Nachtisch",
+     "Nachtisch",
+     ""
+    ]
+   ]
+  }
+ ]
+}

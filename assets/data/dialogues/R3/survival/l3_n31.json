@@ -1,0 +1,575 @@
+{
+ "id": "l3_n31",
+ "region": "R3",
+ "island": "survival",
+ "kind": "long",
+ "title": "조금의 기준",
+ "emoji": "✂️",
+ "scene": "미용실에서 학습자가 머리끝만 조금 잘라 달라고 한다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Friseurin"
+ },
+ "genders": {
+  "B": "female"
+ },
+ "register": "polite",
+ "twist": 8,
+ "twist_type": "slip",
+ "flags": [],
+ "purpose": [
+  "survival"
+ ],
+ "domain": [
+  "survival"
+ ],
+ "expressions": [
+  "nehmen Sie Platz",
+  "nur ein bisschen",
+  "Das tut mir leid",
+  "Immerhin",
+  "es wächst ja wieder"
+ ],
+ "expression_notes": [
+  {
+   "de": "nehmen Sie Platz",
+   "easy": "Setzen Sie sich bitte.",
+   "ko": "앉으세요"
+  },
+  {
+   "de": "nur ein bisschen",
+   "easy": "nur ganz wenig",
+   "ko": "조금만"
+  },
+  {
+   "de": "Das tut mir leid",
+   "easy": "Entschuldigung, das war mein Fehler.",
+   "ko": "죄송해요"
+  },
+  {
+   "de": "Immerhin",
+   "easy": "Wenigstens ist eine Sache gut.",
+   "ko": "그래도"
+  },
+  {
+   "de": "es wächst ja wieder",
+   "easy": "Die Haare werden wieder lang.",
+   "ko": "또 자라니까요"
+  }
+ ],
+ "dictation": [
+  2,
+  12
+ ],
+ "level": "3 그래머2",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "es": "So, nehmen Sie Platz. Darf ich Ihnen einen Kaffee anbieten?",
+   "rd": "조, 네멘 지 플라츠. 다어프 이히 이넨 아이넨 카페 안비텐?",
+   "ko": "자, 앉으세요. 커피 한 잔 드릴까요?",
+   "note": "nehmen Sie Platz = 앉으세요",
+   "tags": [],
+   "emotion": "polite",
+   "lemmas": [
+    [
+     "So",
+     "so",
+     "조"
+    ],
+    [
+     "nehmen",
+     "nehmen",
+     "네멘"
+    ],
+    [
+     "Platz",
+     "Platz",
+     "플라츠"
+    ],
+    [
+     "Kaffee",
+     "Kaffee",
+     "카페"
+    ],
+    [
+     "anbieten",
+     "anbieten",
+     "안비텐"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "es": "Nein danke. Ich hätte gern nur die Spitzen geschnitten, bitte.",
+   "rd": "나인 당케. 이히 헤테 게언 누어 디 슈피첸 게슈니텐, 비테.",
+   "ko": "괜찮아요. 머리끝만 다듬어 주세요.",
+   "note": "",
+   "tags": [],
+   "emotion": "polite",
+   "lemmas": [
+    [
+     "Nein",
+     "nein",
+     "나인"
+    ],
+    [
+     "danke",
+     "danken",
+     "당켄"
+    ],
+    [
+     "gern",
+     "gern",
+     "게언"
+    ],
+    [
+     "nur",
+     "nur",
+     "누어"
+    ],
+    [
+     "Spitzen",
+     "Spitze",
+     ""
+    ],
+    [
+     "geschnitten",
+     "geschnitten",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "es": "Verstehe. Also nur ein bisschen?",
+   "rd": "페어스테. 알조 누어 아인 비스헨?",
+   "ko": "알겠습니다. 그러니까 조금만요?",
+   "note": "nur ein bisschen = 조금만",
+   "tags": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "Verstehe",
+     "Verstehe",
+     "페어스테"
+    ],
+    [
+     "Also",
+     "also",
+     "알조"
+    ],
+    [
+     "nur",
+     "nur",
+     "누어"
+    ],
+    [
+     "bisschen",
+     "bisschen",
+     "비스헨"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "es": "Genau, nur ein bisschen. Meine Haare sind ziemlich dick, deshalb bitte vorsichtig.",
+   "rd": "게나우, 누어 아인 비스헨. 마이네 하레 진트 침리히 디크, 데스할프 비테 포어지히티히.",
+   "ko": "네, 조금만요. 머리카락이 꽤 굵어서 조심해서 부탁드려요.",
+   "note": "nur ein bisschen = 조금만",
+   "tags": [],
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "Genau",
+     "genau",
+     "게나우"
+    ],
+    [
+     "nur",
+     "nur",
+     "누어"
+    ],
+    [
+     "bisschen",
+     "bisschen",
+     "비스헨"
+    ],
+    [
+     "Haare",
+     "Haar",
+     "하어"
+    ],
+    [
+     "ziemlich",
+     "ziemlich",
+     "침리히"
+    ],
+    [
+     "dick",
+     "dick",
+     "디크"
+    ],
+    [
+     "deshalb",
+     "deshalb",
+     "데스할프"
+    ],
+    [
+     "bitte",
+     "bitte",
+     "비테"
+    ],
+    [
+     "vorsichtig",
+     "vorsichtig",
+     "포어지히티히"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "es": "Keine Sorge, ich übernehme die volle Verantwortung.",
+   "rd": "카이네 조어게, 이히 위베어네메 디 폴레 페어안트보어퉁.",
+   "ko": "걱정 마세요, 제가 전부 책임질게요.",
+   "note": "",
+   "tags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "Sorge",
+     "Sorge",
+     "조어게"
+    ],
+    [
+     "übernehme",
+     "übernehmen",
+     "위버네멘"
+    ],
+    [
+     "volle",
+     "voll",
+     "폴"
+    ],
+    [
+     "Verantwortung",
+     "Verantwortung",
+     "페어안트보어퉁"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "es": "Gut. Dann mache ich kurz die Augen zu.",
+   "rd": "구트. 단 마헤 이히 쿠어츠 디 아우겐 추.",
+   "ko": "좋아요. 그럼 잠깐 눈 좀 감고 있을게요.",
+   "note": "",
+   "tags": [],
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "Gut",
+     "gut",
+     "구트"
+    ],
+    [
+     "Dann",
+     "dann",
+     "단"
+    ],
+    [
+     "mache",
+     "machen",
+     "마헨"
+    ],
+    [
+     "kurz",
+     "kurz",
+     "쿠어츠"
+    ],
+    [
+     "Augen",
+     "Auge",
+     "아우게"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "es": "So, fertig! Schauen Sie mal in den Spiegel.",
+   "rd": "조, 페어티히! 샤우엔 지 말 인 덴 슈피겔.",
+   "ko": "자, 다 됐어요! 거울 한번 보세요.",
+   "note": "",
+   "tags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "So",
+     "so",
+     "조"
+    ],
+    [
+     "fertig",
+     "fertig",
+     "페어티히"
+    ],
+    [
+     "Schauen",
+     "schauen",
+     "샤우엔"
+    ],
+    [
+     "mal",
+     "mal",
+     "말"
+    ],
+    [
+     "Spiegel",
+     "Spiegel",
+     "슈피겔"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "es": "Oh. Das ist aber mehr als ein bisschen.",
+   "rd": "오. 다스 이스트 아버 메어 알스 아인 비스헨.",
+   "ko": "어. 이건 조금보다 많은데요.",
+   "note": "",
+   "tags": [],
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "aber",
+     "aber",
+     "아버"
+    ],
+    [
+     "bisschen",
+     "bisschen",
+     "비스헨"
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "es": "Wirklich? Das waren doch nur fünf Zentimeter.",
+   "rd": "비어클리히? 다스 바렌 도흐 누어 퓐프 첸티메터.",
+   "ko": "그래요? 오 센티밖에 안 잘랐는데요.",
+   "note": "",
+   "tags": [],
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "Wirklich",
+     "wirklich",
+     "비어클리히"
+    ],
+    [
+     "doch",
+     "doch",
+     "도흐"
+    ],
+    [
+     "nur",
+     "nur",
+     "누어"
+    ],
+    [
+     "Zentimeter",
+     "Zentimeter",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "es": "Fünf? Ich dachte an einen, höchstens.",
+   "rd": "퓐프? 이히 다흐테 안 아이넨, 회히스텐스.",
+   "ko": "오 센티요? 저는 많아야 일 센티 생각했어요.",
+   "note": "",
+   "tags": [],
+   "emotion": "tsukkomi",
+   "lemmas": [
+    [
+     "dachte",
+     "denken",
+     "뎅켄"
+    ],
+    [
+     "höchstens",
+     "höchstens",
+     "회히스텐스"
+    ]
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "es": "Oh je. Für mich sind fünf Zentimeter ein bisschen. Das tut mir leid.",
+   "rd": "오 예. 퓌어 미히 진트 퓐프 첸티메터 아인 비스헨. 다스 투트 미어 라이트.",
+   "ko": "어머나. 저한테는 오 센티가 조금이거든요. 죄송해요.",
+   "note": "Das tut mir leid = 죄송해요",
+   "tags": [],
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "Oh",
+     "oh",
+     "오"
+    ],
+    [
+     "je",
+     "je",
+     "예"
+    ],
+    [
+     "Zentimeter",
+     "Zentimeter",
+     ""
+    ],
+    [
+     "bisschen",
+     "bisschen",
+     "비스헨"
+    ],
+    [
+     "tut",
+     "tun",
+     "툰"
+    ],
+    [
+     "leid",
+     "leid",
+     "라이트"
+    ]
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "es": "Na ja. Immerhin sieht es schick aus. Und es wächst ja wieder.",
+   "rd": "나 야. 이머힌 지트 에스 시크 아우스. 운트 에스 베히스트 야 비더.",
+   "ko": "뭐, 그래도 세련돼 보이긴 하네요. 머리는 또 자라니까요.",
+   "note": "Immerhin = 그래도 · es wächst ja wieder = 또 자라니까요",
+   "tags": [],
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "ja",
+     "ja",
+     "야"
+    ],
+    [
+     "Immerhin",
+     "immerhin",
+     "이머힌"
+    ],
+    [
+     "sieht",
+     "sehen",
+     "제엔"
+    ],
+    [
+     "schick",
+     "schick",
+     "시크"
+    ],
+    [
+     "wächst",
+     "wachsen",
+     "박센"
+    ],
+    [
+     "ja",
+     "ja",
+     "야"
+    ],
+    [
+     "wieder",
+     "wieder",
+     "비더"
+    ]
+   ]
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "es": "Es steht Ihnen wirklich. Sind Sie trotzdem zufrieden?",
+   "rd": "에스 슈테트 이넨 비어클리히. 진트 지 트로츠뎀 추프리덴?",
+   "ko": "정말 잘 어울리세요. 그래도 마음에 드세요?",
+   "note": "",
+   "tags": [],
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "steht",
+     "stehen",
+     "슈테엔"
+    ],
+    [
+     "wirklich",
+     "wirklich",
+     "비어클리히"
+    ],
+    [
+     "trotzdem",
+     "trotzdem",
+     "트로츠뎀"
+    ],
+    [
+     "zufrieden",
+     "zufrieden",
+     "추프리덴"
+    ]
+   ]
+  },
+  {
+   "num": 14,
+   "speaker": "A",
+   "es": "Doch, schon. Aber nächstes Mal zeige ich es Ihnen mit den Fingern.",
+   "rd": "도흐, 숀. 아버 네히스테스 말 차이게 이히 에스 이넨 미트 덴 핑에언.",
+   "ko": "네, 괜찮아요. 다만 다음에는 손가락으로 보여 드릴게요.",
+   "note": "",
+   "tags": [],
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "schon",
+     "schon",
+     "숀"
+    ],
+    [
+     "nächstes",
+     "nächst",
+     "네히스트"
+    ],
+    [
+     "Mal",
+     "mal",
+     "말"
+    ],
+    [
+     "zeige",
+     "zeigen",
+     "차이겐"
+    ],
+    [
+     "Fingern",
+     "Finger",
+     "핑어"
+    ]
+   ]
+  }
+ ]
+}

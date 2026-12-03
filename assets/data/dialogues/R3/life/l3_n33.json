@@ -1,0 +1,500 @@
+{
+ "id": "l3_n33",
+ "region": "R3",
+ "island": "life",
+ "kind": "long",
+ "title": "세탁기 속 범인",
+ "emoji": "🧺",
+ "scene": "셰어하우스 욕실에서 학습자와 Felix 가 이상한 소리를 내는 세탁기를 살펴본다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Felix"
+ },
+ "genders": {
+  "B": "male"
+ },
+ "register": "casual",
+ "twist": 8,
+ "twist_type": "reveal",
+ "flags": [],
+ "purpose": [
+  "life"
+ ],
+ "domain": [
+  "life"
+ ],
+ "expressions": [
+  "schon wieder",
+  "letzter Versuch",
+  "Pass auf deinen Rücken auf",
+  "Hier klemmt was"
+ ],
+ "expression_notes": [
+  {
+   "de": "schon wieder",
+   "easy": "noch einmal, wie vorher",
+   "ko": "또"
+  },
+  {
+   "de": "letzter Versuch",
+   "easy": "Wir probieren es nur noch einmal.",
+   "ko": "마지막 시도"
+  },
+  {
+   "de": "Pass auf deinen Rücken auf",
+   "easy": "Sei vorsichtig mit deinem Rücken.",
+   "ko": "허리 조심해"
+  },
+  {
+   "de": "Hier klemmt was",
+   "easy": "Hier steckt etwas fest.",
+   "ko": "여기 뭐가 끼었어"
+  }
+ ],
+ "dictation": [
+  1,
+  8
+ ],
+ "level": "3 그래머2",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "es": "Felix, die Waschmaschine macht schon wieder so ein komisches Geräusch.",
+   "rd": "페리크스, 디 바슈마시네 마흐트 숀 비더 조 아인 코미셰스 게로이슈.",
+   "ko": "펠릭스, 세탁기가 또 이상한 소리를 내.",
+   "note": "schon wieder = 또",
+   "tags": [],
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "Waschmaschine",
+     "Waschmaschine",
+     ""
+    ],
+    [
+     "macht",
+     "machen",
+     "마헨"
+    ],
+    [
+     "schon",
+     "schon",
+     "숀"
+    ],
+    [
+     "wieder",
+     "wieder",
+     "비더"
+    ],
+    [
+     "so",
+     "so",
+     "조"
+    ],
+    [
+     "komisches",
+     "komisch",
+     "코미슈"
+    ],
+    [
+     "Geräusch",
+     "Geräusch",
+     "게로이슈"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "es": "Ich hör's. Sie pfeift, und sobald sie schleudert, springt sie fast durchs Bad.",
+   "rd": "이히 회어스. 지 파이프트, 운트 조발트 지 슐로이데어트, 슈프링트 지 파스트 두어히스 바트.",
+   "ko": "들려. 삑삑거리다가 탈수만 하면 욕실을 뛰어다닐 기세야.",
+   "note": "",
+   "tags": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "hör's",
+     "hören",
+     "회렌"
+    ],
+    [
+     "pfeift",
+     "pfeifen",
+     "프파이펜"
+    ],
+    [
+     "schleudert",
+     "schleudern",
+     ""
+    ],
+    [
+     "springt",
+     "springen",
+     "슈프링엔"
+    ],
+    [
+     "fast",
+     "fast",
+     "파스트"
+    ],
+    [
+     "Bad",
+     "baden",
+     "바덴"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "es": "Ich hab schon dreimal versucht, sie neu zu starten.",
+   "rd": "이히 합 숀 드라이말 페어주흐트, 지 노이 추 슈타어텐.",
+   "ko": "벌써 세 번이나 다시 켜 봤어.",
+   "note": "",
+   "tags": [],
+   "emotion": "annoyed",
+   "lemmas": [
+    [
+     "schon",
+     "schon",
+     "숀"
+    ],
+    [
+     "dreimal",
+     "dreimal",
+     "드라이말"
+    ],
+    [
+     "versucht",
+     "versuchen",
+     "페어주헨"
+    ],
+    [
+     "neu",
+     "neu",
+     "노이"
+    ],
+    [
+     "starten",
+     "starten",
+     "슈타어텐"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "es": "Und das Ergebnis?",
+   "rd": "운트 다스 에어게프니스?",
+   "ko": "결과는?",
+   "note": "",
+   "tags": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "Ergebnis",
+     "Ergebnis",
+     "에어게프니스"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "es": "Nichts. Nach zwei Minuten bleibt sie einfach stehen.",
+   "rd": "니히츠. 나흐 츠바이 미누텐 블라이프트 지 아인파흐 슈테엔.",
+   "ko": "소용없어. 이 분 지나면 그냥 멈춰 버려.",
+   "note": "",
+   "tags": [],
+   "emotion": "sad",
+   "lemmas": [
+    [
+     "Minuten",
+     "Minute",
+     "미누테"
+    ],
+    [
+     "bleibt",
+     "bleiben",
+     "블라이벤"
+    ],
+    [
+     "einfach",
+     "einfach",
+     "아인파흐"
+    ],
+    [
+     "stehen",
+     "stehen",
+     "슈테엔"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "es": "Okay, letzter Versuch. Ich mach mal unten die kleine Klappe auf.",
+   "rd": "오케이, 레츠터 페어주흐. 이히 마흐 말 운텐 디 클라이네 클라페 아우프.",
+   "ko": "좋아, 마지막 시도야. 아래쪽 작은 덮개를 열어 볼게.",
+   "note": "letzter Versuch = 마지막 시도",
+   "tags": [],
+   "emotion": "stiff",
+   "lemmas": [
+    [
+     "Okay",
+     "Okay",
+     "오케이"
+    ],
+    [
+     "letzter",
+     "letzt",
+     "레츠트"
+    ],
+    [
+     "Versuch",
+     "Versuch",
+     "페어주흐"
+    ],
+    [
+     "mach",
+     "machen",
+     "마헨"
+    ],
+    [
+     "mal",
+     "mal",
+     "말"
+    ],
+    [
+     "unten",
+     "unten",
+     "운텐"
+    ],
+    [
+     "kleine",
+     "klein",
+     "클라인"
+    ],
+    [
+     "Klappe",
+     "Klappe",
+     "클라페"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "es": "Pass auf deinen Rücken auf. Und, siehst du was?",
+   "rd": "파스 아우프 다이넨 뤼켄 아우프. 운트, 지스트 두 바스?",
+   "ko": "허리 조심해. 어때, 뭐 보여?",
+   "note": "Pass auf deinen Rücken auf = 허리 조심해",
+   "tags": [],
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "Rücken",
+     "Rücken",
+     "뤼켄"
+    ],
+    [
+     "siehst",
+     "siehst",
+     "지스트"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "es": "Oh ja. Hier klemmt was. Moment, das ist ja Geld!",
+   "rd": "오 야. 히어 클렘트 바스. 모멘트, 다스 이스트 야 겔트!",
+   "ko": "응. 여기 뭐가 끼었어. 잠깐, 이거 돈이잖아!",
+   "note": "Hier klemmt was = 여기 뭐가 끼었어",
+   "tags": [],
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "Oh",
+     "oh",
+     "오"
+    ],
+    [
+     "ja",
+     "ja",
+     "야"
+    ],
+    [
+     "Hier",
+     "hier",
+     "히어"
+    ],
+    [
+     "klemmt",
+     "klemmen",
+     ""
+    ],
+    [
+     "Moment",
+     "Moment",
+     "모멘트"
+    ],
+    [
+     "ja",
+     "ja",
+     "야"
+    ],
+    [
+     "Geld",
+     "Geld",
+     "겔트"
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "es": "Geld? Zähl mal. Wie viel ist es denn?",
+   "rd": "겔트? 첼 말. 비 필 이스트 에스 덴?",
+   "ko": "돈? 세어 봐. 얼마야?",
+   "note": "",
+   "tags": [],
+   "emotion": "excited",
+   "lemmas": [
+    [
+     "Geld",
+     "Geld",
+     "겔트"
+    ],
+    [
+     "mal",
+     "mal",
+     "말"
+    ],
+    [
+     "Wie",
+     "wie",
+     "비"
+    ],
+    [
+     "denn",
+     "denn",
+     "덴"
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "es": "Vier Euro zwanzig. Und ich bin überzeugt, die sind aus deiner Jeans.",
+   "rd": "피어 오이로 츠반치히. 운트 이히 빈 위베어초이크트, 디 진트 아우스 다이너 진스.",
+   "ko": "사 유로 이십 센트. 그리고 이건 분명히 네 청바지에서 나온 거야.",
+   "note": "",
+   "tags": [],
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "Euro",
+     "Euro",
+     "오이로"
+    ],
+    [
+     "überzeugt",
+     "überzeugen",
+     "위버초이겐"
+    ],
+    [
+     "Jeans",
+     "je",
+     "예"
+    ]
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "es": "Ups. Stimmt, ich hab die Taschen nicht kontrolliert.",
+   "rd": "웁스. 슈팀트, 이히 합 디 타셴 니히트 콘트롤리어트.",
+   "ko": "앗. 맞아, 주머니를 확인 안 했어.",
+   "note": "",
+   "tags": [],
+   "emotion": "shy",
+   "lemmas": [
+    [
+     "Ups",
+     "en",
+     "엔"
+    ],
+    [
+     "Stimmt",
+     "stimmen",
+     "슈티멘"
+    ],
+    [
+     "Taschen",
+     "Tasche",
+     "타셰"
+    ],
+    [
+     "kontrolliert",
+     "kontrollieren",
+     "콘트롤리렌"
+    ]
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "es": "Neue Regel: Taschen leeren vor dem Waschen. Von dem Geld kaufen wir Eis.",
+   "rd": "노이에 레겔: 타셴 레렌 포어 뎀 바셴. 폰 뎀 겔트 카우펜 비어 아이스.",
+   "ko": "새 규칙, 빨래 전에 주머니 비우기. 이 돈으로는 아이스크림 사 먹자.",
+   "note": "",
+   "tags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "Neue",
+     "neu",
+     "노이"
+    ],
+    [
+     "Regel",
+     "Regel",
+     "레겔"
+    ],
+    [
+     "Taschen",
+     "Tasche",
+     "타셰"
+    ],
+    [
+     "leeren",
+     "leer",
+     "레어"
+    ],
+    [
+     "Waschen",
+     "waschen",
+     "바셴"
+    ],
+    [
+     "Geld",
+     "Geld",
+     "겔트"
+    ],
+    [
+     "kaufen",
+     "kaufen",
+     "카우펜"
+    ],
+    [
+     "Eis",
+     "Eis",
+     "아이스"
+    ]
+   ]
+  }
+ ]
+}

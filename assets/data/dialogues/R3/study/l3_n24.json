@@ -1,0 +1,565 @@
+{
+ "id": "l3_n24",
+ "region": "R3",
+ "island": "study",
+ "kind": "long",
+ "title": "발표 주제는 너",
+ "emoji": "🎤",
+ "scene": "독일어 수업이 끝난 복도에서 Lena 가 학습자에게 금요일 발표 과제를 알려 준다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Lena"
+ },
+ "genders": {
+  "B": "female"
+ },
+ "register": "casual",
+ "twist": 13,
+ "twist_type": "emotion",
+ "flags": [],
+ "purpose": [
+  "study"
+ ],
+ "domain": [
+  "study"
+ ],
+ "expressions": [
+  "zu zweit",
+  "jetzt kommt's",
+  "keine Wahl",
+  "Das kommt rein",
+  "Keine Sorge"
+ ],
+ "expression_notes": [
+  {
+   "de": "zu zweit",
+   "easy": "mit zwei Personen zusammen",
+   "ko": "둘이서"
+  },
+  {
+   "de": "jetzt kommt's",
+   "easy": "Jetzt sage ich das Wichtigste.",
+   "ko": "이제부터가 진짜야"
+  },
+  {
+   "de": "keine Wahl",
+   "easy": "keine andere Möglichkeit",
+   "ko": "선택의 여지가 없음"
+  },
+  {
+   "de": "Das kommt rein",
+   "easy": "Das nehmen wir in den Vortrag.",
+   "ko": "그거 넣자"
+  },
+  {
+   "de": "Keine Sorge",
+   "easy": "Du musst keine Angst haben.",
+   "ko": "걱정 마"
+  }
+ ],
+ "dictation": [
+  4,
+  13
+ ],
+ "level": "3 그래머2",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "es": "{name}, warte mal! Hast du die Aufgabe für Freitag schon gelesen?",
+   "rd": "{name}, 바어테 말! 하스트 두 디 아우프가베 퓌어 프라이탁 숀 게레젠?",
+   "ko": "{name}, 잠깐만! 금요일 과제 읽어 봤어?",
+   "note": "",
+   "tags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "warte",
+     "warten",
+     "바어텐"
+    ],
+    [
+     "mal",
+     "mal",
+     "말"
+    ],
+    [
+     "Aufgabe",
+     "Aufgabe",
+     "아우프가베"
+    ],
+    [
+     "Freitag",
+     "Freitag",
+     "프라이탁"
+    ],
+    [
+     "schon",
+     "schon",
+     "숀"
+    ],
+    [
+     "gelesen",
+     "lesen",
+     "레젠"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "es": "Nur kurz. Wir sollen zu zweit etwas vor der Klasse vorstellen, oder?",
+   "rd": "누어 쿠어츠. 비어 졸렌 추 츠바이트 에트바스 포어 데어 클라세 포어슈텔렌, 오더?",
+   "ko": "대충만. 둘이서 반 앞에서 뭘 발표하는 거지?",
+   "note": "zu zweit = 둘이서",
+   "tags": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "Nur",
+     "nur",
+     "누어"
+    ],
+    [
+     "kurz",
+     "kurz",
+     "쿠어츠"
+    ],
+    [
+     "zweit",
+     "zwei",
+     "츠바이"
+    ],
+    [
+     "Klasse",
+     "Klasse",
+     "클라세"
+    ],
+    [
+     "vorstellen",
+     "vorstellen",
+     "포어슈텔렌"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "es": "Genau. Und Achtung, jetzt kommt's: Das Thema ist der Partner.",
+   "rd": "게나우. 운트 아흐퉁, 예츠트 콤트스: 다스 테마 이스트 데어 파트너.",
+   "ko": "맞아. 근데 잘 들어, 이게 핵심이야. 주제가 짝이야.",
+   "note": "jetzt kommt's = 이제부터가 진짜야",
+   "tags": [],
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "Genau",
+     "genau",
+     "게나우"
+    ],
+    [
+     "Achtung",
+     "Achtung",
+     "아흐퉁"
+    ],
+    [
+     "jetzt",
+     "jetzt",
+     "예츠트"
+    ],
+    [
+     "kommt's",
+     "kommen",
+     "코멘"
+    ],
+    [
+     "Thema",
+     "Thema",
+     "테마"
+    ],
+    [
+     "Partner",
+     "Partner",
+     "파트너"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "es": "Moment. Heißt das, ich halte einen Vortrag über dich?",
+   "rd": "모멘트. 하이스트 다스, 이히 할테 아이넨 포어트라크 위버 디히?",
+   "ko": "잠깐. 그럼 내가 너에 대해 발표한다는 거야?",
+   "note": "",
+   "tags": [],
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "Moment",
+     "Moment",
+     "모멘트"
+    ],
+    [
+     "Heißt",
+     "heißen",
+     "하이센"
+    ],
+    [
+     "halte",
+     "halten",
+     "할텐"
+    ],
+    [
+     "Vortrag",
+     "Vortrag",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "es": "Und ich über dich. Wir hatten leider keine Wahl.",
+   "rd": "운트 이히 위버 디히. 비어 하텐 라이더 카이네 발.",
+   "ko": "나는 너에 대해서. 아쉽지만 선택권이 없었어.",
+   "note": "keine Wahl = 선택의 여지가 없음",
+   "tags": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "hatten",
+     "haben",
+     "하벤"
+    ],
+    [
+     "leider",
+     "leider",
+     "라이더"
+    ],
+    [
+     "Wahl",
+     "Wahl",
+     "발"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "es": "Na super. Was soll ich denn über dich erzählen?",
+   "rd": "나 주퍼. 바스 졸 이히 덴 위버 디히 에어첼렌?",
+   "ko": "참 잘됐네. 너에 대해 뭘 말하라는 거야?",
+   "note": "",
+   "tags": [],
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "super",
+     "super",
+     "주퍼"
+    ],
+    [
+     "denn",
+     "denn",
+     "덴"
+    ],
+    [
+     "erzählen",
+     "erzählen",
+     "에어첼렌"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "es": "Die Wahrheit. Ich komme nie zu spät und fahre bei jedem Wetter Rad.",
+   "rd": "디 바하이트. 이히 코메 니 추 슈페트 운트 파레 바이 예뎀 베터 라트.",
+   "ko": "사실대로. 난 절대 안 늦고 날씨가 어떻든 자전거 탄다고.",
+   "note": "",
+   "tags": [],
+   "emotion": "stiff",
+   "lemmas": [
+    [
+     "Wahrheit",
+     "Wahrheit",
+     "바하이트"
+    ],
+    [
+     "komme",
+     "kommen",
+     "코멘"
+    ],
+    [
+     "nie",
+     "nie",
+     "니"
+    ],
+    [
+     "spät",
+     "spät",
+     "슈페트"
+    ],
+    [
+     "fahre",
+     "fahren",
+     "파렌"
+    ],
+    [
+     "Wetter",
+     "Wetter",
+     "베터"
+    ],
+    [
+     "Rad",
+     "Rad",
+     "라트"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "es": "Und dass du mal mit dem Rad bis ans Meer gefahren bist.",
+   "rd": "운트 다스 두 말 미트 뎀 라트 비스 안스 메어 게파렌 비스트.",
+   "ko": "그리고 자전거로 바다까지 간 적 있다는 것도.",
+   "note": "",
+   "tags": [],
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "mal",
+     "mal",
+     "말"
+    ],
+    [
+     "Rad",
+     "Rad",
+     "라트"
+    ],
+    [
+     "Meer",
+     "Meer",
+     "메어"
+    ],
+    [
+     "gefahren",
+     "fahren",
+     "파렌"
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "es": "Stimmt. Nachdem ich angekommen war, hab ich zwei Tage nur geschlafen.",
+   "rd": "슈팀트. 나흐뎀 이히 안게코멘 바어, 합 이히 츠바이 타게 누어 게슐라펜.",
+   "ko": "맞아. 도착하고 나서 이틀 동안 잠만 잤지.",
+   "note": "",
+   "tags": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "Stimmt",
+     "stimmen",
+     "슈티멘"
+    ],
+    [
+     "angekommen",
+     "ankommen",
+     "안코멘"
+    ],
+    [
+     "hab",
+     "hab",
+     "합"
+    ],
+    [
+     "Tage",
+     "Tag",
+     "탁"
+    ],
+    [
+     "nur",
+     "nur",
+     "누어"
+    ],
+    [
+     "geschlafen",
+     "schlafen",
+     "슐라펜"
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "es": "Das kommt rein. Und was erzählst du über mich?",
+   "rd": "다스 콤트 라인. 운트 바스 에어첼스트 두 위버 미히?",
+   "ko": "그거 넣는다. 넌 나에 대해 뭐라고 할 건데?",
+   "note": "Das kommt rein = 그거 넣자",
+   "tags": [],
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "kommt",
+     "kommen",
+     "코멘"
+    ],
+    [
+     "rein",
+     "rein",
+     "라인"
+    ],
+    [
+     "erzählst",
+     "erzählst",
+     "에어첼스트"
+    ]
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "es": "Dass du auf jeder Party zuerst das Essen suchst.",
+   "rd": "다스 두 아우프 예더 파티 추에어스트 다스 에센 주흐스트.",
+   "ko": "파티만 가면 먹을 것부터 찾는다고.",
+   "note": "",
+   "tags": [],
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "Party",
+     "Party",
+     "파티"
+    ],
+    [
+     "zuerst",
+     "zuerst",
+     "추에어스트"
+    ],
+    [
+     "Essen",
+     "essen",
+     "에센"
+    ],
+    [
+     "suchst",
+     "suchen",
+     "주헨"
+    ]
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "es": "Lena! Das kannst du doch nicht sagen!",
+   "rd": "레나! 다스 칸스트 두 도흐 니히트 자겐!",
+   "ko": "레나! 그런 걸 말하면 어떡해!",
+   "note": "",
+   "tags": [],
+   "emotion": "shout",
+   "lemmas": [
+    [
+     "kannst",
+     "kannstn",
+     "칸스튼"
+    ],
+    [
+     "doch",
+     "doch",
+     "도흐"
+    ],
+    [
+     "sagen",
+     "sagen",
+     "자겐"
+    ]
+   ]
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "es": "Keine Sorge. Ich sag auch, dass du der netteste Mensch im Kurs bist.",
+   "rd": "카이네 조어게. 이히 자크 아우흐, 다스 두 데어 네테스테 멘슈 임 쿠어스 비스트.",
+   "ko": "걱정 마. 네가 우리 반에서 제일 착한 사람이라는 말도 할 거야.",
+   "note": "Keine Sorge = 걱정 마",
+   "tags": [],
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "Sorge",
+     "Sorge",
+     "조어게"
+    ],
+    [
+     "sag",
+     "sag",
+     "자크"
+    ],
+    [
+     "auch",
+     "auch",
+     "아우흐"
+    ],
+    [
+     "netteste",
+     "nette",
+     ""
+    ],
+    [
+     "Mensch",
+     "Mensch",
+     "멘슈"
+    ],
+    [
+     "Kurs",
+     "Kurs",
+     "쿠어스"
+    ]
+   ]
+  },
+  {
+   "num": 14,
+   "speaker": "A",
+   "es": "Okay, jetzt hab ich fast Angst vor Freitag. Aber danke.",
+   "rd": "오케이, 예츠트 합 이히 파스트 앙스트 포어 프라이탁. 아버 당케.",
+   "ko": "그래, 이제 금요일이 좀 무섭다. 그래도 고마워.",
+   "note": "",
+   "tags": [],
+   "emotion": "shy",
+   "lemmas": [
+    [
+     "Okay",
+     "Okay",
+     "오케이"
+    ],
+    [
+     "jetzt",
+     "jetzt",
+     "예츠트"
+    ],
+    [
+     "fast",
+     "fast",
+     "파스트"
+    ],
+    [
+     "Angst",
+     "Angst",
+     "앙스트"
+    ],
+    [
+     "Freitag",
+     "Freitag",
+     "프라이탁"
+    ],
+    [
+     "danke",
+     "danken",
+     "당켄"
+    ]
+   ]
+  }
+ ]
+}

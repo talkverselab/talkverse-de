@@ -1,0 +1,673 @@
+{
+ "id": "l3_n28",
+ "region": "R3",
+ "island": "travel",
+ "kind": "long",
+ "title": "바다냐 산이냐",
+ "emoji": "🏔️",
+ "scene": "카페에서 쉬는 시간을 낸 Mia 와 학습자가 긴 주말에 어디로 갈지 정한다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Mia"
+ },
+ "genders": {
+  "B": "female"
+ },
+ "register": "casual",
+ "twist": 11,
+ "twist_type": "reveal",
+ "flags": [],
+ "purpose": [
+  "travel"
+ ],
+ "domain": [
+  "travel"
+ ],
+ "expressions": [
+  "Genau das will ich ja",
+  "Warte mal",
+  "Ist mir gerade erst eingefallen",
+  "Abgemacht"
+ ],
+ "expression_notes": [
+  {
+   "de": "Genau das will ich ja",
+   "easy": "Das ist genau mein Wunsch.",
+   "ko": "내가 바라는 게 딱 그거야"
+  },
+  {
+   "de": "Warte mal",
+   "easy": "Einen Moment, ich habe eine Idee.",
+   "ko": "잠깐만"
+  },
+  {
+   "de": "Ist mir gerade erst eingefallen",
+   "easy": "Ich habe erst jetzt daran gedacht.",
+   "ko": "방금 생각났어"
+  },
+  {
+   "de": "Abgemacht",
+   "easy": "So machen wir es.",
+   "ko": "그렇게 하기로 한 거야"
+  }
+ ],
+ "dictation": [
+  3,
+  13
+ ],
+ "level": "3 그래머2",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "es": "So, ich hab Pause. Zeig mal, was hast du für unser langes Wochenende gefunden?",
+   "rd": "조, 이히 합 파우제. 차이히 말, 바스 하스트 두 퓌어 운저 랑에스 보헨엔데 게푼덴?",
+   "ko": "자, 나 쉬는 시간이야. 봐 봐, 긴 주말에 갈 데 뭐 찾았어?",
+   "note": "",
+   "tags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "So",
+     "so",
+     "조"
+    ],
+    [
+     "Pause",
+     "Pause",
+     "파우제"
+    ],
+    [
+     "Zeig",
+     "zeig",
+     "차이히"
+    ],
+    [
+     "mal",
+     "mal",
+     "말"
+    ],
+    [
+     "langes",
+     "lang",
+     "랑"
+    ],
+    [
+     "Wochenende",
+     "Wochenende",
+     "보헨엔데"
+    ],
+    [
+     "gefunden",
+     "finden",
+     "핀덴"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "es": "Einige Sachen. Am besten gefällt mir eine kleine Hütte in den Bergen.",
+   "rd": "아이니게 자헨. 암 베스텐 게펠트 미어 아이네 클라이네 휘테 인 덴 베어겐.",
+   "ko": "몇 군데. 산속 작은 오두막이 제일 마음에 들어.",
+   "note": "",
+   "tags": [],
+   "emotion": "excited",
+   "lemmas": [
+    [
+     "Sachen",
+     "Sache",
+     "자헤"
+    ],
+    [
+     "besten",
+     "gut",
+     "구트"
+    ],
+    [
+     "gefällt",
+     "fällen",
+     "펠렌"
+    ],
+    [
+     "kleine",
+     "klein",
+     "클라인"
+    ],
+    [
+     "Hütte",
+     "Hütte",
+     "휘테"
+    ],
+    [
+     "Bergen",
+     "Berg",
+     "베어크"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "es": "Berge? Ich dachte, wir fahren ans Meer!",
+   "rd": "베어게? 이히 다흐테, 비어 파렌 안스 메어!",
+   "ko": "산? 난 바다 가는 줄 알았는데!",
+   "note": "",
+   "tags": [],
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "Berge",
+     "Berg",
+     "베어크"
+    ],
+    [
+     "dachte",
+     "denken",
+     "뎅켄"
+    ],
+    [
+     "fahren",
+     "fahren",
+     "파렌"
+    ],
+    [
+     "Meer",
+     "Meer",
+     "메어"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "es": "Ans Meer? Da liegt man doch nur herum.",
+   "rd": "안스 메어? 다 리크트 만 도흐 누어 헤룸.",
+   "ko": "바다? 거긴 누워만 있잖아.",
+   "note": "",
+   "tags": [],
+   "emotion": "tsukkomi",
+   "lemmas": [
+    [
+     "Meer",
+     "Meer",
+     "메어"
+    ],
+    [
+     "Da",
+     "da",
+     "다"
+    ],
+    [
+     "liegt",
+     "liegen",
+     "리겐"
+    ],
+    [
+     "doch",
+     "doch",
+     "도흐"
+    ],
+    [
+     "nur",
+     "nur",
+     "누어"
+    ],
+    [
+     "herum",
+     "herum",
+     "헤룸"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "es": "Genau das will ich ja. Liegen, schwimmen, nichts tun.",
+   "rd": "게나우 다스 빌 이히 야. 리겐, 슈비멘, 니히츠 툰.",
+   "ko": "내가 바라는 게 딱 그거야. 눕고, 수영하고, 아무것도 안 하기.",
+   "note": "Genau das will ich ja = 내가 바라는 게 딱 그거야",
+   "tags": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "Genau",
+     "genau",
+     "게나우"
+    ],
+    [
+     "ja",
+     "ja",
+     "야"
+    ],
+    [
+     "Liegen",
+     "liegen",
+     "리겐"
+    ],
+    [
+     "schwimmen",
+     "schwimmen",
+     "슈비멘"
+    ],
+    [
+     "tun",
+     "tun",
+     "툰"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "es": "Und ich will wandern. Beim Wandern bin ich endlich mal nicht so angespannt.",
+   "rd": "운트 이히 빌 반데언. 바임 반데언 빈 이히 엔틀리히 말 니히트 조 안게슈판트.",
+   "ko": "난 걷고 싶어. 산길을 걸어야 긴장이 좀 풀리거든.",
+   "note": "",
+   "tags": [],
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "wandern",
+     "wandern",
+     "반데언"
+    ],
+    [
+     "Wandern",
+     "wandern",
+     "반데언"
+    ],
+    [
+     "endlich",
+     "endlich",
+     "엔틀리히"
+    ],
+    [
+     "mal",
+     "mal",
+     "말"
+    ],
+    [
+     "so",
+     "so",
+     "조"
+    ],
+    [
+     "angespannt",
+     "angespannt",
+     "안게슈판트"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "es": "Hm. Jetzt haben wir ein Problem.",
+   "rd": "흠. 예츠트 하벤 비어 아인 프로블렘.",
+   "ko": "음. 이제 문제가 생겼네.",
+   "note": "",
+   "tags": [],
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "Jetzt",
+     "jetzt",
+     "예츠트"
+    ],
+    [
+     "Problem",
+     "Problem",
+     "프로블렘"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "es": "Na ja. Vielleicht gibt's ja eine Lösung, mit der wir beide leben können.",
+   "rd": "나 야. 필라이히트 기프트스 야 아이네 뢰중, 미트 데어 비어 바이데 레벤 쾨넨.",
+   "ko": "글쎄. 둘 다 괜찮은 방법이 있을지도 몰라.",
+   "note": "",
+   "tags": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "ja",
+     "ja",
+     "야"
+    ],
+    [
+     "Vielleicht",
+     "vielleicht",
+     "필라이히트"
+    ],
+    [
+     "gibt's",
+     "gib",
+     "기프"
+    ],
+    [
+     "ja",
+     "ja",
+     "야"
+    ],
+    [
+     "Lösung",
+     "Lösung",
+     "뢰중"
+    ],
+    [
+     "leben",
+     "Leben",
+     "레벤"
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "es": "Warte mal. Meine Oma stammt aus ner kleinen Stadt an einem See.",
+   "rd": "바어테 말. 마이네 오마 슈탐트 아우스 너 클라이넨 슈타트 안 아이넴 제.",
+   "ko": "잠깐만. 우리 할머니 고향이 호숫가 작은 도시야.",
+   "note": "Warte mal = 잠깐만",
+   "tags": [],
+   "emotion": "excited",
+   "lemmas": [
+    [
+     "Warte",
+     "Warte",
+     "바어테"
+    ],
+    [
+     "mal",
+     "mal",
+     "말"
+    ],
+    [
+     "Oma",
+     "Oma",
+     "오마"
+    ],
+    [
+     "stammt",
+     "stammen",
+     "슈타멘"
+    ],
+    [
+     "ner",
+     "ner",
+     "너"
+    ],
+    [
+     "kleinen",
+     "klein",
+     "클라인"
+    ],
+    [
+     "Stadt",
+     "Stadt",
+     "슈타트"
+    ],
+    [
+     "See",
+     "See",
+     "제"
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "es": "Ein See? Und was hat das mit den Bergen zu tun?",
+   "rd": "아인 제? 운트 바스 하트 다스 미트 덴 베어겐 추 툰?",
+   "ko": "호수? 그게 산이랑 무슨 상관이야?",
+   "note": "",
+   "tags": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "See",
+     "See",
+     "제"
+    ],
+    [
+     "Bergen",
+     "Berg",
+     "베어크"
+    ],
+    [
+     "tun",
+     "tun",
+     "툰"
+    ]
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "es": "Der See liegt mitten in den Bergen. Du wanderst, ich schwimme.",
+   "rd": "데어 제 리크트 미텐 인 덴 베어겐. 두 반데어스트, 이히 슈비메.",
+   "ko": "그 호수가 산 한가운데 있어. 넌 걷고, 난 수영하고.",
+   "note": "",
+   "tags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "See",
+     "See",
+     "제"
+    ],
+    [
+     "liegt",
+     "liegen",
+     "리겐"
+    ],
+    [
+     "mitten",
+     "mitten",
+     "미텐"
+    ],
+    [
+     "Bergen",
+     "Berg",
+     "베어크"
+    ],
+    [
+     "wanderst",
+     "wanderst",
+     ""
+    ],
+    [
+     "schwimme",
+     "schwimmen",
+     "슈비멘"
+    ]
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "es": "Das überrascht mich aber. Warum sagst du das erst jetzt?",
+   "rd": "다스 위베라슈트 미히 아버. 바룸 자크스트 두 다스 에어스트 예츠트?",
+   "ko": "이건 좀 놀랍네. 그걸 왜 이제야 말해?",
+   "note": "",
+   "tags": [],
+   "emotion": "tsukkomi",
+   "lemmas": [
+    [
+     "überrascht",
+     "überraschen",
+     "위버라셴"
+    ],
+    [
+     "aber",
+     "aber",
+     "아버"
+    ],
+    [
+     "Warum",
+     "warum",
+     "바룸"
+    ],
+    [
+     "sagst",
+     "sagen",
+     "자겐"
+    ],
+    [
+     "erst",
+     "erst",
+     "에어스트"
+    ],
+    [
+     "jetzt",
+     "jetzt",
+     "예츠트"
+    ]
+   ]
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "es": "Ist mir gerade erst eingefallen. Und das Frühstück bei Oma ist legendär.",
+   "rd": "이스트 미어 게라데 에어스트 아인게팔렌. 운트 다스 프뤼슈튀크 바이 오마 이스트 레겐데어.",
+   "ko": "방금 생각났어. 그리고 할머니네 아침밥은 전설이야.",
+   "note": "Ist mir gerade erst eingefallen = 방금 생각났어",
+   "tags": [],
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "gerade",
+     "gerade",
+     "게라데"
+    ],
+    [
+     "erst",
+     "erst",
+     "에어스트"
+    ],
+    [
+     "eingefallen",
+     "einfallen",
+     "아인팔렌"
+    ],
+    [
+     "Frühstück",
+     "Frühstück",
+     "프뤼슈튀크"
+    ],
+    [
+     "legendär",
+     "legen",
+     "레겐"
+    ]
+   ]
+  },
+  {
+   "num": 14,
+   "speaker": "A",
+   "es": "Seltsam, plötzlich finde ich Seen total gut.",
+   "rd": "젤트잠, 플뢰츨리히 핀데 이히 젠 토탈 구트.",
+   "ko": "이상하네, 갑자기 호수가 엄청 좋아졌어.",
+   "note": "",
+   "tags": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "Seltsam",
+     "seltsam",
+     "젤트잠"
+    ],
+    [
+     "plötzlich",
+     "plötzlich",
+     "플뢰츨리히"
+    ],
+    [
+     "finde",
+     "finden",
+     "핀덴"
+    ],
+    [
+     "Seen",
+     "See",
+     "제"
+    ],
+    [
+     "total",
+     "total",
+     "토탈"
+    ],
+    [
+     "gut",
+     "gut",
+     "구트"
+    ]
+   ]
+  },
+  {
+   "num": 15,
+   "speaker": "B",
+   "es": "Dann ruf ich sie nachher an. Abgemacht?",
+   "rd": "단 루프 이히 지 나흐헤어 안. 아프게마흐트?",
+   "ko": "그럼 이따가 할머니한테 전화할게. 정한 거다?",
+   "note": "Abgemacht = 그렇게 하기로 한 거야",
+   "tags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "Dann",
+     "dann",
+     "단"
+    ],
+    [
+     "ruf",
+     "Ruf",
+     "루프"
+    ],
+    [
+     "nachher",
+     "nachher",
+     "나흐헤어"
+    ],
+    [
+     "Abgemacht",
+     "Abgemacht",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 16,
+   "speaker": "A",
+   "es": "Abgemacht. Aber einen Tag kommst du mit auf den Berg.",
+   "rd": "아프게마흐트. 아버 아이넨 탁 콤스트 두 미트 아우프 덴 베어크.",
+   "ko": "정한 거야. 대신 하루는 너도 산에 같이 올라가.",
+   "note": "Abgemacht = 그렇게 하기로 한 거야",
+   "tags": [],
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "Abgemacht",
+     "Abgemacht",
+     ""
+    ],
+    [
+     "Tag",
+     "Tag",
+     "탁"
+    ],
+    [
+     "kommst",
+     "kommsen",
+     "콤젠"
+    ],
+    [
+     "Berg",
+     "Berg",
+     "베어크"
+    ]
+   ]
+  }
+ ]
+}

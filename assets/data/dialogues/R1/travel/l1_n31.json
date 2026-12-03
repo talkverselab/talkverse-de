@@ -1,0 +1,303 @@
+{
+ "id": "l1_n31",
+ "region": "R1",
+ "island": "travel",
+ "kind": "chat",
+ "title": "깨워 줄게",
+ "emoji": "🚆",
+ "scene": "내일 아침 기차 시간 때문에 몇 시에 일어나야 하는지 묻자 Lena 가 전화로 깨워 주겠다고 한다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Lena"
+ },
+ "genders": {
+  "B": "female"
+ },
+ "register": "casual",
+ "twist": 6,
+ "twist_type": "emotion",
+ "flags": [],
+ "purpose": [
+  "travel",
+  "chat"
+ ],
+ "domain": [
+  "travel"
+ ],
+ "expressions": [
+  "Wann müssen wir morgen los?",
+  "Das ist voll früh",
+  "Tja",
+  "Punkt halb sechs"
+ ],
+ "expression_notes": [
+  {
+   "de": "Wann müssen wir morgen los?",
+   "easy": "Um wie viel Uhr gehen wir morgen aus dem Haus?",
+   "ko": "내일 언제 출발해야 해?"
+  },
+  {
+   "de": "Das ist voll früh",
+   "easy": "Das ist sehr, sehr früh",
+   "ko": "완전 이르잖아"
+  },
+  {
+   "de": "Tja",
+   "easy": "So ist es eben",
+   "ko": "뭐, 어쩔 수 없지"
+  },
+  {
+   "de": "Punkt halb sechs",
+   "easy": "genau um fünf Uhr dreißig",
+   "ko": "다섯 시 반 정각에"
+  }
+ ],
+ "dictation": [
+  3,
+  6
+ ],
+ "level": "1 관사·격·활용 골격",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "es": "Wann müssen wir morgen los?",
+   "rd": "반 뮈센 비어 모르겐 로스?",
+   "ko": "우리 내일 언제 출발해야 해?",
+   "note": "Wann müssen wir morgen los? = 내일 언제 출발해야 해?",
+   "tags": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "Wann",
+     "wann",
+     "반"
+    ],
+    [
+     "morgen",
+     "Morgen",
+     "모르겐"
+    ],
+    [
+     "los",
+     "los",
+     "로스"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "es": "Der Zug fährt um sieben. Steh um halb sechs auf!",
+   "rd": "데어 축 페어트 움 지벤. 슈테 움 할프 젝스 아우프!",
+   "ko": "기차는 일곱 시에 떠나. 다섯 시 반에 일어나!",
+   "note": "",
+   "tags": [],
+   "emotion": "stiff",
+   "lemmas": [
+    [
+     "Zug",
+     "Zug",
+     "축"
+    ],
+    [
+     "fährt",
+     "fahren",
+     "파렌"
+    ],
+    [
+     "Steh",
+     "stehen",
+     "슈테엔"
+    ],
+    [
+     "halb",
+     "halb",
+     "할프"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "es": "Halb sechs? Das ist voll früh!",
+   "rd": "할프 젝스? 다스 이스트 폴 프뤼!",
+   "ko": "다섯 시 반? 완전 이르잖아!",
+   "note": "Das ist voll früh = 완전 이르잖아",
+   "tags": [],
+   "emotion": "shout",
+   "lemmas": [
+    [
+     "Halb",
+     "halb",
+     "할프"
+    ],
+    [
+     "voll",
+     "voll",
+     "폴"
+    ],
+    [
+     "früh",
+     "früh",
+     "프뤼"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "es": "Tja. Der Zug wartet halt nicht.",
+   "rd": "탸. 데어 축 바어테트 할트 니히트.",
+   "ko": "뭐. 기차는 그냥 안 기다려 주거든.",
+   "note": "Tja = 뭐, 어쩔 수 없지",
+   "tags": [],
+   "emotion": "tsukkomi",
+   "lemmas": [
+    [
+     "Zug",
+     "Zug",
+     "축"
+    ],
+    [
+     "wartet",
+     "warten",
+     "바어텐"
+    ],
+    [
+     "halt",
+     "halt",
+     "할트"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "es": "Mein Wecker ist viel zu leise für mich.",
+   "rd": "마인 베커 이스트 필 추 라이제 퓌어 미히.",
+   "ko": "내 알람은 나한테 너무 조용해.",
+   "note": "",
+   "tags": [],
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "Wecker",
+     "wecken",
+     "베켄"
+    ],
+    [
+     "viel",
+     "viel",
+     "필"
+    ],
+    [
+     "leise",
+     "leise",
+     "라이제"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "es": "Dann rufe ich dich an. Punkt halb sechs.",
+   "rd": "단 루페 이히 디히 안. 풍크트 할프 젝스.",
+   "ko": "그럼 내가 전화할게. 다섯 시 반 정각에.",
+   "note": "Punkt halb sechs = 다섯 시 반 정각에",
+   "tags": [],
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "Dann",
+     "dann",
+     "단"
+    ],
+    [
+     "rufe",
+     "rufen",
+     "루펜"
+    ],
+    [
+     "Punkt",
+     "Punkt",
+     "풍크트"
+    ],
+    [
+     "halb",
+     "halb",
+     "할프"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "es": "Und wenn ich die Decke über den Kopf ziehe?",
+   "rd": "운트 벤 이히 디 데케 위버 덴 코프 치에?",
+   "ko": "내가 이불을 머리 위로 뒤집어쓰면?",
+   "note": "",
+   "tags": [],
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "Decke",
+     "Decke",
+     "데케"
+    ],
+    [
+     "Kopf",
+     "Kopf",
+     "코프"
+    ],
+    [
+     "ziehe",
+     "ziehen",
+     "치엔"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "es": "Dann rufe ich noch mal an. Und noch mal.",
+   "rd": "단 루페 이히 노흐 말 안. 운트 노흐 말.",
+   "ko": "그럼 또 전화할 거야. 그리고 또.",
+   "note": "",
+   "tags": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "Dann",
+     "dann",
+     "단"
+    ],
+    [
+     "rufe",
+     "rufen",
+     "루펜"
+    ],
+    [
+     "noch",
+     "noch",
+     "노흐"
+    ],
+    [
+     "mal",
+     "mal",
+     "말"
+    ],
+    [
+     "noch",
+     "noch",
+     "노흐"
+    ],
+    [
+     "mal",
+     "mal",
+     "말"
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,661 @@
+{
+ "id": "l3_n40",
+ "region": "R3",
+ "island": "love",
+ "kind": "long",
+ "title": "가장 좋았던 날",
+ "emoji": "🎇",
+ "scene": "한 해의 마지막 밤, Mia 와 학습자가 창가에 앉아 올해를 돌아본다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Mia"
+ },
+ "genders": {
+  "B": "female"
+ },
+ "register": "casual",
+ "twist": 12,
+ "twist_type": "emotion",
+ "flags": [
+  "romance"
+ ],
+ "purpose": [
+  "love"
+ ],
+ "domain": [
+  "love"
+ ],
+ "expressions": [
+  "Da muss ich nicht lange überlegen",
+  "Das wundert mich",
+  "raus damit",
+  "Im Ernst?",
+  "mehr wert als"
+ ],
+ "expression_notes": [
+  {
+   "de": "Da muss ich nicht lange überlegen",
+   "easy": "Die Antwort weiß ich sofort.",
+   "ko": "오래 생각할 것도 없어"
+  },
+  {
+   "de": "Das wundert mich",
+   "easy": "Das habe ich nicht erwartet.",
+   "ko": "그건 의외인데"
+  },
+  {
+   "de": "raus damit",
+   "easy": "Sag es jetzt endlich.",
+   "ko": "어서 말해"
+  },
+  {
+   "de": "Im Ernst?",
+   "easy": "Meinst du das wirklich?",
+   "ko": "진심이야?"
+  },
+  {
+   "de": "mehr wert als",
+   "easy": "wichtiger und schöner als",
+   "ko": "~보다 소중한"
+  }
+ ],
+ "dictation": [
+  4,
+  14
+ ],
+ "level": "3 그래머2",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "es": "Noch eine Stunde, dann ist das Jahr vorbei. Verrückt, oder?",
+   "rd": "노흐 아이네 슈툰데, 단 이스트 다스 야어 포어바이. 페어뤼크트, 오더?",
+   "ko": "한 시간만 지나면 올해도 끝이야. 말도 안 되지?",
+   "note": "",
+   "tags": [],
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "Noch",
+     "noch",
+     "노흐"
+    ],
+    [
+     "Stunde",
+     "Stunde",
+     "슈툰데"
+    ],
+    [
+     "dann",
+     "dann",
+     "단"
+    ],
+    [
+     "Jahr",
+     "Jahr",
+     "야어"
+    ],
+    [
+     "vorbei",
+     "vorbei",
+     "포어바이"
+    ],
+    [
+     "Verrückt",
+     "verrückt",
+     "페어뤼크트"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "es": "Total. Bei mir war dieses Jahr alles ziemlich durcheinander.",
+   "rd": "토탈. 바이 미어 바어 디제스 야어 알레스 침리히 두어히아이난더.",
+   "ko": "완전. 난 올해 모든 게 꽤 뒤죽박죽이었어.",
+   "note": "",
+   "tags": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "Total",
+     "total",
+     "토탈"
+    ],
+    [
+     "Jahr",
+     "Jahr",
+     "야어"
+    ],
+    [
+     "ziemlich",
+     "ziemlich",
+     "침리히"
+    ],
+    [
+     "durcheinander",
+     "durcheinander",
+     "두어히아이난더"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "es": "Bei mir auch. Aber sag mal, was war dein schönster Tag?",
+   "rd": "바이 미어 아우흐. 아버 자크 말, 바스 바어 다인 쇤스터 탁?",
+   "ko": "나도. 근데 있잖아, 제일 좋았던 날은 언제야?",
+   "note": "",
+   "tags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "auch",
+     "auch",
+     "아우흐"
+    ],
+    [
+     "mal",
+     "mal",
+     "말"
+    ],
+    [
+     "schönster",
+     "schönst",
+     ""
+    ],
+    [
+     "Tag",
+     "Tag",
+     "탁"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "es": "Hm. Da muss ich nicht lange überlegen. Aber du zuerst.",
+   "rd": "흠. 다 무스 이히 니히트 랑에 위버레겐. 아버 두 추에어스트.",
+   "ko": "음. 오래 생각할 것도 없어. 근데 너 먼저.",
+   "note": "Da muss ich nicht lange überlegen = 오래 생각할 것도 없어",
+   "tags": [],
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "muss",
+     "muss",
+     "무스"
+    ],
+    [
+     "lange",
+     "lange",
+     "랑에"
+    ],
+    [
+     "überlegen",
+     "überlegen",
+     "위버레겐"
+    ],
+    [
+     "zuerst",
+     "zuerst",
+     "추에어스트"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "es": "Na gut. Der Tag, an dem wir den letzten Zug verpasst haben.",
+   "rd": "나 구트. 데어 탁, 안 뎀 비어 덴 레츠텐 축 페어파스트 하벤.",
+   "ko": "좋아. 우리가 막차 놓친 날.",
+   "note": "",
+   "tags": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "gut",
+     "gut",
+     "구트"
+    ],
+    [
+     "Tag",
+     "Tag",
+     "탁"
+    ],
+    [
+     "letzten",
+     "letzt",
+     "레츠트"
+    ],
+    [
+     "Zug",
+     "Zug",
+     "축"
+    ],
+    [
+     "verpasst",
+     "verpassen",
+     "페어파센"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "es": "Am Bahnhof, im Regen? Das wundert mich jetzt aber.",
+   "rd": "암 반호프, 임 레겐? 다스 분데어트 미히 예츠트 아버.",
+   "ko": "비 오는 기차역에서? 그건 좀 의외인데.",
+   "note": "Das wundert mich = 그건 의외인데",
+   "tags": [],
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "Bahnhof",
+     "Bahnhof",
+     "반호프"
+    ],
+    [
+     "Regen",
+     "Regen",
+     "레겐"
+    ],
+    [
+     "wundert",
+     "wundern",
+     "분던"
+    ],
+    [
+     "jetzt",
+     "jetzt",
+     "예츠트"
+    ],
+    [
+     "aber",
+     "aber",
+     "아버"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "es": "Wieso? Wir sind mindestens acht Kilometer zu Fuß nach Hause gelaufen.",
+   "rd": "비조? 비어 진트 민데스텐스 아흐트 킬로메터 추 푸스 나흐 하우제 게라우펜.",
+   "ko": "왜? 우리 집까지 적어도 팔 킬로미터는 걸었잖아.",
+   "note": "",
+   "tags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "Wieso",
+     "wieso",
+     "비조"
+    ],
+    [
+     "mindestens",
+     "mindestens",
+     "민데스텐스"
+    ],
+    [
+     "Kilometer",
+     "Kilometer",
+     "킬로메터"
+    ],
+    [
+     "Fuß",
+     "Fuß",
+     "푸스"
+    ],
+    [
+     "Hause",
+     "Haus",
+     "하우스"
+    ],
+    [
+     "gelaufen",
+     "laufen",
+     "라우펜"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "es": "Und haben uns die ganze Nacht unterhalten. Meine Füße tun heute noch weh.",
+   "rd": "운트 하벤 운스 디 간체 나흐트 운터할텐. 마이네 퓌세 툰 호이테 노흐 베.",
+   "ko": "그리고 밤새 얘기했지. 내 발은 지금도 아파.",
+   "note": "",
+   "tags": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "ganze",
+     "ganz",
+     "간츠"
+    ],
+    [
+     "Nacht",
+     "Nacht",
+     "나흐트"
+    ],
+    [
+     "unterhalten",
+     "unterhalten",
+     "운터할텐"
+    ],
+    [
+     "Füße",
+     "Fuß",
+     "푸스"
+    ],
+    [
+     "tun",
+     "tun",
+     "툰"
+    ],
+    [
+     "heute",
+     "heute",
+     "호이테"
+    ],
+    [
+     "noch",
+     "noch",
+     "노흐"
+    ],
+    [
+     "weh",
+     "weh",
+     "베"
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "es": "Meine auch. Aber ich hab selten so viel gelacht.",
+   "rd": "마이네 아우흐. 아버 이히 합 젤텐 조 필 게라흐트.",
+   "ko": "나도. 근데 그렇게 많이 웃은 적이 별로 없어.",
+   "note": "",
+   "tags": [],
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "Meine",
+     "meinen",
+     "마이넨"
+    ],
+    [
+     "auch",
+     "auch",
+     "아우흐"
+    ],
+    [
+     "selten",
+     "selten",
+     "젤텐"
+    ],
+    [
+     "so",
+     "so",
+     "조"
+    ],
+    [
+     "viel",
+     "viel",
+     "필"
+    ],
+    [
+     "gelacht",
+     "lachen",
+     "라헨"
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "es": "Ich fürchte, jetzt wird es peinlich.",
+   "rd": "이히 퓌어히테, 예츠트 비어트 에스 파인리히.",
+   "ko": "이제 좀 민망해질 것 같은데.",
+   "note": "",
+   "tags": [],
+   "emotion": "shy",
+   "lemmas": [
+    [
+     "fürchte",
+     "fürchten",
+     "퓌어히텐"
+    ],
+    [
+     "jetzt",
+     "jetzt",
+     "예츠트"
+    ],
+    [
+     "peinlich",
+     "peinlich",
+     "파인리히"
+    ]
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "es": "Warum? Los, raus damit! Welcher Tag war es bei dir?",
+   "rd": "바룸? 로스, 라우스 다미트! 벨허 탁 바어 에스 바이 디어?",
+   "ko": "왜? 자, 어서 말해! 넌 어느 날이었어?",
+   "note": "raus damit = 어서 말해",
+   "tags": [],
+   "emotion": "excited",
+   "lemmas": [
+    [
+     "Warum",
+     "warum",
+     "바룸"
+    ],
+    [
+     "raus",
+     "raus",
+     "라우스"
+    ],
+    [
+     "damit",
+     "damit",
+     "다미트"
+    ],
+    [
+     "Tag",
+     "Tag",
+     "탁"
+    ]
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "es": "Derselbe. Genau dieser Tag.",
+   "rd": "데어젤베. 게나우 디저 탁.",
+   "ko": "같은 날. 바로 그날이야.",
+   "note": "",
+   "tags": [],
+   "emotion": "shy",
+   "lemmas": [
+    [
+     "Derselbe",
+     "derselbe",
+     "데어젤베"
+    ],
+    [
+     "Genau",
+     "genau",
+     "게나우"
+    ],
+    [
+     "Tag",
+     "Tag",
+     "탁"
+    ]
+   ]
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "es": "Im Ernst? Du sagst das nicht nur, weil ich es gesagt hab?",
+   "rd": "임 에언스트? 두 자크스트 다스 니히트 누어, 바일 이히 에스 게자크트 합?",
+   "ko": "진심이야? 내가 말했다고 따라 하는 거 아니고?",
+   "note": "Im Ernst? = 진심이야?",
+   "tags": [],
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "Ernst",
+     "Ernst",
+     "에언스트"
+    ],
+    [
+     "sagst",
+     "sagen",
+     "자겐"
+    ],
+    [
+     "nur",
+     "nur",
+     "누어"
+    ],
+    [
+     "gesagt",
+     "sagen",
+     "자겐"
+    ],
+    [
+     "hab",
+     "hab",
+     "합"
+    ]
+   ]
+  },
+  {
+   "num": 14,
+   "speaker": "A",
+   "es": "Nein. Der Abend war mir mehr wert als jeder Urlaub.",
+   "rd": "나인. 데어 아벤트 바어 미어 메어 베어트 알스 예더 우얼라우프.",
+   "ko": "아니. 그날 저녁은 나한테 어떤 휴가보다 소중했어.",
+   "note": "mehr wert als = ~보다 소중한",
+   "tags": [],
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "Abend",
+     "Abend",
+     "아벤트"
+    ],
+    [
+     "wert",
+     "wert",
+     "베어트"
+    ],
+    [
+     "Urlaub",
+     "Urlaub",
+     "우얼라우프"
+    ]
+   ]
+  },
+  {
+   "num": 15,
+   "speaker": "B",
+   "es": "Okay, jetzt werd ich rot. Dann verpassen wir nächstes Jahr wieder einen Zug.",
+   "rd": "오케이, 예츠트 베어트 이히 로트. 단 페어파센 비어 네히스테스 야어 비더 아이넨 축.",
+   "ko": "아, 얼굴 빨개진다. 그럼 내년에도 기차 한 번 놓치자.",
+   "note": "",
+   "tags": [],
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "Okay",
+     "Okay",
+     "오케이"
+    ],
+    [
+     "jetzt",
+     "jetzt",
+     "예츠트"
+    ],
+    [
+     "werd",
+     "werden",
+     "베어덴"
+    ],
+    [
+     "rot",
+     "rot",
+     "로트"
+    ],
+    [
+     "Dann",
+     "dann",
+     "단"
+    ],
+    [
+     "verpassen",
+     "verpassen",
+     "페어파센"
+    ],
+    [
+     "nächstes",
+     "nächst",
+     "네히스트"
+    ],
+    [
+     "Jahr",
+     "Jahr",
+     "야어"
+    ],
+    [
+     "wieder",
+     "wieder",
+     "비더"
+    ],
+    [
+     "Zug",
+     "Zug",
+     "축"
+    ]
+   ]
+  },
+  {
+   "num": 16,
+   "speaker": "A",
+   "es": "Gern. Aber diesmal mit besseren Schuhen.",
+   "rd": "게언. 아버 디스말 미트 베세렌 슈엔.",
+   "ko": "좋아. 대신 이번엔 더 편한 신발 신고.",
+   "note": "",
+   "tags": [],
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "Gern",
+     "gern",
+     "게언"
+    ],
+    [
+     "diesmal",
+     "diesmal",
+     "디스말"
+    ],
+    [
+     "besseren",
+     "gut",
+     "구트"
+    ],
+    [
+     "Schuhen",
+     "Schuh",
+     "슈"
+    ]
+   ]
+  }
+ ]
+}

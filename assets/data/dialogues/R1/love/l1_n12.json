@@ -1,0 +1,326 @@
+{
+ "id": "l1_n12",
+ "region": "R1",
+ "free": true,
+ "island": "love",
+ "kind": "chat",
+ "title": "새 머리 한마디",
+ "emoji": "💇",
+ "scene": "Mia 가 짧게 자른 머리 사진을 보내고 답을 재촉하는데, 고민 끝에 보낸 한마디가 딱 맞는다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Mia"
+ },
+ "genders": {
+  "B": "female"
+ },
+ "register": "casual",
+ "twist": 6,
+ "twist_type": "emotion",
+ "flags": [
+  "romance"
+ ],
+ "purpose": [
+  "love",
+  "chat"
+ ],
+ "domain": [
+  "love"
+ ],
+ "expressions": [
+  "wie findest du",
+  "Ist es so schlimm?",
+  "das richtige Wort finden",
+  "Genau das wollte ich hören"
+ ],
+ "expression_notes": [
+  {
+   "de": "wie findest du",
+   "easy": "Was denkst du über",
+   "ko": "어때"
+  },
+  {
+   "de": "Ist es so schlimm?",
+   "easy": "Sieht es wirklich nicht gut aus?",
+   "ko": "그렇게 별로야?"
+  },
+  {
+   "de": "das richtige Wort finden",
+   "easy": "genau sagen, was ich meine",
+   "ko": "딱 맞는 말을 찾다"
+  },
+  {
+   "de": "Genau das wollte ich hören",
+   "easy": "Auf diesen Satz habe ich gewartet",
+   "ko": "바로 그 말이 듣고 싶었어"
+  }
+ ],
+ "dictation": [
+  4,
+  7
+ ],
+ "level": "1 관사·격·활용 골격",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "es": "Na, wie findest du meine neuen Haare?",
+   "rd": "나, 비 핀데스트 두 마이네 노이엔 하레?",
+   "ko": "자, 내 새 머리 어때?",
+   "note": "wie findest du = 어때",
+   "tags": [],
+   "emotion": "excited",
+   "lemmas": [
+    [
+     "neuen",
+     "neu",
+     "노이"
+    ],
+    [
+     "Haare",
+     "Haar",
+     "하어"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "es": "Oh! So kurz! Das ist ja ganz neu.",
+   "rd": "오! 조 쿠어츠! 다스 이스트 야 간츠 노이.",
+   "ko": "오! 엄청 짧네! 완전히 새롭다.",
+   "note": "",
+   "tags": [],
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "So",
+     "so",
+     "조"
+    ],
+    [
+     "kurz",
+     "kurz",
+     "쿠어츠"
+    ],
+    [
+     "ja",
+     "ja",
+     "야"
+    ],
+    [
+     "ganz",
+     "ganz",
+     "간츠"
+    ],
+    [
+     "neu",
+     "neu",
+     "노이"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "es": "Du schreibst aber lange. Ist es so schlimm?",
+   "rd": "두 슈라이프스트 아버 랑에. 이스트 에스 조 슐림?",
+   "ko": "너 답이 오래 걸리네. 그렇게 별로야?",
+   "note": "Ist es so schlimm? = 그렇게 별로야?",
+   "tags": [],
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "schreibst",
+     "schreiben",
+     "슈라이벤"
+    ],
+    [
+     "aber",
+     "aber",
+     "아버"
+    ],
+    [
+     "lange",
+     "lange",
+     "랑에"
+    ],
+    [
+     "so",
+     "so",
+     "조"
+    ],
+    [
+     "schlimm",
+     "schlimm",
+     "슐림"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "es": "Nein! Ich möchte nur das richtige Wort finden.",
+   "rd": "나인! 이히 뫼히테 누어 다스 리히티게 보어트 핀덴.",
+   "ko": "아니야! 딱 맞는 말을 찾고 싶어서 그래.",
+   "note": "das richtige Wort finden = 딱 맞는 말을 찾다",
+   "tags": [],
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "nur",
+     "nur",
+     "누어"
+    ],
+    [
+     "richtige",
+     "richtig",
+     "리히티히"
+    ],
+    [
+     "Wort",
+     "Wort",
+     "보어트"
+    ],
+    [
+     "finden",
+     "finden",
+     "핀덴"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "es": "Die Leute im Café haben nur komisch geguckt.",
+   "rd": "디 로이테 임 카페 하벤 누어 코미슈 게구크트.",
+   "ko": "카페 사람들은 그냥 이상하게 쳐다봤어.",
+   "note": "",
+   "tags": [],
+   "emotion": "sad",
+   "lemmas": [
+    [
+     "Leute",
+     "Leute",
+     "로이테"
+    ],
+    [
+     "Café",
+     "Café",
+     ""
+    ],
+    [
+     "nur",
+     "nur",
+     "누어"
+    ],
+    [
+     "komisch",
+     "komisch",
+     "코미슈"
+    ],
+    [
+     "geguckt",
+     "gegucken",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "es": "Mein Wort dafür ist: Mia. Das bist einfach du.",
+   "rd": "마인 보어트 다퓌어 이스트: 미아. 다스 비스트 아인파흐 두.",
+   "ko": "내가 찾은 말은 미아야. 그냥 딱 너야.",
+   "note": "",
+   "tags": [],
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "Wort",
+     "Wort",
+     "보어트"
+    ],
+    [
+     "dafür",
+     "dafür",
+     "다퓌어"
+    ],
+    [
+     "Mia",
+     "en",
+     "엔"
+    ],
+    [
+     "einfach",
+     "einfach",
+     "아인파흐"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "es": "Genau das wollte ich hören! Danke, {name}.",
+   "rd": "게나우 다스 볼테 이히 회렌! 당케, {name}.",
+   "ko": "바로 그 말이 듣고 싶었어! 고마워, {name}.",
+   "note": "Genau das wollte ich hören = 바로 그 말이 듣고 싶었어",
+   "tags": [],
+   "emotion": "shy",
+   "lemmas": [
+    [
+     "Genau",
+     "genau",
+     "게나우"
+    ],
+    [
+     "hören",
+     "hören",
+     "회렌"
+    ],
+    [
+     "Danke",
+     "danke",
+     "당케"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "es": "Lauf damit ruhig stolz durch die Stadt!",
+   "rd": "라우프 다미트 루이히 슈톨츠 두어히 디 슈타트!",
+   "ko": "그 머리로 당당하게 시내를 걸어 다녀!",
+   "note": "",
+   "tags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "Lauf",
+     "Lauf",
+     "라우프"
+    ],
+    [
+     "damit",
+     "damit",
+     "다미트"
+    ],
+    [
+     "ruhig",
+     "ruhig",
+     "루이히"
+    ],
+    [
+     "stolz",
+     "stolz",
+     "슈톨츠"
+    ],
+    [
+     "Stadt",
+     "Stadt",
+     "슈타트"
+    ]
+   ]
+  }
+ ]
+}

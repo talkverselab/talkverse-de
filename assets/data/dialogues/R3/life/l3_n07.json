@@ -1,0 +1,674 @@
+{
+ "id": "l3_n07",
+ "region": "R3",
+ "island": "life",
+ "kind": "long",
+ "title": "일요일의 냉장고",
+ "emoji": "🧊",
+ "scene": "일요일 저녁, 텅 빈 냉장고 앞에서 Mia 와 저녁을 궁리한다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Mia"
+ },
+ "genders": {
+  "B": "female"
+ },
+ "register": "casual",
+ "twist": 13,
+ "twist_type": "chaos",
+ "flags": [],
+ "purpose": [
+  "life"
+ ],
+ "domain": [
+  "life"
+ ],
+ "expressions": [
+  "Mach dir keine Sorgen",
+  "Lass mich mal sehen",
+  "Warte ab",
+  "Siehst du?",
+  "Nichts da!"
+ ],
+ "expression_notes": [
+  {
+   "de": "Mach dir keine Sorgen",
+   "easy": "Du musst keine Angst haben",
+   "ko": "걱정하지 마"
+  },
+  {
+   "de": "Lass mich mal sehen",
+   "easy": "Ich möchte kurz schauen",
+   "ko": "내가 좀 볼게"
+  },
+  {
+   "de": "Warte ab",
+   "easy": "Hab ein bisschen Geduld",
+   "ko": "기다려 봐"
+  },
+  {
+   "de": "Siehst du?",
+   "easy": "Ich habe es dir doch gesagt.",
+   "ko": "거봐"
+  },
+  {
+   "de": "Nichts da!",
+   "easy": "Nein, das machen wir nicht.",
+   "ko": "안 돼!"
+  }
+ ],
+ "dictation": [
+  4,
+  8
+ ],
+ "level": "3 그래머2",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "es": "Mia, schlechte Nachricht: Ich war vorhin beim Supermarkt, und der hat zu.",
+   "rd": "미아, 슐레히테 나흐리히트: 이히 바어 포어힌 바임 주페어마어크트, 운트 데어 하트 추.",
+   "ko": "미아, 나쁜 소식이야. 아까 슈퍼에 갔는데 문 닫았더라.",
+   "note": "",
+   "tags": [],
+   "emotion": "sad",
+   "lemmas": [
+    [
+     "Mia",
+     "en",
+     "엔"
+    ],
+    [
+     "schlechte",
+     "schlecht",
+     "슐레히트"
+    ],
+    [
+     "Nachricht",
+     "Nachricht",
+     "나흐리히트"
+    ],
+    [
+     "vorhin",
+     "vorhin",
+     "포어힌"
+    ],
+    [
+     "Supermarkt",
+     "Supermarkt",
+     ""
+    ],
+    [
+     "hat",
+     "haben",
+     "하벤"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "es": "Na logisch, heute ist Sonntag. Da hat alles zu.",
+   "rd": "나 로기슈, 호이테 이스트 존탁. 다 하트 알레스 추.",
+   "ko": "당연하지, 오늘 일요일이잖아. 다 닫아.",
+   "note": "",
+   "tags": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "logisch",
+     "logisch",
+     "로기슈"
+    ],
+    [
+     "heute",
+     "heute",
+     "호이테"
+    ],
+    [
+     "Sonntag",
+     "Sonntag",
+     "존탁"
+    ],
+    [
+     "Da",
+     "da",
+     "다"
+    ],
+    [
+     "hat",
+     "haben",
+     "하벤"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "es": "Das vergesse ich jedes Mal! Und mein Kühlschrank ist total leer.",
+   "rd": "다스 페어게세 이히 예데스 말! 운트 마인 퀼슈란크 이스트 토탈 레어.",
+   "ko": "그걸 매번 까먹어! 게다가 냉장고가 완전 텅 비었어.",
+   "note": "",
+   "tags": [],
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "vergesse",
+     "vergessen",
+     "페어게센"
+    ],
+    [
+     "Mal",
+     "mal",
+     "말"
+    ],
+    [
+     "Kühlschrank",
+     "Kühlschrank",
+     ""
+    ],
+    [
+     "total",
+     "total",
+     "토탈"
+    ],
+    [
+     "leer",
+     "leer",
+     "레어"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "es": "Mach dir keine Sorgen. Lass mich mal sehen, was noch da ist.",
+   "rd": "마흐 디어 카이네 조어겐. 라스 미히 말 제엔, 바스 노흐 다 이스트.",
+   "ko": "걱정하지 마. 뭐가 남았는지 내가 좀 볼게.",
+   "note": "Mach dir keine Sorgen = 걱정하지 마 · Lass mich mal sehen = 내가 좀 볼게",
+   "tags": [],
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "Sorgen",
+     "Sorge",
+     "조어게"
+    ],
+    [
+     "Lass",
+     "lass",
+     "라스"
+    ],
+    [
+     "mal",
+     "mal",
+     "말"
+    ],
+    [
+     "sehen",
+     "sehen",
+     "제엔"
+    ],
+    [
+     "noch",
+     "noch",
+     "노흐"
+    ],
+    [
+     "da",
+     "da",
+     "다"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "es": "Drei Eier, eine Zwiebel, ein bisschen Käse und altes Brot.",
+   "rd": "드라이 아이어, 아이네 츠비벨, 아인 비스헨 케제 운트 알테스 브로트.",
+   "ko": "달걀 세 개, 양파 하나, 치즈 조금, 그리고 오래된 빵.",
+   "note": "",
+   "tags": [],
+   "emotion": "sad",
+   "lemmas": [
+    [
+     "Eier",
+     "Ei",
+     "아이"
+    ],
+    [
+     "Zwiebel",
+     "Zwiebel",
+     ""
+    ],
+    [
+     "bisschen",
+     "bissch",
+     "비스히"
+    ],
+    [
+     "Käse",
+     "Käse",
+     ""
+    ],
+    [
+     "altes",
+     "alt",
+     "알트"
+    ],
+    [
+     "Brot",
+     "Brot",
+     "브로트"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "es": "Das ist doch eine Menge! Hast du auch Butter und Milch?",
+   "rd": "다스 이스트 도흐 아이네 멩에! 하스트 두 아우흐 부터 운트 밀히?",
+   "ko": "그 정도면 많은데! 버터랑 우유도 있어?",
+   "note": "",
+   "tags": [],
+   "emotion": "excited",
+   "lemmas": [
+    [
+     "doch",
+     "doch",
+     "도흐"
+    ],
+    [
+     "Menge",
+     "Menge",
+     "멩에"
+    ],
+    [
+     "Hast",
+     "hast",
+     "하스트"
+    ],
+    [
+     "auch",
+     "auch",
+     "아우흐"
+    ],
+    [
+     "Butter",
+     "Butter",
+     ""
+    ],
+    [
+     "Milch",
+     "Milch",
+     "밀히"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "es": "Butter ja, und einen Schuss Milch für den Kaffee.",
+   "rd": "부터 야, 운트 아이넨 슈스 밀히 퓌어 덴 카페.",
+   "ko": "버터는 있고, 커피에 넣을 우유가 아주 조금.",
+   "note": "",
+   "tags": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "Butter",
+     "Butter",
+     ""
+    ],
+    [
+     "Schuss",
+     "Schuss",
+     "슈스"
+    ],
+    [
+     "Milch",
+     "Milch",
+     "밀히"
+    ],
+    [
+     "Kaffee",
+     "Kaffee",
+     "카페"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "es": "Perfekt, mehr ist gar nicht nötig. Ich erledige das.",
+   "rd": "페어펙트, 메어 이스트 가어 니히트 뇌티히. 이히 에어레디게 다스.",
+   "ko": "완벽해, 더는 필요 없어. 내가 해결할게.",
+   "note": "",
+   "tags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "Perfekt",
+     "perfekt",
+     "페어펙트"
+    ],
+    [
+     "gar",
+     "gar",
+     "가어"
+    ],
+    [
+     "nötig",
+     "nötig",
+     "뇌티히"
+    ],
+    [
+     "erledige",
+     "erledigen",
+     "에어레디겐"
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "es": "Was wird das denn? Du schneidest ja das alte Brot.",
+   "rd": "바스 비어트 다스 덴? 두 슈나이데스트 야 다스 알테 브로트.",
+   "ko": "그게 뭐가 되는 건데? 그 오래된 빵을 썰고 있잖아.",
+   "note": "",
+   "tags": [],
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "denn",
+     "denn",
+     "덴"
+    ],
+    [
+     "schneidest",
+     "schneiden",
+     "슈나이덴"
+    ],
+    [
+     "ja",
+     "ja",
+     "야"
+    ],
+    [
+     "alte",
+     "alt",
+     "알트"
+    ],
+    [
+     "Brot",
+     "Brot",
+     "브로트"
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "es": "Warte ab. Das kommt alles zusammen in die Pfanne.",
+   "rd": "바어테 압. 다스 콤트 알레스 추자멘 인 디 파네.",
+   "ko": "기다려 봐. 이거 전부 다 같이 프라이팬에 들어가.",
+   "note": "Warte ab = 기다려 봐",
+   "tags": [],
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "Warte",
+     "Wart",
+     "바어트"
+    ],
+    [
+     "kommt",
+     "kommen",
+     "코멘"
+    ],
+    [
+     "zusammen",
+     "zusammen",
+     "추자멘"
+    ],
+    [
+     "Pfanne",
+     "Pfann",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "es": "Das riecht richtig gut. Die Spannung steigt!",
+   "rd": "다스 리히트 리히티히 구트. 디 슈파눙 슈타이크트!",
+   "ko": "냄새 진짜 좋다. 점점 기대되는데!",
+   "note": "",
+   "tags": [],
+   "emotion": "excited",
+   "lemmas": [
+    [
+     "riecht",
+     "riechen",
+     "리헨"
+    ],
+    [
+     "richtig",
+     "richtig",
+     "리히티히"
+    ],
+    [
+     "gut",
+     "gut",
+     "구트"
+    ],
+    [
+     "Spannung",
+     "Spannung",
+     ""
+    ],
+    [
+     "steigt",
+     "steigen",
+     "슈타이겐"
+    ]
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "es": "So, fertig. Probier mal, aber Vorsicht, heiß!",
+   "rd": "조, 페어티히. 프로비어 말, 아버 포어지히트, 하이스!",
+   "ko": "자, 다 됐어. 먹어 봐, 근데 조심해, 뜨거워!",
+   "note": "",
+   "tags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "So",
+     "so",
+     "조"
+    ],
+    [
+     "fertig",
+     "fertig",
+     "페어티히"
+    ],
+    [
+     "Probier",
+     "probieren",
+     "프로비렌"
+    ],
+    [
+     "mal",
+     "mal",
+     "말"
+    ],
+    [
+     "Vorsicht",
+     "Vorsicht",
+     "포어지히트"
+    ],
+    [
+     "heiß",
+     "heiß",
+     "하이스"
+    ]
+   ]
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "es": "Wow! Das ist ehrlich das beste Essen seit Wochen.",
+   "rd": "와우! 다스 이스트 에얼리히 다스 베스테 에센 자이트 보헨.",
+   "ko": "와! 솔직히 몇 주 만에 먹은 것 중에 최고야.",
+   "note": "",
+   "tags": [],
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "ehrlich",
+     "ehrlich",
+     "에얼리히"
+    ],
+    [
+     "beste",
+     "gut",
+     "구트"
+    ],
+    [
+     "Essen",
+     "essen",
+     "에센"
+    ],
+    [
+     "Wochen",
+     "Woche",
+     "보헤"
+    ]
+   ]
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "es": "Siehst du? Und das an einem Sonntag ohne Einkaufen.",
+   "rd": "지스트 두? 운트 다스 안 아이넴 존탁 오네 아인카우펜.",
+   "ko": "거봐. 그것도 장도 못 본 일요일에.",
+   "note": "Siehst du? = 거봐",
+   "tags": [],
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "Siehst",
+     "siehst",
+     "지스트"
+    ],
+    [
+     "Sonntag",
+     "Sonntag",
+     "존탁"
+    ],
+    [
+     "Einkaufen",
+     "einkaufen",
+     "아인카우펜"
+    ]
+   ]
+  },
+  {
+   "num": 15,
+   "speaker": "A",
+   "es": "Ab jetzt lasse ich meinen Kühlschrank immer leer, wenn du kommst.",
+   "rd": "압 예츠트 라세 이히 마이넨 퀼슈란크 이머 레어, 벤 두 콤스트.",
+   "ko": "이제부터 네가 올 땐 냉장고를 항상 비워 둘게.",
+   "note": "",
+   "tags": [],
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "jetzt",
+     "jetzt",
+     "예츠트"
+    ],
+    [
+     "lasse",
+     "lassen",
+     "라센"
+    ],
+    [
+     "Kühlschrank",
+     "Kühlschrank",
+     ""
+    ],
+    [
+     "immer",
+     "immer",
+     "이머"
+    ],
+    [
+     "leer",
+     "leer",
+     "레어"
+    ],
+    [
+     "kommst",
+     "kommst",
+     "콤스트"
+    ]
+   ]
+  },
+  {
+   "num": 16,
+   "speaker": "B",
+   "es": "Nichts da! Nächsten Samstag gehen wir zusammen einkaufen, das klären wir gleich.",
+   "rd": "니히츠 다! 네히스텐 잠스탁 게엔 비어 추자멘 아인카우펜, 다스 클레렌 비어 글라이히.",
+   "ko": "안 돼! 다음 토요일에 같이 장 보러 가, 그건 지금 바로 정하자.",
+   "note": "Nichts da! = 안 돼!",
+   "tags": [],
+   "emotion": "tsukkomi",
+   "lemmas": [
+    [
+     "da",
+     "da",
+     "다"
+    ],
+    [
+     "Nächsten",
+     "nächst",
+     "네히스트"
+    ],
+    [
+     "Samstag",
+     "Samstag",
+     "잠스탁"
+    ],
+    [
+     "gehen",
+     "gehen",
+     "게엔"
+    ],
+    [
+     "zusammen",
+     "zusammen",
+     "추자멘"
+    ],
+    [
+     "einkaufen",
+     "einkaufen",
+     "아인카우펜"
+    ],
+    [
+     "klären",
+     "klären",
+     "클레렌"
+    ],
+    [
+     "gleich",
+     "gleich",
+     "글라이히"
+    ]
+   ]
+  }
+ ]
+}

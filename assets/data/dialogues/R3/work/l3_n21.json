@@ -1,0 +1,610 @@
+{
+ "id": "l3_n21",
+ "region": "R3",
+ "island": "work",
+ "kind": "long",
+ "title": "잘못 보낸 첨부",
+ "emoji": "📎",
+ "scene": "직장에서 학습자가 상사 Herr Wagner 에게 아침에 한 실수를 털어놓는다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Herr Wagner"
+ },
+ "genders": {
+  "B": "male"
+ },
+ "register": "polite",
+ "twist": 12,
+ "twist_type": "reveal",
+ "flags": [],
+ "purpose": [
+  "work"
+ ],
+ "domain": [
+  "work"
+ ],
+ "expressions": [
+  "Worum geht es denn?",
+  "jetzt machen Sie es nicht so spannend",
+  "wissen Sie was?",
+  "Dann bin ich ja nicht allein damit",
+  "eins noch"
+ ],
+ "expression_notes": [
+  {
+   "de": "Worum geht es denn?",
+   "easy": "Was ist das Thema?",
+   "ko": "무슨 일인데요?"
+  },
+  {
+   "de": "jetzt machen Sie es nicht so spannend",
+   "easy": "Sagen Sie es bitte gleich.",
+   "ko": "뜸 들이지 마세요"
+  },
+  {
+   "de": "wissen Sie was?",
+   "easy": "Ich sage Ihnen jetzt etwas Interessantes.",
+   "ko": "그거 아세요?"
+  },
+  {
+   "de": "Dann bin ich ja nicht allein damit",
+   "easy": "Andere haben das gleiche Problem.",
+   "ko": "그럼 저만 그런 게 아니네요"
+  },
+  {
+   "de": "eins noch",
+   "easy": "Ich möchte noch eine Sache sagen.",
+   "ko": "하나만 더요"
+  }
+ ],
+ "dictation": [
+  2,
+  13
+ ],
+ "level": "3 그래머2",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "es": "Herr Wagner, hätten Sie kurz Zeit? Ich muss mit Ihnen reden.",
+   "rd": "헤어 바크너, 헤텐 지 쿠어츠 차이트? 이히 무스 미트 이넨 레덴.",
+   "ko": "바그너 씨, 잠깐 시간 되세요? 드릴 말씀이 있어요.",
+   "note": "",
+   "tags": [],
+   "emotion": "polite",
+   "lemmas": [
+    [
+     "Herr",
+     "Herr",
+     "헤어"
+    ],
+    [
+     "kurz",
+     "kurz",
+     "쿠어츠"
+    ],
+    [
+     "Zeit",
+     "Zeit",
+     "차이트"
+    ],
+    [
+     "muss",
+     "muss",
+     "무스"
+    ],
+    [
+     "reden",
+     "reden",
+     "레덴"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "es": "Natürlich, kommen Sie rein. Worum geht es denn?",
+   "rd": "나튀얼리히, 코멘 지 라인. 보룸 게트 에스 덴?",
+   "ko": "그럼요, 들어오세요. 무슨 일인데요?",
+   "note": "Worum geht es denn? = 무슨 일인데요?",
+   "tags": [],
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "Natürlich",
+     "natürlich",
+     "나튀얼리히"
+    ],
+    [
+     "kommen",
+     "kommen",
+     "코멘"
+    ],
+    [
+     "rein",
+     "rein",
+     "라인"
+    ],
+    [
+     "Worum",
+     "worum",
+     "보룸"
+    ],
+    [
+     "geht",
+     "gehen",
+     "게엔"
+    ],
+    [
+     "denn",
+     "denn",
+     "덴"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "es": "Ich habe heute Morgen einen Fehler gemacht, und zwar einen ziemlich großen.",
+   "rd": "이히 하베 호이테 모르겐 아이넨 페얼러 게마흐트, 운트 츠바 아이넨 침리히 그로센.",
+   "ko": "오늘 아침에 실수를 했어요. 그것도 꽤 큰 실수요.",
+   "note": "",
+   "tags": [],
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "habe",
+     "haben",
+     "하벤"
+    ],
+    [
+     "heute",
+     "heute",
+     "호이테"
+    ],
+    [
+     "Morgen",
+     "Morgen",
+     "모르겐"
+    ],
+    [
+     "Fehler",
+     "Fehler",
+     "페얼러"
+    ],
+    [
+     "gemacht",
+     "machen",
+     "마헨"
+    ],
+    [
+     "zwar",
+     "zwar",
+     "츠바"
+    ],
+    [
+     "ziemlich",
+     "ziemlich",
+     "침리히"
+    ],
+    [
+     "großen",
+     "groß",
+     "그로스"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "es": "Na, jetzt machen Sie es nicht so spannend. Was ist passiert?",
+   "rd": "나, 예츠트 마헨 지 에스 니히트 조 슈파넨트. 바스 이스트 파시어트?",
+   "ko": "자, 뜸 들이지 말고요. 무슨 일이 있었어요?",
+   "note": "jetzt machen Sie es nicht so spannend = 뜸 들이지 마세요",
+   "tags": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "jetzt",
+     "jetzt",
+     "예츠트"
+    ],
+    [
+     "machen",
+     "machen",
+     "마헨"
+    ],
+    [
+     "so",
+     "so",
+     "조"
+    ],
+    [
+     "spannend",
+     "spannend",
+     "슈파넨트"
+    ],
+    [
+     "passiert",
+     "passieren",
+     "파시렌"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "es": "Ich wollte dem Kunden das Angebot schicken, das wir für Mai geplant haben.",
+   "rd": "이히 볼테 뎀 쿤덴 다스 안게보트 쉬켄, 다스 비어 퓌어 마이 게플란트 하벤.",
+   "ko": "고객한테 우리가 오월로 계획한 제안서를 보내려고 했어요.",
+   "note": "",
+   "tags": [],
+   "emotion": "stiff",
+   "lemmas": [
+    [
+     "Kunden",
+     "Kunde",
+     "쿤데"
+    ],
+    [
+     "Angebot",
+     "Angebot",
+     "안게보트"
+    ],
+    [
+     "schicken",
+     "schicken",
+     "쉬켄"
+    ],
+    [
+     "Mai",
+     "Mai",
+     "마이"
+    ],
+    [
+     "geplant",
+     "planen",
+     "플라넨"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "es": "Ja, und? Das war doch richtig so.",
+   "rd": "야, 운트? 다스 바어 도흐 리히티히 조.",
+   "ko": "네, 그런데요? 그건 맞게 하신 거잖아요.",
+   "note": "",
+   "tags": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "doch",
+     "doch",
+     "도흐"
+    ],
+    [
+     "richtig",
+     "richtig",
+     "리히티히"
+    ],
+    [
+     "so",
+     "so",
+     "조"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "es": "Na ja, im Anhang war kein Angebot, sondern Fotos von meiner neuen Kamera.",
+   "rd": "나 야, 임 안항 바어 카인 안게보트, 존던 포토스 폰 마이너 노이엔 카메라.",
+   "ko": "그게, 첨부 파일이 제안서가 아니라 제 새 카메라로 찍은 사진이었어요.",
+   "note": "",
+   "tags": [],
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "Anhang",
+     "Anhang",
+     ""
+    ],
+    [
+     "Angebot",
+     "Angebot",
+     "안게보트"
+    ],
+    [
+     "Fotos",
+     "Foto",
+     "포토"
+    ],
+    [
+     "neuen",
+     "neu",
+     "노이"
+    ],
+    [
+     "Kamera",
+     "Kamera",
+     "카메라"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "es": "Fotos? Was für Fotos denn?",
+   "rd": "포토스? 바스 퓌어 포토스 덴?",
+   "ko": "사진요? 무슨 사진인데요?",
+   "note": "",
+   "tags": [],
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "Fotos",
+     "Foto",
+     "포토"
+    ],
+    [
+     "Fotos",
+     "Foto",
+     "포토"
+    ],
+    [
+     "denn",
+     "denn",
+     "덴"
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "es": "Meine Katze, die Zeitung liest. Na ja, eigentlich sitzt sie nur drauf.",
+   "rd": "마이네 카체, 디 차이퉁 리스트. 나 야, 아이겐틀리히 지츠트 지 누어 드라우프.",
+   "ko": "신문 읽는 우리 고양이요. 뭐, 사실은 그냥 위에 앉아 있는 거지만요.",
+   "note": "",
+   "tags": [],
+   "emotion": "shy",
+   "lemmas": [
+    [
+     "Katze",
+     "Katze",
+     "카체"
+    ],
+    [
+     "Zeitung",
+     "Zeitung",
+     "차이퉁"
+    ],
+    [
+     "liest",
+     "lesen",
+     "레젠"
+    ],
+    [
+     "eigentlich",
+     "eigentlich",
+     "아이겐틀리히"
+    ],
+    [
+     "sitzt",
+     "sitzen",
+     "지첸"
+    ],
+    [
+     "nur",
+     "nur",
+     "누어"
+    ],
+    [
+     "drauf",
+     "drauf",
+     "드라우프"
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "es": "Ich will nicht behaupten, dass das gut ist. Aber wissen Sie was?",
+   "rd": "이히 빌 니히트 베하웁텐, 다스 다스 구트 이스트. 아버 비센 지 바스?",
+   "ko": "잘했다고는 못 하겠네요. 그런데 그거 아세요?",
+   "note": "wissen Sie was? = 그거 아세요?",
+   "tags": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "behaupten",
+     "behaupten",
+     "베하웁텐"
+    ],
+    [
+     "gut",
+     "gut",
+     "구트"
+    ],
+    [
+     "wissen",
+     "wissen",
+     "비센"
+    ]
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "es": "Nein, was denn?",
+   "rd": "나인, 바스 덴?",
+   "ko": "아니요, 뭔데요?",
+   "note": "",
+   "tags": [],
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "denn",
+     "denn",
+     "덴"
+    ]
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "es": "An meinem ersten Tag hab ich dem Chef meine Einkaufsliste geschickt. So ein Zufall, oder?",
+   "rd": "안 마이넴 에어스텐 탁 합 이히 뎀 셰프 마이네 아인카우프스리스테 게시크트. 조 아인 추팔, 오더?",
+   "ko": "저는 첫날에 사장님한테 장 볼 목록을 보냈어요. 이런 우연이 다 있죠?",
+   "note": "",
+   "tags": [],
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "ersten",
+     "erste",
+     "에어스테"
+    ],
+    [
+     "Tag",
+     "Tag",
+     "탁"
+    ],
+    [
+     "Chef",
+     "Chef",
+     "셰프"
+    ],
+    [
+     "Einkaufsliste",
+     "Einkaufsliste",
+     ""
+    ],
+    [
+     "geschickt",
+     "schicken",
+     "쉬켄"
+    ],
+    [
+     "So",
+     "so",
+     "조"
+    ],
+    [
+     "Zufall",
+     "Zufall",
+     "추팔"
+    ]
+   ]
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "es": "Echt? Dann bin ich ja nicht allein damit. Ich schreibe dem Kunden sofort noch mal.",
+   "rd": "에히트? 단 빈 이히 야 니히트 알라인 다미트. 이히 슈라이베 뎀 쿤덴 조포어트 노흐 말.",
+   "ko": "정말요? 그럼 저만 그런 게 아니네요. 고객한테 바로 다시 쓸게요.",
+   "note": "Dann bin ich ja nicht allein damit = 그럼 저만 그런 게 아니네요",
+   "tags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "Echt",
+     "echt",
+     "에히트"
+    ],
+    [
+     "Dann",
+     "dann",
+     "단"
+    ],
+    [
+     "ja",
+     "ja",
+     "야"
+    ],
+    [
+     "allein",
+     "allein",
+     "알라인"
+    ],
+    [
+     "damit",
+     "damit",
+     "다미트"
+    ],
+    [
+     "schreibe",
+     "schreiben",
+     "슈라이벤"
+    ],
+    [
+     "Kunden",
+     "Kunde",
+     "쿤데"
+    ],
+    [
+     "sofort",
+     "sofort",
+     "조포어트"
+    ],
+    [
+     "noch",
+     "noch",
+     "노흐"
+    ],
+    [
+     "mal",
+     "mal",
+     "말"
+    ]
+   ]
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "es": "Machen Sie das. Und eins noch: Die Katze würde ich gern auch mal sehen.",
+   "rd": "마헨 지 다스. 운트 아인스 노흐: 디 카체 뷔어데 이히 게언 아우흐 말 제엔.",
+   "ko": "그렇게 하세요. 그리고 하나 더, 그 고양이 저도 한번 보고 싶네요.",
+   "note": "eins noch = 하나만 더요",
+   "tags": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "Machen",
+     "machen",
+     "마헨"
+    ],
+    [
+     "noch",
+     "noch",
+     "노흐"
+    ],
+    [
+     "Katze",
+     "Katze",
+     "카체"
+    ],
+    [
+     "gern",
+     "gern",
+     "게언"
+    ],
+    [
+     "auch",
+     "auch",
+     "아우흐"
+    ],
+    [
+     "mal",
+     "mal",
+     "말"
+    ],
+    [
+     "sehen",
+     "sehen",
+     "제엔"
+    ]
+   ]
+  }
+ ]
+}

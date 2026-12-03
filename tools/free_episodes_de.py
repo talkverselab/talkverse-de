@@ -9,6 +9,8 @@
   R1(화면 L1)        앞에서 절반(올림 없이 편 수 // 2)
   R2·R3·R4·R5        앞에서 다섯 편씩(다섯 편이 안 되면 전부)
 「앞에서」 = 회화 목록이 보여 주는 차례: 주제 차례(lib/services/dialogue_service.dart 의 topics) → 파일 이름 순.
+편이 늘어도 이미 무료인 편은 무료로 둔다(2026-12-03 새 회화 110편) — 지금 무료인 편을 먼저 세고, 모자라는 만큼만 앞에서 채운다
+(넘치면 앞에서부터 남긴다). 그래서 무료 편이 꼭 목록 맨 앞은 아니다. 처음부터 「앞에서」로 다시 정하려면 --reset.
 앱은 편의 free 만 본다(CurriculumService.dialogueFree) — 편 파일은 서버 원고(tools/script_publish.py)로도 나가므로 새 빌드 없이 바꿀 수 있다.
 다른 편을 열고 싶으면 PICK 에 편 id 를 적는다(그 단계는 규칙 대신 적은 편만 연다)."""
 import glob
@@ -26,11 +28,13 @@ FREE_LINE = re.compile(r'^ "free": (true|false),\n', re.M)
 
 
 def plan():
-    by = {}
+    by, now = {}, set()   # now = 지금 무료인 편
     for f in sorted(glob.glob(str(ROOT / 'assets/data/dialogues/R[0-5]/*/*.json'))):
         e = json.load(open(f, encoding='utf-8'))
         topic = e.get('island') or e.get('topic') or Path(f).parent.name
         by.setdefault(e.get('region') or Path(f).parents[1].name, []).append((TOPICS.index(topic) if topic in TOPICS else 99, f, e['id']))
+        if e.get('free') is True and '--reset' not in sys.argv:
+            now.add(e['id'])
     free = {}
     for region, eps in sorted(by.items()):
         eps.sort()
@@ -39,7 +43,9 @@ def plan():
             ids = set(PICK[region]); assert ids <= {i for _, _, i in eps}, f'{region}: PICK 에 없는 편'
         else:
             n = len(eps) if rule is None else len(eps) // 2 if rule == 'half' else rule
-            ids = {i for _, _, i in eps[:n]}
+            order = [i for _, _, i in eps]
+            ids = set([i for i in order if i in now][:n])           # 이미 무료인 편 먼저
+            ids |= set([i for i in order if i not in ids][:n - len(ids)])   # 모자라면 앞에서 채움
         for _, f, i in eps:
             free[f] = (region, i, i in ids)
     return free

@@ -54,7 +54,7 @@ void main() {
     });
   });
 
-  testWidgets('회화 무료 범위 — R0 전부 · R1 은 목록 차례로 앞 절반 · R2~R5 는 앞 다섯 편씩(편 파일의 free)', (t) async {
+  testWidgets('회화 무료 범위 — R0 전부 · R1 은 목록 차례로 앞 절반 · R2~R5 는 다섯 편씩(편 파일의 free)', (t) async {
     await t.runAsync(() async {
       final ds = DialogueService.instance;
       await ds.ensureLoaded();
@@ -68,13 +68,30 @@ void main() {
       expect(shown('R0'), isNotEmpty);
       expect(free('R0').every((x) => x), isTrue);
       expect(free('R1'), firstN('R1', shown('R1').length ~/ 2));
-      expect(free('R1').where((x) => x).length, 9); // 18편의 절반
-      for (final r in ['R2', 'R3', 'R4', 'R5']) {
+      expect(free('R1').where((x) => x).length, 29); // 58편의 절반(새 회화 40편이 들어온 뒤, 2026-12-03)
+      for (final r in ['R4', 'R5']) {
         expect(free(r), firstN(r, 5), reason: r);
       }
-      expect(free('R2').where((x) => x).length, 5);
-      expect(free('R2').where((x) => !x).length, 9);
-      expect(ds.all.where(svc.dialogueFree).length - ds.list(region: 'L1').length, 41); // 64편 중 41편
+      // R2·R3 은 새 회화가 들어와도 전부터 무료이던 다섯 편이 그대로 무료다(tools/free_episodes_de.py — 이미 무료인 편 먼저)
+      Set<String> freeIds(String region) => {for (final d in shown(region)) if (svc.dialogueFree(d)) d.id};
+      expect(freeIds('R2'), {'r2_friends_c1', 'r2_friends_c2', 'r2_friends_c3', 'r2_chat_c1', 'r2_love_b1'});
+      expect(freeIds('R3'), {'r3_survival_b1', 'r3_survival_b2', 'r3_survival_b3', 'r3_friends_b1', 'r3_love_b1'});
+      expect(free('R2').where((x) => !x).length, 39); // 44편
+      expect(free('R3').where((x) => !x).length, 45); // 50편
+      expect(ds.all.where(svc.dialogueFree).length - ds.list(region: 'L1').length, 61); // 174편 중 61편
+
+      // 새 회화 110편(tools/dialogue_to_app.py)도 옛 편과 같은 꼴로 읽힌다 — L1→R1 40 · L2→R2 30 · L3→R3 40
+      expect([for (final r in ['R1', 'R2', 'R3']) ds.count(r)], [58, 44, 50]);
+      final fresh = ds.all.where((d) => RegExp(r'^l[123]_n\d+$').hasMatch(d.id)).toList();
+      expect(fresh.length, 110);
+      for (final d in fresh) {
+        expect(d.speakers['A'], '{name}', reason: d.id);
+        expect(d.scene.contains('{'), isFalse, reason: d.id); // 장면 글은 그대로 보이므로 이름 자리가 없어야
+        expect(d.expressions.length, inInclusiveRange(3, 5), reason: d.id);
+        expect(d.turns.every((t) => t.rd.isNotEmpty && t.ko.isNotEmpty && !RegExp(r'[가-힣]').hasMatch(d.speakerName(t.speaker)) || t.speaker == 'A'), isTrue, reason: d.id);
+      }
+      expect(ds.byId('l1_n03')!.voiceGender('B'), 'male'); // Jonas — 편의 genders
+      expect(ds.byId('l1_n01')!.voiceGender('B'), 'female');
 
       // 편의 무료 여부는 커리큘럼 단계와 따로다 — 서버가 단계를 무료로 바꿔도 편의 free 표시가 기준
       final lockedR2 = shown('R2').last;

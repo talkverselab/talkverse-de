@@ -1,0 +1,485 @@
+{
+ "id": "l3_n19",
+ "region": "R3",
+ "island": "survival",
+ "kind": "long",
+ "title": "바로 옆집 소포",
+ "emoji": "📦",
+ "scene": "우체국 창구에서 이사한 친구에게 소포를 부치려 한다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Postangestellte"
+ },
+ "genders": {
+  "B": "female"
+ },
+ "register": "polite",
+ "twist": 8,
+ "twist_type": "reveal",
+ "flags": [],
+ "purpose": [
+  "survival"
+ ],
+ "domain": [
+  "survival"
+ ],
+ "expressions": [
+  "Ich möchte dieses Paket verschicken",
+  "Darf ich die Adresse mal ansehen?",
+  "direkt nebenan",
+  "Dann bringe ich es diesmal selbst vorbei"
+ ],
+ "expression_notes": [
+  {
+   "de": "Ich möchte dieses Paket verschicken",
+   "easy": "Ich will dieses Paket mit der Post senden",
+   "ko": "이 소포를 보내고 싶어요"
+  },
+  {
+   "de": "Darf ich die Adresse mal ansehen?",
+   "easy": "Kann ich kurz auf die Adresse schauen?",
+   "ko": "주소 좀 봐도 될까요?"
+  },
+  {
+   "de": "direkt nebenan",
+   "easy": "im Haus gleich daneben",
+   "ko": "바로 옆에"
+  },
+  {
+   "de": "Dann bringe ich es diesmal selbst vorbei",
+   "easy": "Dieses Mal gehe ich hin und gebe es selbst ab",
+   "ko": "그럼 이번엔 제가 직접 갖다 줄게요"
+  }
+ ],
+ "dictation": [
+  1,
+  11
+ ],
+ "level": "3 그래머2",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "es": "Guten Tag. Ich möchte dieses Paket verschicken.",
+   "rd": "구텐 탁. 이히 뫼히테 디제스 파케트 페어시켄.",
+   "ko": "안녕하세요. 이 소포를 보내고 싶어요.",
+   "note": "Ich möchte dieses Paket verschicken = 이 소포를 보내고 싶어요",
+   "tags": [],
+   "emotion": "polite",
+   "lemmas": [
+    [
+     "Guten",
+     "gut",
+     "구트"
+    ],
+    [
+     "Tag",
+     "Tag",
+     "탁"
+    ],
+    [
+     "Paket",
+     "Paket",
+     ""
+    ],
+    [
+     "verschicken",
+     "verschicken",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "es": "Gern. Ist etwas drin, das kaputtgehen kann?",
+   "rd": "게언. 이스트 에트바스 드린, 다스 카푸트게엔 칸?",
+   "ko": "네. 안에 깨질 만한 게 들어 있나요?",
+   "note": "",
+   "tags": [],
+   "emotion": "polite",
+   "lemmas": [
+    [
+     "Gern",
+     "gern",
+     "게언"
+    ],
+    [
+     "drin",
+     "drin",
+     "드린"
+    ],
+    [
+     "kaputtgehen",
+     "kaputtgehen",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "es": "Ja, eine Flasche Saft. Deshalb habe ich viel Papier drübergelegt.",
+   "rd": "야, 아이네 플라셰 자프트. 데스할프 하베 이히 필 파피어 드뤼베어게레크트.",
+   "ko": "네, 주스 한 병이요. 그래서 위에 종이를 많이 덮었어요.",
+   "note": "",
+   "tags": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "Flasche",
+     "Flasche",
+     "플라셰"
+    ],
+    [
+     "Saft",
+     "Saft",
+     ""
+    ],
+    [
+     "Deshalb",
+     "deshalb",
+     "데스할프"
+    ],
+    [
+     "Papier",
+     "Papier",
+     "파피어"
+    ],
+    [
+     "drübergelegt",
+     "drübergelegen",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "es": "Sehr gut. Darf ich die Adresse mal ansehen?",
+   "rd": "제어 구트. 다어프 이히 디 아드레세 말 안제엔?",
+   "ko": "잘하셨어요. 주소 좀 봐도 될까요?",
+   "note": "Darf ich die Adresse mal ansehen? = 주소 좀 봐도 될까요?",
+   "tags": [],
+   "emotion": "polite",
+   "lemmas": [
+    [
+     "Sehr",
+     "sehr",
+     "제어"
+    ],
+    [
+     "gut",
+     "gut",
+     "구트"
+    ],
+    [
+     "Adresse",
+     "Adresse",
+     "아드레세"
+    ],
+    [
+     "mal",
+     "mal",
+     "말"
+    ],
+    [
+     "ansehen",
+     "ansehen",
+     "안제엔"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "es": "Natürlich. Das geht an eine Freundin, die gerade umgezogen ist.",
+   "rd": "나튀얼리히. 다스 게트 안 아이네 프로인딘, 디 게라데 움게초겐 이스트.",
+   "ko": "물론이죠. 얼마 전에 이사한 친구한테 가는 거예요.",
+   "note": "",
+   "tags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "Natürlich",
+     "natürlich",
+     "나튀얼리히"
+    ],
+    [
+     "geht",
+     "gehen",
+     "게엔"
+    ],
+    [
+     "Freundin",
+     "Freundin",
+     "프로인딘"
+    ],
+    [
+     "gerade",
+     "gerade",
+     "게라데"
+    ],
+    [
+     "umgezogen",
+     "umziehen",
+     "움치엔"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "es": "Gartenstraße vier? Stopp, das schicken wir lieber nicht ab.",
+   "rd": "가어텐스트라세 피어? 슈토프, 다스 쉬켄 비어 리버 니히트 압.",
+   "ko": "가르텐 거리 사 번지요? 잠깐만요, 이건 안 부치는 게 좋겠어요.",
+   "note": "",
+   "tags": [],
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "Gartenstraße",
+     "Gartenstraße",
+     ""
+    ],
+    [
+     "Stopp",
+     "stopp",
+     "슈토프"
+    ],
+    [
+     "schicken",
+     "schicken",
+     "쉬켄"
+    ],
+    [
+     "lieber",
+     "lieber",
+     "리버"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "es": "Wieso? Habe ich etwas vergessen?",
+   "rd": "비조? 하베 이히 에트바스 페어게센?",
+   "ko": "왜요? 제가 뭘 빠뜨렸나요?",
+   "note": "",
+   "tags": [],
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "Wieso",
+     "wieso",
+     "비조"
+    ],
+    [
+     "Habe",
+     "haben",
+     "하벤"
+    ],
+    [
+     "vergessen",
+     "vergessen",
+     "페어게센"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "es": "Nein. Aber die Gartenstraße vier ist zufällig das gelbe Haus direkt nebenan.",
+   "rd": "나인. 아버 디 가어텐스트라세 피어 이스트 추펠리히 다스 겔베 하우스 디렉트 네베난.",
+   "ko": "아니요. 그런데 가르텐 거리 사 번지는 마침 바로 옆 노란 집이에요.",
+   "note": "direkt nebenan = 바로 옆에",
+   "tags": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "Gartenstraße",
+     "Gartenstraße",
+     ""
+    ],
+    [
+     "zufällig",
+     "zufällig",
+     "추펠리히"
+    ],
+    [
+     "gelbe",
+     "gelb",
+     "겔프"
+    ],
+    [
+     "Haus",
+     "Haus",
+     "하우스"
+    ],
+    [
+     "direkt",
+     "direkt",
+     "디렉트"
+    ],
+    [
+     "nebenan",
+     "nebenan",
+     "네베난"
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "es": "Wirklich? So ein Unsinn, und ich wollte dafür fünf Euro bezahlen!",
+   "rd": "비어클리히? 조 아인 운진, 운트 이히 볼테 다퓌어 퓐프 오이로 베찰렌!",
+   "ko": "정말요? 말도 안 돼, 그걸 오 유로나 내고 보내려 했네요!",
+   "note": "",
+   "tags": [],
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "Wirklich",
+     "wirklich",
+     "비어클리히"
+    ],
+    [
+     "So",
+     "so",
+     "조"
+    ],
+    [
+     "Unsinn",
+     "Unsinn",
+     "운진"
+    ],
+    [
+     "dafür",
+     "dafür",
+     "다퓌어"
+    ],
+    [
+     "Euro",
+     "Euro",
+     "오이로"
+    ],
+    [
+     "bezahlen",
+     "bezahlen",
+     "베찰렌"
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "es": "Zu Fuß sind Sie schneller als wir. Und Sie sparen das Porto.",
+   "rd": "추 푸스 진트 지 슈넬러 알스 비어. 운트 지 슈파렌 다스 포어토.",
+   "ko": "걸어가시는 게 저희보다 빨라요. 우편 요금도 아끼시고요.",
+   "note": "",
+   "tags": [],
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "Fuß",
+     "Fuß",
+     "푸스"
+    ],
+    [
+     "schneller",
+     "schnell",
+     "슈넬"
+    ],
+    [
+     "sparen",
+     "sparen",
+     "슈파렌"
+    ],
+    [
+     "Porto",
+     "Porto",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "es": "Dann bringe ich es diesmal selbst vorbei. Das wird ein Spaß!",
+   "rd": "단 브링에 이히 에스 디스말 젤프스트 포어바이. 다스 비어트 아인 슈파스!",
+   "ko": "그럼 이번에는 제가 직접 갖다 줄게요. 재밌겠는데요!",
+   "note": "Dann bringe ich es diesmal selbst vorbei = 그럼 이번엔 제가 직접 갖다 줄게요",
+   "tags": [],
+   "emotion": "excited",
+   "lemmas": [
+    [
+     "Dann",
+     "dann",
+     "단"
+    ],
+    [
+     "bringe",
+     "bringen",
+     "브링엔"
+    ],
+    [
+     "diesmal",
+     "diesmal",
+     "디스말"
+    ],
+    [
+     "selbst",
+     "selbst",
+     "젤프스트"
+    ],
+    [
+     "vorbei",
+     "vorbei",
+     "포어바이"
+    ],
+    [
+     "Spaß",
+     "Spaß",
+     "슈파스"
+    ]
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "es": "Viel Spaß dabei! Und grüßen Sie Ihre Freundin von der Post.",
+   "rd": "필 슈파스 다바이! 운트 그뤼센 지 이레 프로인딘 폰 데어 포스트.",
+   "ko": "재밌게 다녀오세요! 친구분께 우체국이 안부 전한다고 해 주시고요.",
+   "note": "",
+   "tags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "Spaß",
+     "Spaß",
+     "슈파스"
+    ],
+    [
+     "dabei",
+     "dabei",
+     "다바이"
+    ],
+    [
+     "grüßen",
+     "grüßen",
+     "그뤼센"
+    ],
+    [
+     "Freundin",
+     "Freundin",
+     "프로인딘"
+    ],
+    [
+     "Post",
+     "Post",
+     "포스트"
+    ]
+   ]
+  }
+ ]
+}

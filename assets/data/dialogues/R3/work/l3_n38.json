@@ -1,0 +1,645 @@
+{
+ "id": "l3_n38",
+ "region": "R3",
+ "island": "work",
+ "kind": "long",
+ "title": "먼저 나온 휴가",
+ "emoji": "🏖️",
+ "scene": "직장에서 학습자가 휴가를 부탁하려고 Herr Wagner 의 방을 찾아간다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Herr Wagner"
+ },
+ "genders": {
+  "B": "male"
+ },
+ "register": "polite",
+ "twist": 6,
+ "twist_type": "reveal",
+ "flags": [],
+ "purpose": [
+  "work"
+ ],
+ "domain": [
+  "work"
+ ],
+ "expressions": [
+  "darf ich kurz stören?",
+  "Das dachte ich mir",
+  "Dann sind wir uns ja einig",
+  "Gold wert",
+  "erst recht"
+ ],
+ "expression_notes": [
+  {
+   "de": "darf ich kurz stören?",
+   "easy": "Haben Sie einen Moment Zeit für mich?",
+   "ko": "잠깐 실례해도 될까요?"
+  },
+  {
+   "de": "Das dachte ich mir",
+   "easy": "Das habe ich schon vermutet.",
+   "ko": "그럴 줄 알았어요"
+  },
+  {
+   "de": "Dann sind wir uns ja einig",
+   "easy": "Wir haben die gleiche Meinung.",
+   "ko": "그럼 우리 생각이 같네요"
+  },
+  {
+   "de": "Gold wert",
+   "easy": "sehr wichtig und sehr gut",
+   "ko": "아주 값지다"
+  },
+  {
+   "de": "erst recht",
+   "easy": "jetzt noch mehr als vorher",
+   "ko": "더더욱"
+  }
+ ],
+ "dictation": [
+  1,
+  8
+ ],
+ "level": "3 그래머2",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "es": "Herr Wagner, darf ich kurz stören? Es geht um eine Bitte.",
+   "rd": "헤어 바크너, 다어프 이히 쿠어츠 슈퇴렌? 에스 게트 움 아이네 비테.",
+   "ko": "바그너 씨, 잠깐 실례해도 될까요? 부탁드릴 게 있어서요.",
+   "note": "darf ich kurz stören? = 잠깐 실례해도 될까요?",
+   "tags": [],
+   "emotion": "polite",
+   "lemmas": [
+    [
+     "Herr",
+     "Herr",
+     "헤어"
+    ],
+    [
+     "kurz",
+     "kurz",
+     "쿠어츠"
+    ],
+    [
+     "stören",
+     "stören",
+     "슈퇴렌"
+    ],
+    [
+     "geht",
+     "gehen",
+     "게엔"
+    ],
+    [
+     "Bitte",
+     "bitte",
+     "비테"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "es": "Kommen Sie rein. Haben Sie eigentlich heute schon etwas gegessen?",
+   "rd": "코멘 지 라인. 하벤 지 아이겐틀리히 호이테 숀 에트바스 게게센?",
+   "ko": "들어오세요. 그런데 오늘 뭐 좀 드셨어요?",
+   "note": "",
+   "tags": [],
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "Kommen",
+     "kommen",
+     "코멘"
+    ],
+    [
+     "rein",
+     "rein",
+     "라인"
+    ],
+    [
+     "eigentlich",
+     "eigentlich",
+     "아이겐틀리히"
+    ],
+    [
+     "heute",
+     "heute",
+     "호이테"
+    ],
+    [
+     "schon",
+     "schon",
+     "숀"
+    ],
+    [
+     "gegessen",
+     "gegessen",
+     "게게센"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "es": "Ehrlich gesagt, nein. Ich wollte erst die Zahlen fertig machen.",
+   "rd": "에얼리히 게자크트, 나인. 이히 볼테 에어스트 디 찰렌 페어티히 마헨.",
+   "ko": "솔직히 아니요. 숫자부터 마무리하려고 했어요.",
+   "note": "",
+   "tags": [],
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "Ehrlich",
+     "ehrlich",
+     "에얼리히"
+    ],
+    [
+     "gesagt",
+     "sagen",
+     "자겐"
+    ],
+    [
+     "erst",
+     "erst",
+     "에어스트"
+    ],
+    [
+     "Zahlen",
+     "Zahl",
+     "찰"
+    ],
+    [
+     "fertig",
+     "fertig",
+     "페어티히"
+    ],
+    [
+     "machen",
+     "machen",
+     "마헨"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "es": "Das dachte ich mir. Und gestern war bei Ihnen noch Licht, als es draußen dunkel war.",
+   "rd": "다스 다흐테 이히 미어. 운트 게스턴 바어 바이 이넨 노흐 리히트, 알스 에스 드라우센 둥켈 바어.",
+   "ko": "그럴 줄 알았어요. 어제도 밖이 어두워졌는데 자리에 불이 켜져 있더군요.",
+   "note": "Das dachte ich mir = 그럴 줄 알았어요",
+   "tags": [],
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "dachte",
+     "denken",
+     "뎅켄"
+    ],
+    [
+     "gestern",
+     "gestern",
+     "게스턴"
+    ],
+    [
+     "noch",
+     "noch",
+     "노흐"
+    ],
+    [
+     "Licht",
+     "Licht",
+     "리히트"
+    ],
+    [
+     "draußen",
+     "draußen",
+     "드라우센"
+    ],
+    [
+     "dunkel",
+     "dunkel",
+     "둥켈"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "es": "Ja, es war viel zu tun. Deshalb wollte ich Sie etwas fragen.",
+   "rd": "야, 에스 바어 필 추 툰. 데스할프 볼테 이히 지 에트바스 프라겐.",
+   "ko": "네, 일이 많았어요. 그래서 여쭤볼 게 있는데요.",
+   "note": "",
+   "tags": [],
+   "emotion": "stiff",
+   "lemmas": [
+    [
+     "tun",
+     "tun",
+     "툰"
+    ],
+    [
+     "Deshalb",
+     "deshalb",
+     "데스할프"
+    ],
+    [
+     "fragen",
+     "fragen",
+     "프라겐"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "es": "Moment, zuerst ich. Sie sehen müde aus. Nehmen Sie sich bitte eine Woche frei.",
+   "rd": "모멘트, 추에어스트 이히. 지 제엔 뮈데 아우스. 네멘 지 지히 비테 아이네 보헤 프라이.",
+   "ko": "잠깐, 제가 먼저요. 피곤해 보여요. 일주일 쉬세요.",
+   "note": "",
+   "tags": [],
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "Moment",
+     "Moment",
+     "모멘트"
+    ],
+    [
+     "zuerst",
+     "zuerst",
+     "추에어스트"
+    ],
+    [
+     "sehen",
+     "sehen",
+     "제엔"
+    ],
+    [
+     "müde",
+     "müde",
+     "뮈데"
+    ],
+    [
+     "Nehmen",
+     "nehmen",
+     "네멘"
+    ],
+    [
+     "bitte",
+     "bitte",
+     "비테"
+    ],
+    [
+     "Woche",
+     "Woche",
+     "보헤"
+    ],
+    [
+     "frei",
+     "frei",
+     "프라이"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "es": "Wie bitte? Genau darum wollte ich Sie gerade bitten!",
+   "rd": "비 비테? 게나우 다룸 볼테 이히 지 게라데 비텐!",
+   "ko": "네? 제가 지금 딱 그걸 부탁드리려고 했어요!",
+   "note": "",
+   "tags": [],
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "Wie",
+     "wie",
+     "비"
+    ],
+    [
+     "bitte",
+     "bitte",
+     "비테"
+    ],
+    [
+     "Genau",
+     "genau",
+     "게나우"
+    ],
+    [
+     "darum",
+     "darum",
+     "다룸"
+    ],
+    [
+     "gerade",
+     "gerade",
+     "게라데"
+    ],
+    [
+     "bitten",
+     "bitten",
+     "비텐"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "es": "Na also. Dann sind wir uns ja einig.",
+   "rd": "나 알조. 단 진트 비어 운스 야 아이니히.",
+   "ko": "거봐요. 그럼 우리 생각이 같네요.",
+   "note": "Dann sind wir uns ja einig = 그럼 우리 생각이 같네요",
+   "tags": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "also",
+     "also",
+     "알조"
+    ],
+    [
+     "Dann",
+     "dann",
+     "단"
+    ],
+    [
+     "ja",
+     "ja",
+     "야"
+    ],
+    [
+     "einig",
+     "einig",
+     "아이니히"
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "es": "Ich war so aufgeregt. Ich dachte, Sie sagen sicher Nein.",
+   "rd": "이히 바어 조 아우프게레크트. 이히 다흐테, 지 자겐 지허 나인.",
+   "ko": "너무 떨렸어요. 분명히 안 된다고 하실 줄 알았거든요.",
+   "note": "",
+   "tags": [],
+   "emotion": "shy",
+   "lemmas": [
+    [
+     "so",
+     "so",
+     "조"
+    ],
+    [
+     "aufgeregt",
+     "aufgeregt",
+     "아우프게레크트"
+    ],
+    [
+     "dachte",
+     "denken",
+     "뎅켄"
+    ],
+    [
+     "sagen",
+     "sagen",
+     "자겐"
+    ],
+    [
+     "sicher",
+     "sicher",
+     "지허"
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "es": "Warum denn? Ihre Arbeit ist Gold wert, aber nur, wenn Sie gesund bleiben.",
+   "rd": "바룸 덴? 이레 아어바이트 이스트 골트 베어트, 아버 누어, 벤 지 게준트 블라이벤.",
+   "ko": "왜요? 일을 정말 잘해 주고 있어요, 다만 건강해야 그것도 되죠.",
+   "note": "Gold wert = 아주 값지다",
+   "tags": [],
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "Warum",
+     "warum",
+     "바룸"
+    ],
+    [
+     "denn",
+     "denn",
+     "덴"
+    ],
+    [
+     "Arbeit",
+     "Arbeit",
+     "아어바이트"
+    ],
+    [
+     "Gold",
+     "Gold",
+     "골트"
+    ],
+    [
+     "wert",
+     "wert",
+     "베어트"
+    ],
+    [
+     "nur",
+     "nur",
+     "누어"
+    ],
+    [
+     "gesund",
+     "gesund",
+     "게준트"
+    ],
+    [
+     "bleiben",
+     "bleiben",
+     "블라이벤"
+    ]
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "es": "Danke. Meine Schwester heiratet nächste Woche, das möchte ich nicht verpassen.",
+   "rd": "당케. 마이네 슈베스터 하이라테트 네히스테 보헤, 다스 뫼히테 이히 니히트 페어파센.",
+   "ko": "감사합니다. 다음 주에 여동생이 결혼해서 꼭 가고 싶었어요.",
+   "note": "",
+   "tags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "Danke",
+     "danke",
+     "당케"
+    ],
+    [
+     "Schwester",
+     "Schwester",
+     "슈베스터"
+    ],
+    [
+     "heiratet",
+     "heiraten",
+     "하이라텐"
+    ],
+    [
+     "nächste",
+     "nächst",
+     "네히스트"
+    ],
+    [
+     "Woche",
+     "Woche",
+     "보헤"
+    ],
+    [
+     "verpassen",
+     "verpassen",
+     "페어파센"
+    ]
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "es": "Eine Hochzeit! Dann kriegen Sie die Woche erst recht.",
+   "rd": "아이네 호흐차이트! 단 크리겐 지 디 보헤 에어스트 레히트.",
+   "ko": "결혼식이군요! 그럼 더더욱 쉬어야죠.",
+   "note": "erst recht = 더더욱",
+   "tags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "Hochzeit",
+     "Hochzeit",
+     "호흐차이트"
+    ],
+    [
+     "Dann",
+     "dann",
+     "단"
+    ],
+    [
+     "kriegen",
+     "kriegen",
+     "크리겐"
+    ],
+    [
+     "Woche",
+     "Woche",
+     "보헤"
+    ],
+    [
+     "erst",
+     "erst",
+     "에어스트"
+    ],
+    [
+     "recht",
+     "Recht",
+     "레히트"
+    ]
+   ]
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "es": "Vielen Dank. Die Kollegen wissen schon Bescheid, es ist alles vorbereitet.",
+   "rd": "피렌 당크. 디 콜레겐 비센 숀 베샤이트, 에스 이스트 알레스 포어베라이테트.",
+   "ko": "정말 감사합니다. 동료들한테는 이미 말해 뒀고, 준비도 다 해 놨어요.",
+   "note": "",
+   "tags": [],
+   "emotion": "polite",
+   "lemmas": [
+    [
+     "Kollegen",
+     "Kollege",
+     "콜레게"
+    ],
+    [
+     "wissen",
+     "wissen",
+     "비센"
+    ],
+    [
+     "schon",
+     "schon",
+     "숀"
+    ],
+    [
+     "Bescheid",
+     "Bescheid",
+     "베샤이트"
+    ],
+    [
+     "vorbereitet",
+     "vorbereiten",
+     "포어베라이텐"
+    ]
+   ]
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "es": "Sehr gut. Dann essen Sie jetzt etwas, und ab Montag will ich Sie hier nicht sehen.",
+   "rd": "제어 구트. 단 에센 지 예츠트 에트바스, 운트 압 몬탁 빌 이히 지 히어 니히트 제엔.",
+   "ko": "좋아요. 이제 뭐 좀 드세요, 그리고 월요일부터는 여기서 안 보이는 겁니다.",
+   "note": "",
+   "tags": [],
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "Sehr",
+     "sehr",
+     "제어"
+    ],
+    [
+     "gut",
+     "gut",
+     "구트"
+    ],
+    [
+     "Dann",
+     "dann",
+     "단"
+    ],
+    [
+     "essen",
+     "essen",
+     "에센"
+    ],
+    [
+     "jetzt",
+     "jetzt",
+     "예츠트"
+    ],
+    [
+     "Montag",
+     "Montag",
+     "몬탁"
+    ],
+    [
+     "hier",
+     "hier",
+     "히어"
+    ],
+    [
+     "sehen",
+     "sehen",
+     "제엔"
+    ]
+   ]
+  }
+ ]
+}

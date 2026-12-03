@@ -1,0 +1,444 @@
+{
+ "id": "l2_n01",
+ "region": "R2",
+ "island": "love",
+ "kind": "chat",
+ "title": "세 시간의 이유",
+ "emoji": "☕",
+ "scene": "카페 마감 뒤, Mia 가 오늘 왜 그렇게 오래 앉아 있었는지 문자로 묻는다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Mia"
+ },
+ "genders": {
+  "B": "female"
+ },
+ "register": "casual",
+ "twist": 8,
+ "twist_type": "emotion",
+ "flags": [
+  "romance"
+ ],
+ "purpose": [
+  "love",
+  "chat"
+ ],
+ "domain": [
+  "love"
+ ],
+ "expressions": [
+  "Sag mal",
+  "Ist das schlimm?",
+  "ist mir egal",
+  "Ich komme wegen dir"
+ ],
+ "expression_notes": [
+  {
+   "de": "Sag mal",
+   "easy": "Ich möchte dich etwas fragen",
+   "ko": "있잖아, 저기"
+  },
+  {
+   "de": "Ist das schlimm?",
+   "easy": "Ist das ein Problem?",
+   "ko": "그게 안 좋아?"
+  },
+  {
+   "de": "ist mir egal",
+   "easy": "das ist für mich nicht wichtig",
+   "ko": "난 상관없어"
+  },
+  {
+   "de": "Ich komme wegen dir",
+   "easy": "Du bist der Grund, warum ich komme",
+   "ko": "너 때문에 오는 거야"
+  }
+ ],
+ "dictation": [
+  6,
+  8
+ ],
+ "level": "2 챗 실전",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "es": "Sag mal, du warst heute drei Stunden bei uns im Café.",
+   "rd": "자크 말, 두 바어스트 호이테 드라이 슈툰덴 바이 운스 임 카페.",
+   "ko": "있잖아, 너 오늘 우리 카페에 세 시간이나 있었어.",
+   "note": "Sag mal = 있잖아, 저기",
+   "tags": [],
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "mal",
+     "mal",
+     "말"
+    ],
+    [
+     "warst",
+     "warst",
+     "바어스트"
+    ],
+    [
+     "heute",
+     "heute",
+     "호이테"
+    ],
+    [
+     "Stunden",
+     "Stunde",
+     "슈툰데"
+    ],
+    [
+     "Café",
+     "Café",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "es": "Echt, so lange? Ich hab nur einen Kaffee für drei Euro bestellt.",
+   "rd": "에히트, 조 랑에? 이히 합 누어 아이넨 카페 퓌어 드라이 오이로 베스텔트.",
+   "ko": "진짜 그렇게 오래? 삼 유로짜리 커피 한 잔밖에 안 시켰는데.",
+   "note": "",
+   "tags": [],
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "Echt",
+     "echt",
+     "에히트"
+    ],
+    [
+     "so",
+     "so",
+     "조"
+    ],
+    [
+     "lange",
+     "lange",
+     "랑에"
+    ],
+    [
+     "nur",
+     "nur",
+     "누어"
+    ],
+    [
+     "Kaffee",
+     "Kaffee",
+     "카페"
+    ],
+    [
+     "Euro",
+     "Euro",
+     "오이로"
+    ],
+    [
+     "bestellt",
+     "bestellen",
+     "베슈텔렌"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "es": "Eben! Und du hast alle fünf Minuten zur Theke geschaut.",
+   "rd": "에벤! 운트 두 하스트 알레 퓐프 미누텐 추어 테케 게샤우트.",
+   "ko": "그러니까! 그리고 오 분마다 카운터 쪽을 봤잖아.",
+   "note": "",
+   "tags": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "Eben",
+     "eben",
+     "에벤"
+    ],
+    [
+     "Minuten",
+     "Minute",
+     "미누테"
+    ],
+    [
+     "Theke",
+     "Theke",
+     ""
+    ],
+    [
+     "geschaut",
+     "schauen",
+     "샤우엔"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "es": "Na ja, zu Hause sitze ich halt nicht gern alleine.",
+   "rd": "나 야, 추 하우제 지체 이히 할트 니히트 게언 알라이네.",
+   "ko": "뭐, 집에 혼자 앉아 있는 게 싫어서 그렇지.",
+   "note": "",
+   "tags": [],
+   "emotion": "shy",
+   "lemmas": [
+    [
+     "Hause",
+     "Haus",
+     "하우스"
+    ],
+    [
+     "sitze",
+     "sitzen",
+     "지첸"
+    ],
+    [
+     "halt",
+     "halt",
+     "할트"
+    ],
+    [
+     "gern",
+     "gern",
+     "게언"
+    ],
+    [
+     "alleine",
+     "allein",
+     "알라인"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "es": "Seit einem Monat kommst du jeden Tag. Ist das der einzige Grund?",
+   "rd": "자이트 아이넴 모나트 콤스트 두 예덴 탁. 이스트 다스 데어 아인치게 그룬트?",
+   "ko": "한 달째 매일 오잖아. 이유가 그것뿐이야?",
+   "note": "",
+   "tags": [],
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "Monat",
+     "Monat",
+     "모나트"
+    ],
+    [
+     "kommst",
+     "kommsen",
+     "콤젠"
+    ],
+    [
+     "Tag",
+     "Tag",
+     "탁"
+    ],
+    [
+     "einzige",
+     "einzig",
+     "아인치히"
+    ],
+    [
+     "Grund",
+     "Grund",
+     "그룬트"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "es": "Ist das schlimm? Soll ich lieber woanders hingehen?",
+   "rd": "이스트 다스 슐림? 졸 이히 리버 보안더스 힌게엔?",
+   "ko": "그게 안 좋아? 다른 데로 갈까?",
+   "note": "Ist das schlimm? = 그게 안 좋아?",
+   "tags": [],
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "schlimm",
+     "schlimm",
+     "슐림"
+    ],
+    [
+     "lieber",
+     "lieber",
+     "리버"
+    ],
+    [
+     "woanders",
+     "woanders",
+     "보안더스"
+    ],
+    [
+     "hingehen",
+     "hingehen",
+     "힌게엔"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "es": "Quatsch! Mein Chef schreit nur, wenn jemand nichts bestellt.",
+   "rd": "크바치! 마인 셰프 슈라이트 누어, 벤 예만트 니히츠 베스텔트.",
+   "ko": "무슨 소리! 사장님은 아무것도 안 시킬 때만 소리 질러.",
+   "note": "",
+   "tags": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "Quatsch",
+     "Quatsch",
+     "크바치"
+    ],
+    [
+     "Chef",
+     "Chef",
+     "셰프"
+    ],
+    [
+     "schreit",
+     "schreien",
+     "슈라이엔"
+    ],
+    [
+     "nur",
+     "nur",
+     "누어"
+    ],
+    [
+     "bestellt",
+     "bestellen",
+     "베슈텔렌"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "es": "Okay, ehrlich: Der Kaffee ist mir egal. Ich komme wegen dir.",
+   "rd": "오케이, 에얼리히: 데어 카페 이스트 미어 에갈. 이히 코메 베겐 디어.",
+   "ko": "좋아, 솔직히 말할게. 커피는 상관없어. 너 때문에 가는 거야.",
+   "note": "ist mir egal = 난 상관없어 · Ich komme wegen dir = 너 때문에 오는 거야",
+   "tags": [],
+   "emotion": "shy",
+   "lemmas": [
+    [
+     "Okay",
+     "Okay",
+     "오케이"
+    ],
+    [
+     "ehrlich",
+     "ehrlich",
+     "에얼리히"
+    ],
+    [
+     "Kaffee",
+     "Kaffee",
+     "카페"
+    ],
+    [
+     "egal",
+     "egal",
+     "에갈"
+    ],
+    [
+     "komme",
+     "kommen",
+     "코멘"
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "es": "Das hab ich gehofft. Dein Blick lässt mich nämlich auch nicht los.",
+   "rd": "다스 합 이히 게호프트. 다인 블리크 레스트 미히 넴리히 아우흐 니히트 로스.",
+   "ko": "그러길 바랐어. 나도 네 눈빛이 자꾸 생각나거든.",
+   "note": "",
+   "tags": [],
+   "emotion": "shy",
+   "lemmas": [
+    [
+     "gehofft",
+     "hoffen",
+     "호펜"
+    ],
+    [
+     "Blick",
+     "Blick",
+     "블리크"
+    ],
+    [
+     "lässt",
+     "lässt",
+     "레스트"
+    ],
+    [
+     "nämlich",
+     "nämlich",
+     "넴리히"
+    ],
+    [
+     "auch",
+     "auch",
+     "아우흐"
+    ],
+    [
+     "los",
+     "los",
+     "로스"
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "es": "Dann komm ich morgen wieder. Aber diesmal bleib ich bis zum Schluss.",
+   "rd": "단 콤 이히 모르겐 비더. 아버 디스말 블라이프 이히 비스 춤 슐루스.",
+   "ko": "그럼 내일 또 갈게. 근데 이번엔 마감까지 있을 거야.",
+   "note": "",
+   "tags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "Dann",
+     "dann",
+     "단"
+    ],
+    [
+     "komm",
+     "kommen",
+     "코멘"
+    ],
+    [
+     "morgen",
+     "Morgen",
+     "모르겐"
+    ],
+    [
+     "wieder",
+     "wieder",
+     "비더"
+    ],
+    [
+     "diesmal",
+     "diesmal",
+     "디스말"
+    ],
+    [
+     "bleib",
+     "Bleib",
+     "블라이프"
+    ]
+   ]
+  }
+ ]
+}

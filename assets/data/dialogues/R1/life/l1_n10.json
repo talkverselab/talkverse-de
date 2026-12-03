@@ -1,0 +1,323 @@
+{
+ "id": "l1_n10",
+ "region": "R1",
+ "island": "life",
+ "kind": "chat",
+ "title": "문 앞의 두 사람",
+ "emoji": "🔑",
+ "scene": "열쇠를 두고 나와 문 앞에서 Felix 에게 문자를 보냈는데, Felix 도 열쇠 없이 막 도착한다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Felix"
+ },
+ "genders": {
+  "B": "male"
+ },
+ "register": "casual",
+ "twist": 4,
+ "twist_type": "chaos",
+ "flags": [],
+ "purpose": [
+  "life",
+  "chat"
+ ],
+ "domain": [
+  "life"
+ ],
+ "expressions": [
+  "Schon wieder?",
+  "Ich gerade auch",
+  "Und jetzt?",
+  "Ich rufe sie an"
+ ],
+ "expression_notes": [
+  {
+   "de": "Schon wieder?",
+   "easy": "Ist das noch einmal passiert?",
+   "ko": "또?"
+  },
+  {
+   "de": "Ich gerade auch",
+   "easy": "Bei mir ist es in diesem Moment genauso",
+   "ko": "나도 지금 그래"
+  },
+  {
+   "de": "Und jetzt?",
+   "easy": "Was machen wir nun?",
+   "ko": "이제 어떡해?"
+  },
+  {
+   "de": "Ich rufe sie an",
+   "easy": "Ich telefoniere mit ihr",
+   "ko": "내가 전화할게"
+  }
+ ],
+ "dictation": [
+  3,
+  8
+ ],
+ "level": "1 관사·격·활용 골격",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "es": "Felix, bist du zu Hause? Ich hab keinen Schlüssel.",
+   "rd": "페리크스, 비스트 두 추 하우제? 이히 합 카이넨 슐뤼셀.",
+   "ko": "펠릭스, 집이야? 나 열쇠가 없어.",
+   "note": "",
+   "tags": [],
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "Hause",
+     "Haus",
+     "하우스"
+    ],
+    [
+     "hab",
+     "hab",
+     "합"
+    ],
+    [
+     "Schlüssel",
+     "Schlüssel",
+     "슐뤼셀"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "es": "Schon wieder? Das war doch erst letzte Woche!",
+   "rd": "숀 비더? 다스 바어 도흐 에어스트 레츠테 보헤!",
+   "ko": "또? 지난주에도 그랬잖아!",
+   "note": "Schon wieder? = 또?",
+   "tags": [],
+   "emotion": "tsukkomi",
+   "lemmas": [
+    [
+     "Schon",
+     "schon",
+     "숀"
+    ],
+    [
+     "wieder",
+     "wieder",
+     "비더"
+    ],
+    [
+     "doch",
+     "doch",
+     "도흐"
+    ],
+    [
+     "erst",
+     "erst",
+     "에어스트"
+    ],
+    [
+     "letzte",
+     "letzt",
+     "레츠트"
+    ],
+    [
+     "Woche",
+     "Woche",
+     "보헤"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "es": "Ich weiß. Ich stehe seit zehn Minuten vor der Tür.",
+   "rd": "이히 바이스. 이히 슈테 자이트 첸 미누텐 포어 데어 튀어.",
+   "ko": "알아. 십 분째 문 앞에 서 있어.",
+   "note": "",
+   "tags": [],
+   "emotion": "sad",
+   "lemmas": [
+    [
+     "weiß",
+     "wissen",
+     "비센"
+    ],
+    [
+     "stehe",
+     "stehen",
+     "슈테엔"
+    ],
+    [
+     "Minuten",
+     "Minute",
+     "미누테"
+    ],
+    [
+     "Tür",
+     "Tür",
+     "튀어"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "es": "Ich gerade auch. Schau mal nach links.",
+   "rd": "이히 게라데 아우흐. 샤우 말 나흐 링크스.",
+   "ko": "나도 지금 그래. 왼쪽 좀 봐.",
+   "note": "Ich gerade auch = 나도 지금 그래",
+   "tags": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "gerade",
+     "gerade",
+     "게라데"
+    ],
+    [
+     "auch",
+     "auch",
+     "아우흐"
+    ],
+    [
+     "Schau",
+     "Schau",
+     "샤우"
+    ],
+    [
+     "mal",
+     "mal",
+     "말"
+    ],
+    [
+     "links",
+     "links",
+     "링크스"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "es": "Was machst du denn hier draußen?",
+   "rd": "바스 마흐스트 두 덴 히어 드라우센?",
+   "ko": "너 여기 밖에서 뭐 해?",
+   "note": "",
+   "tags": [],
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "machst",
+     "machen",
+     "마헨"
+    ],
+    [
+     "denn",
+     "denn",
+     "덴"
+    ],
+    [
+     "hier",
+     "hier",
+     "히어"
+    ],
+    [
+     "draußen",
+     "draußen",
+     "드라우센"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "es": "Mein Schlüssel liegt auch drinnen. Zu viele Sachen im Kopf.",
+   "rd": "마인 슐뤼셀 리크트 아우흐 드리넨. 추 피레 자헨 임 코프.",
+   "ko": "내 열쇠도 안에 있어. 머릿속에 일이 너무 많아서.",
+   "note": "",
+   "tags": [],
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "Schlüssel",
+     "Schlüssel",
+     "슐뤼셀"
+    ],
+    [
+     "liegt",
+     "liegen",
+     "리겐"
+    ],
+    [
+     "auch",
+     "auch",
+     "아우흐"
+    ],
+    [
+     "drinnen",
+     "drinnen",
+     "드리넨"
+    ],
+    [
+     "Sachen",
+     "Sache",
+     "자헤"
+    ],
+    [
+     "Kopf",
+     "Kopf",
+     "코프"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "es": "Super. Und jetzt? Sonst hat niemand einen.",
+   "rd": "주퍼. 운트 예츠트? 존스트 하트 니만트 아이넨.",
+   "ko": "잘됐네. 이제 어떡해? 다른 사람은 아무도 열쇠가 없잖아.",
+   "note": "Und jetzt? = 이제 어떡해?",
+   "tags": [],
+   "emotion": "annoyed",
+   "lemmas": [
+    [
+     "jetzt",
+     "jetzt",
+     "예츠트"
+    ],
+    [
+     "Sonst",
+     "sonst",
+     "존스트"
+    ],
+    [
+     "hat",
+     "haben",
+     "하벤"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "es": "Doch, meine Mama. Ich rufe sie an.",
+   "rd": "도흐, 마이네 마마. 이히 루페 지 안.",
+   "ko": "있어, 우리 엄마. 내가 전화할게.",
+   "note": "Ich rufe sie an = 내가 전화할게",
+   "tags": [],
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "Mama",
+     "Mama",
+     "마마"
+    ],
+    [
+     "rufe",
+     "rufen",
+     "루펜"
+    ]
+   ]
+  }
+ ]
+}

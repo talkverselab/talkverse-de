@@ -1,0 +1,560 @@
+{
+ "id": "l3_n17",
+ "region": "R3",
+ "island": "life",
+ "kind": "long",
+ "title": "창문을 열면",
+ "emoji": "🏠",
+ "scene": "세 놓은 방을 보러 가서 집주인의 안내를 받는다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Vermieter"
+ },
+ "genders": {
+  "B": "male"
+ },
+ "register": "polite",
+ "twist": 10,
+ "twist_type": "reveal",
+ "flags": [],
+ "purpose": [
+  "life"
+ ],
+ "domain": [
+  "life"
+ ],
+ "expressions": [
+  "Kommen Sie rein",
+  "Klein, aber fein",
+  "ob es das wert ist",
+  "Wozu denn?",
+  "Wann könnte ich einziehen?"
+ ],
+ "expression_notes": [
+  {
+   "de": "Kommen Sie rein",
+   "easy": "Bitte treten Sie ein",
+   "ko": "들어오세요"
+  },
+  {
+   "de": "Klein, aber fein",
+   "easy": "nicht groß, aber trotzdem schön",
+   "ko": "작지만 알차요"
+  },
+  {
+   "de": "ob es das wert ist",
+   "easy": "ob der Preis dafür in Ordnung ist",
+   "ko": "그만한 값어치가 있는지"
+  },
+  {
+   "de": "Wozu denn?",
+   "easy": "Warum soll ich das machen?",
+   "ko": "왜요? 뭐 하러요?"
+  },
+  {
+   "de": "Wann könnte ich einziehen?",
+   "easy": "Ab wann darf ich hier wohnen?",
+   "ko": "언제 들어올 수 있을까요?"
+  }
+ ],
+ "dictation": [
+  8,
+  14
+ ],
+ "level": "3 그래머2",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "es": "Kommen Sie rein. Das ist das Zimmer, von dem ich am Telefon erzählt habe.",
+   "rd": "코멘 지 라인. 다스 이스트 다스 치머, 폰 뎀 이히 암 텔레폰 에어첼트 하베.",
+   "ko": "들어오세요. 이게 제가 전화로 말씀드린 방이에요.",
+   "note": "Kommen Sie rein = 들어오세요",
+   "tags": [],
+   "emotion": "polite",
+   "lemmas": [
+    [
+     "Kommen",
+     "kommen",
+     "코멘"
+    ],
+    [
+     "rein",
+     "rein",
+     "라인"
+    ],
+    [
+     "Zimmer",
+     "Zimmer",
+     "치머"
+    ],
+    [
+     "Telefon",
+     "Telefon",
+     "텔레폰"
+    ],
+    [
+     "erzählt",
+     "erzählen",
+     "에어첼렌"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "es": "Danke. Oh, es ist ziemlich klein.",
+   "rd": "당케. 오, 에스 이스트 침리히 클라인.",
+   "ko": "감사합니다. 아, 꽤 작네요.",
+   "note": "",
+   "tags": [],
+   "emotion": "stiff",
+   "lemmas": [
+    [
+     "Danke",
+     "danke",
+     "당케"
+    ],
+    [
+     "ziemlich",
+     "ziemlich",
+     "침리히"
+    ],
+    [
+     "klein",
+     "klein",
+     "클라인"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "es": "Klein, aber fein. Hier können Sie das Bett hinstellen und dort den Schreibtisch.",
+   "rd": "클라인, 아버 파인. 히어 쾨넨 지 다스 베트 힌스텔렌 운트 도어트 덴 슈라이프티슈.",
+   "ko": "작지만 알차요. 여기에 침대를 놓고 저기에 책상을 놓으시면 돼요.",
+   "note": "Klein, aber fein = 작지만 알차요",
+   "tags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "fein",
+     "fein",
+     "파인"
+    ],
+    [
+     "Hier",
+     "hier",
+     "히어"
+    ],
+    [
+     "Bett",
+     "Bett",
+     "베트"
+    ],
+    [
+     "hinstellen",
+     "hinstellen",
+     ""
+    ],
+    [
+     "dort",
+     "dort",
+     "도어트"
+    ],
+    [
+     "Schreibtisch",
+     "Schreibtisch",
+     "슈라이프티슈"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "es": "Und dann kann ich mich kaum noch bewegen, oder?",
+   "rd": "운트 단 칸 이히 미히 카움 노흐 베베겐, 오더?",
+   "ko": "그러면 저는 거의 움직이지도 못하겠는데요?",
+   "note": "",
+   "tags": [],
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "dann",
+     "dann",
+     "단"
+    ],
+    [
+     "kaum",
+     "kaum",
+     "카움"
+    ],
+    [
+     "noch",
+     "noch",
+     "노흐"
+    ],
+    [
+     "bewegen",
+     "bewegen",
+     "베베겐"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "es": "Na ja, zum Tanzen reicht es nicht. Bad und Küche teilen Sie mit zwei anderen.",
+   "rd": "나 야, 춤 탄첸 라이히트 에스 니히트. 바트 운트 퀴헤 타일렌 지 미트 츠바이 안데렌.",
+   "ko": "뭐, 춤추기엔 모자라죠. 욕실과 부엌은 다른 두 분과 같이 쓰시게 돼요.",
+   "note": "",
+   "tags": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "Tanzen",
+     "tanzen",
+     "탄첸"
+    ],
+    [
+     "reicht",
+     "reichen",
+     "라이헨"
+    ],
+    [
+     "Küche",
+     "Küche",
+     "퀴헤"
+    ],
+    [
+     "teilen",
+     "teilen",
+     "타일렌"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "es": "Verstehe. Und wie viel kostet das Zimmer im Monat?",
+   "rd": "페어스테. 운트 비 필 코스테트 다스 치머 임 모나트?",
+   "ko": "그렇군요. 방세는 한 달에 얼마예요?",
+   "note": "",
+   "tags": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "Verstehe",
+     "Verstehe",
+     "페어스테"
+    ],
+    [
+     "wie",
+     "wie",
+     "비"
+    ],
+    [
+     "kostet",
+     "kosten",
+     "코스텐"
+    ],
+    [
+     "Zimmer",
+     "Zimmer",
+     "치머"
+    ],
+    [
+     "Monat",
+     "Monat",
+     "모나트"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "es": "Vierhundertfünfzig Euro, warm.",
+   "rd": "피어훈데어트퓐프치히 오이로, 바엄.",
+   "ko": "사백오십 유로요, 관리비 포함해서요.",
+   "note": "",
+   "tags": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "Euro",
+     "Euro",
+     "오이로"
+    ],
+    [
+     "warm",
+     "warm",
+     "바엄"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "es": "Hm. Ehrlich gesagt weiß ich nicht, ob es das wert ist.",
+   "rd": "흠. 에얼리히 게자크트 바이스 이히 니히트, 옵 에스 다스 베어트 이스트.",
+   "ko": "음. 솔직히 그만한 값어치가 있는지 모르겠어요.",
+   "note": "ob es das wert ist = 그만한 값어치가 있는지",
+   "tags": [],
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "Ehrlich",
+     "ehrlich",
+     "에얼리히"
+    ],
+    [
+     "gesagt",
+     "sagen",
+     "자겐"
+    ],
+    [
+     "weiß",
+     "wissen",
+     "비센"
+    ],
+    [
+     "wert",
+     "wert",
+     "베어트"
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "es": "Probieren Sie mal etwas: Machen Sie bitte das Fenster auf.",
+   "rd": "프로비렌 지 말 에트바스: 마헨 지 비테 다스 펜스터 아우프.",
+   "ko": "하나만 해 보세요. 창문을 열어 보시겠어요?",
+   "note": "",
+   "tags": [],
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "Probieren",
+     "probieren",
+     "프로비렌"
+    ],
+    [
+     "mal",
+     "mal",
+     "말"
+    ],
+    [
+     "Machen",
+     "machen",
+     "마헨"
+    ],
+    [
+     "bitte",
+     "bitte",
+     "비테"
+    ],
+    [
+     "Fenster",
+     "Fenster",
+     "펜스터"
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "es": "Wozu denn? Oh, man sieht ja den ganzen Fluss!",
+   "rd": "보추 덴? 오, 만 지트 야 덴 간첸 플루스!",
+   "ko": "왜요? 와, 강이 통째로 보이네요!",
+   "note": "Wozu denn? = 왜요? 뭐 하러요?",
+   "tags": [],
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "Wozu",
+     "wozu",
+     "보추"
+    ],
+    [
+     "denn",
+     "denn",
+     "덴"
+    ],
+    [
+     "sieht",
+     "sehen",
+     "제엔"
+    ],
+    [
+     "ja",
+     "ja",
+     "야"
+    ],
+    [
+     "ganzen",
+     "ganz",
+     "간츠"
+    ],
+    [
+     "Fluss",
+     "Fluss",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "es": "Und abends geht die Sonne genau dort hinter der Brücke unter.",
+   "rd": "운트 아벤츠 게트 디 조네 게나우 도어트 힌터 데어 브뤼케 운터.",
+   "ko": "그리고 저녁엔 해가 딱 저 다리 뒤로 져요.",
+   "note": "",
+   "tags": [],
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "abends",
+     "abends",
+     "아벤츠"
+    ],
+    [
+     "geht",
+     "gehen",
+     "게엔"
+    ],
+    [
+     "Sonne",
+     "Sonne",
+     "조네"
+    ],
+    [
+     "genau",
+     "genau",
+     "게나우"
+    ],
+    [
+     "dort",
+     "dort",
+     "도어트"
+    ],
+    [
+     "Brücke",
+     "Brücke",
+     "브뤼케"
+    ]
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "es": "Das ist ja unglaublich. Mir bleibt der Mund offen stehen.",
+   "rd": "다스 이스트 야 운글라우플리히. 미어 블라이프트 데어 문트 오펜 슈테엔.",
+   "ko": "정말 믿기지가 않네요. 입이 다물어지지 않아요.",
+   "note": "",
+   "tags": [],
+   "emotion": "excited",
+   "lemmas": [
+    [
+     "ja",
+     "ja",
+     "야"
+    ],
+    [
+     "unglaublich",
+     "unglaublich",
+     "운글라우플리히"
+    ],
+    [
+     "bleibt",
+     "bleiben",
+     "블라이벤"
+    ],
+    [
+     "Mund",
+     "Mund",
+     "문트"
+    ],
+    [
+     "offen",
+     "offen",
+     "오펜"
+    ],
+    [
+     "stehen",
+     "stehen",
+     "슈테엔"
+    ]
+   ]
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "es": "Das sagen alle. Die meisten vergessen dann, wie klein das Zimmer ist.",
+   "rd": "다스 자겐 알레. 디 마이스텐 페어게센 단, 비 클라인 다스 치머 이스트.",
+   "ko": "다들 그러세요. 그러고 나면 대부분 방이 작다는 걸 잊어버려요.",
+   "note": "",
+   "tags": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "sagen",
+     "sagen",
+     "자겐"
+    ],
+    [
+     "vergessen",
+     "vergessen",
+     "페어게센"
+    ],
+    [
+     "dann",
+     "dann",
+     "단"
+    ],
+    [
+     "wie",
+     "wie",
+     "비"
+    ],
+    [
+     "klein",
+     "klein",
+     "클라인"
+    ],
+    [
+     "Zimmer",
+     "Zimmer",
+     "치머"
+    ]
+   ]
+  },
+  {
+   "num": 14,
+   "speaker": "A",
+   "es": "Ich auch. Wann könnte ich einziehen?",
+   "rd": "이히 아우흐. 반 쾬테 이히 아인치엔?",
+   "ko": "저도요. 언제 들어올 수 있을까요?",
+   "note": "Wann könnte ich einziehen? = 언제 들어올 수 있을까요?",
+   "tags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "auch",
+     "auch",
+     "아우흐"
+    ],
+    [
+     "Wann",
+     "wann",
+     "반"
+    ],
+    [
+     "einziehen",
+     "einziehen",
+     "아인치엔"
+    ]
+   ]
+  }
+ ]
+}

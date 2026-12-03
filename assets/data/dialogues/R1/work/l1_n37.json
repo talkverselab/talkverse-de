@@ -1,0 +1,294 @@
+{
+ "id": "l1_n37",
+ "region": "R1",
+ "island": "work",
+ "kind": "chat",
+ "title": "첫 월급의 쓸모",
+ "emoji": "💶",
+ "scene": "일자리를 구했다는 소식을 Jonas 에게 알리고, 첫 월급으로 뭘 살지 말해 준다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Jonas"
+ },
+ "genders": {
+  "B": "male"
+ },
+ "register": "casual",
+ "twist": 7,
+ "twist_type": "emotion",
+ "flags": [],
+ "purpose": [
+  "work",
+  "chat"
+ ],
+ "domain": [
+  "work"
+ ],
+ "expressions": [
+  "Rate mal",
+  "Ich hab ihn",
+  "endlich vorbei",
+  "Darauf habe ich gewartet",
+  "Ich bin stolz auf dich"
+ ],
+ "expression_notes": [
+  {
+   "de": "Rate mal",
+   "easy": "Was glaubst du, was passiert ist?",
+   "ko": "맞혀 봐"
+  },
+  {
+   "de": "Ich hab ihn",
+   "easy": "Ich habe den Job bekommen",
+   "ko": "됐어, 내가 따냈어"
+  },
+  {
+   "de": "endlich vorbei",
+   "easy": "nach langer Zeit zu Ende",
+   "ko": "드디어 끝난"
+  },
+  {
+   "de": "Darauf habe ich gewartet",
+   "easy": "Das wollte ich schon lange hören",
+   "ko": "그 소식 기다렸어"
+  },
+  {
+   "de": "Ich bin stolz auf dich",
+   "easy": "Du hast das toll gemacht",
+   "ko": "네가 자랑스러워"
+  }
+ ],
+ "dictation": [
+  3,
+  8
+ ],
+ "level": "1 관사·격·활용 골격",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "es": "Jonas! Eben hat mein Telefon geklingelt. Rate mal!",
+   "rd": "요나스! 에벤 하트 마인 텔레폰 게클링엘트. 라테 말!",
+   "ko": "요나스! 방금 내 전화가 울렸어. 맞혀 봐!",
+   "note": "Rate mal = 맞혀 봐",
+   "tags": [],
+   "emotion": "excited",
+   "lemmas": [
+    [
+     "Eben",
+     "eben",
+     "에벤"
+    ],
+    [
+     "Telefon",
+     "Telefon",
+     "텔레폰"
+    ],
+    [
+     "geklingelt",
+     "klingeln",
+     "클링엘른"
+    ],
+    [
+     "mal",
+     "mal",
+     "말"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "es": "Der Job?",
+   "rd": "데어 좁?",
+   "ko": "일자리?",
+   "note": "",
+   "tags": [],
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "Job",
+     "Job",
+     "좁"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "es": "Ja! Ich hab ihn! Die Suche ist endlich vorbei.",
+   "rd": "야! 이히 합 인! 디 주헤 이스트 엔틀리히 포어바이.",
+   "ko": "응! 됐어! 구직이 드디어 끝났어.",
+   "note": "Ich hab ihn = 됐어, 내가 따냈어 · endlich vorbei = 드디어 끝난",
+   "tags": [],
+   "emotion": "excited",
+   "lemmas": [
+    [
+     "hab",
+     "hab",
+     "합"
+    ],
+    [
+     "Suche",
+     "Suche",
+     "주헤"
+    ],
+    [
+     "endlich",
+     "endlich",
+     "엔틀리히"
+    ],
+    [
+     "vorbei",
+     "vorbei",
+     "포어바이"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "es": "Stark. Darauf habe ich gewartet.",
+   "rd": "슈타어크. 다라우프 하베 이히 게바어테트.",
+   "ko": "멋지다. 그 소식 기다렸어.",
+   "note": "Darauf habe ich gewartet = 그 소식 기다렸어",
+   "tags": [],
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "Stark",
+     "stark",
+     "슈타어크"
+    ],
+    [
+     "Darauf",
+     "darauf",
+     "다라우프"
+    ],
+    [
+     "gewartet",
+     "warten",
+     "바어텐"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "es": "Ich bekomme sogar einen eigenen Schreibtisch.",
+   "rd": "이히 베코메 조가어 아이넨 아이게넨 슈라이프티슈.",
+   "ko": "내 책상까지 따로 생겨.",
+   "note": "",
+   "tags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "bekomme",
+     "bekommen",
+     "베코멘"
+    ],
+    [
+     "sogar",
+     "sogar",
+     "조가어"
+    ],
+    [
+     "eigenen",
+     "eigen",
+     "아이겐"
+    ],
+    [
+     "Schreibtisch",
+     "Schreibtisch",
+     "슈라이프티슈"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "es": "Und was kaufst du vom ersten Gehalt?",
+   "rd": "운트 바스 카우프스트 두 폼 에어스텐 게할트?",
+   "ko": "그럼 첫 월급으로 뭐 살 거야?",
+   "note": "",
+   "tags": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "kaufst",
+     "kaufen",
+     "카우펜"
+    ],
+    [
+     "ersten",
+     "erste",
+     "에어스테"
+    ],
+    [
+     "Gehalt",
+     "gehen",
+     "게엔"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "es": "Brezeln. Eine ganze Tüte, nur für dich.",
+   "rd": "브레첼른. 아이네 간체 튀테, 누어 퓌어 디히.",
+   "ko": "브레첼. 한 봉지 가득, 오직 널 위해서.",
+   "note": "",
+   "tags": [],
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "Brezeln",
+     "Brezel",
+     ""
+    ],
+    [
+     "ganze",
+     "ganz",
+     "간츠"
+    ],
+    [
+     "Tüte",
+     "Tüte",
+     ""
+    ],
+    [
+     "nur",
+     "nur",
+     "누어"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "es": "Bester Plan. Ich bin stolz auf dich.",
+   "rd": "베스터 플란. 이히 빈 슈톨츠 아우프 디히.",
+   "ko": "최고의 계획이네. 네가 자랑스러워.",
+   "note": "Ich bin stolz auf dich = 네가 자랑스러워",
+   "tags": [],
+   "emotion": "shy",
+   "lemmas": [
+    [
+     "Bester",
+     "bester",
+     ""
+    ],
+    [
+     "Plan",
+     "Plan",
+     "플란"
+    ],
+    [
+     "stolz",
+     "stolz",
+     "슈톨츠"
+    ]
+   ]
+  }
+ ]
+}

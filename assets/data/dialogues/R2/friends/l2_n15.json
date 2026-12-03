@@ -1,0 +1,412 @@
+{
+ "id": "l2_n15",
+ "region": "R2",
+ "island": "friends",
+ "kind": "chat",
+ "title": "대신 보낼 뻔",
+ "emoji": "💌",
+ "scene": "고백을 할까 말까, Lena 와 채팅으로 고민한다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Lena"
+ },
+ "genders": {
+  "B": "female"
+ },
+ "register": "casual",
+ "twist": 6,
+ "twist_type": "chaos",
+ "flags": [],
+ "purpose": [
+  "friends",
+  "chat"
+ ],
+ "domain": [
+  "friends"
+ ],
+ "expressions": [
+  "Sei ehrlich",
+  "Bist du völlig verrückt?",
+  "Ich mach es selbst",
+  "wenn es klappt"
+ ],
+ "expression_notes": [
+  {
+   "de": "Sei ehrlich",
+   "easy": "Sag, was du wirklich denkst",
+   "ko": "솔직해져"
+  },
+  {
+   "de": "Bist du völlig verrückt?",
+   "easy": "Das ist doch eine ganz dumme Idee!",
+   "ko": "너 완전 미쳤어?"
+  },
+  {
+   "de": "Ich mach es selbst",
+   "easy": "Ich brauche dabei keine Hilfe",
+   "ko": "내가 직접 할게"
+  },
+  {
+   "de": "wenn es klappt",
+   "easy": "wenn es gut geht",
+   "ko": "잘되면"
+  }
+ ],
+ "dictation": [
+  2,
+  9
+ ],
+ "level": "2 챗 실전",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "es": "Lena, soll ich es sagen oder nicht? Ich werde noch krank davon.",
+   "rd": "레나, 졸 이히 에스 자겐 오더 니히트? 이히 베어데 노흐 크랑크 다폰.",
+   "ko": "레나, 말할까 말까? 이러다 병나겠어.",
+   "note": "",
+   "tags": [],
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "sagen",
+     "sagen",
+     "자겐"
+    ],
+    [
+     "noch",
+     "noch",
+     "노흐"
+    ],
+    [
+     "krank",
+     "krank",
+     "크랑크"
+    ],
+    [
+     "davon",
+     "davon",
+     "다폰"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "es": "Sag es. Sei ehrlich, das ist immer besser.",
+   "rd": "자크 에스. 자이 에얼리히, 다스 이스트 이머 베서.",
+   "ko": "말해. 솔직한 게 언제나 나아.",
+   "note": "Sei ehrlich = 솔직해져",
+   "tags": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "ehrlich",
+     "ehrlich",
+     "에얼리히"
+    ],
+    [
+     "immer",
+     "immer",
+     "이머"
+    ],
+    [
+     "besser",
+     "gut",
+     "구트"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "es": "Aber mein Herz klopft schon, wenn ich nur das Handy sehe.",
+   "rd": "아버 마인 헤어츠 클로프트 숀, 벤 이히 누어 다스 헨디 제.",
+   "ko": "근데 휴대폰만 봐도 심장이 뛰어.",
+   "note": "",
+   "tags": [],
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "Herz",
+     "Herz",
+     "헤어츠"
+    ],
+    [
+     "klopft",
+     "Klopfen",
+     "클로펜"
+    ],
+    [
+     "schon",
+     "schon",
+     "숀"
+    ],
+    [
+     "nur",
+     "nur",
+     "누어"
+    ],
+    [
+     "Handy",
+     "Handy",
+     "헨디"
+    ],
+    [
+     "sehe",
+     "sehen",
+     "제엔"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "es": "Du bist stark genug. Oder gib mir einfach die Nummer.",
+   "rd": "두 비스트 슈타어크 게누크. 오더 기프 미어 아인파흐 디 눔머.",
+   "ko": "넌 충분히 강해. 아니면 그냥 나한테 번호 줘.",
+   "note": "",
+   "tags": [],
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "stark",
+     "stark",
+     "슈타어크"
+    ],
+    [
+     "genug",
+     "genug",
+     "게누크"
+    ],
+    [
+     "gib",
+     "gib",
+     "기프"
+    ],
+    [
+     "einfach",
+     "einfach",
+     "아인파흐"
+    ],
+    [
+     "Nummer",
+     "Nummer",
+     "눔머"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "es": "Wozu brauchst du die Nummer?",
+   "rd": "보추 브라우흐스트 두 디 눔머?",
+   "ko": "번호는 뭐 하게?",
+   "note": "",
+   "tags": [],
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "Wozu",
+     "wozu",
+     "보추"
+    ],
+    [
+     "brauchst",
+     "brauchst",
+     "브라우흐스트"
+    ],
+    [
+     "Nummer",
+     "Nummer",
+     "눔머"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "es": "Ich schreib für dich. Ich hab den Text schon fertig.",
+   "rd": "이히 슈라이프 퓌어 디히. 이히 합 덴 텍스트 숀 페어티히.",
+   "ko": "내가 대신 보낼게. 문자 벌써 다 써 놨어.",
+   "note": "",
+   "tags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "schreib",
+     "schreiben",
+     "슈라이벤"
+    ],
+    [
+     "Text",
+     "Text",
+     "텍스트"
+    ],
+    [
+     "schon",
+     "schon",
+     "숀"
+    ],
+    [
+     "fertig",
+     "fertig",
+     "페어티히"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "es": "Bist du völlig verrückt? Lösch das sofort!",
+   "rd": "비스트 두 푈리히 페어뤼크트? 뢰슈 다스 조포어트!",
+   "ko": "너 완전 미쳤어? 당장 지워!",
+   "note": "Bist du völlig verrückt? = 너 완전 미쳤어?",
+   "tags": [],
+   "emotion": "shout",
+   "lemmas": [
+    [
+     "völlig",
+     "völlig",
+     "푈리히"
+    ],
+    [
+     "verrückt",
+     "verrückt",
+     "페어뤼크트"
+    ],
+    [
+     "Lösch",
+     "löschen",
+     "뢰셴"
+    ],
+    [
+     "sofort",
+     "sofort",
+     "조포어트"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "es": "Ruhig. Ich hab noch nichts geschickt. Ich wollte dich nur retten.",
+   "rd": "루이히. 이히 합 노흐 니히츠 게시크트. 이히 볼테 디히 누어 레텐.",
+   "ko": "진정해. 아직 안 보냈어. 널 구해 주려던 것뿐이야.",
+   "note": "",
+   "tags": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "Ruhig",
+     "ruhig",
+     "루이히"
+    ],
+    [
+     "noch",
+     "noch",
+     "노흐"
+    ],
+    [
+     "geschickt",
+     "schicken",
+     "쉬켄"
+    ],
+    [
+     "nur",
+     "nur",
+     "누어"
+    ],
+    [
+     "retten",
+     "retten",
+     "레텐"
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "es": "Okay, okay. Ich mach es selbst. Heute Abend, ganz sicher.",
+   "rd": "오케이, 오케이. 이히 마흐 에스 젤프스트. 호이테 아벤트, 간츠 지허.",
+   "ko": "알았어, 알았어. 내가 직접 할게. 오늘 저녁에, 꼭.",
+   "note": "Ich mach es selbst = 내가 직접 할게",
+   "tags": [],
+   "emotion": "stiff",
+   "lemmas": [
+    [
+     "Okay",
+     "Okay",
+     "오케이"
+    ],
+    [
+     "okay",
+     "Okay",
+     "오케이"
+    ],
+    [
+     "mach",
+     "machen",
+     "마헨"
+    ],
+    [
+     "selbst",
+     "selbst",
+     "젤프스트"
+    ],
+    [
+     "Heute",
+     "heute",
+     "호이테"
+    ],
+    [
+     "Abend",
+     "Abend",
+     "아벤트"
+    ],
+    [
+     "ganz",
+     "ganz",
+     "간츠"
+    ],
+    [
+     "sicher",
+     "sicher",
+     "지허"
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "es": "Gut. Und wenn es klappt, bezahlst du mir ein Eis.",
+   "rd": "구트. 운트 벤 에스 클라프트, 베찰스트 두 미어 아인 아이스.",
+   "ko": "좋아. 잘되면 나한테 아이스크림 사.",
+   "note": "wenn es klappt = 잘되면",
+   "tags": [],
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "Gut",
+     "gut",
+     "구트"
+    ],
+    [
+     "klappt",
+     "klappen",
+     "클라펜"
+    ],
+    [
+     "bezahlst",
+     "bezahlen",
+     "베찰렌"
+    ],
+    [
+     "Eis",
+     "Eis",
+     "아이스"
+    ]
+   ]
+  }
+ ]
+}

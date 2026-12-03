@@ -148,6 +148,11 @@ rng = f'L0 1~{ENDS[0]}위 · L1 ~{n(ENDS[1])} · L2 ~{n(ENDS[2])} · L3 ~{n(ENDS
 now = datetime.datetime.now().strftime('%Y년 %-m월 %-d일 %H:%M')
 out = ['<!DOCTYPE html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">', open(ROOT / 'tools/freq/progress_head.html', encoding='utf-8').read(), '</head><body><main>']
 out.append(f'<header><h1>독일어 절벽구간과 진행률</h1><p class="mut">{now} 기준입니다. ' + (f'확정한 절벽구간 다섯 단계({rng}, 원형 단위)로 회화와 낱말이 어디까지 됐는지 정리했고, 아래쪽에 구간을 끊은 방법과 그래프, 낱말 목록을 붙였습니다. ' + f'{n(END)}위 다음은 학습범위에서 제외합니다. ' + f'회화는 {len(EP)}편입니다.' if CONFIRMED else f'절벽구간은 아직 {state}입니다. 위쪽 두 표는 상위 {n(DENOM)} 원형을 분모로, 베트남어에서 확정한 끊는 법으로 낸 다섯 단계({rng}, 원형 단위)로 채웠습니다. 다른 안은 아래 「고를 안」 표에 있습니다. 회화는 {len(EP)}편입니다.') + '</p></header>')
+# 맨 위 두 줄(12-03 uk 전달 사용자 지시) — 빌드가 끝나면 BUILD 를 (번호, 설치 주소)로 바꾸고 다시 올린다.
+BUILD = None
+_nw = len(list((ROOT / 'data/drafts/dialogue/final').glob('l[123]_n*.json'))); _goal = sum(GOAL[l][2] for l in ('L1', 'L2', 'L3'))
+out.append('<section><p style="font-size:17px;margin:0"><b>회화:</b> ' + (f'다 씀 {_nw}편' if _nw >= _goal else f'쓰는 중 {_nw}/{_goal}') + '</p>'
+           '<p style="font-size:17px;margin:8px 0 0"><b>빌드:</b> ' + (f'{BUILD[0]} 끝 (<a href="{BUILD[1]}">{BUILD[1]}</a>)' if BUILD else '아직') + '</p></section>')
 if not CONFIRMED:
     out.append('<p class="note"><b>확정 전입니다.</b> 구간이 정해지면 위쪽 두 표의 편 수와 낱말 수가 그 구간으로 다시 계산됩니다. 앱의 구간·단원은 바꾸지 않았습니다.</p>')
 out.append('<section><h2>레벨의 뜻과 회화 목표</h2><div class="tw"><table><thead><tr><th>레벨</th><th style="text-align:left">뜻</th><th style="text-align:left">형식</th><th>지금 있는 것</th><th style="text-align:left">새로 쓰는 회화 / 목표</th><th style="text-align:left">음성</th></tr></thead><tbody>'

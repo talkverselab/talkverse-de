@@ -1,0 +1,517 @@
+{
+ "id": "l2_n30",
+ "region": "R2",
+ "island": "travel",
+ "kind": "long",
+ "title": "표 한 장 더",
+ "emoji": "🎫",
+ "scene": "새벽 첫 기차를 타러 가는 길, Mia 가 역까지 배웅을 나온다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Mia"
+ },
+ "genders": {
+  "B": "female"
+ },
+ "register": "casual",
+ "twist": 10,
+ "twist_type": "reveal",
+ "flags": [
+  "romance"
+ ],
+ "purpose": [
+  "travel"
+ ],
+ "domain": [
+  "travel"
+ ],
+ "expressions": [
+  "Ich bin schnell wieder da",
+  "Mach es mir nicht so schwer",
+  "Du kommst mit?",
+  "Ich hab frei bekommen"
+ ],
+ "expression_notes": [
+  {
+   "de": "Ich bin schnell wieder da",
+   "easy": "Ich komme bald zurück",
+   "ko": "금방 돌아올게"
+  },
+  {
+   "de": "Mach es mir nicht so schwer",
+   "easy": "Bitte mach mich nicht noch trauriger",
+   "ko": "날 더 힘들게 하지 마"
+  },
+  {
+   "de": "Du kommst mit?",
+   "easy": "Fährst du zusammen mit mir?",
+   "ko": "너도 같이 가?"
+  },
+  {
+   "de": "Ich hab frei bekommen",
+   "easy": "Ich muss in diesen Tagen nicht arbeiten",
+   "ko": "휴가 받았어"
+  }
+ ],
+ "dictation": [
+  4,
+  6
+ ],
+ "level": "2 챗 실전",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "es": "Fünf Uhr morgens. Für dich steh ich sogar so früh auf.",
+   "rd": "퓐프 우어 모어겐스. 퓌어 디히 슈테 이히 조가어 조 프뤼 아우프.",
+   "ko": "새벽 다섯 시. 널 위해서라면 이렇게 일찍도 일어나네.",
+   "note": "",
+   "tags": [],
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "Uhr",
+     "Uhr",
+     "우어"
+    ],
+    [
+     "morgens",
+     "morgens",
+     "모어겐스"
+    ],
+    [
+     "steh",
+     "stehen",
+     "슈테엔"
+    ],
+    [
+     "sogar",
+     "sogar",
+     "조가어"
+    ],
+    [
+     "so",
+     "so",
+     "조"
+    ],
+    [
+     "früh",
+     "früh",
+     "프뤼"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "es": "Danke, dass du mich zum Bahnhof bringst. Meine Füße schlafen noch.",
+   "rd": "당케, 다스 두 미히 춤 반호프 브링스트. 마이네 퓌세 슐라펜 노흐.",
+   "ko": "역까지 데려다줘서 고마워. 내 발은 아직 자고 있어.",
+   "note": "",
+   "tags": [],
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "Danke",
+     "danke",
+     "당케"
+    ],
+    [
+     "Bahnhof",
+     "Bahnhof",
+     "반호프"
+    ],
+    [
+     "bringst",
+     "bringen",
+     "브링엔"
+    ],
+    [
+     "Füße",
+     "Fuß",
+     "푸스"
+    ],
+    [
+     "schlafen",
+     "schlafen",
+     "슐라펜"
+    ],
+    [
+     "noch",
+     "noch",
+     "노흐"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "es": "Musst du wirklich drei Tage weg? Ohne mich?",
+   "rd": "무스트 두 비어클리히 드라이 타게 베크? 오네 미히?",
+   "ko": "진짜 사흘이나 가야 해? 나 없이?",
+   "note": "",
+   "tags": [],
+   "emotion": "sad",
+   "lemmas": [
+    [
+     "Musst",
+     "musst",
+     "무스트"
+    ],
+    [
+     "wirklich",
+     "wirklich",
+     "비어클리히"
+    ],
+    [
+     "Tage",
+     "Tag",
+     "탁"
+    ],
+    [
+     "weg",
+     "weg",
+     "베크"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "es": "Ich besuche nur meine Tante. Ich bin schnell wieder da.",
+   "rd": "이히 베주헤 누어 마이네 탄테. 이히 빈 슈넬 비더 다.",
+   "ko": "이모 댁에 다녀오는 것뿐이야. 금방 돌아올게.",
+   "note": "Ich bin schnell wieder da = 금방 돌아올게",
+   "tags": [],
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "besuche",
+     "besuchen",
+     "베주헨"
+    ],
+    [
+     "nur",
+     "nur",
+     "누어"
+    ],
+    [
+     "Tante",
+     "Tante",
+     "탄테"
+    ],
+    [
+     "schnell",
+     "schnell",
+     "슈넬"
+    ],
+    [
+     "wieder",
+     "wieder",
+     "비더"
+    ],
+    [
+     "da",
+     "da",
+     "다"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "es": "Drei Tage sind lang. Wer tanzt dann mit mir in der Küche?",
+   "rd": "드라이 타게 진트 랑. 베어 탄츠트 단 미트 미어 인 데어 퀴헤?",
+   "ko": "사흘은 길어. 그럼 누가 나랑 부엌에서 춤춰?",
+   "note": "",
+   "tags": [],
+   "emotion": "sad",
+   "lemmas": [
+    [
+     "Tage",
+     "Tag",
+     "탁"
+    ],
+    [
+     "lang",
+     "lang",
+     "랑"
+    ],
+    [
+     "tanzt",
+     "tanzen",
+     "탄첸"
+    ],
+    [
+     "dann",
+     "dann",
+     "단"
+    ],
+    [
+     "Küche",
+     "Küche",
+     "퀴헤"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "es": "Mach es mir nicht so schwer. Du brichst mir das Herz.",
+   "rd": "마흐 에스 미어 니히트 조 슈베어. 두 브리히스트 미어 다스 헤어츠.",
+   "ko": "자꾸 그러지 마. 마음 아프잖아.",
+   "note": "Mach es mir nicht so schwer = 날 더 힘들게 하지 마",
+   "tags": [],
+   "emotion": "sad",
+   "lemmas": [
+    [
+     "so",
+     "so",
+     "조"
+    ],
+    [
+     "schwer",
+     "schwer",
+     "슈베어"
+    ],
+    [
+     "brichst",
+     "brichsen",
+     ""
+    ],
+    [
+     "Herz",
+     "Herz",
+     "헤어츠"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "es": "Der Automat da funktioniert übrigens wieder. Ich hab ihn gerade getestet.",
+   "rd": "데어 아우토마트 다 푼크티오니어트 위브리겐스 비더. 이히 합 인 게라데 게테스테트.",
+   "ko": "참, 저 발매기 다시 되더라. 방금 써 봤어.",
+   "note": "",
+   "tags": [],
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "Automat",
+     "Auto",
+     "아우토"
+    ],
+    [
+     "da",
+     "da",
+     "다"
+    ],
+    [
+     "funktioniert",
+     "funktionieren",
+     "풍치오니렌"
+    ],
+    [
+     "übrigens",
+     "übrigens",
+     "위브리겐스"
+    ],
+    [
+     "wieder",
+     "wieder",
+     "비더"
+    ],
+    [
+     "gerade",
+     "gerade",
+     "게라데"
+    ],
+    [
+     "getestet",
+     "testen",
+     "테스텐"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "es": "Warum testest du den Automaten? Ich hab doch schon ein Ticket.",
+   "rd": "바룸 테스테스트 두 덴 아우토마텐? 이히 합 도흐 숀 아인 티켓.",
+   "ko": "발매기를 왜 써 봐? 나 표 이미 있는데.",
+   "note": "",
+   "tags": [],
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "Warum",
+     "warum",
+     "바룸"
+    ],
+    [
+     "testest",
+     "testen",
+     "테스텐"
+    ],
+    [
+     "Automaten",
+     "Automat",
+     ""
+    ],
+    [
+     "doch",
+     "doch",
+     "도흐"
+    ],
+    [
+     "schon",
+     "schon",
+     "숀"
+    ],
+    [
+     "Ticket",
+     "Ticket",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "es": "Du schon. Aber was verstecke ich wohl hinter meinem Rücken?",
+   "rd": "두 숀. 아버 바스 페어스테케 이히 볼 힌터 마이넴 뤼켄?",
+   "ko": "너는 있지. 근데 내가 등 뒤에 뭘 숨기고 있을까?",
+   "note": "",
+   "tags": [],
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "schon",
+     "schon",
+     "숀"
+    ],
+    [
+     "verstecke",
+     "verstecken",
+     "페어슈테켄"
+    ],
+    [
+     "wohl",
+     "wohl",
+     "볼"
+    ],
+    [
+     "Rücken",
+     "Rücken",
+     "뤼켄"
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "es": "Echt? Ein zweites Ticket? Du kommst mit?",
+   "rd": "에히트? 아인 츠바이테스 티켓? 두 콤스트 미트?",
+   "ko": "진짜? 표 한 장 더? 너도 같이 가?",
+   "note": "Du kommst mit? = 너도 같이 가?",
+   "tags": [],
+   "emotion": "excited",
+   "lemmas": [
+    [
+     "Echt",
+     "echt",
+     "에히트"
+    ],
+    [
+     "zweites",
+     "zweite",
+     "츠바이테"
+    ],
+    [
+     "Ticket",
+     "Ticket",
+     ""
+    ],
+    [
+     "kommst",
+     "kommsen",
+     "콤젠"
+    ]
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "es": "Ich hab frei bekommen. Deine Tante mag doch Musik, oder?",
+   "rd": "이히 합 프라이 베코멘. 다이네 탄테 마크 도흐 무지크, 오더?",
+   "ko": "휴가 받았어. 너희 이모 음악 좋아하시지?",
+   "note": "Ich hab frei bekommen = 휴가 받았어",
+   "tags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "frei",
+     "frei",
+     "프라이"
+    ],
+    [
+     "bekommen",
+     "bekommen",
+     "베코멘"
+    ],
+    [
+     "Tante",
+     "Tante",
+     "탄테"
+    ],
+    [
+     "doch",
+     "doch",
+     "도흐"
+    ],
+    [
+     "Musik",
+     "Musik",
+     "무지크"
+    ]
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "es": "Sie wird dich lieben. Komm, unser Zug fährt gleich!",
+   "rd": "지 비어트 디히 리벤. 콤, 운저 축 페어트 글라이히!",
+   "ko": "널 엄청 좋아하실 거야. 가자, 우리 기차 곧 출발해!",
+   "note": "",
+   "tags": [],
+   "emotion": "excited",
+   "lemmas": [
+    [
+     "lieben",
+     "lieben",
+     "리벤"
+    ],
+    [
+     "Komm",
+     "komm",
+     "콤"
+    ],
+    [
+     "Zug",
+     "Zug",
+     "축"
+    ],
+    [
+     "fährt",
+     "fahren",
+     "파렌"
+    ],
+    [
+     "gleich",
+     "gleich",
+     "글라이히"
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,300 @@
+{
+ "id": "l1_n11",
+ "region": "R1",
+ "island": "study",
+ "kind": "chat",
+ "title": "오늘의 낱말",
+ "emoji": "📖",
+ "scene": "언어교류 앱에서 오늘 배운 낱말을 하나씩 주고받는데, Lena 가 고른 낱말이 고백처럼 들린다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Lena"
+ },
+ "genders": {
+  "B": "female"
+ },
+ "register": "casual",
+ "twist": 5,
+ "twist_type": "emotion",
+ "flags": [
+  "romance"
+ ],
+ "purpose": [
+  "study",
+  "chat"
+ ],
+ "domain": [
+  "study"
+ ],
+ "expressions": [
+  "Darf ich fragen",
+  "was das heißt",
+  "Meinst du das ernst?",
+  "Schreib einfach zurück"
+ ],
+ "expression_notes": [
+  {
+   "de": "Darf ich fragen",
+   "easy": "Ich möchte gern etwas wissen",
+   "ko": "물어봐도 돼?"
+  },
+  {
+   "de": "was das heißt",
+   "easy": "was dieses Wort bedeutet",
+   "ko": "그게 무슨 뜻인지"
+  },
+  {
+   "de": "Meinst du das ernst?",
+   "easy": "Ist das kein Spaß?",
+   "ko": "그거 진심이야?"
+  },
+  {
+   "de": "Schreib einfach zurück",
+   "easy": "Antworte mir doch einfach",
+   "ko": "그냥 답장해"
+  }
+ ],
+ "dictation": [
+  4,
+  5
+ ],
+ "level": "1 관사·격·활용 골격",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "es": "Dein Wort für heute, {name}?",
+   "rd": "다인 보어트 퓌어 호이테, {name}?",
+   "ko": "{name}, 오늘의 낱말은?",
+   "note": "",
+   "tags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "Wort",
+     "Wort",
+     "보어트"
+    ],
+    [
+     "heute",
+     "heute",
+     "호이테"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "es": "Mein Wort ist rausgehen. Morgen gehe ich raus!",
+   "rd": "마인 보어트 이스트 라우스게엔. 모르겐 게 이히 라우스!",
+   "ko": "내 낱말은 밖에 나가다야. 내일은 밖에 나갈 거야!",
+   "note": "",
+   "tags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "Wort",
+     "Wort",
+     "보어트"
+    ],
+    [
+     "rausgehen",
+     "rausgehen",
+     ""
+    ],
+    [
+     "Morgen",
+     "Morgen",
+     "모르겐"
+    ],
+    [
+     "gehe",
+     "gehen",
+     "게엔"
+    ],
+    [
+     "raus",
+     "raus",
+     "라우스"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "es": "Gut! Meins ist schwerer: zusammengehören.",
+   "rd": "구트! 마인스 이스트 슈베러: 추자멘게회렌.",
+   "ko": "좋아! 내 건 더 어려워. 서로 짝이다.",
+   "note": "",
+   "tags": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "Gut",
+     "gut",
+     "구트"
+    ],
+    [
+     "schwerer",
+     "schwer",
+     "슈베어"
+    ],
+    [
+     "zusammengehören",
+     "zusammengehören",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "es": "Darf ich fragen, was das heißt?",
+   "rd": "다어프 이히 프라겐, 바스 다스 하이스트?",
+   "ko": "그게 무슨 뜻인지 물어봐도 돼?",
+   "note": "Darf ich fragen = 물어봐도 돼? · was das heißt = 그게 무슨 뜻인지",
+   "tags": [],
+   "emotion": "polite",
+   "lemmas": [
+    [
+     "fragen",
+     "fragen",
+     "프라겐"
+    ],
+    [
+     "heißt",
+     "heißen",
+     "하이센"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "es": "Zwei Dinge gehören zusammen. Wie wir zwei wohl.",
+   "rd": "츠바이 딩에 게회렌 추자멘. 비 비어 츠바이 볼.",
+   "ko": "두 가지가 서로 짝이라는 거야. 아마 우리 둘처럼.",
+   "note": "",
+   "tags": [],
+   "emotion": "shy",
+   "lemmas": [
+    [
+     "Dinge",
+     "Ding",
+     "딩"
+    ],
+    [
+     "gehören",
+     "gehören",
+     "게회렌"
+    ],
+    [
+     "zusammen",
+     "zusammen",
+     "추자멘"
+    ],
+    [
+     "wohl",
+     "wohl",
+     "볼"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "es": "Moment. Meinst du das ernst?",
+   "rd": "모멘트. 마인스트 두 다스 에언스트?",
+   "ko": "잠깐. 그거 진심이야?",
+   "note": "Meinst du das ernst? = 그거 진심이야?",
+   "tags": [],
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "Moment",
+     "Moment",
+     "모멘트"
+    ],
+    [
+     "Meinst",
+     "meinst",
+     "마인스트"
+    ],
+    [
+     "ernst",
+     "Ernst",
+     "에언스트"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "es": "Frag nicht so viel. Schreib einfach zurück!",
+   "rd": "프라크 니히트 조 필. 슈라이프 아인파흐 추뤽!",
+   "ko": "너무 많이 묻지 마. 그냥 답장이나 해!",
+   "note": "Schreib einfach zurück = 그냥 답장해",
+   "tags": [],
+   "emotion": "tsukkomi",
+   "lemmas": [
+    [
+     "Frag",
+     "frag",
+     "프라크"
+    ],
+    [
+     "so",
+     "so",
+     "조"
+    ],
+    [
+     "Schreib",
+     "schreiben",
+     "슈라이벤"
+    ],
+    [
+     "einfach",
+     "einfach",
+     "아인파흐"
+    ],
+    [
+     "zurück",
+     "zurück",
+     "추뤽"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "es": "Okay. Mein neues Lieblingswort: zusammengehören.",
+   "rd": "오케이. 마인 노이에스 리블링스보어트: 추자멘게회렌.",
+   "ko": "알았어. 내가 새로 제일 좋아하는 낱말은 서로 짝이다야.",
+   "note": "",
+   "tags": [],
+   "emotion": "shy",
+   "lemmas": [
+    [
+     "Okay",
+     "Okay",
+     "오케이"
+    ],
+    [
+     "neues",
+     "neu",
+     "노이"
+    ],
+    [
+     "Lieblingswort",
+     "Lieblingswort",
+     ""
+    ],
+    [
+     "zusammengehören",
+     "zusammengehören",
+     ""
+    ]
+   ]
+  }
+ ]
+}

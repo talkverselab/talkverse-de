@@ -1,0 +1,264 @@
+{
+ "id": "l1_n03",
+ "region": "R1",
+ "free": true,
+ "island": "love",
+ "kind": "chat",
+ "title": "브레첼 두 개",
+ "emoji": "🥨",
+ "scene": "빵집에 줄 선 학습자가 Jonas 에게 뭐 사다 줄지 묻는데, 답은 내내 한마디뿐이다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Jonas"
+ },
+ "genders": {
+  "B": "male"
+ },
+ "register": "casual",
+ "twist": 8,
+ "twist_type": "emotion",
+ "flags": [
+  "romance"
+ ],
+ "purpose": [
+  "love",
+  "chat"
+ ],
+ "domain": [
+  "love"
+ ],
+ "expressions": [
+  "Brauchst du was?",
+  "Sonst gar nichts?",
+  "Die Schlange ist lang",
+  "Schön, dass es dich gibt"
+ ],
+ "expression_notes": [
+  {
+   "de": "Brauchst du was?",
+   "easy": "Soll ich dir etwas kaufen?",
+   "ko": "뭐 필요해?"
+  },
+  {
+   "de": "Sonst gar nichts?",
+   "easy": "Ist das wirklich alles?",
+   "ko": "다른 건 전혀 없고?"
+  },
+  {
+   "de": "Die Schlange ist lang",
+   "easy": "Viele Leute warten vor mir",
+   "ko": "줄이 길어"
+  },
+  {
+   "de": "Schön, dass es dich gibt",
+   "easy": "Ich bin froh, dass du da bist",
+   "ko": "네가 있어서 좋아"
+  }
+ ],
+ "dictation": [
+  1,
+  8
+ ],
+ "level": "1 관사·격·활용 골격",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "es": "Ich stehe gerade beim Bäcker. Brauchst du was?",
+   "rd": "이히 슈테 게라데 바임 베커. 브라우흐스트 두 바스?",
+   "ko": "나 지금 빵집이야. 뭐 필요해?",
+   "note": "Brauchst du was? = 뭐 필요해?",
+   "tags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "stehe",
+     "stehen",
+     "슈테엔"
+    ],
+    [
+     "gerade",
+     "gerade",
+     "게라데"
+    ],
+    [
+     "Bäcker",
+     "Bäcker",
+     ""
+    ],
+    [
+     "Brauchst",
+     "brauchst",
+     "브라우흐스트"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "es": "Brezel.",
+   "rd": "브레첼.",
+   "ko": "브레첼.",
+   "note": "",
+   "tags": [],
+   "emotion": "neutral",
+   "lemmas": []
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "es": "Nur eine? Sonst gar nichts?",
+   "rd": "누어 아이네? 존스트 가어 니히츠?",
+   "ko": "하나만? 다른 건 전혀 없고?",
+   "note": "Sonst gar nichts? = 다른 건 전혀 없고?",
+   "tags": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "Nur",
+     "nur",
+     "누어"
+    ],
+    [
+     "Sonst",
+     "sonst",
+     "존스트"
+    ],
+    [
+     "gar",
+     "gar",
+     "가어"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "es": "Zwei.",
+   "rd": "츠바이.",
+   "ko": "두 개.",
+   "note": "",
+   "tags": [],
+   "emotion": "neutral",
+   "lemmas": []
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "es": "Okay. Die Schlange ist lang, alle wollen Brot.",
+   "rd": "오케이. 디 슐랑에 이스트 랑, 알레 볼렌 브로트.",
+   "ko": "알았어. 줄이 길어, 다들 빵 사려고 해.",
+   "note": "Die Schlange ist lang = 줄이 길어",
+   "tags": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "Okay",
+     "Okay",
+     "오케이"
+    ],
+    [
+     "Schlange",
+     "Schlange",
+     ""
+    ],
+    [
+     "lang",
+     "lang",
+     "랑"
+    ],
+    [
+     "Brot",
+     "Brot",
+     "브로트"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "es": "Bester Bäcker seit Jahren. Sagt mein Vater.",
+   "rd": "베스터 베커 자이트 야렌. 자크트 마인 파터.",
+   "ko": "몇 년째 최고의 빵집이래. 우리 아버지 말씀.",
+   "note": "",
+   "tags": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "Bester",
+     "bester",
+     ""
+    ],
+    [
+     "Bäcker",
+     "Bäcker",
+     ""
+    ],
+    [
+     "Jahren",
+     "Jahr",
+     "야어"
+    ],
+    [
+     "Sagt",
+     "sagen",
+     "자겐"
+    ],
+    [
+     "Vater",
+     "Vater",
+     "파터"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "es": "Wow, zwei ganze Sätze von dir!",
+   "rd": "와우, 츠바이 간체 제체 폰 디어!",
+   "ko": "와, 네가 문장을 두 개나 썼네!",
+   "note": "",
+   "tags": [],
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "ganze",
+     "ganz",
+     "간츠"
+    ],
+    [
+     "Sätze",
+     "Satz",
+     "자츠"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "es": "Die zweite ist für dich. Schön, dass es dich gibt.",
+   "rd": "디 츠바이테 이스트 퓌어 디히. 쇤, 다스 에스 디히 깁트.",
+   "ko": "두 번째는 네 거야. 네가 있어서 좋아.",
+   "note": "Schön, dass es dich gibt = 네가 있어서 좋아",
+   "tags": [],
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "zweite",
+     "zweite",
+     "츠바이테"
+    ],
+    [
+     "Schön",
+     "schön",
+     "쇤"
+    ],
+    [
+     "gibt",
+     "geben",
+     "게벤"
+    ]
+   ]
+  }
+ ]
+}

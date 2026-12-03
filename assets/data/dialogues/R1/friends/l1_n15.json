@@ -1,0 +1,299 @@
+{
+ "id": "l1_n15",
+ "region": "R1",
+ "free": true,
+ "island": "friends",
+ "kind": "chat",
+ "title": "벌써 맡은 자리",
+ "emoji": "🍽️",
+ "scene": "수업 끝나고 밥 먹자고 Lena 에게 문자했더니 Lena 는 벌써 학생 식당에 두 사람 자리를 잡아 놨다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Lena"
+ },
+ "genders": {
+  "B": "female"
+ },
+ "register": "casual",
+ "twist": 8,
+ "twist_type": "reveal",
+ "flags": [],
+ "purpose": [
+  "friends",
+  "chat"
+ ],
+ "domain": [
+  "friends"
+ ],
+ "expressions": [
+  "nach dem Kurs",
+  "Gegen eins",
+  "Jetzt schon?",
+  "Beeil dich"
+ ],
+ "expression_notes": [
+  {
+   "de": "nach dem Kurs",
+   "easy": "wenn der Unterricht zu Ende ist",
+   "ko": "수업 끝나고"
+  },
+  {
+   "de": "Gegen eins",
+   "easy": "Ungefähr um ein Uhr",
+   "ko": "한 시쯤"
+  },
+  {
+   "de": "Jetzt schon?",
+   "easy": "So früh?",
+   "ko": "벌써?"
+  },
+  {
+   "de": "Beeil dich",
+   "easy": "Komm bitte schnell",
+   "ko": "빨리 와"
+  }
+ ],
+ "dictation": [
+  2,
+  5
+ ],
+ "level": "1 관사·격·활용 골격",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "es": "Lena, essen wir nach dem Kurs was?",
+   "rd": "레나, 에센 비어 나흐 뎀 쿠어스 바스?",
+   "ko": "레나, 수업 끝나고 뭐 먹을까?",
+   "note": "nach dem Kurs = 수업 끝나고",
+   "tags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "essen",
+     "essen",
+     "에센"
+    ],
+    [
+     "Kurs",
+     "Kurs",
+     "쿠어스"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "es": "Klar. Gegen eins in der Mensa?",
+   "rd": "클라어. 게겐 아인스 인 데어 멘자?",
+   "ko": "좋지. 한 시쯤 학생 식당에서?",
+   "note": "Gegen eins = 한 시쯤",
+   "tags": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "Klar",
+     "klar",
+     "클라어"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "es": "Gestern habe ich da ewig einen Platz gesucht.",
+   "rd": "게스턴 하베 이히 다 에비히 아이넨 플라츠 게주흐트.",
+   "ko": "어제 거기서 자리 찾느라 한참 걸렸어.",
+   "note": "",
+   "tags": [],
+   "emotion": "annoyed",
+   "lemmas": [
+    [
+     "Gestern",
+     "gestern",
+     "게스턴"
+    ],
+    [
+     "habe",
+     "haben",
+     "하벤"
+    ],
+    [
+     "da",
+     "da",
+     "다"
+    ],
+    [
+     "ewig",
+     "ewig",
+     "에비히"
+    ],
+    [
+     "Platz",
+     "Platz",
+     "플라츠"
+    ],
+    [
+     "gesucht",
+     "suchen",
+     "주헨"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "es": "Heute nicht. Ich sitze schon hier.",
+   "rd": "호이테 니히트. 이히 지체 숀 히어.",
+   "ko": "오늘은 아니야. 나 벌써 여기 앉아 있어.",
+   "note": "",
+   "tags": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "Heute",
+     "heute",
+     "호이테"
+    ],
+    [
+     "sitze",
+     "sitzen",
+     "지첸"
+    ],
+    [
+     "schon",
+     "schon",
+     "숀"
+    ],
+    [
+     "hier",
+     "hier",
+     "히어"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "es": "Jetzt schon? Es ist doch erst zwölf!",
+   "rd": "예츠트 숀? 에스 이스트 도흐 에어스트 츠뵐프!",
+   "ko": "벌써? 이제 겨우 열두 시인데!",
+   "note": "Jetzt schon? = 벌써?",
+   "tags": [],
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "Jetzt",
+     "jetzt",
+     "예츠트"
+    ],
+    [
+     "schon",
+     "schon",
+     "숀"
+    ],
+    [
+     "doch",
+     "doch",
+     "도흐"
+    ],
+    [
+     "erst",
+     "erst",
+     "에어스트"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "es": "Ich war die Erste. Tisch drei, unter der Uhr.",
+   "rd": "이히 바어 디 에어스테. 티슈 드라이, 운터 데어 우어.",
+   "ko": "내가 일 등으로 왔어. 삼 번 테이블, 시계 밑이야.",
+   "note": "",
+   "tags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "Erste",
+     "erste",
+     "에어스테"
+    ],
+    [
+     "Tisch",
+     "Tisch",
+     "티슈"
+    ],
+    [
+     "Uhr",
+     "Uhr",
+     "우어"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "es": "Hast du etwa auch für mich einen Platz?",
+   "rd": "하스트 두 에트바 아우흐 퓌어 미히 아이넨 플라츠?",
+   "ko": "혹시 내 자리도 있어?",
+   "note": "",
+   "tags": [],
+   "emotion": "shy",
+   "lemmas": [
+    [
+     "Hast",
+     "hast",
+     "하스트"
+    ],
+    [
+     "etwa",
+     "etwa",
+     "에트바"
+    ],
+    [
+     "auch",
+     "auch",
+     "아우흐"
+    ],
+    [
+     "Platz",
+     "Platz",
+     "플라츠"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "es": "Meine Jacke liegt drauf. Beeil dich!",
+   "rd": "마이네 야케 리크트 드라우프. 베일 디히!",
+   "ko": "내 재킷 올려놨어. 빨리 와!",
+   "note": "Beeil dich = 빨리 와",
+   "tags": [],
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "Jacke",
+     "Jacke",
+     "야케"
+    ],
+    [
+     "liegt",
+     "liegen",
+     "리겐"
+    ],
+    [
+     "drauf",
+     "drauf",
+     "드라우프"
+    ],
+    [
+     "Beeil",
+     "beeil",
+     "베일"
+    ]
+   ]
+  }
+ ]
+}

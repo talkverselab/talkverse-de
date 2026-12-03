@@ -1,0 +1,378 @@
+{
+ "id": "l2_n17",
+ "region": "R2",
+ "island": "life",
+ "kind": "long",
+ "title": "수프보다 따뜻한",
+ "emoji": "🍲",
+ "scene": "감기로 누워 있는 날, Jonas 가 갑자기 병문안을 온다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Jonas"
+ },
+ "genders": {
+  "B": "male"
+ },
+ "register": "casual",
+ "twist": 10,
+ "twist_type": "emotion",
+ "flags": [
+  "romance"
+ ],
+ "purpose": [
+  "life"
+ ],
+ "domain": [
+  "life"
+ ],
+ "expressions": [
+  "hat mir Bescheid gesagt",
+  "Nicht so dramatisch",
+  "Ich hab Suppe dabei",
+  "Das übernehme ich"
+ ],
+ "expression_notes": [
+  {
+   "de": "hat mir Bescheid gesagt",
+   "easy": "hat es mir erzählt",
+   "ko": "나한테 알려 줬어"
+  },
+  {
+   "de": "Nicht so dramatisch",
+   "easy": "Es ist nicht so schlimm",
+   "ko": "그렇게 심각한 거 아니야"
+  },
+  {
+   "de": "Ich hab Suppe dabei",
+   "easy": "Ich habe Suppe mitgebracht",
+   "ko": "수프 가져왔어"
+  },
+  {
+   "de": "Das übernehme ich",
+   "easy": "Das mache ich für dich",
+   "ko": "그건 내가 맡을게"
+  }
+ ],
+ "dictation": [
+  3,
+  8
+ ],
+ "level": "2 챗 실전",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "es": "Jonas? Was machst du denn plötzlich hier?",
+   "rd": "요나스? 바스 마흐스트 두 덴 플뢰츨리히 히어?",
+   "ko": "요나스? 갑자기 여기 웬일이야?",
+   "note": "",
+   "tags": [],
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "machst",
+     "machen",
+     "마헨"
+    ],
+    [
+     "denn",
+     "denn",
+     "덴"
+    ],
+    [
+     "plötzlich",
+     "plötzlich",
+     "플뢰츨리히"
+    ],
+    [
+     "hier",
+     "hier",
+     "히어"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "es": "Lena hat mir Bescheid gesagt. Du bist krank.",
+   "rd": "레나 하트 미어 베샤이트 게자크트. 두 비스트 크랑크.",
+   "ko": "레나가 알려 줬어. 너 아프다고.",
+   "note": "hat mir Bescheid gesagt = 나한테 알려 줬어",
+   "tags": [],
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "Bescheid",
+     "Bescheid",
+     "베샤이트"
+    ],
+    [
+     "gesagt",
+     "sagen",
+     "자겐"
+    ],
+    [
+     "krank",
+     "krank",
+     "크랑크"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "es": "Es ist bloß eine Erkältung. Nicht so dramatisch.",
+   "rd": "에스 이스트 블로스 아이네 에어켈퉁. 니히트 조 드라마티슈.",
+   "ko": "그냥 감기야. 그렇게 심각한 거 아니야.",
+   "note": "Nicht so dramatisch = 그렇게 심각한 거 아니야",
+   "tags": [],
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "bloß",
+     "bloß",
+     "블로스"
+    ],
+    [
+     "Erkältung",
+     "Erkältung",
+     ""
+    ],
+    [
+     "so",
+     "so",
+     "조"
+    ],
+    [
+     "dramatisch",
+     "dramatisch",
+     "드라마티슈"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "es": "Du klingst aber komisch. Ich hab Suppe dabei.",
+   "rd": "두 클링스트 아버 코미슈. 이히 합 주페 다바이.",
+   "ko": "근데 목소리가 이상한데. 수프 가져왔어.",
+   "note": "Ich hab Suppe dabei = 수프 가져왔어",
+   "tags": [],
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "klingst",
+     "klingen",
+     "클링엔"
+    ],
+    [
+     "aber",
+     "aber",
+     "아버"
+    ],
+    [
+     "komisch",
+     "komisch",
+     "코미슈"
+    ],
+    [
+     "Suppe",
+     "Suppe",
+     "주페"
+    ],
+    [
+     "dabei",
+     "dabei",
+     "다바이"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "es": "Du hast Suppe gekocht? Selbst?",
+   "rd": "두 하스트 주페 게코흐트? 젤프스트?",
+   "ko": "수프를 끓였어? 직접?",
+   "note": "",
+   "tags": [],
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "Suppe",
+     "Suppe",
+     "주페"
+    ],
+    [
+     "gekocht",
+     "kochen",
+     "코헨"
+    ],
+    [
+     "Selbst",
+     "selbst",
+     "젤프스트"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "es": "Ja. Die Küche sieht jetzt aus wie nach einem Krieg.",
+   "rd": "야. 디 퀴헤 지트 예츠트 아우스 비 나흐 아이넴 크릭.",
+   "ko": "응. 지금 부엌이 전쟁터 같아.",
+   "note": "",
+   "tags": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "Küche",
+     "Küche",
+     "퀴헤"
+    ],
+    [
+     "sieht",
+     "sehen",
+     "제엔"
+    ],
+    [
+     "jetzt",
+     "jetzt",
+     "예츠트"
+    ],
+    [
+     "Krieg",
+     "Krieg",
+     "크릭"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "es": "Oh nein. Und wer räumt das alles wieder auf?",
+   "rd": "오 나인. 운트 베어 로임트 다스 알레스 비더 아우프?",
+   "ko": "저런. 그걸 누가 다 치워?",
+   "note": "",
+   "tags": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "räumt",
+     "räumen",
+     "로이멘"
+    ],
+    [
+     "wieder",
+     "wieder",
+     "비더"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "es": "Das übernehme ich. Dein einziger Auftrag heute: essen und schlafen.",
+   "rd": "다스 위베어네메 이히. 다인 아인치거 아우프트락 호이테: 에센 운트 슐라펜.",
+   "ko": "내가 할게. 오늘 네 임무는 딱 하나, 먹고 자는 거야.",
+   "note": "Das übernehme ich = 그건 내가 맡을게",
+   "tags": [],
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "übernehme",
+     "übernehmen",
+     "위버네멘"
+    ],
+    [
+     "einziger",
+     "einzig",
+     "아인치히"
+    ],
+    [
+     "Auftrag",
+     "Auftrag",
+     "아우프트락"
+    ],
+    [
+     "heute",
+     "heute",
+     "호이테"
+    ],
+    [
+     "schlafen",
+     "schlafen",
+     "슐라펜"
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "es": "Danke. Warum bist du eigentlich so lieb zu mir?",
+   "rd": "당케. 바룸 비스트 두 아이겐틀리히 조 립 추 미어?",
+   "ko": "고마워. 근데 나한테 왜 이렇게 잘해 줘?",
+   "note": "",
+   "tags": [],
+   "emotion": "shy",
+   "lemmas": [
+    [
+     "Danke",
+     "danke",
+     "당케"
+    ],
+    [
+     "Warum",
+     "warum",
+     "바룸"
+    ],
+    [
+     "eigentlich",
+     "eigentlich",
+     "아이겐틀리히"
+    ],
+    [
+     "so",
+     "so",
+     "조"
+    ],
+    [
+     "lieb",
+     "lieb",
+     "립"
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "es": "Weil es mir nicht gut geht, wenn es dir schlecht geht.",
+   "rd": "바일 에스 미어 니히트 구트 게트, 벤 에스 디어 슐레히트 게트.",
+   "ko": "네가 아프면 나도 안 괜찮으니까.",
+   "note": "",
+   "tags": [],
+   "emotion": "shy",
+   "lemmas": [
+    [
+     "gut",
+     "gut",
+     "구트"
+    ],
+    [
+     "geht",
+     "gehen",
+     "게엔"
+    ],
+    [
+     "schlecht",
+     "schlecht",
+     "슐레히트"
+    ],
+    [
+     "geht",
+     "gehen",
+     "게엔"
+    ]
+   ]
+  }
+ ]
+}

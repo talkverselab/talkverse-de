@@ -1,0 +1,600 @@
+{
+ "id": "l3_n39",
+ "region": "R3",
+ "island": "life",
+ "kind": "long",
+ "title": "문보다 큰 소파",
+ "emoji": "🛋️",
+ "scene": "이삿날, Lena 와 학습자가 계단으로 소파를 새 방까지 들어 올린다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Lena"
+ },
+ "genders": {
+  "B": "female"
+ },
+ "register": "casual",
+ "twist": 12,
+ "twist_type": "chaos",
+ "flags": [],
+ "purpose": [
+  "life"
+ ],
+ "domain": [
+  "life"
+ ],
+ "expressions": [
+  "auf drei",
+  "kommt mir vor wie",
+  "Du machst das prima",
+  "Geht nicht",
+  "Halt mal kurz an"
+ ],
+ "expression_notes": [
+  {
+   "de": "auf drei",
+   "easy": "wenn ich bis drei gezählt habe",
+   "ko": "셋 하면"
+  },
+  {
+   "de": "kommt mir vor wie",
+   "easy": "ist für mein Gefühl wie",
+   "ko": "나한테는 ~처럼 느껴져"
+  },
+  {
+   "de": "Du machst das prima",
+   "easy": "Du machst das sehr gut.",
+   "ko": "너 아주 잘하고 있어"
+  },
+  {
+   "de": "Geht nicht",
+   "easy": "Das ist nicht möglich.",
+   "ko": "안 돼"
+  },
+  {
+   "de": "Halt mal kurz an",
+   "easy": "Bleib bitte einen Moment stehen.",
+   "ko": "잠깐 멈춰 봐"
+  }
+ ],
+ "dictation": [
+  4,
+  12
+ ],
+ "level": "3 그래머2",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "es": "Also, auf drei heben wir an. Eins, zwei, drei!",
+   "rd": "알조, 아우프 드라이 헤벤 비어 안. 아인스, 츠바이, 드라이!",
+   "ko": "자, 셋에 드는 거야. 하나, 둘, 셋!",
+   "note": "auf drei = 셋 하면",
+   "tags": [],
+   "emotion": "shout",
+   "lemmas": [
+    [
+     "Also",
+     "also",
+     "알조"
+    ],
+    [
+     "heben",
+     "heben",
+     "헤벤"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "es": "Uff! Das Ding ist unheimlich schwer. Wir hätten die Jungs fragen sollen.",
+   "rd": "우프! 다스 딩 이스트 운하임리히 슈베어. 비어 헤텐 디 융스 프라겐 졸렌.",
+   "ko": "으악! 이거 엄청나게 무겁다. 남자애들한테 부탁할 걸 그랬어.",
+   "note": "",
+   "tags": [],
+   "emotion": "annoyed",
+   "lemmas": [
+    [
+     "Uff",
+     "en",
+     "엔"
+    ],
+    [
+     "Ding",
+     "Ding",
+     "딩"
+    ],
+    [
+     "unheimlich",
+     "unheimlich",
+     "운하임리히"
+    ],
+    [
+     "schwer",
+     "schwer",
+     "슈베어"
+    ],
+    [
+     "Jungs",
+     "jung",
+     "융"
+    ],
+    [
+     "fragen",
+     "fragen",
+     "프라겐"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "es": "Nicht stöhnen, tragen. Es sind nur noch zwei Stockwerke.",
+   "rd": "니히트 슈퇴넨, 트라겐. 에스 진트 누어 노흐 츠바이 슈토크베어케.",
+   "ko": "끙끙대지 말고 들어. 두 층밖에 안 남았어.",
+   "note": "",
+   "tags": [],
+   "emotion": "stiff",
+   "lemmas": [
+    [
+     "stöhnen",
+     "stöhnen",
+     "슈퇴넨"
+    ],
+    [
+     "tragen",
+     "tragen",
+     "트라겐"
+    ],
+    [
+     "nur",
+     "nur",
+     "누어"
+    ],
+    [
+     "noch",
+     "noch",
+     "노흐"
+    ],
+    [
+     "Stockwerke",
+     "Stockwerk",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "es": "Nur noch zwei? Die Strecke kommt mir vor wie ein Marathon.",
+   "rd": "누어 노흐 츠바이? 디 슈트레케 콤트 미어 포어 비 아인 마라톤.",
+   "ko": "두 층밖에? 나한테는 이 거리가 마라톤 같아.",
+   "note": "kommt mir vor wie = 나한테는 ~처럼 느껴져",
+   "tags": [],
+   "emotion": "tsukkomi",
+   "lemmas": [
+    [
+     "Nur",
+     "nur",
+     "누어"
+    ],
+    [
+     "noch",
+     "noch",
+     "노흐"
+    ],
+    [
+     "Strecke",
+     "Strecke",
+     "슈트레케"
+    ],
+    [
+     "kommt",
+     "kommen",
+     "코멘"
+    ],
+    [
+     "vor",
+     "vor",
+     "포어"
+    ],
+    [
+     "Marathon",
+     "Marathon",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "es": "Du machst das prima. Vorsicht, gleich kommt die Kurve.",
+   "rd": "두 마흐스트 다스 프리마. 포어지히트, 글라이히 콤트 디 쿠어페.",
+   "ko": "너 아주 잘하고 있어. 조심해, 곧 꺾이는 데야.",
+   "note": "Du machst das prima = 너 아주 잘하고 있어",
+   "tags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "machst",
+     "machen",
+     "마헨"
+    ],
+    [
+     "prima",
+     "prima",
+     "프리마"
+    ],
+    [
+     "Vorsicht",
+     "Vorsicht",
+     "포어지히트"
+    ],
+    [
+     "gleich",
+     "gleich",
+     "글라이히"
+    ],
+    [
+     "kommt",
+     "kommen",
+     "코멘"
+    ],
+    [
+     "Kurve",
+     "Kurve",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "es": "Warte, ich stecke fest. Gibst du mir mal ein bisschen Platz?",
+   "rd": "바어테, 이히 슈테케 페스트. 기프스트 두 미어 말 아인 비스헨 플라츠?",
+   "ko": "잠깐, 나 끼었어. 자리 좀 내줄래?",
+   "note": "",
+   "tags": [],
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "Warte",
+     "Wart",
+     "바어트"
+    ],
+    [
+     "stecke",
+     "stecken",
+     "슈테켄"
+    ],
+    [
+     "fest",
+     "fest",
+     "페스트"
+    ],
+    [
+     "Gibst",
+     "gibst",
+     "기프스트"
+    ],
+    [
+     "mal",
+     "mal",
+     "말"
+    ],
+    [
+     "bisschen",
+     "bissch",
+     "비스히"
+    ],
+    [
+     "Platz",
+     "Platz",
+     "플라츠"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "es": "Geht nicht, hinter mir ist die Wand. Dreh mal dein Ende nach oben.",
+   "rd": "게트 니히트, 힌터 미어 이스트 디 반트. 드레 말 다인 엔데 나흐 오벤.",
+   "ko": "안 돼, 내 뒤는 벽이야. 네 쪽 끝을 위로 돌려 봐.",
+   "note": "Geht nicht = 안 돼",
+   "tags": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "Geht",
+     "gehen",
+     "게엔"
+    ],
+    [
+     "Wand",
+     "Wand",
+     "반트"
+    ],
+    [
+     "mal",
+     "mal",
+     "말"
+    ],
+    [
+     "Ende",
+     "Ende",
+     "엔데"
+    ],
+    [
+     "oben",
+     "oben",
+     "오벤"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "es": "So? Okay, es bewegt sich. Wir sind oben!",
+   "rd": "조? 오케이, 에스 베베크트 지히. 비어 진트 오벤!",
+   "ko": "이렇게? 좋아, 움직인다. 다 올라왔어!",
+   "note": "",
+   "tags": [],
+   "emotion": "excited",
+   "lemmas": [
+    [
+     "So",
+     "so",
+     "조"
+    ],
+    [
+     "Okay",
+     "Okay",
+     "오케이"
+    ],
+    [
+     "bewegt",
+     "bewegen",
+     "베베겐"
+    ],
+    [
+     "oben",
+     "oben",
+     "오벤"
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "es": "Geschafft. Jetzt nur noch durch die Tür, dann sind wir fertig.",
+   "rd": "게샤프트. 예츠트 누어 노흐 두어히 디 튀어, 단 진트 비어 페어티히.",
+   "ko": "해냈다. 이제 문만 통과하면 끝이야.",
+   "note": "",
+   "tags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "Geschafft",
+     "geschafft",
+     ""
+    ],
+    [
+     "Jetzt",
+     "jetzt",
+     "예츠트"
+    ],
+    [
+     "nur",
+     "nur",
+     "누어"
+    ],
+    [
+     "noch",
+     "noch",
+     "노흐"
+    ],
+    [
+     "Tür",
+     "Tür",
+     "튀어"
+    ],
+    [
+     "dann",
+     "dann",
+     "단"
+    ],
+    [
+     "fertig",
+     "fertig",
+     "페어티히"
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "es": "Lena. Halt mal kurz an. Schau dir die Tür an.",
+   "rd": "레나. 할트 말 쿠어츠 안. 샤우 디어 디 튀어 안.",
+   "ko": "레나. 잠깐 멈춰 봐. 문 좀 봐.",
+   "note": "Halt mal kurz an = 잠깐 멈춰 봐",
+   "tags": [],
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "Halt",
+     "halt",
+     "할트"
+    ],
+    [
+     "mal",
+     "mal",
+     "말"
+    ],
+    [
+     "kurz",
+     "kurz",
+     "쿠어츠"
+    ],
+    [
+     "Schau",
+     "Schau",
+     "샤우"
+    ],
+    [
+     "Tür",
+     "Tür",
+     "튀어"
+    ]
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "es": "Was ist mit der Tür? Oh.",
+   "rd": "바스 이스트 미트 데어 튀어? 오.",
+   "ko": "문이 왜? 아.",
+   "note": "",
+   "tags": [],
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "Tür",
+     "Tür",
+     "튀어"
+    ]
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "es": "Das Sofa passt weder gerade noch schräg durch. Es ist einfach zu breit.",
+   "rd": "다스 조파 파스트 베더 게라데 노흐 슈레크 두어히. 에스 이스트 아인파흐 추 브라이트.",
+   "ko": "소파가 똑바로도 비스듬히도 안 들어가. 그냥 너무 넓어.",
+   "note": "",
+   "tags": [],
+   "emotion": "sad",
+   "lemmas": [
+    [
+     "Sofa",
+     "so",
+     "조"
+    ],
+    [
+     "passt",
+     "Passt",
+     "파스트"
+    ],
+    [
+     "gerade",
+     "gerade",
+     "게라데"
+    ],
+    [
+     "noch",
+     "noch",
+     "노흐"
+    ],
+    [
+     "schräg",
+     "schräg",
+     ""
+    ],
+    [
+     "einfach",
+     "einfach",
+     "아인파흐"
+    ],
+    [
+     "breit",
+     "breit",
+     "브라이트"
+    ]
+   ]
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "es": "Ich hab alles gemessen, das Zimmer, die Treppe. Nur die Tür nicht.",
+   "rd": "이히 합 알레스 게메센, 다스 치머, 디 트레페. 누어 디 튀어 니히트.",
+   "ko": "나 다 쟀거든, 방도, 계단도. 문만 안 쟀어.",
+   "note": "",
+   "tags": [],
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "gemessen",
+     "messen",
+     ""
+    ],
+    [
+     "Zimmer",
+     "Zimmer",
+     "치머"
+    ],
+    [
+     "Nur",
+     "nur",
+     "누어"
+    ],
+    [
+     "Tür",
+     "Tür",
+     "튀어"
+    ]
+   ]
+  },
+  {
+   "num": 14,
+   "speaker": "A",
+   "es": "Dann wohnst du eben im Flur. Der ist doch auch ganz gemütlich.",
+   "rd": "단 본스트 두 에벤 임 플루어. 데어 이스트 도흐 아우흐 간츠 게뮈틀리히.",
+   "ko": "그럼 복도에서 살면 되겠네. 복도도 꽤 아늑하잖아.",
+   "note": "",
+   "tags": [],
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "Dann",
+     "dann",
+     "단"
+    ],
+    [
+     "wohnst",
+     "wohnen",
+     "보넨"
+    ],
+    [
+     "eben",
+     "eben",
+     "에벤"
+    ],
+    [
+     "Flur",
+     "Flur",
+     ""
+    ],
+    [
+     "doch",
+     "doch",
+     "도흐"
+    ],
+    [
+     "auch",
+     "auch",
+     "아우흐"
+    ],
+    [
+     "ganz",
+     "ganz",
+     "간츠"
+    ],
+    [
+     "gemütlich",
+     "gemütlich",
+     "게뮈틀리히"
+    ]
+   ]
+  }
+ ]
+}

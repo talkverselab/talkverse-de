@@ -1,0 +1,452 @@
+{
+ "id": "l2_n22",
+ "region": "R2",
+ "island": "love",
+ "kind": "long",
+ "title": "왜 싸웠더라",
+ "emoji": "📞",
+ "scene": "처음으로 싸운 다음 날, Jonas 가 전화를 건다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Jonas"
+ },
+ "genders": {
+  "B": "male"
+ },
+ "register": "casual",
+ "twist": 9,
+ "twist_type": "reveal",
+ "flags": [
+  "romance"
+ ],
+ "purpose": [
+  "love"
+ ],
+ "domain": [
+  "love"
+ ],
+ "expressions": [
+  "Danke, dass du rangehst",
+  "den ersten Schritt",
+  "Es war mein Fehler",
+  "Komm vorbei"
+ ],
+ "expression_notes": [
+  {
+   "de": "Danke, dass du rangehst",
+   "easy": "Danke, dass du mit mir telefonierst",
+   "ko": "전화 받아 줘서 고마워"
+  },
+  {
+   "de": "den ersten Schritt",
+   "easy": "der Anfang, wenn man wieder gut sein will",
+   "ko": "(화해의) 첫걸음"
+  },
+  {
+   "de": "Es war mein Fehler",
+   "easy": "Ich habe es falsch gemacht",
+   "ko": "내 잘못이었어"
+  },
+  {
+   "de": "Komm vorbei",
+   "easy": "Besuch mich jetzt",
+   "ko": "건너와, 들러"
+  }
+ ],
+ "dictation": [
+  3,
+  12
+ ],
+ "level": "2 챗 실전",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "es": "Hallo. Danke, dass du rangehst.",
+   "rd": "할로. 당케, 다스 두 란게스트.",
+   "ko": "여보세요. 받아 줘서 고마워.",
+   "note": "Danke, dass du rangehst = 전화 받아 줘서 고마워",
+   "tags": [],
+   "emotion": "stiff",
+   "lemmas": [
+    [
+     "Danke",
+     "danke",
+     "당케"
+    ],
+    [
+     "rangehst",
+     "rangehst",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "es": "Ich wollte dich auch gerade anrufen. Ehrlich.",
+   "rd": "이히 볼테 디히 아우흐 게라데 안루펜. 에얼리히.",
+   "ko": "나도 막 전화하려던 참이야. 진짜로.",
+   "note": "",
+   "tags": [],
+   "emotion": "shy",
+   "lemmas": [
+    [
+     "auch",
+     "auch",
+     "아우흐"
+    ],
+    [
+     "gerade",
+     "gerade",
+     "게라데"
+    ],
+    [
+     "anrufen",
+     "anrufen",
+     "안루펜"
+    ],
+    [
+     "Ehrlich",
+     "ehrlich",
+     "에얼리히"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "es": "Ich mach den ersten Schritt. Es war mein Fehler.",
+   "rd": "이히 마흐 덴 에어스텐 슈리트. 에스 바어 마인 페얼러.",
+   "ko": "내가 먼저 다가갈게. 내 잘못이었어.",
+   "note": "den ersten Schritt = (화해의) 첫걸음 · Es war mein Fehler = 내 잘못이었어",
+   "tags": [],
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "mach",
+     "machen",
+     "마헨"
+    ],
+    [
+     "ersten",
+     "erste",
+     "에어스테"
+    ],
+    [
+     "Schritt",
+     "Schritt",
+     "슈리트"
+    ],
+    [
+     "Fehler",
+     "Fehler",
+     "페얼러"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "es": "Nein, es war genauso mein Fehler. Ich war zu laut.",
+   "rd": "나인, 에스 바어 게나우조 마인 페얼러. 이히 바어 추 라우트.",
+   "ko": "아니, 나도 똑같이 잘못했어. 내가 목소리가 너무 컸어.",
+   "note": "",
+   "tags": [],
+   "emotion": "sad",
+   "lemmas": [
+    [
+     "genauso",
+     "genauso",
+     "게나우조"
+    ],
+    [
+     "Fehler",
+     "Fehler",
+     "페얼러"
+    ],
+    [
+     "laut",
+     "laut",
+     "라우트"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "es": "Ich hab den ganzen Abend überlegt. Ich hatte sogar einen Plan.",
+   "rd": "이히 합 덴 간첸 아벤트 위베어레크트. 이히 하테 조가어 아이넨 플란.",
+   "ko": "저녁 내내 생각했어. 계획까지 세웠어.",
+   "note": "",
+   "tags": [],
+   "emotion": "stiff",
+   "lemmas": [
+    [
+     "ganzen",
+     "ganz",
+     "간츠"
+    ],
+    [
+     "Abend",
+     "Abend",
+     "아벤트"
+    ],
+    [
+     "überlegt",
+     "überlegen",
+     "위버레겐"
+    ],
+    [
+     "hatte",
+     "haben",
+     "하벤"
+    ],
+    [
+     "sogar",
+     "sogar",
+     "조가어"
+    ],
+    [
+     "Plan",
+     "Plan",
+     "플란"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "es": "Einen Plan? Jetzt meinst du es aber ernst.",
+   "rd": "아이넨 플란? 예츠트 마인스트 두 에스 아버 에언스트.",
+   "ko": "계획? 이번엔 진심이구나.",
+   "note": "",
+   "tags": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "Plan",
+     "Plan",
+     "플란"
+    ],
+    [
+     "Jetzt",
+     "jetzt",
+     "예츠트"
+    ],
+    [
+     "meinst",
+     "meinst",
+     "마인스트"
+    ],
+    [
+     "aber",
+     "aber",
+     "아버"
+    ],
+    [
+     "ernst",
+     "Ernst",
+     "에언스트"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "es": "Ja. Aber eine Sache weiß ich nicht mehr.",
+   "rd": "야. 아버 아이네 자헤 바이스 이히 니히트 메어.",
+   "ko": "응. 근데 한 가지가 기억이 안 나.",
+   "note": "",
+   "tags": [],
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "Sache",
+     "Sache",
+     "자헤"
+    ],
+    [
+     "weiß",
+     "wissen",
+     "비센"
+    ],
+    [
+     "mehr",
+     "mehr",
+     "메어"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "es": "Welche Sache?",
+   "rd": "벨헤 자헤?",
+   "ko": "어떤 거?",
+   "note": "",
+   "tags": [],
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "Sache",
+     "Sache",
+     "자헤"
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "es": "Warum wir gestritten haben. Ging es um den Schlüssel oder das Spiel?",
+   "rd": "바룸 비어 게스트리텐 하벤. 깅 에스 움 덴 슐뤼셀 오더 다스 슈필?",
+   "ko": "우리가 왜 싸웠는지. 열쇠 때문이었나, 게임 때문이었나?",
+   "note": "",
+   "tags": [],
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "Warum",
+     "warum",
+     "바룸"
+    ],
+    [
+     "gestritten",
+     "streiten",
+     "슈트라이텐"
+    ],
+    [
+     "Ging",
+     "ging",
+     ""
+    ],
+    [
+     "Schlüssel",
+     "Schlüssel",
+     "슐뤼셀"
+    ],
+    [
+     "Spiel",
+     "Spiel",
+     "슈필"
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "es": "Warte. Ich weiß es auch nicht mehr! Wirklich nicht.",
+   "rd": "바어테. 이히 바이스 에스 아우흐 니히트 메어! 비어클리히 니히트.",
+   "ko": "잠깐. 나도 기억 안 나! 진짜로.",
+   "note": "",
+   "tags": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "Warte",
+     "Wart",
+     "바어트"
+    ],
+    [
+     "weiß",
+     "wissen",
+     "비센"
+    ],
+    [
+     "auch",
+     "auch",
+     "아우흐"
+    ],
+    [
+     "mehr",
+     "mehr",
+     "메어"
+    ],
+    [
+     "Wirklich",
+     "wirklich",
+     "비어클리히"
+    ]
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "es": "Dann war es wohl nicht so wichtig.",
+   "rd": "단 바어 에스 볼 니히트 조 비히티히.",
+   "ko": "그럼 별로 중요한 게 아니었나 봐.",
+   "note": "",
+   "tags": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "Dann",
+     "dann",
+     "단"
+    ],
+    [
+     "wohl",
+     "wohl",
+     "볼"
+    ],
+    [
+     "so",
+     "so",
+     "조"
+    ],
+    [
+     "wichtig",
+     "wichtig",
+     "비히티히"
+    ]
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "es": "Stimmt. Komm vorbei, ich öffne dir schon mal die Tür.",
+   "rd": "슈팀트. 콤 포어바이, 이히 외프네 디어 숀 말 디 튀어.",
+   "ko": "맞아. 건너와, 문 미리 열어 놓을게.",
+   "note": "Komm vorbei = 건너와, 들러",
+   "tags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "Stimmt",
+     "stimmen",
+     "슈티멘"
+    ],
+    [
+     "Komm",
+     "komm",
+     "콤"
+    ],
+    [
+     "vorbei",
+     "vorbei",
+     "포어바이"
+    ],
+    [
+     "öffne",
+     "öffnen",
+     "외프넨"
+    ],
+    [
+     "schon",
+     "schon",
+     "숀"
+    ],
+    [
+     "mal",
+     "mal",
+     "말"
+    ],
+    [
+     "Tür",
+     "Tür",
+     "튀어"
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,575 @@
+{
+ "id": "l3_n29",
+ "region": "R3",
+ "island": "travel",
+ "kind": "long",
+ "title": "어린이 표",
+ "emoji": "🚌",
+ "scene": "버스에 탄 학습자가 기사에게 표를 보여 주는데 잘못 산 표다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Busfahrer"
+ },
+ "genders": {
+  "B": "male"
+ },
+ "register": "polite",
+ "twist": 12,
+ "twist_type": "emotion",
+ "flags": [],
+ "purpose": [
+  "travel"
+ ],
+ "domain": [
+  "travel"
+ ],
+ "expressions": [
+  "Das geht vielen so",
+  "Ach was",
+  "dann passt das",
+  "Fragen kostet nichts",
+  "Das ist mir noch nie passiert"
+ ],
+ "expression_notes": [
+  {
+   "de": "Das geht vielen so",
+   "easy": "Viele Leute haben das gleiche Problem.",
+   "ko": "그런 사람 많아요"
+  },
+  {
+   "de": "Ach was",
+   "easy": "Nein, das ist nicht nötig.",
+   "ko": "아니에요, 괜찮아요"
+  },
+  {
+   "de": "dann passt das",
+   "easy": "Dann ist alles in Ordnung.",
+   "ko": "그러면 됩니다"
+  },
+  {
+   "de": "Fragen kostet nichts",
+   "easy": "Man darf immer fragen.",
+   "ko": "묻는 데 돈 안 들어요"
+  },
+  {
+   "de": "Das ist mir noch nie passiert",
+   "easy": "Das erlebe ich zum ersten Mal.",
+   "ko": "이런 일은 처음이에요"
+  }
+ ],
+ "dictation": [
+  7,
+  13
+ ],
+ "level": "3 그래머2",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "es": "Guten Morgen. Fährt dieser Bus zum Stadtpark?",
+   "rd": "구텐 모르겐. 페어트 디저 부스 춤 슈타트파어크?",
+   "ko": "안녕하세요. 이 버스 시립공원 가나요?",
+   "note": "",
+   "tags": [],
+   "emotion": "polite",
+   "lemmas": [
+    [
+     "Guten",
+     "gut",
+     "구트"
+    ],
+    [
+     "Morgen",
+     "Morgen",
+     "모르겐"
+    ],
+    [
+     "Fährt",
+     "fährt",
+     ""
+    ],
+    [
+     "Bus",
+     "Bus",
+     "부스"
+    ],
+    [
+     "Stadtpark",
+     "Stadtpark",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "es": "Ja, da fahr ich hin. Zeigen Sie mal Ihren Fahrschein, bitte.",
+   "rd": "야, 다 파어 이히 힌. 차이겐 지 말 이렌 파어샤인, 비테.",
+   "ko": "네, 그쪽으로 갑니다. 표 좀 보여 주세요.",
+   "note": "",
+   "tags": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "da",
+     "da",
+     "다"
+    ],
+    [
+     "fahr",
+     "fahr",
+     "파어"
+    ],
+    [
+     "hin",
+     "hin",
+     "힌"
+    ],
+    [
+     "Zeigen",
+     "zeig",
+     "차이히"
+    ],
+    [
+     "mal",
+     "mal",
+     "말"
+    ],
+    [
+     "Fahrschein",
+     "Fahrschein",
+     ""
+    ],
+    [
+     "bitte",
+     "bitte",
+     "비테"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "es": "Hier, bitte. Den habe ich gerade am Automaten gekauft.",
+   "rd": "히어, 비테. 덴 하베 이히 게라데 암 아우토마텐 게카우프트.",
+   "ko": "여기요. 방금 발매기에서 샀어요.",
+   "note": "",
+   "tags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "Hier",
+     "hier",
+     "히어"
+    ],
+    [
+     "bitte",
+     "bitte",
+     "비테"
+    ],
+    [
+     "gerade",
+     "gerade",
+     "게라데"
+    ],
+    [
+     "Automaten",
+     "Automat",
+     ""
+    ],
+    [
+     "gekauft",
+     "kaufen",
+     "카우펜"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "es": "Hm. Das ist eine Kinderkarte. Die gilt für Sie leider nicht.",
+   "rd": "흠. 다스 이스트 아이네 킨데어카어테. 디 길트 퓌어 지 라이더 니히트.",
+   "ko": "음. 이건 어린이 표네요. 손님은 이걸로 못 타세요.",
+   "note": "",
+   "tags": [],
+   "emotion": "stiff",
+   "lemmas": [
+    [
+     "Kinderkarte",
+     "Kinderkarte",
+     ""
+    ],
+    [
+     "gilt",
+     "gelten",
+     "겔텐"
+    ],
+    [
+     "leider",
+     "leider",
+     "라이더"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "es": "Was? Oh nein. Der Automat war für mich komplett unverständlich.",
+   "rd": "바스? 오 나인. 데어 아우토마트 바어 퓌어 미히 콤플레트 운페어슈텐틀리히.",
+   "ko": "네? 아, 이런. 발매기가 하나도 이해가 안 됐어요.",
+   "note": "",
+   "tags": [],
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "Automat",
+     "Auto",
+     "아우토"
+    ],
+    [
+     "komplett",
+     "komplett",
+     "콤플레트"
+    ],
+    [
+     "unverständlich",
+     "unverständlich",
+     "운페어슈텐틀리히"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "es": "Das geht vielen so. Die Dinger versteht angeblich nicht mal mein Chef.",
+   "rd": "다스 게트 피렌 조. 디 딩어 페어스테트 안게플리히 니히트 말 마인 셰프.",
+   "ko": "그런 분 많아요. 그 기계는 우리 사장님도 모른다던데요.",
+   "note": "Das geht vielen so = 그런 사람 많아요",
+   "tags": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "geht",
+     "gehen",
+     "게엔"
+    ],
+    [
+     "so",
+     "so",
+     "조"
+    ],
+    [
+     "Dinger",
+     "Ding",
+     "딩"
+    ],
+    [
+     "versteht",
+     "verstehen",
+     "페어슈테엔"
+    ],
+    [
+     "angeblich",
+     "angeblich",
+     "안게플리히"
+    ],
+    [
+     "mal",
+     "mal",
+     "말"
+    ],
+    [
+     "Chef",
+     "Chef",
+     "셰프"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "es": "Und jetzt? Muss ich wieder aussteigen?",
+   "rd": "운트 예츠트? 무스 이히 비더 아우스슈타이겐?",
+   "ko": "그럼 어떡하죠? 다시 내려야 하나요?",
+   "note": "",
+   "tags": [],
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "jetzt",
+     "jetzt",
+     "예츠트"
+    ],
+    [
+     "wieder",
+     "wieder",
+     "비더"
+    ],
+    [
+     "aussteigen",
+     "aussteigen",
+     "아우스슈타이겐"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "es": "Ach was. Zahlen Sie einfach den Rest bei mir nach, dann passt das.",
+   "rd": "아흐 바스. 찰렌 지 아인파흐 덴 레스트 바이 미어 나흐, 단 파스트 다스.",
+   "ko": "아니에요. 모자란 금액만 저한테 더 내시면 됩니다.",
+   "note": "Ach was = 아니에요, 괜찮아요 · dann passt das = 그러면 됩니다",
+   "tags": [],
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "Zahlen",
+     "Zahl",
+     "찰"
+    ],
+    [
+     "einfach",
+     "einfach",
+     "아인파흐"
+    ],
+    [
+     "Rest",
+     "Rest",
+     "레스트"
+    ],
+    [
+     "dann",
+     "dann",
+     "단"
+    ],
+    [
+     "passt",
+     "Passt",
+     "파스트"
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "es": "Vielen Dank! Ich bin neu hier und habe mich nicht getraut zu fragen.",
+   "rd": "피렌 당크! 이히 빈 노이 히어 운트 하베 미히 니히트 게트라우트 추 프라겐.",
+   "ko": "정말 감사합니다! 여기 온 지 얼마 안 돼서 물어볼 용기가 없었어요.",
+   "note": "",
+   "tags": [],
+   "emotion": "shy",
+   "lemmas": [
+    [
+     "neu",
+     "neu",
+     "노이"
+    ],
+    [
+     "hier",
+     "hier",
+     "히어"
+    ],
+    [
+     "getraut",
+     "trauen",
+     "트라우엔"
+    ],
+    [
+     "fragen",
+     "fragen",
+     "프라겐"
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "es": "Fragen kostet nichts. Wo genau wollen Sie denn hin?",
+   "rd": "프라겐 코스테트 니히츠. 보 게나우 볼렌 지 덴 힌?",
+   "ko": "묻는 데 돈 안 들어요. 정확히 어디 가세요?",
+   "note": "Fragen kostet nichts = 묻는 데 돈 안 들어요",
+   "tags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "Fragen",
+     "Frage",
+     "프라게"
+    ],
+    [
+     "kostet",
+     "kosten",
+     "코스텐"
+    ],
+    [
+     "Wo",
+     "wo",
+     "보"
+    ],
+    [
+     "genau",
+     "genau",
+     "게나우"
+    ],
+    [
+     "denn",
+     "denn",
+     "덴"
+    ],
+    [
+     "hin",
+     "hin",
+     "힌"
+    ]
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "es": "Zum Sprachkurs am Stadtpark. Muss ich vorher den Knopf drücken?",
+   "rd": "춤 슈프라흐쿠어스 암 슈타트파어크. 무스 이히 포어헤어 덴 크노프 드뤼켄?",
+   "ko": "시립공원 옆 어학원요. 내리기 전에 버튼을 눌러야 하나요?",
+   "note": "",
+   "tags": [],
+   "emotion": "polite",
+   "lemmas": [
+    [
+     "Sprachkurs",
+     "Sprachkurs",
+     ""
+    ],
+    [
+     "Stadtpark",
+     "Stadtpark",
+     ""
+    ],
+    [
+     "vorher",
+     "vorher",
+     "포어헤어"
+    ],
+    [
+     "Knopf",
+     "Knopf",
+     ""
+    ],
+    [
+     "drücken",
+     "drücken",
+     "드뤼켄"
+    ]
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "es": "Brauchen Sie nicht. Es sind nur ein paar Haltestellen, ich rufe Sie dann.",
+   "rd": "브라우헨 지 니히트. 에스 진트 누어 아인 파어 할테스텔렌, 이히 루페 지 단.",
+   "ko": "안 누르셔도 돼요. 몇 정거장 안 되니까 제가 불러 드릴게요.",
+   "note": "",
+   "tags": [],
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "Brauchen",
+     "brauchen",
+     "브라우헨"
+    ],
+    [
+     "nur",
+     "nur",
+     "누어"
+    ],
+    [
+     "Haltestellen",
+     "Haltestelle",
+     ""
+    ],
+    [
+     "rufe",
+     "rufen",
+     "루펜"
+    ],
+    [
+     "dann",
+     "dann",
+     "단"
+    ]
+   ]
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "es": "Wirklich? Das ist mir noch nie passiert.",
+   "rd": "비어클리히? 다스 이스트 미어 노흐 니 파시어트.",
+   "ko": "정말요? 이런 일은 처음이에요.",
+   "note": "Das ist mir noch nie passiert = 이런 일은 처음이에요",
+   "tags": [],
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "Wirklich",
+     "wirklich",
+     "비어클리히"
+    ],
+    [
+     "noch",
+     "noch",
+     "노흐"
+    ],
+    [
+     "nie",
+     "nie",
+     "니"
+    ],
+    [
+     "passiert",
+     "passieren",
+     "파시렌"
+    ]
+   ]
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "es": "Setzen Sie sich ruhig hin. Bei mir geht keiner verloren, gell?",
+   "rd": "제첸 지 지히 루이히 힌. 바이 미어 게트 카이너 페어로렌, 겔?",
+   "ko": "편하게 앉으세요. 제 버스에서는 아무도 길 안 잃어요, 그렇죠?",
+   "note": "",
+   "tags": [],
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "Setzen",
+     "setzen",
+     "제첸"
+    ],
+    [
+     "ruhig",
+     "ruhig",
+     "루이히"
+    ],
+    [
+     "hin",
+     "hin",
+     "힌"
+    ],
+    [
+     "geht",
+     "gehen",
+     "게엔"
+    ],
+    [
+     "verloren",
+     "verloren",
+     ""
+    ],
+    [
+     "gell",
+     "gell",
+     "겔"
+    ]
+   ]
+  }
+ ]
+}

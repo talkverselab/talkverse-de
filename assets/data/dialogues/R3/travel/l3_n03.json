@@ -1,0 +1,600 @@
+{
+ "id": "l3_n03",
+ "region": "R3",
+ "island": "travel",
+ "kind": "long",
+ "title": "취소된 기차",
+ "emoji": "🚆",
+ "scene": "기차역 안내 창구에서 열차가 취소됐다는 말을 듣는다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Bahnangestellte"
+ },
+ "genders": {
+  "B": "female"
+ },
+ "register": "polite",
+ "twist": 11,
+ "twist_type": "reveal",
+ "flags": [],
+ "purpose": [
+  "travel"
+ ],
+ "domain": [
+  "travel"
+ ],
+ "expressions": [
+  "Der Zug fällt heute aus",
+  "Dagegen kann ich leider nichts machen",
+  "das klappt",
+  "Da bin ich aber froh",
+  "Kein Problem"
+ ],
+ "expression_notes": [
+  {
+   "de": "Der Zug fällt heute aus",
+   "easy": "Der Zug fährt heute nicht",
+   "ko": "그 열차는 오늘 취소됐어요"
+  },
+  {
+   "de": "Dagegen kann ich leider nichts machen",
+   "easy": "Ich kann das nicht ändern",
+   "ko": "그건 저도 어쩔 수 없어요"
+  },
+  {
+   "de": "das klappt",
+   "easy": "Das geht, das funktioniert",
+   "ko": "됩니다"
+  },
+  {
+   "de": "Da bin ich aber froh",
+   "easy": "Das macht mich sehr glücklich",
+   "ko": "정말 다행이에요"
+  },
+  {
+   "de": "Kein Problem",
+   "easy": "Das ist nicht schlimm",
+   "ko": "괜찮아요"
+  }
+ ],
+ "dictation": [
+  4,
+  5
+ ],
+ "level": "3 그래머2",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "es": "Verzeihung, auf der Tafel steht alles in Rot. Fährt mein Zug nach Leipzig nicht mehr?",
+   "rd": "페어차이웅, 아우프 데어 타펠 슈테트 알레스 인 로트. 페어트 마인 축 나흐 라이프치히 니히트 메어?",
+   "ko": "실례합니다, 전광판이 전부 빨간색인데요. 라이프치히 가는 제 기차 이제 안 가나요?",
+   "note": "",
+   "tags": [],
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "Verzeihung",
+     "Verzeihung",
+     "페어차이웅"
+    ],
+    [
+     "Tafel",
+     "Tafel",
+     ""
+    ],
+    [
+     "steht",
+     "stehen",
+     "슈테엔"
+    ],
+    [
+     "Rot",
+     "rot",
+     "로트"
+    ],
+    [
+     "Fährt",
+     "fährt",
+     ""
+    ],
+    [
+     "Zug",
+     "Zug",
+     "축"
+    ],
+    [
+     "mehr",
+     "mehr",
+     "메어"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "es": "Leider nein. Der Zug fällt heute aus.",
+   "rd": "라이더 나인. 데어 축 펠트 호이테 아우스.",
+   "ko": "아쉽지만 안 갑니다. 그 열차는 오늘 취소됐어요.",
+   "note": "Der Zug fällt heute aus = 그 열차는 오늘 취소됐어요",
+   "tags": [],
+   "emotion": "polite",
+   "lemmas": [
+    [
+     "Leider",
+     "leider",
+     "라이더"
+    ],
+    [
+     "Zug",
+     "Zug",
+     "축"
+    ],
+    [
+     "fällt",
+     "fallen",
+     "팔렌"
+    ],
+    [
+     "heute",
+     "heute",
+     "호이테"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "es": "Mist! Ich muss heute unbedingt nach Leipzig, ich bin dort zu Besuch.",
+   "rd": "미스트! 이히 무스 호이테 운베딩트 나흐 라이프치히, 이히 빈 도어트 추 베주흐.",
+   "ko": "이런! 오늘 꼭 라이프치히에 가야 해요, 거기 놀러 가거든요.",
+   "note": "",
+   "tags": [],
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "muss",
+     "muss",
+     "무스"
+    ],
+    [
+     "heute",
+     "heute",
+     "호이테"
+    ],
+    [
+     "unbedingt",
+     "unbedingt",
+     "운베딩트"
+    ],
+    [
+     "dort",
+     "dort",
+     "도어트"
+    ],
+    [
+     "Besuch",
+     "Besuch",
+     "베주흐"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "es": "Dagegen kann ich leider nichts machen. Aber in einer Stunde gibt es den nächsten.",
+   "rd": "다게겐 칸 이히 라이더 니히츠 마헨. 아버 인 아이너 슈툰데 깁트 에스 덴 네히스텐.",
+   "ko": "그건 저도 어쩔 수가 없네요. 그래도 한 시간 뒤에 다음 열차가 있어요.",
+   "note": "Dagegen kann ich leider nichts machen = 그건 저도 어쩔 수 없어요",
+   "tags": [],
+   "emotion": "polite",
+   "lemmas": [
+    [
+     "Dagegen",
+     "dagegen",
+     "다게겐"
+    ],
+    [
+     "leider",
+     "leider",
+     "라이더"
+    ],
+    [
+     "machen",
+     "machen",
+     "마헨"
+    ],
+    [
+     "Stunde",
+     "Stunde",
+     "슈툰데"
+    ],
+    [
+     "gibt",
+     "geben",
+     "게벤"
+    ],
+    [
+     "nächsten",
+     "nächst",
+     "네히스트"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "es": "Ist mein Ticket dann auch gültig, obwohl es ein anderer Zug ist?",
+   "rd": "이스트 마인 티켓 단 아우흐 귈티히, 옵볼 에스 아인 안데러 축 이스트?",
+   "ko": "다른 기차인데도 제 표가 유효한가요?",
+   "note": "",
+   "tags": [],
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "Ticket",
+     "Ticket",
+     ""
+    ],
+    [
+     "dann",
+     "dann",
+     "단"
+    ],
+    [
+     "auch",
+     "auch",
+     "아우흐"
+    ],
+    [
+     "gültig",
+     "gültig",
+     ""
+    ],
+    [
+     "anderer",
+     "ander",
+     "안더"
+    ],
+    [
+     "Zug",
+     "Zug",
+     "축"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "es": "Ja, das klappt. Sie können einfach einsteigen.",
+   "rd": "야, 다스 클라프트. 지 쾨넨 아인파흐 아인슈타이겐.",
+   "ko": "네, 됩니다. 그냥 타시면 돼요.",
+   "note": "das klappt = 됩니다",
+   "tags": [],
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "klappt",
+     "klappen",
+     "클라펜"
+    ],
+    [
+     "einfach",
+     "einfach",
+     "아인파흐"
+    ],
+    [
+     "einsteigen",
+     "einsteigen",
+     "아인슈타이겐"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "es": "Da bin ich aber froh. Welches Gleis ist das denn?",
+   "rd": "다 빈 이히 아버 프로. 벨헤스 글라이스 이스트 다스 덴?",
+   "ko": "정말 다행이네요. 몇 번 승강장이에요?",
+   "note": "Da bin ich aber froh = 정말 다행이에요",
+   "tags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "Da",
+     "da",
+     "다"
+    ],
+    [
+     "aber",
+     "aber",
+     "아버"
+    ],
+    [
+     "froh",
+     "froh",
+     "프로"
+    ],
+    [
+     "Gleis",
+     "Gleis",
+     ""
+    ],
+    [
+     "denn",
+     "denn",
+     "덴"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "es": "Gleis sieben, ganz nah, direkt hier vorne. Er wird aber bestimmt voll sein.",
+   "rd": "글라이스 지벤, 간츠 나, 디렉트 히어 포어네. 에어 비어트 아버 베슈팀트 폴 자인.",
+   "ko": "칠 번 승강장이에요, 바로 이 앞이라 아주 가까워요. 다만 분명 붐빌 거예요.",
+   "note": "",
+   "tags": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "Gleis",
+     "Gleis",
+     ""
+    ],
+    [
+     "ganz",
+     "ganz",
+     "간츠"
+    ],
+    [
+     "nah",
+     "nah",
+     "나"
+    ],
+    [
+     "direkt",
+     "direkt",
+     "디렉트"
+    ],
+    [
+     "hier",
+     "hier",
+     "히어"
+    ],
+    [
+     "vorne",
+     "vorne",
+     "포어네"
+    ],
+    [
+     "aber",
+     "aber",
+     "아버"
+    ],
+    [
+     "bestimmt",
+     "bestimmt",
+     "베슈팀트"
+    ],
+    [
+     "voll",
+     "voll",
+     "폴"
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "es": "Kein Problem, ich kann auch stehen.",
+   "rd": "카인 프로블렘, 이히 칸 아우흐 슈테엔.",
+   "ko": "괜찮아요, 서서 가도 돼요.",
+   "note": "Kein Problem = 괜찮아요",
+   "tags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "Problem",
+     "Problem",
+     "프로블렘"
+    ],
+    [
+     "auch",
+     "auch",
+     "아우흐"
+    ],
+    [
+     "stehen",
+     "stehen",
+     "슈테엔"
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "es": "Ach übrigens, die Dame da hat mich gerade genau dasselbe gefragt.",
+   "rd": "아흐 위브리겐스, 디 다메 다 하트 미히 게라데 게나우 다스젤베 게프라크트.",
+   "ko": "아, 그런데 저기 계신 분도 방금 똑같은 걸 물어보셨어요.",
+   "note": "",
+   "tags": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "übrigens",
+     "übrigens",
+     "위브리겐스"
+    ],
+    [
+     "Dame",
+     "Dame",
+     "다메"
+    ],
+    [
+     "da",
+     "da",
+     "다"
+    ],
+    [
+     "gerade",
+     "gerade",
+     "게라데"
+    ],
+    [
+     "genau",
+     "genau",
+     "게나우"
+    ],
+    [
+     "gefragt",
+     "fragen",
+     "프라겐"
+    ]
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "es": "Wer? Das ist ja meine Freundin Lena!",
+   "rd": "베어? 다스 이스트 야 마이네 프로인딘 레나!",
+   "ko": "누구요? 어, 제 친구 레나잖아요!",
+   "note": "",
+   "tags": [],
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "ja",
+     "ja",
+     "야"
+    ],
+    [
+     "Freundin",
+     "Freundin",
+     "프로인딘"
+    ]
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "es": "Das ist ja lustig. Dann haben Sie ja unterwegs ein gutes Gespräch.",
+   "rd": "다스 이스트 야 루스티히. 단 하벤 지 야 운터벡스 아인 구테스 게슈프레히.",
+   "ko": "그거 참 재밌네요. 그럼 가는 길에 얘기 상대는 있으시겠어요.",
+   "note": "",
+   "tags": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "ja",
+     "ja",
+     "야"
+    ],
+    [
+     "lustig",
+     "lustig",
+     "루스티히"
+    ],
+    [
+     "Dann",
+     "dann",
+     "단"
+    ],
+    [
+     "ja",
+     "ja",
+     "야"
+    ],
+    [
+     "unterwegs",
+     "unterwegs",
+     "운터벡스"
+    ],
+    [
+     "gutes",
+     "gut",
+     "구트"
+    ],
+    [
+     "Gespräch",
+     "Gespräch",
+     "게슈프레히"
+    ]
+   ]
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "es": "Stimmt. Dann ist das Warten jetzt nicht mehr so schlimm.",
+   "rd": "슈팀트. 단 이스트 다스 바어텐 예츠트 니히트 메어 조 슐림.",
+   "ko": "맞아요. 그럼 이제 기다리는 것도 별로 안 힘들겠어요.",
+   "note": "",
+   "tags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "Stimmt",
+     "stimmen",
+     "슈티멘"
+    ],
+    [
+     "Dann",
+     "dann",
+     "단"
+    ],
+    [
+     "Warten",
+     "warten",
+     "바어텐"
+    ],
+    [
+     "jetzt",
+     "jetzt",
+     "예츠트"
+    ],
+    [
+     "mehr",
+     "mehr",
+     "메어"
+    ],
+    [
+     "so",
+     "so",
+     "조"
+    ],
+    [
+     "schlimm",
+     "schlimm",
+     "슐림"
+    ]
+   ]
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "es": "Na dann, gute Fahrt Ihnen beiden!",
+   "rd": "나 단, 구테 파어트 이넨 바이덴!",
+   "ko": "그럼 두 분 다 잘 다녀오세요!",
+   "note": "",
+   "tags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "dann",
+     "dann",
+     "단"
+    ],
+    [
+     "gute",
+     "gut",
+     "구트"
+    ],
+    [
+     "Fahrt",
+     "Fahrt",
+     "파어트"
+    ]
+   ]
+  }
+ ]
+}

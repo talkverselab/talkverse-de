@@ -1,0 +1,291 @@
+{
+ "id": "l1_n16",
+ "region": "R1",
+ "free": true,
+ "island": "love",
+ "kind": "chat",
+ "title": "거품 속 이름",
+ "emoji": "☕",
+ "scene": "Mia 가 올린 라테 아트 사진에 댓글을 다는데, 거품 위에 적힌 이름이 학습자 이름이다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Mia"
+ },
+ "genders": {
+  "B": "female"
+ },
+ "register": "casual",
+ "twist": 7,
+ "twist_type": "reveal",
+ "flags": [
+  "romance"
+ ],
+ "purpose": [
+  "love",
+  "chat"
+ ],
+ "domain": [
+  "love"
+ ],
+ "expressions": [
+  "früh am Morgen",
+  "Davon will ich mehr sehen",
+  "ein paar Fotos",
+  "Das bin ja ich"
+ ],
+ "expression_notes": [
+  {
+   "de": "früh am Morgen",
+   "easy": "wenn der Tag gerade anfängt",
+   "ko": "아침 일찍"
+  },
+  {
+   "de": "Davon will ich mehr sehen",
+   "easy": "Zeig mir bitte noch mehr",
+   "ko": "그거 더 보고 싶어"
+  },
+  {
+   "de": "ein paar Fotos",
+   "easy": "einige Bilder, nicht viele",
+   "ko": "사진 몇 장"
+  },
+  {
+   "de": "Das bin ja ich",
+   "easy": "Oh, das ist mein Name",
+   "ko": "이거 나잖아"
+  }
+ ],
+ "dictation": [
+  3,
+  4
+ ],
+ "level": "1 관사·격·활용 골격",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "es": "Wow, hast du das Bild im Kaffee gemacht?",
+   "rd": "와우, 하스트 두 다스 빌트 임 카페 게마흐트?",
+   "ko": "와, 커피에 있는 그림 네가 만든 거야?",
+   "note": "",
+   "tags": [],
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "Bild",
+     "Bild",
+     "빌트"
+    ],
+    [
+     "Kaffee",
+     "Kaffee",
+     "카페"
+    ],
+    [
+     "gemacht",
+     "machen",
+     "마헨"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "es": "Mhm. Ich übe das früh am Morgen.",
+   "rd": "믐. 이히 위베 다스 프뤼 암 모르겐.",
+   "ko": "응. 아침 일찍 연습해.",
+   "note": "früh am Morgen = 아침 일찍",
+   "tags": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "früh",
+     "früh",
+     "프뤼"
+    ],
+    [
+     "Morgen",
+     "Morgen",
+     "모르겐"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "es": "Davon will ich mehr sehen!",
+   "rd": "다폰 빌 이히 메어 제엔!",
+   "ko": "그거 더 보고 싶어!",
+   "note": "Davon will ich mehr sehen = 그거 더 보고 싶어",
+   "tags": [],
+   "emotion": "excited",
+   "lemmas": [
+    [
+     "Davon",
+     "davon",
+     "다폰"
+    ],
+    [
+     "mehr",
+     "mehr",
+     "메어"
+    ],
+    [
+     "sehen",
+     "sehen",
+     "제엔"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "es": "Gern. Ich stelle gleich ein paar Fotos rein.",
+   "rd": "게언. 이히 슈텔레 글라이히 아인 파어 포토스 라인.",
+   "ko": "좋아. 곧 사진 몇 장 올릴게.",
+   "note": "ein paar Fotos = 사진 몇 장",
+   "tags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "Gern",
+     "gern",
+     "게언"
+    ],
+    [
+     "stelle",
+     "stellen",
+     "슈텔렌"
+    ],
+    [
+     "gleich",
+     "gleich",
+     "글라이히"
+    ],
+    [
+     "Fotos",
+     "Foto",
+     "포토"
+    ],
+    [
+     "rein",
+     "rein",
+     "라인"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "es": "Moment. Da steht doch ein Name im Schaum.",
+   "rd": "모멘트. 다 슈테트 도흐 아인 나메 임 샤움.",
+   "ko": "잠깐. 거품에 이름이 적혀 있는데.",
+   "note": "",
+   "tags": [],
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "Moment",
+     "Moment",
+     "모멘트"
+    ],
+    [
+     "Da",
+     "da",
+     "다"
+    ],
+    [
+     "steht",
+     "stehen",
+     "슈테엔"
+    ],
+    [
+     "doch",
+     "doch",
+     "도흐"
+    ],
+    [
+     "Name",
+     "Name",
+     "나메"
+    ],
+    [
+     "Schaum",
+     "schauen",
+     "샤우엔"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "es": "Ach, hast du es gesehen?",
+   "rd": "아흐, 하스트 두 에스 게젠?",
+   "ko": "아, 그거 봤어?",
+   "note": "",
+   "tags": [],
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "gesehen",
+     "sehen",
+     "제엔"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "es": "Da steht {name}! Das bin ja ich!",
+   "rd": "다 슈테트 {name}! 다스 빈 야 이히!",
+   "ko": "{name}라고 적혀 있네! 이거 나잖아!",
+   "note": "Das bin ja ich = 이거 나잖아",
+   "tags": [],
+   "emotion": "excited",
+   "lemmas": [
+    [
+     "Da",
+     "da",
+     "다"
+    ],
+    [
+     "steht",
+     "stehen",
+     "슈테엔"
+    ],
+    [
+     "ja",
+     "ja",
+     "야"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "es": "Ups. Der Kaffee wartet hier auf dich.",
+   "rd": "웁스. 데어 카페 바어테트 히어 아우프 디히.",
+   "ko": "앗. 그 커피가 여기서 널 기다리고 있어.",
+   "note": "",
+   "tags": [],
+   "emotion": "shy",
+   "lemmas": [
+    [
+     "Kaffee",
+     "Kaffee",
+     "카페"
+    ],
+    [
+     "wartet",
+     "warten",
+     "바어텐"
+    ],
+    [
+     "hier",
+     "hier",
+     "히어"
+    ]
+   ]
+  }
+ ]
+}

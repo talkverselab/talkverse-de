@@ -1,0 +1,316 @@
+{
+ "id": "l1_n24",
+ "region": "R1",
+ "free": true,
+ "island": "love",
+ "kind": "chat",
+ "title": "이미 가게 앞",
+ "emoji": "💘",
+ "scene": "일을 마친 Mia 가 데리러 올 수 있냐고 묻는데, 학습자는 이미 가게 앞에서 기다리고 있다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Mia"
+ },
+ "genders": {
+  "B": "female"
+ },
+ "register": "casual",
+ "twist": 6,
+ "twist_type": "reveal",
+ "flags": [
+  "romance"
+ ],
+ "purpose": [
+  "love",
+  "chat"
+ ],
+ "domain": [
+  "love"
+ ],
+ "expressions": [
+  "Endlich Feierabend",
+  "Kannst du mich abholen?",
+  "Vergiss es",
+  "Seit wann?"
+ ],
+ "expression_notes": [
+  {
+   "de": "Endlich Feierabend",
+   "easy": "Die Arbeit ist für heute fertig",
+   "ko": "드디어 퇴근"
+  },
+  {
+   "de": "Kannst du mich abholen?",
+   "easy": "Kommst du her und gehst mit mir?",
+   "ko": "나 데리러 올 수 있어?"
+  },
+  {
+   "de": "Vergiss es",
+   "easy": "Es ist egal, lass es",
+   "ko": "됐어"
+  },
+  {
+   "de": "Seit wann?",
+   "easy": "Wie lange schon?",
+   "ko": "언제부터?"
+  }
+ ],
+ "dictation": [
+  1,
+  5
+ ],
+ "level": "1 관사·격·활용 골격",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "es": "Endlich Feierabend! Kannst du mich abholen?",
+   "rd": "엔틀리히 파이어아벤트! 칸스트 두 미히 압홀렌?",
+   "ko": "드디어 퇴근! 나 데리러 올 수 있어?",
+   "note": "Endlich Feierabend = 드디어 퇴근 · Kannst du mich abholen? = 나 데리러 올 수 있어?",
+   "tags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "Endlich",
+     "endlich",
+     "엔틀리히"
+    ],
+    [
+     "Feierabend",
+     "Feierabend",
+     "파이어아벤트"
+    ],
+    [
+     "Kannst",
+     "kannst",
+     "칸스트"
+    ],
+    [
+     "abholen",
+     "abholen",
+     "압홀렌"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "es": "Wann denn? In einer Stunde?",
+   "rd": "반 덴? 인 아이너 슈툰데?",
+   "ko": "언제? 한 시간 뒤에?",
+   "note": "",
+   "tags": [],
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "Wann",
+     "wann",
+     "반"
+    ],
+    [
+     "denn",
+     "denn",
+     "덴"
+    ],
+    [
+     "Stunde",
+     "Stunde",
+     "슈툰데"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "es": "Nein, jetzt! Meine Tasche ist so schwer heute.",
+   "rd": "나인, 예츠트! 마이네 타셰 이스트 조 슈베어 호이테.",
+   "ko": "아니, 지금! 오늘 가방이 너무 무거워.",
+   "note": "",
+   "tags": [],
+   "emotion": "annoyed",
+   "lemmas": [
+    [
+     "jetzt",
+     "jetzt",
+     "예츠트"
+    ],
+    [
+     "Tasche",
+     "Tasche",
+     "타셰"
+    ],
+    [
+     "so",
+     "so",
+     "조"
+    ],
+    [
+     "schwer",
+     "schwer",
+     "슈베어"
+    ],
+    [
+     "heute",
+     "heute",
+     "호이테"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "es": "Ist das denn so wichtig?",
+   "rd": "이스트 다스 덴 조 비히티히?",
+   "ko": "그게 그렇게 중요해?",
+   "note": "",
+   "tags": [],
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "denn",
+     "denn",
+     "덴"
+    ],
+    [
+     "so",
+     "so",
+     "조"
+    ],
+    [
+     "wichtig",
+     "wichtig",
+     "비히티히"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "es": "Ja! Vergiss es, ich nehme den Bus.",
+   "rd": "야! 페어기스 에스, 이히 네메 덴 부스.",
+   "ko": "응! 됐어, 버스 탈게.",
+   "note": "Vergiss es = 됐어",
+   "tags": [],
+   "emotion": "annoyed",
+   "lemmas": [
+    [
+     "nehme",
+     "nehmen",
+     "네멘"
+    ],
+    [
+     "Bus",
+     "Bus",
+     "부스"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "es": "Warte. Schau mal aus dem Fenster.",
+   "rd": "바어테. 샤우 말 아우스 뎀 펜스터.",
+   "ko": "잠깐. 창밖 좀 봐.",
+   "note": "",
+   "tags": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "Warte",
+     "Wart",
+     "바어트"
+    ],
+    [
+     "Schau",
+     "Schau",
+     "샤우"
+    ],
+    [
+     "mal",
+     "mal",
+     "말"
+    ],
+    [
+     "Fenster",
+     "Fenster",
+     "펜스터"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "es": "Du stehst ja schon da! Seit wann?",
+   "rd": "두 슈테스트 야 숀 다! 자이트 반?",
+   "ko": "너 벌써 거기 서 있네! 언제부터?",
+   "note": "Seit wann? = 언제부터?",
+   "tags": [],
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "stehst",
+     "stehen",
+     "슈테엔"
+    ],
+    [
+     "ja",
+     "ja",
+     "야"
+    ],
+    [
+     "schon",
+     "schon",
+     "숀"
+    ],
+    [
+     "da",
+     "da",
+     "다"
+    ],
+    [
+     "wann",
+     "wann",
+     "반"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "es": "Ich trage die Tasche. Und dazu gibt's ein Eis.",
+   "rd": "이히 트라게 디 타셰. 운트 다추 기프트스 아인 아이스.",
+   "ko": "가방은 내가 들게. 덤으로 아이스크림도 사 줄게.",
+   "note": "",
+   "tags": [],
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "trage",
+     "tragen",
+     "트라겐"
+    ],
+    [
+     "Tasche",
+     "Tasche",
+     "타셰"
+    ],
+    [
+     "dazu",
+     "dazu",
+     "다추"
+    ],
+    [
+     "gibt's",
+     "gib",
+     "기프"
+    ],
+    [
+     "Eis",
+     "Eis",
+     "아이스"
+    ]
+   ]
+  }
+ ]
+}

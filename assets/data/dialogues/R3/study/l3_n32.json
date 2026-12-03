@@ -1,0 +1,595 @@
+{
+ "id": "l3_n32",
+ "region": "R3",
+ "island": "study",
+ "kind": "long",
+ "title": "두 번째 종이",
+ "emoji": "📋",
+ "scene": "시험 결과가 붙은 복도 게시판 앞에서 Lena 와 학습자가 이름을 찾는다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Lena"
+ },
+ "genders": {
+  "B": "female"
+ },
+ "register": "casual",
+ "twist": 9,
+ "twist_type": "reveal",
+ "flags": [],
+ "purpose": [
+  "study"
+ ],
+ "domain": [
+  "study"
+ ],
+ "expressions": [
+  "Da bist du ja endlich",
+  "Mir schlägt das Herz bis zum Hals",
+  "Ausgerechnet heute",
+  "Sag schon",
+  "Entschuldigung angenommen"
+ ],
+ "expression_notes": [
+  {
+   "de": "Da bist du ja endlich",
+   "easy": "Ich habe lange auf dich gewartet.",
+   "ko": "드디어 왔네"
+  },
+  {
+   "de": "Mir schlägt das Herz bis zum Hals",
+   "easy": "Ich bin sehr aufgeregt.",
+   "ko": "심장이 터질 것 같아"
+  },
+  {
+   "de": "Ausgerechnet heute",
+   "easy": "Warum muss das gerade heute passieren?",
+   "ko": "하필 오늘"
+  },
+  {
+   "de": "Sag schon",
+   "easy": "Sag es bitte schnell.",
+   "ko": "빨리 말해"
+  },
+  {
+   "de": "Entschuldigung angenommen",
+   "easy": "Ich bin nicht mehr böse.",
+   "ko": "사과 받아 줄게"
+  }
+ ],
+ "dictation": [
+  2,
+  8
+ ],
+ "level": "3 그래머2",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "es": "Da bist du ja endlich! Die Liste hängt seit zehn Minuten an der Wand.",
+   "rd": "다 비스트 두 야 엔틀리히! 디 리스테 헹트 자이트 첸 미누텐 안 데어 반트.",
+   "ko": "드디어 왔네! 명단이 벽에 붙은 지 십 분 됐어.",
+   "note": "Da bist du ja endlich = 드디어 왔네",
+   "tags": [],
+   "emotion": "annoyed",
+   "lemmas": [
+    [
+     "Da",
+     "da",
+     "다"
+    ],
+    [
+     "ja",
+     "ja",
+     "야"
+    ],
+    [
+     "endlich",
+     "endlich",
+     "엔틀리히"
+    ],
+    [
+     "Liste",
+     "Liste",
+     "리스테"
+    ],
+    [
+     "hängt",
+     "hängen",
+     "헹엔"
+    ],
+    [
+     "Minuten",
+     "Minute",
+     "미누테"
+    ],
+    [
+     "Wand",
+     "Wand",
+     "반트"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "es": "Entschuldige, ich konnte nicht schneller. Mir schlägt das Herz bis zum Hals.",
+   "rd": "엔치울디게, 이히 콘테 니히트 슈넬러. 미어 슐레크트 다스 헤어츠 비스 춤 할스.",
+   "ko": "미안, 더 빨리는 못 왔어. 심장이 터질 것 같아.",
+   "note": "Mir schlägt das Herz bis zum Hals = 심장이 터질 것 같아",
+   "tags": [],
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "Entschuldige",
+     "Entschuldige",
+     "엔치울디게"
+    ],
+    [
+     "schneller",
+     "schnell",
+     "슈넬"
+    ],
+    [
+     "schlägt",
+     "schlagen",
+     "슐라겐"
+    ],
+    [
+     "Herz",
+     "Herz",
+     "헤어츠"
+    ],
+    [
+     "Hals",
+     "Hals",
+     "할스"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "es": "Komm, wir schauen zusammen. Ich stehe auf dem blauen Blatt, bestanden.",
+   "rd": "콤, 비어 샤우엔 추자멘. 이히 슈테 아우프 뎀 블라우엔 블라트, 베스탄덴.",
+   "ko": "와, 같이 보자. 나는 파란 종이에 있어, 합격.",
+   "note": "",
+   "tags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "Komm",
+     "komm",
+     "콤"
+    ],
+    [
+     "schauen",
+     "schauen",
+     "샤우엔"
+    ],
+    [
+     "zusammen",
+     "zusammen",
+     "추자멘"
+    ],
+    [
+     "stehe",
+     "stehen",
+     "슈테엔"
+    ],
+    [
+     "blauen",
+     "blau",
+     "블라우"
+    ],
+    [
+     "Blatt",
+     "Blatt",
+     "블라트"
+    ],
+    [
+     "bestanden",
+     "bestehen",
+     "베슈테엔"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "es": "Glückwunsch! Und ich? Siehst du meinen Namen irgendwo?",
+   "rd": "글뤼크분슈! 운트 이히? 지스트 두 마이넨 나멘 이어겐트보?",
+   "ko": "축하해! 나는? 내 이름 어디 보여?",
+   "note": "",
+   "tags": [],
+   "emotion": "excited",
+   "lemmas": [
+    [
+     "Glückwunsch",
+     "Glückwunsch",
+     "글뤼크분슈"
+    ],
+    [
+     "Siehst",
+     "siehst",
+     "지스트"
+    ],
+    [
+     "Namen",
+     "Name",
+     "나메"
+    ],
+    [
+     "irgendwo",
+     "irgendwo",
+     "이어겐트보"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "es": "Moment. Nein. Hier steht er nicht.",
+   "rd": "모멘트. 나인. 히어 슈테트 에어 니히트.",
+   "ko": "잠깐. 아니. 여긴 없어.",
+   "note": "",
+   "tags": [],
+   "emotion": "stiff",
+   "lemmas": [
+    [
+     "Moment",
+     "Moment",
+     "모멘트"
+    ],
+    [
+     "Hier",
+     "hier",
+     "히어"
+    ],
+    [
+     "steht",
+     "stehen",
+     "슈테엔"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "es": "Was? Lies bitte noch mal. Ganz langsam.",
+   "rd": "바스? 리스 비테 노흐 말. 간츠 랑잠.",
+   "ko": "뭐? 다시 읽어 봐. 아주 천천히.",
+   "note": "",
+   "tags": [],
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "bitte",
+     "bitte",
+     "비테"
+    ],
+    [
+     "noch",
+     "noch",
+     "노흐"
+    ],
+    [
+     "mal",
+     "mal",
+     "말"
+    ],
+    [
+     "Ganz",
+     "ganz",
+     "간츠"
+    ],
+    [
+     "langsam",
+     "langsam",
+     "랑잠"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "es": "Hab ich. Du stehst nicht drauf, {name}.",
+   "rd": "합 이히. 두 슈테스트 니히트 드라우프, {name}.",
+   "ko": "읽었어. 네 이름은 없어, {name}.",
+   "note": "",
+   "tags": [],
+   "emotion": "sad",
+   "lemmas": [
+    [
+     "Hab",
+     "hab",
+     "합"
+    ],
+    [
+     "stehst",
+     "stehen",
+     "슈테엔"
+    ],
+    [
+     "drauf",
+     "drauf",
+     "드라우프"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "es": "Ausgerechnet heute. Ich hab doch den ganzen Monat gelernt.",
+   "rd": "아우스게레히네트 호이테. 이히 합 도흐 덴 간첸 모나트 게레언트.",
+   "ko": "하필 오늘. 한 달 내내 공부했는데.",
+   "note": "Ausgerechnet heute = 하필 오늘",
+   "tags": [],
+   "emotion": "sad",
+   "lemmas": [
+    [
+     "Ausgerechnet",
+     "ausgerechnet",
+     "아우스게레히네트"
+    ],
+    [
+     "heute",
+     "heute",
+     "호이테"
+    ],
+    [
+     "doch",
+     "doch",
+     "도흐"
+    ],
+    [
+     "ganzen",
+     "ganz",
+     "간츠"
+    ],
+    [
+     "Monat",
+     "Monat",
+     "모나트"
+    ],
+    [
+     "gelernt",
+     "lernen",
+     "레어넨"
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "es": "Warte mal. Da hängt noch ein zweites Blatt dahinter.",
+   "rd": "바어테 말. 다 헹트 노흐 아인 츠바이테스 블라트 다힌터.",
+   "ko": "잠깐만. 뒤에 종이가 한 장 더 붙어 있어.",
+   "note": "",
+   "tags": [],
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "Warte",
+     "Warte",
+     "바어테"
+    ],
+    [
+     "mal",
+     "mal",
+     "말"
+    ],
+    [
+     "Da",
+     "da",
+     "다"
+    ],
+    [
+     "hängt",
+     "hängen",
+     "헹엔"
+    ],
+    [
+     "noch",
+     "noch",
+     "노흐"
+    ],
+    [
+     "zweites",
+     "zweite",
+     "츠바이테"
+    ],
+    [
+     "Blatt",
+     "Blatt",
+     "블라트"
+    ],
+    [
+     "dahinter",
+     "dahinter",
+     "다힌터"
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "es": "Ein zweites Blatt? Sag schon, was steht da?",
+   "rd": "아인 츠바이테스 블라트? 자크 숀, 바스 슈테트 다?",
+   "ko": "한 장 더? 빨리 말해, 뭐라고 적혀 있어?",
+   "note": "Sag schon = 빨리 말해",
+   "tags": [],
+   "emotion": "excited",
+   "lemmas": [
+    [
+     "zweites",
+     "zweite",
+     "츠바이테"
+    ],
+    [
+     "Blatt",
+     "Blatt",
+     "블라트"
+    ],
+    [
+     "schon",
+     "schon",
+     "숀"
+    ],
+    [
+     "steht",
+     "stehen",
+     "슈테엔"
+    ],
+    [
+     "da",
+     "da",
+     "다"
+    ]
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "es": "Da bist du! Bestanden, und sogar mit einer besseren Note als ich.",
+   "rd": "다 비스트 두! 베스탄덴, 운트 조가어 미트 아이너 베세렌 노테 알스 이히.",
+   "ko": "여기 있다! 합격, 그것도 나보다 점수가 높아.",
+   "note": "",
+   "tags": [],
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "Da",
+     "da",
+     "다"
+    ],
+    [
+     "Bestanden",
+     "Bestanden",
+     ""
+    ],
+    [
+     "sogar",
+     "sogar",
+     "조가어"
+    ],
+    [
+     "besseren",
+     "gut",
+     "구트"
+    ],
+    [
+     "Note",
+     "Not",
+     "노트"
+    ]
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "es": "Echt? Ich dachte schon, ich überlebe diesen Nachmittag nicht.",
+   "rd": "에히트? 이히 다흐테 숀, 이히 위베어레베 디젠 나흐미타크 니히트.",
+   "ko": "정말? 오늘 오후를 못 넘기는 줄 알았어.",
+   "note": "",
+   "tags": [],
+   "emotion": "excited",
+   "lemmas": [
+    [
+     "Echt",
+     "echt",
+     "에히트"
+    ],
+    [
+     "dachte",
+     "denken",
+     "뎅켄"
+    ],
+    [
+     "schon",
+     "schon",
+     "숀"
+    ],
+    [
+     "überlebe",
+     "überleben",
+     "위버레벤"
+    ],
+    [
+     "Nachmittag",
+     "Nachmittag",
+     "나흐미타크"
+    ]
+   ]
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "es": "Tschuldigung für den Schreck. Ich hätte gleich umblättern sollen.",
+   "rd": "치울디궁 퓌어 덴 슈레크. 이히 헤테 글라이히 움블레테언 졸렌.",
+   "ko": "놀라게 해서 미안. 바로 넘겨 봤어야 했는데.",
+   "note": "",
+   "tags": [],
+   "emotion": "shy",
+   "lemmas": [
+    [
+     "Tschuldigung",
+     "Tschuldigung",
+     "치울디궁"
+    ],
+    [
+     "gleich",
+     "gleich",
+     "글라이히"
+    ],
+    [
+     "umblättern",
+     "umblättern",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 14,
+   "speaker": "A",
+   "es": "Entschuldigung angenommen. Komm, das feiern wir, ich lade dich ein.",
+   "rd": "엔트슐디궁 안게노멘. 콤, 다스 파이언 비어, 이히 라데 디히 아인.",
+   "ko": "사과 받아 줄게. 가자, 축하해야지, 내가 살게.",
+   "note": "Entschuldigung angenommen = 사과 받아 줄게",
+   "tags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "Entschuldigung",
+     "Entschuldigung",
+     "엔트슐디궁"
+    ],
+    [
+     "angenommen",
+     "annehmen",
+     "안네멘"
+    ],
+    [
+     "Komm",
+     "komm",
+     "콤"
+    ],
+    [
+     "feiern",
+     "feiern",
+     "파이언"
+    ],
+    [
+     "lade",
+     "Laden",
+     "라덴"
+    ],
+    [
+     "ein",
+     "ein",
+     "아인"
+    ]
+   ]
+  }
+ ]
+}

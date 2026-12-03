@@ -1,0 +1,585 @@
+{
+ "id": "l3_n37",
+ "region": "R3",
+ "island": "friends",
+ "kind": "long",
+ "title": "가 본 적 없는 집",
+ "emoji": "🏡",
+ "scene": "저녁에 Jonas 가 휴대폰으로 옛 사진을 보고 있고, 옆에 앉은 학습자가 말을 건다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Jonas"
+ },
+ "genders": {
+  "B": "male"
+ },
+ "register": "casual",
+ "twist": 11,
+ "twist_type": "emotion",
+ "flags": [],
+ "purpose": [
+  "friends"
+ ],
+ "domain": [
+  "friends"
+ ],
+ "expressions": [
+  "Das ist ja riesig",
+  "Zum Beispiel?",
+  "seitdem war ich nie wieder dort",
+  "Glaub mir",
+  "es hätte dir gefallen"
+ ],
+ "expression_notes": [
+  {
+   "de": "Das ist ja riesig",
+   "easy": "Das ist sehr groß.",
+   "ko": "엄청 크다"
+  },
+  {
+   "de": "Zum Beispiel?",
+   "easy": "Kannst du mir eine Geschichte nennen?",
+   "ko": "예를 들면?"
+  },
+  {
+   "de": "seitdem war ich nie wieder dort",
+   "easy": "Nach dieser Zeit bin ich nicht mehr hingefahren.",
+   "ko": "그 뒤로 한 번도 못 가 봤어"
+  },
+  {
+   "de": "Glaub mir",
+   "easy": "Das ist wirklich wahr.",
+   "ko": "진짜야, 내 말 믿어"
+  },
+  {
+   "de": "es hätte dir gefallen",
+   "easy": "Du hättest es schön gefunden.",
+   "ko": "네 마음에 들었을 거야"
+  }
+ ],
+ "dictation": [
+  10,
+  12
+ ],
+ "level": "3 그래머2",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "es": "Was schaust du dir da an, Jonas? Ist das ein altes Foto?",
+   "rd": "바스 샤우스트 두 디어 다 안, 요나스? 이스트 다스 아인 알테스 포토?",
+   "ko": "뭘 그렇게 봐, 요나스? 옛날 사진이야?",
+   "note": "",
+   "tags": [],
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "schaust",
+     "schauen",
+     "샤우엔"
+    ],
+    [
+     "da",
+     "da",
+     "다"
+    ],
+    [
+     "altes",
+     "alt",
+     "알트"
+    ],
+    [
+     "Foto",
+     "Foto",
+     "포토"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "es": "Ja. Das Haus, in dem ich aufgewachsen bin. Mitten im Dorf.",
+   "rd": "야. 다스 하우스, 인 뎀 이히 아우프게바흐젠 빈. 미텐 임 도어프.",
+   "ko": "응. 내가 자란 집이야. 마을 한가운데 있었어.",
+   "note": "",
+   "tags": [],
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "Haus",
+     "Haus",
+     "하우스"
+    ],
+    [
+     "aufgewachsen",
+     "aufwachsen",
+     "아우프박센"
+    ],
+    [
+     "Mitten",
+     "mitten",
+     "미텐"
+    ],
+    [
+     "Dorf",
+     "Dorf",
+     "도어프"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "es": "Das ist ja riesig! Und der Garten sieht richtig wild aus.",
+   "rd": "다스 이스트 야 리지히! 운트 데어 가어텐 지트 리히티히 빌트 아우스.",
+   "ko": "엄청 크다! 정원은 완전 야생 같네.",
+   "note": "Das ist ja riesig = 엄청 크다",
+   "tags": [],
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "ja",
+     "ja",
+     "야"
+    ],
+    [
+     "riesig",
+     "riesig",
+     "리지히"
+    ],
+    [
+     "Garten",
+     "Garten",
+     "가어텐"
+    ],
+    [
+     "sieht",
+     "sehen",
+     "제엔"
+    ],
+    [
+     "richtig",
+     "richtig",
+     "리히티히"
+    ],
+    [
+     "wild",
+     "wild",
+     "빌트"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "es": "War er auch. Wir Kinder haben da jeden Tag irgendeinen Blödsinn gemacht.",
+   "rd": "바어 에어 아우흐. 비어 킨더 하벤 다 예덴 탁 이어겐트아이넨 블뢰트진 게마흐트.",
+   "ko": "진짜 그랬어. 우리 애들은 거기서 날마다 바보짓을 했지.",
+   "note": "",
+   "tags": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "auch",
+     "auch",
+     "아우흐"
+    ],
+    [
+     "Kinder",
+     "Kind",
+     "킨트"
+    ],
+    [
+     "haben",
+     "haben",
+     "하벤"
+    ],
+    [
+     "da",
+     "da",
+     "다"
+    ],
+    [
+     "Tag",
+     "Tag",
+     "탁"
+    ],
+    [
+     "irgendeinen",
+     "irgendein",
+     "이어겐트아인"
+    ],
+    [
+     "Blödsinn",
+     "Blödsinn",
+     "블뢰트진"
+    ],
+    [
+     "gemacht",
+     "machen",
+     "마헨"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "es": "Zum Beispiel?",
+   "rd": "춤 바이슈필?",
+   "ko": "예를 들면?",
+   "note": "Zum Beispiel? = 예를 들면?",
+   "tags": [],
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "Beispiel",
+     "Beispiel",
+     "바이슈필"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "es": "Einmal bin ich vom Apfelbaum gefallen und im Hühnerstall gelandet.",
+   "rd": "아인말 빈 이히 폼 아펠바움 게팔렌 운트 임 휘네어스탈 게란데트.",
+   "ko": "한번은 사과나무에서 떨어져서 닭장 안에 처박혔어.",
+   "note": "",
+   "tags": [],
+   "emotion": "shy",
+   "lemmas": [
+    [
+     "Einmal",
+     "einmal",
+     "아인말"
+    ],
+    [
+     "Apfelbaum",
+     "Apfelbaum",
+     ""
+    ],
+    [
+     "gefallen",
+     "fallen",
+     "팔렌"
+    ],
+    [
+     "Hühnerstall",
+     "Hühnerstall",
+     ""
+    ],
+    [
+     "gelandet",
+     "landen",
+     "란덴"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "es": "Witzig! Und was haben die Hühner gesagt?",
+   "rd": "비치히! 운트 바스 하벤 디 휘너 게자크트?",
+   "ko": "웃기다! 닭들은 뭐래?",
+   "note": "",
+   "tags": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "Witzig",
+     "witzig",
+     "비치히"
+    ],
+    [
+     "Hühner",
+     "Hühner",
+     ""
+    ],
+    [
+     "gesagt",
+     "sagen",
+     "자겐"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "es": "Nichts. Aber meine Oma hat sehr laut gelacht.",
+   "rd": "니히츠. 아버 마이네 오마 하트 제어 라우트 게라흐트.",
+   "ko": "아무 말도. 근데 할머니가 엄청 크게 웃으셨어.",
+   "note": "",
+   "tags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "Oma",
+     "Oma",
+     "오마"
+    ],
+    [
+     "sehr",
+     "sehr",
+     "제어"
+    ],
+    [
+     "laut",
+     "laut",
+     "라우트"
+    ],
+    [
+     "gelacht",
+     "lachen",
+     "라헨"
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "es": "Wohnt deine Familie noch in der Gegend?",
+   "rd": "본트 다이네 파밀리에 노흐 인 데어 게겐트?",
+   "ko": "가족들은 아직 그 동네에 살아?",
+   "note": "",
+   "tags": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "Wohnt",
+     "wohnen",
+     "보넨"
+    ],
+    [
+     "deine",
+     "dein",
+     "다인"
+    ],
+    [
+     "Familie",
+     "Familie",
+     "파밀리에"
+    ],
+    [
+     "noch",
+     "noch",
+     "노흐"
+    ],
+    [
+     "Gegend",
+     "Gegend",
+     "게겐트"
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "es": "Nein. Das Haus wurde verkauft, seitdem war ich nie wieder dort.",
+   "rd": "나인. 다스 하우스 부어데 페어카우프트, 자이트뎀 바어 이히 니 비더 도어트.",
+   "ko": "아니. 집이 팔렸고, 그 뒤로는 한 번도 못 가 봤어.",
+   "note": "seitdem war ich nie wieder dort = 그 뒤로 한 번도 못 가 봤어",
+   "tags": [],
+   "emotion": "sad",
+   "lemmas": [
+    [
+     "Haus",
+     "Haus",
+     "하우스"
+    ],
+    [
+     "verkauft",
+     "verkaufen",
+     "페어카우펜"
+    ],
+    [
+     "seitdem",
+     "seitdem",
+     "자이트뎀"
+    ],
+    [
+     "nie",
+     "nie",
+     "니"
+    ],
+    [
+     "wieder",
+     "wieder",
+     "비더"
+    ],
+    [
+     "dort",
+     "dort",
+     "도어트"
+    ]
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "es": "Schade. Komisch, ich war nie da, aber irgendwie vermisse ich es jetzt auch.",
+   "rd": "샤데. 코미슈, 이히 바어 니 다, 아버 이어겐트비 페어미세 이히 에스 예츠트 아우흐.",
+   "ko": "아쉽다. 이상해, 난 가 본 적도 없는데 왠지 나도 그리워졌어.",
+   "note": "",
+   "tags": [],
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "Schade",
+     "schade",
+     "샤데"
+    ],
+    [
+     "Komisch",
+     "komisch",
+     "코미슈"
+    ],
+    [
+     "nie",
+     "nie",
+     "니"
+    ],
+    [
+     "da",
+     "da",
+     "다"
+    ],
+    [
+     "irgendwie",
+     "irgendwie",
+     "이어겐트비"
+    ],
+    [
+     "vermisse",
+     "vermissen",
+     "페어미센"
+    ],
+    [
+     "jetzt",
+     "jetzt",
+     "예츠트"
+    ],
+    [
+     "auch",
+     "auch",
+     "아우흐"
+    ]
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "es": "Glaub mir, es hätte dir gefallen. Im Hof hat es immer nach Brot gerochen.",
+   "rd": "글라우프 미어, 에스 헤테 디어 게팔렌. 임 호프 하트 에스 이머 나흐 브로트 게로헨.",
+   "ko": "진짜야, 네 마음에 들었을 거야. 마당에선 늘 빵 냄새가 났거든.",
+   "note": "Glaub mir = 진짜야, 내 말 믿어 · es hätte dir gefallen = 네 마음에 들었을 거야",
+   "tags": [],
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "Glaub",
+     "glaub",
+     "글라우프"
+    ],
+    [
+     "gefallen",
+     "fallen",
+     "팔렌"
+    ],
+    [
+     "immer",
+     "immer",
+     "이머"
+    ],
+    [
+     "Brot",
+     "Brot",
+     "브로트"
+    ],
+    [
+     "gerochen",
+     "rochen",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "es": "Dann fahren wir im Sommer hin und schauen es uns von außen an.",
+   "rd": "단 파렌 비어 임 조머 힌 운트 샤우엔 에스 운스 폰 아우센 안.",
+   "ko": "그럼 여름에 같이 가서 밖에서라도 보자.",
+   "note": "",
+   "tags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "Dann",
+     "dann",
+     "단"
+    ],
+    [
+     "fahren",
+     "fahren",
+     "파렌"
+    ],
+    [
+     "Sommer",
+     "Sommer",
+     "조머"
+    ],
+    [
+     "hin",
+     "hin",
+     "힌"
+    ],
+    [
+     "schauen",
+     "schauen",
+     "샤우엔"
+    ],
+    [
+     "außen",
+     "außen",
+     "아우센"
+    ]
+   ]
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "es": "Okay. Und ich zeig dir den Apfelbaum, falls er noch steht.",
+   "rd": "오케이. 운트 이히 차이히 디어 덴 아펠바움, 팔스 에어 노흐 슈테트.",
+   "ko": "그래. 사과나무도 보여 줄게, 아직 서 있으면.",
+   "note": "",
+   "tags": [],
+   "emotion": "shy",
+   "lemmas": [
+    [
+     "Okay",
+     "Okay",
+     "오케이"
+    ],
+    [
+     "zeig",
+     "zeig",
+     "차이히"
+    ],
+    [
+     "Apfelbaum",
+     "Apfelbaum",
+     ""
+    ],
+    [
+     "noch",
+     "noch",
+     "노흐"
+    ],
+    [
+     "steht",
+     "stehen",
+     "슈테엔"
+    ]
+   ]
+  }
+ ]
+}

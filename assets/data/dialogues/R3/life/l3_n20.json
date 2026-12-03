@@ -1,0 +1,569 @@
+{
+ "id": "l3_n20",
+ "region": "R3",
+ "island": "life",
+ "kind": "long",
+ "title": "빈 병의 값",
+ "emoji": "🍾",
+ "scene": "슈퍼 입구의 빈 병 반환 기계 앞에 Mia 와 무거운 가방을 들고 섰다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Mia"
+ },
+ "genders": {
+  "B": "female"
+ },
+ "register": "casual",
+ "twist": 12,
+ "twist_type": "reveal",
+ "flags": [],
+ "purpose": [
+  "life"
+ ],
+ "domain": [
+  "life"
+ ],
+ "expressions": [
+  "Kein Stress",
+  "ein voller Erfolg",
+  "nicht schlecht",
+  "Sag ich doch"
+ ],
+ "expression_notes": [
+  {
+   "de": "Kein Stress",
+   "easy": "Bleib ruhig, es gibt keinen Grund zur Eile",
+   "ko": "스트레스 받지 마"
+  },
+  {
+   "de": "ein voller Erfolg",
+   "easy": "Das hat sehr gut funktioniert",
+   "ko": "대성공이야"
+  },
+  {
+   "de": "nicht schlecht",
+   "easy": "Das ist ziemlich gut",
+   "ko": "나쁘지 않네"
+  },
+  {
+   "de": "Sag ich doch",
+   "easy": "Genau das habe ich gemeint",
+   "ko": "내 말이 그거야"
+  }
+ ],
+ "dictation": [
+  4,
+  11
+ ],
+ "level": "3 그래머2",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "es": "Mia, die Tasche ist so schwer. Wie viele Flaschen hast du gesammelt?",
+   "rd": "미아, 디 타셰 이스트 조 슈베어. 비 피레 플라셴 하스트 두 게자멜트?",
+   "ko": "미아, 가방이 너무 무거워. 병을 몇 개나 모은 거야?",
+   "note": "",
+   "tags": [],
+   "emotion": "annoyed",
+   "lemmas": [
+    [
+     "Mia",
+     "en",
+     "엔"
+    ],
+    [
+     "Tasche",
+     "Tasche",
+     "타셰"
+    ],
+    [
+     "so",
+     "so",
+     "조"
+    ],
+    [
+     "schwer",
+     "schwer",
+     "슈베어"
+    ],
+    [
+     "Wie",
+     "wie",
+     "비"
+    ],
+    [
+     "Flaschen",
+     "Flasche",
+     "플라셰"
+    ],
+    [
+     "gesammelt",
+     "sammeln",
+     "자멜른"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "es": "Alle seit Weihnachten. Komm, ich zeig dir, wie der Automat funktioniert.",
+   "rd": "알레 자이트 바이나흐텐. 콤, 이히 차이히 디어, 비 데어 아우토마트 푼크티오니어트.",
+   "ko": "크리스마스 때부터 전부. 이리 와, 기계 쓰는 법 보여 줄게.",
+   "note": "",
+   "tags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "Weihnachten",
+     "Weihnachten",
+     "바이나흐텐"
+    ],
+    [
+     "Komm",
+     "komm",
+     "콤"
+    ],
+    [
+     "zeig",
+     "zeig",
+     "차이히"
+    ],
+    [
+     "Automat",
+     "Auto",
+     "아우토"
+    ],
+    [
+     "funktioniert",
+     "funktionieren",
+     "풍치오니렌"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "es": "Ich hasse dieses Ding. Bei mir kommt die Flasche immer wieder raus.",
+   "rd": "이히 하세 디제스 딩. 바이 미어 콤트 디 플라셰 이머 비더 라우스.",
+   "ko": "난 이 기계 정말 싫어. 내가 넣으면 병이 맨날 도로 나와.",
+   "note": "",
+   "tags": [],
+   "emotion": "annoyed",
+   "lemmas": [
+    [
+     "hasse",
+     "hassen",
+     "하센"
+    ],
+    [
+     "Ding",
+     "Ding",
+     "딩"
+    ],
+    [
+     "kommt",
+     "kommen",
+     "코멘"
+    ],
+    [
+     "Flasche",
+     "Flasche",
+     "플라셰"
+    ],
+    [
+     "immer",
+     "immer",
+     "이머"
+    ],
+    [
+     "wieder",
+     "wieder",
+     "비더"
+    ],
+    [
+     "raus",
+     "raus",
+     "라우스"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "es": "Kein Stress. Du musst sie vorsichtig reinlegen, mit dem Boden zuerst.",
+   "rd": "카인 슈트레스. 두 무스트 지 포어지히티히 라인레겐, 미트 뎀 보덴 추에어스트.",
+   "ko": "스트레스 받지 마. 조심해서 넣어야 해, 바닥 쪽부터.",
+   "note": "Kein Stress = 스트레스 받지 마",
+   "tags": [],
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "Stress",
+     "Stress",
+     "슈트레스"
+    ],
+    [
+     "musst",
+     "mussen",
+     "무센"
+    ],
+    [
+     "vorsichtig",
+     "vorsichtig",
+     "포어지히티히"
+    ],
+    [
+     "reinlegen",
+     "reinlegen",
+     ""
+    ],
+    [
+     "Boden",
+     "Boden",
+     "보덴"
+    ],
+    [
+     "zuerst",
+     "zuerst",
+     "추에어스트"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "es": "So? Oh, er nimmt sie!",
+   "rd": "조? 오, 에어 님트 지!",
+   "ko": "이렇게? 오, 받아 준다!",
+   "note": "",
+   "tags": [],
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "So",
+     "so",
+     "조"
+    ],
+    [
+     "nimmt",
+     "nehmen",
+     "네멘"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "es": "Siehst du, ein voller Erfolg. Jetzt die nächsten vierzig.",
+   "rd": "지스트 두, 아인 폴러 에어폴크. 예츠트 디 네히스텐 피어치히.",
+   "ko": "봤지, 대성공이야. 이제 나머지 마흔 개.",
+   "note": "ein voller Erfolg = 대성공이야",
+   "tags": [],
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "Siehst",
+     "siehst",
+     "지스트"
+    ],
+    [
+     "voller",
+     "voll",
+     "폴"
+    ],
+    [
+     "Erfolg",
+     "Erfolg",
+     "에어폴크"
+    ],
+    [
+     "Jetzt",
+     "jetzt",
+     "예츠트"
+    ],
+    [
+     "nächsten",
+     "nächst",
+     "네히스트"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "es": "Vierzig? Hinter uns warten schon Leute.",
+   "rd": "피어치히? 힌터 운스 바어텐 숀 로이테.",
+   "ko": "마흔 개? 우리 뒤에 벌써 사람들이 기다려.",
+   "note": "",
+   "tags": [],
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "warten",
+     "warten",
+     "바어텐"
+    ],
+    [
+     "schon",
+     "schon",
+     "숀"
+    ],
+    [
+     "Leute",
+     "Leute",
+     "로이테"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "es": "Die haben Zeit. Mach einfach weiter!",
+   "rd": "디 하벤 차이트. 마흐 아인파흐 바이터!",
+   "ko": "저 사람들은 시간 많아. 그냥 계속해!",
+   "note": "",
+   "tags": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "haben",
+     "haben",
+     "하벤"
+    ],
+    [
+     "Zeit",
+     "Zeit",
+     "차이트"
+    ],
+    [
+     "einfach",
+     "einfach",
+     "아인파흐"
+    ],
+    [
+     "weiter",
+     "weiter",
+     "바이터"
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "es": "Fertig! Jetzt drücke ich den grünen Knopf, oder?",
+   "rd": "페어티히! 예츠트 드뤼케 이히 덴 그뤼넨 크노프, 오더?",
+   "ko": "다 했다! 이제 초록 단추 누르는 거지?",
+   "note": "",
+   "tags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "Fertig",
+     "fertig",
+     "페어티히"
+    ],
+    [
+     "Jetzt",
+     "jetzt",
+     "예츠트"
+    ],
+    [
+     "drücke",
+     "drücken",
+     "드뤼켄"
+    ],
+    [
+     "grünen",
+     "grün",
+     "그륀"
+    ],
+    [
+     "Knopf",
+     "Knopf",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "es": "Genau. Schau mal: zehn Euro fünfundzwanzig!",
+   "rd": "게나우. 샤우 말: 첸 오이로 퓐푼트츠반치히!",
+   "ko": "맞아. 봐 봐, 십 유로 이십오 센트야!",
+   "note": "",
+   "tags": [],
+   "emotion": "excited",
+   "lemmas": [
+    [
+     "Genau",
+     "genau",
+     "게나우"
+    ],
+    [
+     "Schau",
+     "Schau",
+     "샤우"
+    ],
+    [
+     "mal",
+     "mal",
+     "말"
+    ],
+    [
+     "Euro",
+     "Euro",
+     "오이로"
+    ],
+    [
+     "fünfundzwanzig",
+     "fünfundzwanzig",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "es": "Wow, nicht schlecht. Was besorgen wir davon?",
+   "rd": "와우, 니히트 슐레히트. 바스 베조어겐 비어 다폰?",
+   "ko": "와, 나쁘지 않네. 이걸로 뭐 살까?",
+   "note": "nicht schlecht = 나쁘지 않네",
+   "tags": [],
+   "emotion": "excited",
+   "lemmas": [
+    [
+     "schlecht",
+     "schlecht",
+     "슐레히트"
+    ],
+    [
+     "besorgen",
+     "besorgen",
+     "베조어겐"
+    ],
+    [
+     "davon",
+     "davon",
+     "다폰"
+    ]
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "es": "Ich hätte da eine Möglichkeit: zwei Eis, mitten im Winter.",
+   "rd": "이히 헤테 다 아이네 뫼클리히카이트: 츠바이 아이스, 미텐 임 빈터.",
+   "ko": "나한테 한 가지 방법이 있어. 한겨울에 아이스크림 두 개.",
+   "note": "",
+   "tags": [],
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "da",
+     "da",
+     "다"
+    ],
+    [
+     "Möglichkeit",
+     "Möglichkeit",
+     "뫼클리히카이트"
+    ],
+    [
+     "Eis",
+     "Eis",
+     "아이스"
+    ],
+    [
+     "mitten",
+     "mitten",
+     "미텐"
+    ],
+    [
+     "Winter",
+     "Winter",
+     "빈터"
+    ]
+   ]
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "es": "Eis im Winter? Das ist verrückt, aber irgendwie auch romantisch.",
+   "rd": "아이스 임 빈터? 다스 이스트 페어뤼크트, 아버 이어겐트비 아우흐 로만티슈.",
+   "ko": "겨울에 아이스크림? 미쳤다, 근데 왠지 낭만적이기도 해.",
+   "note": "",
+   "tags": [],
+   "emotion": "shy",
+   "lemmas": [
+    [
+     "Eis",
+     "Eis",
+     "아이스"
+    ],
+    [
+     "Winter",
+     "Winter",
+     "빈터"
+    ],
+    [
+     "verrückt",
+     "verrückt",
+     "페어뤼크트"
+    ],
+    [
+     "irgendwie",
+     "irgendwie",
+     "이어겐트비"
+    ],
+    [
+     "auch",
+     "auch",
+     "아우흐"
+    ],
+    [
+     "romantisch",
+     "romantisch",
+     "로만티슈"
+    ]
+   ]
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "es": "Sag ich doch. Und vom Rest kaufen wir neue Flaschen.",
+   "rd": "자크 이히 도흐. 운트 폼 레스트 카우펜 비어 노이에 플라셴.",
+   "ko": "내 말이 그거야. 그리고 남은 돈으로 새 병을 사는 거지.",
+   "note": "Sag ich doch = 내 말이 그거야",
+   "tags": [],
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "doch",
+     "doch",
+     "도흐"
+    ],
+    [
+     "Rest",
+     "Rest",
+     "레스트"
+    ],
+    [
+     "kaufen",
+     "kaufen",
+     "카우펜"
+    ],
+    [
+     "neue",
+     "neu",
+     "노이"
+    ],
+    [
+     "Flaschen",
+     "Flasche",
+     "플라셰"
+    ]
+   ]
+  }
+ ]
+}

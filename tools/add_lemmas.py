@@ -2,7 +2,8 @@
 """편 JSON 의 턴마다 `lemmas`(내용어 [표면형, 기본형, 한글 독음]) 를 채운다 — 문장 레마 ↔ 단어장 연결(사용자 지시 2026-11-04).
 독일어 형태소 분석은 spaCy 독일어 소형 모델(기본형·품사). 내용어 = 명사·동사·형용사·부사(관사·대명사·전치사·조동사·접속사·불변화사·숫자·고유명사 제외).
 독음은 단어장(assets/data/freq/lang_de_top.csv)에 있으면 거기서, 없으면 빈 값. 단어장에 없는 레마는 data/review/write/missing_lemmas.csv 로(uk 세션에 넘김).
-  ~/.venvs/de/bin/python tools/add_lemmas.py        (venv: pip install spacy && python -m spacy download de_core_news_sm)"""
+  ~/.venvs/de/bin/python tools/add_lemmas.py        (venv: pip install spacy && python -m spacy download de_core_news_sm)
+  ~/.venvs/de/bin/python tools/add_lemmas.py l1_n01 l1_n02 …   고른 편만(다른 편은 건드리지 않고 missing_lemmas.csv 도 그대로) — tools/dialogue_to_app.py 가 쓴다"""
 import csv, glob, json, re, sys
 from collections import Counter
 from pathlib import Path
@@ -47,6 +48,9 @@ def resolve(tok, base):
 
 miss = Counter(); ex = {}; tot = hit = 0
 files = sorted(glob.glob(str(ROOT / 'assets/data/dialogues/*.json')) + glob.glob(str(ROOT / 'assets/data/dialogues/R*/*/*.json')))
+ONLY = set(sys.argv[1:])
+if ONLY:
+    files = [f for f in files if Path(f).stem in ONLY]
 for fpath in files:
     d = json.load(open(fpath, encoding='utf-8'))
     units = d.get('episodes') or ([d] if 'turns' in d else [])
@@ -75,6 +79,9 @@ for fpath in files:
                 t['lemmas'] = out; ch = True
     if ch:
         open(fpath, 'w', encoding='utf-8').write(json.dumps(d, ensure_ascii=False, indent=1) + '\n')
+if ONLY:
+    print(f'고른 편 {len(files)} · 내용어 {tot} · 단어장 있음 {hit / tot:.0%} · 없는 레마 {len(miss)}(목록은 전체로 돌릴 때만 씀)' if tot else '내용어 없음')
+    sys.exit(0)
 (ROOT / 'data/review/write').mkdir(parents=True, exist_ok=True)
 with open(ROOT / 'data/review/write/missing_lemmas.csv', 'w', encoding='utf-8', newline='') as fo:
     w = csv.writer(fo); w.writerow(['lemma', 'count', 'example'])

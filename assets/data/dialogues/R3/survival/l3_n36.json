@@ -1,0 +1,600 @@
+{
+ "id": "l3_n36",
+ "region": "R3",
+ "island": "survival",
+ "kind": "long",
+ "title": "주운 지갑",
+ "emoji": "👛",
+ "scene": "길에서 지갑을 주운 학습자가 근처에 서 있던 경찰에게 맡기려 한다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Polizistin"
+ },
+ "genders": {
+  "B": "female"
+ },
+ "register": "polite",
+ "twist": 9,
+ "twist_type": "reveal",
+ "flags": [],
+ "purpose": [
+  "survival"
+ ],
+ "domain": [
+  "survival"
+ ],
+ "expressions": [
+  "bei Ihnen abgeben",
+  "Keine Angst",
+  "Moment mal",
+  "Damit habe ich nicht gerechnet",
+  "Kommen Sie mit"
+ ],
+ "expression_notes": [
+  {
+   "de": "bei Ihnen abgeben",
+   "easy": "Ihnen geben, damit Sie es aufbewahren",
+   "ko": "그쪽에 맡기다"
+  },
+  {
+   "de": "Keine Angst",
+   "easy": "Sie müssen sich nicht fürchten.",
+   "ko": "걱정 마세요"
+  },
+  {
+   "de": "Moment mal",
+   "easy": "Warten Sie kurz, ich sehe etwas.",
+   "ko": "잠깐만요"
+  },
+  {
+   "de": "Damit habe ich nicht gerechnet",
+   "easy": "Das habe ich nicht erwartet.",
+   "ko": "이건 예상 못 했어요"
+  },
+  {
+   "de": "Kommen Sie mit",
+   "easy": "Gehen Sie bitte mit mir.",
+   "ko": "같이 가시죠"
+  }
+ ],
+ "dictation": [
+  1,
+  13
+ ],
+ "level": "3 그래머2",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "es": "Entschuldigung, ich habe gerade eine Geldbörse gefunden. Kann ich die bei Ihnen abgeben?",
+   "rd": "엔트슐디궁, 이히 하베 게라데 아이네 겔트뵈어제 게푼덴. 칸 이히 디 바이 이넨 압게벤?",
+   "ko": "실례합니다, 방금 지갑을 주웠는데요. 여기 맡겨도 될까요?",
+   "note": "bei Ihnen abgeben = 그쪽에 맡기다",
+   "tags": [],
+   "emotion": "polite",
+   "lemmas": [
+    [
+     "Entschuldigung",
+     "Entschuldigung",
+     "엔트슐디궁"
+    ],
+    [
+     "gerade",
+     "gerade",
+     "게라데"
+    ],
+    [
+     "Geldbörse",
+     "Geldbörse",
+     ""
+    ],
+    [
+     "gefunden",
+     "finden",
+     "핀덴"
+    ],
+    [
+     "abgeben",
+     "abgeben",
+     "압게벤"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "es": "Natürlich. Erzählen Sie mal, wo lag sie denn genau?",
+   "rd": "나튀얼리히. 에어첼렌 지 말, 보 라크 지 덴 게나우?",
+   "ko": "물론이죠. 말씀해 보세요, 정확히 어디에 있었나요?",
+   "note": "",
+   "tags": [],
+   "emotion": "polite",
+   "lemmas": [
+    [
+     "Natürlich",
+     "natürlich",
+     "나튀얼리히"
+    ],
+    [
+     "Erzählen",
+     "erzählen",
+     "에어첼렌"
+    ],
+    [
+     "mal",
+     "mal",
+     "말"
+    ],
+    [
+     "wo",
+     "wo",
+     "보"
+    ],
+    [
+     "lag",
+     "liegen",
+     "리겐"
+    ],
+    [
+     "denn",
+     "denn",
+     "덴"
+    ],
+    [
+     "genau",
+     "genau",
+     "게나우"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "es": "Da vorne an der Ampel, mitten auf dem Gehweg.",
+   "rd": "다 포어네 안 데어 암펠, 미텐 아우프 뎀 게베크.",
+   "ko": "저 앞 신호등 옆, 인도 한가운데요.",
+   "note": "",
+   "tags": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "vorne",
+     "vorne",
+     "포어네"
+    ],
+    [
+     "Ampel",
+     "Amen",
+     "아멘"
+    ],
+    [
+     "mitten",
+     "mitten",
+     "미텐"
+    ],
+    [
+     "Gehweg",
+     "gehen",
+     "게엔"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "es": "Haben Sie schon reingeschaut?",
+   "rd": "하벤 지 숀 라인게샤우트?",
+   "ko": "안을 열어 보셨어요?",
+   "note": "",
+   "tags": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "schon",
+     "schon",
+     "숀"
+    ],
+    [
+     "reingeschaut",
+     "reingeschauen",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "es": "Nur kurz. Es sind mehrere Karten drin und ziemlich viel Bargeld.",
+   "rd": "누어 쿠어츠. 에스 진트 메레레 카어텐 드린 운트 침리히 필 바어겔트.",
+   "ko": "잠깐만 봤어요. 카드 여러 장이랑 현금이 꽤 많이 들어 있어요.",
+   "note": "",
+   "tags": [],
+   "emotion": "stiff",
+   "lemmas": [
+    [
+     "Nur",
+     "nur",
+     "누어"
+    ],
+    [
+     "kurz",
+     "kurz",
+     "쿠어츠"
+    ],
+    [
+     "Karten",
+     "Karte",
+     "카어테"
+    ],
+    [
+     "drin",
+     "drin",
+     "드린"
+    ],
+    [
+     "ziemlich",
+     "ziemlich",
+     "침리히"
+    ],
+    [
+     "Bargeld",
+     "Bargeld",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "es": "Sie wirken ein bisschen nervös. Keine Angst, ich verhafte Sie nicht.",
+   "rd": "지 비어켄 아인 비스헨 네어뵈스. 카이네 앙스트, 이히 페어하프테 지 니히트.",
+   "ko": "조금 긴장하신 것 같네요. 걱정 마세요, 체포 안 합니다.",
+   "note": "Keine Angst = 걱정 마세요",
+   "tags": [],
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "wirken",
+     "wirken",
+     "비어켄"
+    ],
+    [
+     "bisschen",
+     "bisschen",
+     "비스헨"
+    ],
+    [
+     "nervös",
+     "nervös",
+     "네어뵈스"
+    ],
+    [
+     "Angst",
+     "Angst",
+     "앙스트"
+    ],
+    [
+     "verhafte",
+     "verhaften",
+     "페어하프텐"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "es": "Na ja, ich rede sonst nie mit der Polizei.",
+   "rd": "나 야, 이히 레데 존스트 니 미트 데어 폴리차이.",
+   "ko": "그게, 평소에 경찰이랑 말할 일이 없어서요.",
+   "note": "",
+   "tags": [],
+   "emotion": "shy",
+   "lemmas": [
+    [
+     "rede",
+     "reden",
+     "레덴"
+    ],
+    [
+     "sonst",
+     "sonst",
+     "존스트"
+    ],
+    [
+     "nie",
+     "nie",
+     "니"
+    ],
+    [
+     "Polizei",
+     "Polizei",
+     "폴리차이"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "es": "Das glaube ich Ihnen. Ich schreibe nur kurz Ihren Namen auf.",
+   "rd": "다스 글라우베 이히 이넨. 이히 슈라이베 누어 쿠어츠 이렌 나멘 아우프.",
+   "ko": "그러시겠죠. 성함만 잠깐 적을게요.",
+   "note": "",
+   "tags": [],
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "glaube",
+     "glauben",
+     "글라우벤"
+    ],
+    [
+     "schreibe",
+     "schreiben",
+     "슈라이벤"
+    ],
+    [
+     "nur",
+     "nur",
+     "누어"
+    ],
+    [
+     "kurz",
+     "kurz",
+     "쿠어츠"
+    ],
+    [
+     "Namen",
+     "Name",
+     "나메"
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "es": "Moment mal. Der Mann hinter Ihnen sucht etwas auf dem Boden.",
+   "rd": "모멘트 말. 데어 만 힌터 이넨 주흐트 에트바스 아우프 뎀 보덴.",
+   "ko": "잠깐만요. 뒤에 있는 남자분이 바닥에서 뭘 찾고 있어요.",
+   "note": "Moment mal = 잠깐만요",
+   "tags": [],
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "Moment",
+     "Moment",
+     "모멘트"
+    ],
+    [
+     "mal",
+     "mal",
+     "말"
+    ],
+    [
+     "Mann",
+     "Mann",
+     "만"
+    ],
+    [
+     "sucht",
+     "suchen",
+     "주헨"
+    ],
+    [
+     "etwas",
+     "etwas",
+     "에트바스"
+    ],
+    [
+     "Boden",
+     "Boden",
+     "보덴"
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "es": "Der da, mit dem roten Schal? Der sieht wirklich verzweifelt aus.",
+   "rd": "데어 다, 미트 뎀 로텐 샬? 데어 지트 비어클리히 페어츠바이펠트 아우스.",
+   "ko": "저기 빨간 목도리 한 분요? 정말 다급해 보이네요.",
+   "note": "",
+   "tags": [],
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "da",
+     "da",
+     "다"
+    ],
+    [
+     "roten",
+     "rot",
+     "로트"
+    ],
+    [
+     "Schal",
+     "Schal",
+     ""
+    ],
+    [
+     "sieht",
+     "sehen",
+     "제엔"
+    ],
+    [
+     "wirklich",
+     "wirklich",
+     "비어클리히"
+    ],
+    [
+     "verzweifelt",
+     "verzweifelt",
+     "페어츠바이펠트"
+    ]
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "es": "Und er sieht aus wie der Mann auf dem Ausweis hier!",
+   "rd": "운트 에어 지트 아우스 비 데어 만 아우프 뎀 아우스바이스 히어!",
+   "ko": "그리고 여기 신분증 사진 속 남자랑 똑같이 생겼어요!",
+   "note": "",
+   "tags": [],
+   "emotion": "excited",
+   "lemmas": [
+    [
+     "sieht",
+     "sehen",
+     "제엔"
+    ],
+    [
+     "Mann",
+     "Mann",
+     "만"
+    ],
+    [
+     "Ausweis",
+     "Ausweis",
+     "아우스바이스"
+    ],
+    [
+     "hier",
+     "hier",
+     "히어"
+    ]
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "es": "Tatsächlich. Na, so schnell war ich noch nie mit einem Fall fertig. Kommen Sie mit.",
+   "rd": "타트제힐리히. 나, 조 슈넬 바어 이히 노흐 니 미트 아이넴 팔 페어티히. 코멘 지 미트.",
+   "ko": "정말이네요. 이렇게 빨리 끝난 사건은 처음이에요. 같이 가시죠.",
+   "note": "Kommen Sie mit = 같이 가시죠",
+   "tags": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "Tatsächlich",
+     "tatsächlich",
+     "타트제힐리히"
+    ],
+    [
+     "so",
+     "so",
+     "조"
+    ],
+    [
+     "schnell",
+     "schnell",
+     "슈넬"
+    ],
+    [
+     "noch",
+     "noch",
+     "노흐"
+    ],
+    [
+     "nie",
+     "nie",
+     "니"
+    ],
+    [
+     "Fall",
+     "Fall",
+     "팔"
+    ],
+    [
+     "fertig",
+     "fertig",
+     "페어티히"
+    ],
+    [
+     "Kommen",
+     "kommen",
+     "코멘"
+    ]
+   ]
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "es": "Damit habe ich nicht gerechnet. Der wird sich freuen.",
+   "rd": "다미트 하베 이히 니히트 게레히네트. 데어 비어트 지히 프로이엔.",
+   "ko": "이건 예상 못 했어요. 저분 정말 좋아하시겠네요.",
+   "note": "Damit habe ich nicht gerechnet = 이건 예상 못 했어요",
+   "tags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "Damit",
+     "damit",
+     "다미트"
+    ],
+    [
+     "gerechnet",
+     "rechnen",
+     "레히넨"
+    ],
+    [
+     "freuen",
+     "freuen",
+     "프로이엔"
+    ]
+   ]
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "es": "Ganz sicher. Reich werden Sie davon nicht, aber ehrliche Leute wie Sie findet man selten.",
+   "rd": "간츠 지허. 라이히 베어덴 지 다폰 니히트, 아버 에어리헤 로이테 비 지 핀데트 만 젤텐.",
+   "ko": "그럼요. 이걸로 부자가 되진 않겠지만, 선생님처럼 정직한 분은 드물어요.",
+   "note": "",
+   "tags": [],
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "Ganz",
+     "ganz",
+     "간츠"
+    ],
+    [
+     "sicher",
+     "sicher",
+     "지허"
+    ],
+    [
+     "Reich",
+     "reich",
+     "라이히"
+    ],
+    [
+     "davon",
+     "davon",
+     "다폰"
+    ],
+    [
+     "ehrliche",
+     "ehrlich",
+     "에얼리히"
+    ],
+    [
+     "Leute",
+     "Leute",
+     "로이테"
+    ],
+    [
+     "findet",
+     "finden",
+     "핀덴"
+    ],
+    [
+     "selten",
+     "selten",
+     "젤텐"
+    ]
+   ]
+  }
+ ]
+}

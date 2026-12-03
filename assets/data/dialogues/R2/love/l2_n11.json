@@ -1,0 +1,428 @@
+{
+ "id": "l2_n11",
+ "region": "R2",
+ "island": "love",
+ "kind": "long",
+ "title": "버스는 보내고",
+ "emoji": "🌧️",
+ "scene": "비 오는 날, Jonas 와 버스 정류장에서 버스를 기다린다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Jonas"
+ },
+ "genders": {
+  "B": "male"
+ },
+ "register": "casual",
+ "twist": 9,
+ "twist_type": "emotion",
+ "flags": [
+  "romance"
+ ],
+ "purpose": [
+  "love"
+ ],
+ "domain": [
+  "love"
+ ],
+ "expressions": [
+  "So ein blödes Wetter!",
+  "Typisch!",
+  "Merkst du was?",
+  "Gut so"
+ ],
+ "expression_notes": [
+  {
+   "de": "So ein blödes Wetter!",
+   "easy": "Das Wetter ist heute wirklich schlecht!",
+   "ko": "날씨 진짜 별로다!"
+  },
+  {
+   "de": "Typisch!",
+   "easy": "So bist du immer!",
+   "ko": "역시 너답다!"
+  },
+  {
+   "de": "Merkst du was?",
+   "easy": "Siehst du, was gerade passiert?",
+   "ko": "뭐 눈치챈 거 없어?"
+  },
+  {
+   "de": "Gut so",
+   "easy": "Das finde ich gut",
+   "ko": "잘됐다"
+  }
+ ],
+ "dictation": [
+  1,
+  9
+ ],
+ "level": "2 챗 실전",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "es": "So ein blödes Wetter! Und ich hab keinen Schirm dabei.",
+   "rd": "조 아인 블뢰데스 베터! 운트 이히 합 카이넨 시엄 다바이.",
+   "ko": "날씨 진짜 별로다! 우산도 안 가져왔는데.",
+   "note": "So ein blödes Wetter! = 날씨 진짜 별로다!",
+   "tags": [],
+   "emotion": "annoyed",
+   "lemmas": [
+    [
+     "So",
+     "so",
+     "조"
+    ],
+    [
+     "blödes",
+     "blöd",
+     "블뢰트"
+    ],
+    [
+     "Wetter",
+     "Wetter",
+     "베터"
+    ],
+    [
+     "hab",
+     "hab",
+     "합"
+    ],
+    [
+     "Schirm",
+     "Schirm",
+     ""
+    ],
+    [
+     "dabei",
+     "dabei",
+     "다바이"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "es": "Komm auf meine Seite. Hier wirst du nicht nass.",
+   "rd": "콤 아우프 마이네 자이테. 히어 비어스트 두 니히트 나스.",
+   "ko": "내 쪽으로 와. 여기는 비 안 맞아.",
+   "note": "",
+   "tags": [],
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "Komm",
+     "komm",
+     "콤"
+    ],
+    [
+     "Seite",
+     "Seite",
+     "자이테"
+    ],
+    [
+     "Hier",
+     "hier",
+     "히어"
+    ],
+    [
+     "nass",
+     "na",
+     "나"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "es": "Danke. Bei solchem Regen kommt der Bus bestimmt zu spät.",
+   "rd": "당케. 바이 졸헴 레겐 콤트 데어 부스 베슈팀트 추 슈페트.",
+   "ko": "고마워. 이런 비에는 버스가 분명 늦을 거야.",
+   "note": "",
+   "tags": [],
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "Danke",
+     "danke",
+     "당케"
+    ],
+    [
+     "Regen",
+     "Regen",
+     "레겐"
+    ],
+    [
+     "kommt",
+     "kommen",
+     "코멘"
+    ],
+    [
+     "Bus",
+     "Bus",
+     "부스"
+    ],
+    [
+     "bestimmt",
+     "bestimmen",
+     "베슈티멘"
+    ],
+    [
+     "spät",
+     "spät",
+     "슈페트"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "es": "Möglich. Deine Hände sind kalt. Steck sie in meine Jackentasche.",
+   "rd": "뫼클리히. 다이네 헨데 진트 칼트. 슈테크 지 인 마이네 야켄타셰.",
+   "ko": "그럴 수도. 손이 차네. 내 주머니에 넣어.",
+   "note": "",
+   "tags": [],
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "Möglich",
+     "möglich",
+     "뫼클리히"
+    ],
+    [
+     "Deine",
+     "dein",
+     "다인"
+    ],
+    [
+     "Hände",
+     "Hand",
+     "한트"
+    ],
+    [
+     "kalt",
+     "kalt",
+     "칼트"
+    ],
+    [
+     "Jackentasche",
+     "Jackentasche",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "es": "Oh. Okay. Die ist ja richtig warm.",
+   "rd": "오. 오케이. 디 이스트 야 리히티히 바엄.",
+   "ko": "어. 알았어. 진짜 따뜻하네.",
+   "note": "",
+   "tags": [],
+   "emotion": "shy",
+   "lemmas": [
+    [
+     "Okay",
+     "Okay",
+     "오케이"
+    ],
+    [
+     "ja",
+     "ja",
+     "야"
+    ],
+    [
+     "richtig",
+     "richtig",
+     "리히티히"
+    ],
+    [
+     "warm",
+     "warm",
+     "바엄"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "es": "Da war vorhin eine Brezel drin.",
+   "rd": "다 바어 포어힌 아이네 브레첼 드린.",
+   "ko": "아까 거기 브레첼이 들어 있었거든.",
+   "note": "",
+   "tags": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "Da",
+     "da",
+     "다"
+    ],
+    [
+     "vorhin",
+     "vorhin",
+     "포어힌"
+    ],
+    [
+     "Brezel",
+     "Brezel",
+     ""
+    ],
+    [
+     "drin",
+     "drin",
+     "드린"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "es": "Typisch! Schau, da kommt unser Bus.",
+   "rd": "튀피슈! 샤우, 다 콤트 운저 부스.",
+   "ko": "역시 너답다! 봐, 우리 버스 온다.",
+   "note": "Typisch! = 역시 너답다!",
+   "tags": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "Typisch",
+     "typisch",
+     "튀피슈"
+    ],
+    [
+     "Schau",
+     "Schau",
+     "샤우"
+    ],
+    [
+     "da",
+     "da",
+     "다"
+    ],
+    [
+     "kommt",
+     "kommen",
+     "코멘"
+    ],
+    [
+     "Bus",
+     "Bus",
+     "부스"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "es": "Tja. Ich hab mir gewünscht, dass er später kommt.",
+   "rd": "탸. 이히 합 미어 게뷘슈트, 다스 에어 슈페터 콤트.",
+   "ko": "음. 좀 더 늦게 오길 바랐는데.",
+   "note": "",
+   "tags": [],
+   "emotion": "shy",
+   "lemmas": [
+    [
+     "gewünscht",
+     "wünschen",
+     "뷘셴"
+    ],
+    [
+     "später",
+     "spät",
+     "슈페트"
+    ],
+    [
+     "kommt",
+     "kommen",
+     "코멘"
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "es": "Ich auch. Merkst du was? Wir stehen beide noch hier.",
+   "rd": "이히 아우흐. 메어크스트 두 바스? 비어 슈테엔 바이데 노흐 히어.",
+   "ko": "나도. 눈치챘어? 우리 둘 다 아직 여기 서 있어.",
+   "note": "Merkst du was? = 뭐 눈치챈 거 없어?",
+   "tags": [],
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "auch",
+     "auch",
+     "아우흐"
+    ],
+    [
+     "Merkst",
+     "merken",
+     "메어켄"
+    ],
+    [
+     "stehen",
+     "stehen",
+     "슈테엔"
+    ],
+    [
+     "noch",
+     "noch",
+     "노흐"
+    ],
+    [
+     "hier",
+     "hier",
+     "히어"
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "es": "Jetzt ist er weg. Der nächste kommt in zwanzig Minuten. Gut so.",
+   "rd": "예츠트 이스트 에어 베크. 데어 네히스테 콤트 인 츠반치히 미누텐. 구트 조.",
+   "ko": "이제 갔네. 다음 버스는 이십 분 뒤야. 잘됐다.",
+   "note": "Gut so = 잘됐다",
+   "tags": [],
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "Jetzt",
+     "jetzt",
+     "예츠트"
+    ],
+    [
+     "weg",
+     "weg",
+     "베크"
+    ],
+    [
+     "nächste",
+     "nächst",
+     "네히스트"
+    ],
+    [
+     "kommt",
+     "kommen",
+     "코멘"
+    ],
+    [
+     "Minuten",
+     "Minute",
+     "미누테"
+    ],
+    [
+     "Gut",
+     "gut",
+     "구트"
+    ],
+    [
+     "so",
+     "so",
+     "조"
+    ]
+   ]
+  }
+ ]
+}

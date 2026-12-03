@@ -1,0 +1,495 @@
+{
+ "id": "l3_n12",
+ "region": "R3",
+ "island": "survival",
+ "kind": "long",
+ "title": "미뤄진 점심",
+ "emoji": "🗂️",
+ "scene": "관청 창구에서 전입 신고를 하려는데 서류가 하나 모자라다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Sachbearbeiterin"
+ },
+ "genders": {
+  "B": "female"
+ },
+ "register": "polite",
+ "twist": 11,
+ "twist_type": "emotion",
+ "flags": [],
+ "purpose": [
+  "survival"
+ ],
+ "domain": [
+  "survival"
+ ],
+ "expressions": [
+  "Ich möchte mich anmelden",
+  "Sie sind nicht schuld",
+  "Geht das auch?",
+  "Ach was",
+  "ich warte so lange"
+ ],
+ "expression_notes": [
+  {
+   "de": "Ich möchte mich anmelden",
+   "easy": "Ich will meinen neuen Wohnort melden",
+   "ko": "전입 신고를 하고 싶어요"
+  },
+  {
+   "de": "Sie sind nicht schuld",
+   "easy": "Das ist nicht Ihr Fehler",
+   "ko": "당신 잘못이 아니에요"
+  },
+  {
+   "de": "Geht das auch?",
+   "easy": "Ist das auch möglich?",
+   "ko": "그것도 되나요?"
+  },
+  {
+   "de": "Ach was",
+   "easy": "Nein, das ist kein Problem",
+   "ko": "아니에요, 괜찮아요"
+  },
+  {
+   "de": "ich warte so lange",
+   "easy": "Ich bleibe hier, bis Sie fertig sind",
+   "ko": "그동안 기다릴게요"
+  }
+ ],
+ "dictation": [
+  2,
+  11
+ ],
+ "level": "3 그래머2",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "es": "Der Nächste, bitte! Was kann ich für Sie tun?",
+   "rd": "데어 네히스테, 비테! 바스 칸 이히 퓌어 지 툰?",
+   "ko": "다음 분 오세요! 무슨 일로 오셨어요?",
+   "note": "",
+   "tags": [],
+   "emotion": "stiff",
+   "lemmas": [
+    [
+     "Nächste",
+     "nächst",
+     "네히스트"
+    ],
+    [
+     "tun",
+     "tun",
+     "툰"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "es": "Guten Tag. Ich möchte mich anmelden, ich bin neu in der Stadt.",
+   "rd": "구텐 탁. 이히 뫼히테 미히 안멜덴, 이히 빈 노이 인 데어 슈타트.",
+   "ko": "안녕하세요. 전입 신고를 하고 싶어요, 이 도시에 새로 왔거든요.",
+   "note": "Ich möchte mich anmelden = 전입 신고를 하고 싶어요",
+   "tags": [],
+   "emotion": "polite",
+   "lemmas": [
+    [
+     "Guten",
+     "gut",
+     "구트"
+    ],
+    [
+     "Tag",
+     "Tag",
+     "탁"
+    ],
+    [
+     "anmelden",
+     "anmelden",
+     "안멜덴"
+    ],
+    [
+     "neu",
+     "neu",
+     "노이"
+    ],
+    [
+     "Stadt",
+     "Stadt",
+     "슈타트"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "es": "Ausweis, Formular und die Bestätigung vom Vermieter, bitte.",
+   "rd": "아우스바이스, 포어무라어 운트 디 베스테티궁 폼 페어미터, 비테.",
+   "ko": "신분증, 신청서, 그리고 집주인 확인서 주세요.",
+   "note": "",
+   "tags": [],
+   "emotion": "stiff",
+   "lemmas": [
+    [
+     "Ausweis",
+     "Ausweis",
+     "아우스바이스"
+    ],
+    [
+     "Bestätigung",
+     "bestätigen",
+     "베슈테티겐"
+    ],
+    [
+     "Vermieter",
+     "Vermieter",
+     ""
+    ],
+    [
+     "bitte",
+     "bitte",
+     "비테"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "es": "Hier sind Ausweis und Formular. Welche Bestätigung meinen Sie?",
+   "rd": "히어 진트 아우스바이스 운트 포어무라어. 벨헤 베스테티궁 마이넨 지?",
+   "ko": "신분증이랑 신청서는 여기 있어요. 어떤 확인서 말씀이세요?",
+   "note": "",
+   "tags": [],
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "Hier",
+     "hier",
+     "히어"
+    ],
+    [
+     "Ausweis",
+     "Ausweis",
+     "아우스바이스"
+    ],
+    [
+     "Bestätigung",
+     "bestätigen",
+     "베슈테티겐"
+    ],
+    [
+     "meinen",
+     "meinen",
+     "마이넨"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "es": "Die vom Vermieter. Ohne die kann ich Sie tatsächlich nicht anmelden.",
+   "rd": "디 폼 페어미터. 오네 디 칸 이히 지 타트제힐리히 니히트 안멜덴.",
+   "ko": "집주인이 써 주는 거요. 그게 없으면 정말로 신고를 받아 드릴 수가 없어요.",
+   "note": "",
+   "tags": [],
+   "emotion": "stiff",
+   "lemmas": [
+    [
+     "Vermieter",
+     "Vermieter",
+     ""
+    ],
+    [
+     "tatsächlich",
+     "tatsächlich",
+     "타트제힐리히"
+    ],
+    [
+     "anmelden",
+     "anmelden",
+     "안멜덴"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "es": "Oh nein. Ich habe bereits drei Wochen auf diesen Termin gewartet.",
+   "rd": "오 나인. 이히 하베 베라이츠 드라이 보헨 아우프 디젠 테어민 게바어테트.",
+   "ko": "아, 이런. 이 예약을 벌써 삼 주나 기다렸는데요.",
+   "note": "",
+   "tags": [],
+   "emotion": "sad",
+   "lemmas": [
+    [
+     "bereits",
+     "bereits",
+     "베라이츠"
+    ],
+    [
+     "Wochen",
+     "Woche",
+     "보헤"
+    ],
+    [
+     "Termin",
+     "Termin",
+     "테어민"
+    ],
+    [
+     "gewartet",
+     "warten",
+     "바어텐"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "es": "Das ist eine blöde Situation, ich weiß. Sie sind nicht schuld.",
+   "rd": "다스 이스트 아이네 블뢰데 지투아치온, 이히 바이스. 지 진트 니히트 슐트.",
+   "ko": "곤란한 상황이죠, 알아요. 손님 잘못은 아니에요.",
+   "note": "Sie sind nicht schuld = 당신 잘못이 아니에요",
+   "tags": [],
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "blöde",
+     "blöd",
+     "블뢰트"
+    ],
+    [
+     "Situation",
+     "Situation",
+     "지투아치온"
+    ],
+    [
+     "weiß",
+     "wissen",
+     "비센"
+    ],
+    [
+     "schuld",
+     "Schuld",
+     "슐트"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "es": "Mein Vermieter könnte sie mir sofort per Mail schicken. Geht das auch?",
+   "rd": "마인 페어미터 쾬테 지 미어 조포어트 페어 메일 쉬켄. 게트 다스 아우흐?",
+   "ko": "집주인이 메일로 바로 보내 줄 수 있을 거예요. 그것도 되나요?",
+   "note": "Geht das auch? = 그것도 되나요?",
+   "tags": [],
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "Vermieter",
+     "Vermieter",
+     ""
+    ],
+    [
+     "sofort",
+     "sofort",
+     "조포어트"
+    ],
+    [
+     "Mail",
+     "Mai",
+     "마이"
+    ],
+    [
+     "schicken",
+     "schicken",
+     "쉬켄"
+    ],
+    [
+     "Geht",
+     "gehen",
+     "게엔"
+    ],
+    [
+     "auch",
+     "auch",
+     "아우흐"
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "es": "Eigentlich mache ich jetzt Mittagspause.",
+   "rd": "아이겐틀리히 마헤 이히 예츠트 미타크스파우제.",
+   "ko": "원래 저는 지금 점심시간인데요.",
+   "note": "",
+   "tags": [],
+   "emotion": "stiff",
+   "lemmas": [
+    [
+     "Eigentlich",
+     "eigentlich",
+     "아이겐틀리히"
+    ],
+    [
+     "mache",
+     "machen",
+     "마헨"
+    ],
+    [
+     "jetzt",
+     "jetzt",
+     "예츠트"
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "es": "Verstehe. Dann will ich Ihnen keinen Ärger machen.",
+   "rd": "페어스테. 단 빌 이히 이넨 카이넨 에어거 마헨.",
+   "ko": "알겠습니다. 그럼 폐를 끼치고 싶지 않아요.",
+   "note": "",
+   "tags": [],
+   "emotion": "sad",
+   "lemmas": [
+    [
+     "Verstehe",
+     "Verstehe",
+     "페어스테"
+    ],
+    [
+     "Dann",
+     "dann",
+     "단"
+    ],
+    [
+     "Ärger",
+     "Ärger",
+     "에어거"
+    ],
+    [
+     "machen",
+     "machen",
+     "마헨"
+    ]
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "es": "Ach was. Rufen Sie ihn an, ich warte so lange.",
+   "rd": "아흐 바스. 루펜 지 인 안, 이히 바어테 조 랑에.",
+   "ko": "아니에요. 전화해 보세요, 그동안 기다릴게요.",
+   "note": "Ach was = 아니에요, 괜찮아요 · ich warte so lange = 그동안 기다릴게요",
+   "tags": [],
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "Rufen",
+     "rufen",
+     "루펜"
+    ],
+    [
+     "warte",
+     "warten",
+     "바어텐"
+    ],
+    [
+     "so",
+     "so",
+     "조"
+    ],
+    [
+     "lange",
+     "lange",
+     "랑에"
+    ]
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "es": "Wirklich? Und Ihr Mittagessen?",
+   "rd": "비어클리히? 운트 이어 미타크에센?",
+   "ko": "정말요? 점심은 어떡하시고요?",
+   "note": "",
+   "tags": [],
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "Wirklich",
+     "wirklich",
+     "비어클리히"
+    ],
+    [
+     "Mittagessen",
+     "Mittagessen",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "es": "Der Fisch in der Kantine läuft mir nicht weg.",
+   "rd": "데어 피슈 인 데어 칸티네 로이프트 미어 니히트 베크.",
+   "ko": "구내식당 생선이 어디 도망가진 않아요.",
+   "note": "",
+   "tags": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "Fisch",
+     "Fisch",
+     "피슈"
+    ],
+    [
+     "Kantine",
+     "Kantine",
+     ""
+    ],
+    [
+     "läuft",
+     "laufen",
+     "라우펜"
+    ],
+    [
+     "weg",
+     "weg",
+     "베크"
+    ]
+   ]
+  },
+  {
+   "num": 14,
+   "speaker": "A",
+   "es": "Vielen Dank! Ich würde Ihnen am liebsten ein Mittagessen bestellen.",
+   "rd": "피렌 당크! 이히 뷔어데 이넨 암 리프스텐 아인 미타크에센 베슈텔렌.",
+   "ko": "정말 감사합니다! 마음 같아선 점심을 한 끼 시켜 드리고 싶어요.",
+   "note": "",
+   "tags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "liebsten",
+     "lieb",
+     "립"
+    ],
+    [
+     "Mittagessen",
+     "Mittagessen",
+     ""
+    ],
+    [
+     "bestellen",
+     "bestellen",
+     "베슈텔렌"
+    ]
+   ]
+  }
+ ]
+}

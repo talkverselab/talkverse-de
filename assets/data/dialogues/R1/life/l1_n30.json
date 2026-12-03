@@ -1,0 +1,313 @@
+{
+ "id": "l1_n30",
+ "region": "R1",
+ "island": "life",
+ "kind": "chat",
+ "title": "화분의 이름",
+ "emoji": "🪴",
+ "scene": "휴가를 떠나는 Felix 가 화분에 물을 부탁하는데, 화분마다 이름이 있다고 한다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Felix"
+ },
+ "genders": {
+  "B": "male"
+ },
+ "register": "casual",
+ "twist": 3,
+ "twist_type": "chaos",
+ "flags": [],
+ "purpose": [
+  "life",
+  "chat"
+ ],
+ "domain": [
+  "life"
+ ],
+ "expressions": [
+  "Kümmerst du dich um",
+  "Du machst Witze",
+  "Wie heißen sie denn?",
+  "Schönen Urlaub"
+ ],
+ "expression_notes": [
+  {
+   "de": "Kümmerst du dich um",
+   "easy": "Passt du bitte auf … auf",
+   "ko": "~ 좀 돌봐 줄래"
+  },
+  {
+   "de": "Du machst Witze",
+   "easy": "Das meinst du nicht ernst",
+   "ko": "농담이지"
+  },
+  {
+   "de": "Wie heißen sie denn?",
+   "easy": "Welche Namen haben sie?",
+   "ko": "이름이 뭔데?"
+  },
+  {
+   "de": "Schönen Urlaub",
+   "easy": "Ich wünsche dir gute freie Tage",
+   "ko": "휴가 잘 보내"
+  }
+ ],
+ "dictation": [
+  1,
+  4
+ ],
+ "level": "1 관사·격·활용 골격",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "es": "Morgen fahre ich weg. Kümmerst du dich um meine Pflanzen?",
+   "rd": "모르겐 파레 이히 베크. 퀴메어스트 두 디히 움 마이네 플란첸?",
+   "ko": "나 내일 떠나. 내 화분 좀 돌봐 줄래?",
+   "note": "Kümmerst du dich um = ~ 좀 돌봐 줄래",
+   "tags": [],
+   "emotion": "polite",
+   "lemmas": [
+    [
+     "Morgen",
+     "Morgen",
+     "모르겐"
+    ],
+    [
+     "fahre",
+     "fahren",
+     "파렌"
+    ],
+    [
+     "weg",
+     "weg",
+     "베크"
+    ],
+    [
+     "Kümmerst",
+     "kümmerst",
+     ""
+    ],
+    [
+     "Pflanzen",
+     "Pflanze",
+     "플란체"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "es": "Klar. Wie viel Wasser brauchen die Dinger?",
+   "rd": "클라어. 비 필 바서 브라우헨 디 딩어?",
+   "ko": "그럼. 그것들은 물이 얼마나 필요해?",
+   "note": "",
+   "tags": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "Klar",
+     "klar",
+     "클라어"
+    ],
+    [
+     "Wie",
+     "wie",
+     "비"
+    ],
+    [
+     "Wasser",
+     "Wasser",
+     "바서"
+    ],
+    [
+     "brauchen",
+     "brauchen",
+     "브라우헨"
+    ],
+    [
+     "Dinger",
+     "Ding",
+     "딩"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "es": "Dinger? Bitte! Die haben alle einen Namen.",
+   "rd": "딩어? 비테! 디 하벤 알레 아이넨 나멘.",
+   "ko": "그것들이라니? 좀! 다들 이름이 있거든.",
+   "note": "",
+   "tags": [],
+   "emotion": "tsukkomi",
+   "lemmas": [
+    [
+     "Dinger",
+     "Ding",
+     "딩"
+    ],
+    [
+     "haben",
+     "haben",
+     "하벤"
+    ],
+    [
+     "Namen",
+     "Name",
+     "나메"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "es": "Du machst Witze. Wie heißen sie denn?",
+   "rd": "두 마흐스트 비체. 비 하이센 지 덴?",
+   "ko": "농담이지. 이름이 뭔데?",
+   "note": "Du machst Witze = 농담이지 · Wie heißen sie denn? = 이름이 뭔데?",
+   "tags": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "machst",
+     "machen",
+     "마헨"
+    ],
+    [
+     "Witze",
+     "Witz",
+     "비츠"
+    ],
+    [
+     "Wie",
+     "wie",
+     "비"
+    ],
+    [
+     "heißen",
+     "heißen",
+     "하이센"
+    ],
+    [
+     "denn",
+     "denn",
+     "덴"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "es": "Der große Junge am Fenster heißt Bruno.",
+   "rd": "데어 그로세 융에 암 펜스터 하이스트 브루노.",
+   "ko": "창가의 큰 녀석은 브루노야.",
+   "note": "",
+   "tags": [],
+   "emotion": "stiff",
+   "lemmas": [
+    [
+     "große",
+     "groß",
+     "그로스"
+    ],
+    [
+     "Junge",
+     "Junge",
+     "융에"
+    ],
+    [
+     "Fenster",
+     "Fenster",
+     "펜스터"
+    ],
+    [
+     "heißt",
+     "heißen",
+     "하이센"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "es": "Und was trinkt Bruno so?",
+   "rd": "운트 바스 트린크트 브루노 조?",
+   "ko": "그래서 브루노는 뭘 마셔?",
+   "note": "",
+   "tags": [],
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "trinkt",
+     "trinken",
+     "트링켄"
+    ],
+    [
+     "so",
+     "so",
+     "조"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "es": "Ein Glas am Montag. Und sprich mit ihm!",
+   "rd": "아인 글라스 암 몬탁. 운트 슈프리히 미트 임!",
+   "ko": "월요일에 한 컵. 그리고 말도 걸어 줘!",
+   "note": "",
+   "tags": [],
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "Glas",
+     "Glas",
+     "글라스"
+    ],
+    [
+     "Montag",
+     "Montag",
+     "몬탁"
+    ],
+    [
+     "sprich",
+     "sprich",
+     "슈프리히"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "es": "Mit viel Liebe. Schönen Urlaub, Papa Felix!",
+   "rd": "미트 필 리베. 쇠넨 우얼라우프, 파파 페리크스!",
+   "ko": "사랑을 듬뿍 담아서. 휴가 잘 보내, 펠릭스 아빠!",
+   "note": "Schönen Urlaub = 휴가 잘 보내",
+   "tags": [],
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "Liebe",
+     "Liebe",
+     "리베"
+    ],
+    [
+     "Schönen",
+     "schön",
+     "쇤"
+    ],
+    [
+     "Urlaub",
+     "Urlaub",
+     "우얼라우프"
+    ],
+    [
+     "Papa",
+     "Papa",
+     "파파"
+    ]
+   ]
+  }
+ ]
+}

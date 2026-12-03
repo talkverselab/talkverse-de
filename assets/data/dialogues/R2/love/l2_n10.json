@@ -1,0 +1,419 @@
+{
+ "id": "l2_n10",
+ "region": "R2",
+ "island": "love",
+ "kind": "chat",
+ "title": "문 뒤의 선물",
+ "emoji": "🎂",
+ "scene": "생일 아침, Mia 가 문자를 보낸다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Mia"
+ },
+ "genders": {
+  "B": "female"
+ },
+ "register": "casual",
+ "twist": 6,
+ "twist_type": "reveal",
+ "flags": [
+  "romance"
+ ],
+ "purpose": [
+  "love",
+  "chat"
+ ],
+ "domain": [
+  "love"
+ ],
+ "expressions": [
+  "Schon gut",
+  "Schau mal!",
+  "Ich komme!",
+  "seit Langem"
+ ],
+ "expression_notes": [
+  {
+   "de": "Schon gut",
+   "easy": "Das ist kein Problem für mich",
+   "ko": "괜찮아"
+  },
+  {
+   "de": "Schau mal!",
+   "easy": "Sieh dir das bitte an!",
+   "ko": "봐 봐!"
+  },
+  {
+   "de": "Ich komme!",
+   "easy": "Ich bin gleich bei dir!",
+   "ko": "지금 가!"
+  },
+  {
+   "de": "seit Langem",
+   "easy": "seit einer langen Zeit",
+   "ko": "오랜만에"
+  }
+ ],
+ "dictation": [
+  4,
+  10
+ ],
+ "level": "2 챗 실전",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "es": "Guten Morgen, Geburtstagskind! Bist du schon wach?",
+   "rd": "구텐 모르겐, 게부어트스타크스킨트! 비스트 두 숀 바흐?",
+   "ko": "좋은 아침, 생일 주인공! 일어났어?",
+   "note": "",
+   "tags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "Guten",
+     "gut",
+     "구트"
+    ],
+    [
+     "Morgen",
+     "Morgen",
+     "모르겐"
+    ],
+    [
+     "Geburtstagskind",
+     "Geburtstagskind",
+     ""
+    ],
+    [
+     "schon",
+     "schon",
+     "숀"
+    ],
+    [
+     "wach",
+     "wach",
+     "바흐"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "es": "Kaum. Ich muss heute zwar nicht in die Firma, aber ich bin müde.",
+   "rd": "카움. 이히 무스 호이테 츠바 니히트 인 디 피어마, 아버 이히 빈 뮈데.",
+   "ko": "겨우. 오늘 회사는 안 가도 되는데 피곤해.",
+   "note": "",
+   "tags": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "Kaum",
+     "kaum",
+     "카움"
+    ],
+    [
+     "muss",
+     "muss",
+     "무스"
+    ],
+    [
+     "heute",
+     "heute",
+     "호이테"
+    ],
+    [
+     "zwar",
+     "zwar",
+     "츠바"
+    ],
+    [
+     "Firma",
+     "Firma",
+     "피어마"
+    ],
+    [
+     "müde",
+     "müde",
+     "뮈데"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "es": "Tut mir so leid, dass ich nicht bei dir sein kann.",
+   "rd": "투트 미어 조 라이트, 다스 이히 니히트 바이 디어 자인 칸.",
+   "ko": "옆에 못 있어 줘서 정말 미안해.",
+   "note": "",
+   "tags": [],
+   "emotion": "sad",
+   "lemmas": [
+    [
+     "Tut",
+     "tut",
+     "투트"
+    ],
+    [
+     "so",
+     "so",
+     "조"
+    ],
+    [
+     "leid",
+     "leid",
+     "라이트"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "es": "Schon gut. Du musst ja arbeiten. Ich bin trotzdem glücklich.",
+   "rd": "숀 구트. 두 무스트 야 아어바이텐. 이히 빈 트로츠뎀 글뤽리히.",
+   "ko": "괜찮아. 너 일해야 하잖아. 그래도 난 행복해.",
+   "note": "Schon gut = 괜찮아",
+   "tags": [],
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "Schon",
+     "schon",
+     "숀"
+    ],
+    [
+     "gut",
+     "gut",
+     "구트"
+    ],
+    [
+     "musst",
+     "musst",
+     "무스트"
+    ],
+    [
+     "ja",
+     "ja",
+     "야"
+    ],
+    [
+     "arbeiten",
+     "arbeiten",
+     "아어바이텐"
+    ],
+    [
+     "trotzdem",
+     "trotzdem",
+     "트로츠뎀"
+    ],
+    [
+     "glücklich",
+     "glücklich",
+     "글뤽리히"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "es": "Ich hab dir ein Bild geschickt. Schau mal!",
+   "rd": "이히 합 디어 아인 빌트 게시크트. 샤우 말!",
+   "ko": "사진 하나 보냈어. 봐 봐!",
+   "note": "Schau mal! = 봐 봐!",
+   "tags": [],
+   "emotion": "excited",
+   "lemmas": [
+    [
+     "Bild",
+     "Bild",
+     "빌트"
+    ],
+    [
+     "geschickt",
+     "schicken",
+     "쉬켄"
+    ],
+    [
+     "Schau",
+     "Schau",
+     "샤우"
+    ],
+    [
+     "mal",
+     "mal",
+     "말"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "es": "Das ist eine Tür. Moment, das ist ja meine Tür!",
+   "rd": "다스 이스트 아이네 튀어. 모멘트, 다스 이스트 야 마이네 튀어!",
+   "ko": "문이네. 잠깐, 이거 우리 집 문이잖아!",
+   "note": "",
+   "tags": [],
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "Tür",
+     "Tür",
+     "튀어"
+    ],
+    [
+     "Moment",
+     "Moment",
+     "모멘트"
+    ],
+    [
+     "ja",
+     "ja",
+     "야"
+    ],
+    [
+     "Tür",
+     "Tür",
+     "튀어"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "es": "Ziemlich gut erkannt. Und wer steht wohl hinter der Tür?",
+   "rd": "침리히 구트 에어칸트. 운트 베어 슈테트 볼 힌터 데어 튀어?",
+   "ko": "꽤 잘 알아봤네. 그럼 문 뒤에 누가 서 있을까?",
+   "note": "",
+   "tags": [],
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "Ziemlich",
+     "ziemlich",
+     "침리히"
+    ],
+    [
+     "gut",
+     "gut",
+     "구트"
+    ],
+    [
+     "erkannt",
+     "erkennen",
+     "에어켄넨"
+    ],
+    [
+     "steht",
+     "stehen",
+     "슈테엔"
+    ],
+    [
+     "wohl",
+     "wohl",
+     "볼"
+    ],
+    [
+     "Tür",
+     "Tür",
+     "튀어"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "es": "Nein! Du bist hier? Ich bin noch im Schlafanzug!",
+   "rd": "나인! 두 비스트 히어? 이히 빈 노흐 임 슐라프안추크!",
+   "ko": "말도 안 돼! 너 여기 왔어? 나 아직 잠옷인데!",
+   "note": "",
+   "tags": [],
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "hier",
+     "hier",
+     "히어"
+    ],
+    [
+     "noch",
+     "noch",
+     "노흐"
+    ],
+    [
+     "Schlafanzug",
+     "Schlafanzug",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "es": "Egal. Eine Dame mit Kuchen lässt man nicht warten.",
+   "rd": "에갈. 아이네 다메 미트 쿠헨 레스트 만 니히트 바어텐.",
+   "ko": "상관없어. 케이크 든 숙녀를 기다리게 하면 안 되지.",
+   "note": "",
+   "tags": [],
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "Egal",
+     "egal",
+     "에갈"
+    ],
+    [
+     "Dame",
+     "Dame",
+     "다메"
+    ],
+    [
+     "Kuchen",
+     "Kuchen",
+     "쿠헨"
+    ],
+    [
+     "lässt",
+     "lässt",
+     "레스트"
+    ],
+    [
+     "warten",
+     "warten",
+     "바어텐"
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "es": "Ich komme! Das ist der beste Morgen seit Langem.",
+   "rd": "이히 코메! 다스 이스트 데어 베스테 모르겐 자이트 랑엠.",
+   "ko": "지금 나가! 오랜만에 최고의 아침이야.",
+   "note": "Ich komme! = 지금 가! · seit Langem = 오랜만에",
+   "tags": [],
+   "emotion": "excited",
+   "lemmas": [
+    [
+     "komme",
+     "kommen",
+     "코멘"
+    ],
+    [
+     "beste",
+     "gut",
+     "구트"
+    ],
+    [
+     "Morgen",
+     "Morgen",
+     "모르겐"
+    ],
+    [
+     "Langem",
+     "lange",
+     "랑에"
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,414 @@
+{
+ "id": "l2_n02",
+ "region": "R2",
+ "island": "love",
+ "kind": "chat",
+ "title": "토요일 세 시",
+ "emoji": "🥨",
+ "scene": "언어교류 모임이 끝난 밤, 집에 잘 갔는지 Jonas 와 채팅한다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Jonas"
+ },
+ "genders": {
+  "B": "male"
+ },
+ "register": "casual",
+ "twist": 8,
+ "twist_type": "emotion",
+ "flags": [
+  "romance"
+ ],
+ "purpose": [
+  "love",
+  "chat"
+ ],
+ "domain": [
+  "love"
+ ],
+ "expressions": [
+  "Bin schon drin",
+  "deswegen frag ich",
+  "Echt jetzt?",
+  "Ich melde mich"
+ ],
+ "expression_notes": [
+  {
+   "de": "Bin schon drin",
+   "easy": "Ich bin schon zu Hause",
+   "ko": "벌써 들어왔어"
+  },
+  {
+   "de": "deswegen frag ich",
+   "easy": "darum möchte ich es wissen",
+   "ko": "그래서 물어보는 거야"
+  },
+  {
+   "de": "Echt jetzt?",
+   "easy": "Ist das wirklich wahr?",
+   "ko": "진짜?"
+  },
+  {
+   "de": "Ich melde mich",
+   "easy": "Ich schreibe dir oder rufe dich an",
+   "ko": "내가 연락할게"
+  }
+ ],
+ "dictation": [
+  3,
+  10
+ ],
+ "level": "2 챗 실전",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "es": "Hey Jonas, bist du gut nach Hause gekommen?",
+   "rd": "헤이 요나스, 비스트 두 구트 나흐 하우제 게코멘?",
+   "ko": "요나스, 집에 잘 들어갔어?",
+   "note": "",
+   "tags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "gut",
+     "gut",
+     "구트"
+    ],
+    [
+     "Hause",
+     "Haus",
+     "하우스"
+    ],
+    [
+     "gekommen",
+     "kommen",
+     "코멘"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "es": "Ja. Bin schon drin. Und du?",
+   "rd": "야. 빈 숀 드린. 운트 두?",
+   "ko": "응. 벌써 들어왔어. 너는?",
+   "note": "Bin schon drin = 벌써 들어왔어",
+   "tags": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "schon",
+     "schon",
+     "숀"
+    ],
+    [
+     "drin",
+     "drin",
+     "드린"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "es": "Ich auch. Du warst heute so still, deswegen frag ich.",
+   "rd": "이히 아우흐. 두 바어스트 호이테 조 슈틸, 데스베겐 프라크 이히.",
+   "ko": "나도. 오늘 네가 너무 조용해서 물어보는 거야.",
+   "note": "deswegen frag ich = 그래서 물어보는 거야",
+   "tags": [],
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "auch",
+     "auch",
+     "아우흐"
+    ],
+    [
+     "warst",
+     "warst",
+     "바어스트"
+    ],
+    [
+     "heute",
+     "heute",
+     "호이테"
+    ],
+    [
+     "so",
+     "so",
+     "조"
+    ],
+    [
+     "still",
+     "still",
+     "슈틸"
+    ],
+    [
+     "deswegen",
+     "deswegen",
+     "데스베겐"
+    ],
+    [
+     "frag",
+     "frag",
+     "프라크"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "es": "Mein Chef hat mich genervt. Aber der Abend war nett.",
+   "rd": "마인 셰프 하트 미히 게네어프트. 아버 데어 아벤트 바어 네트.",
+   "ko": "사장님 때문에 짜증 났었어. 그래도 저녁은 좋았어.",
+   "note": "",
+   "tags": [],
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "Chef",
+     "Chef",
+     "셰프"
+    ],
+    [
+     "genervt",
+     "nerven",
+     "네어펜"
+    ],
+    [
+     "Abend",
+     "Abend",
+     "아벤트"
+    ],
+    [
+     "nett",
+     "nett",
+     "네트"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "es": "Fand ich auch. Kommst du oft zu dem Treffen?",
+   "rd": "판트 이히 아우흐. 콤스트 두 오프트 추 뎀 트레펜?",
+   "ko": "나도 그랬어. 그 모임에 자주 와?",
+   "note": "",
+   "tags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "Fand",
+     "finden",
+     "핀덴"
+    ],
+    [
+     "auch",
+     "auch",
+     "아우흐"
+    ],
+    [
+     "Kommst",
+     "kommst",
+     "콤스트"
+    ],
+    [
+     "oft",
+     "oft",
+     "오프트"
+    ],
+    [
+     "Treffen",
+     "treffen",
+     "트레펜"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "es": "Nicht oft. Ich mag eigentlich keine Gruppen, sondern lieber ruhige Abende.",
+   "rd": "니히트 오프트. 이히 마크 아이겐틀리히 카이네 그루펜, 존던 리버 루이게 아벤데.",
+   "ko": "자주는 아니야. 난 원래 여럿이 모이는 것보다 조용한 저녁이 좋아.",
+   "note": "",
+   "tags": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "oft",
+     "oft",
+     "오프트"
+    ],
+    [
+     "eigentlich",
+     "eigentlich",
+     "아이겐틀리히"
+    ],
+    [
+     "Gruppen",
+     "Gruppe",
+     "그루페"
+    ],
+    [
+     "lieber",
+     "lieber",
+     "리버"
+    ],
+    [
+     "ruhige",
+     "ruhig",
+     "루이히"
+    ],
+    [
+     "Abende",
+     "Abend",
+     "아벤트"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "es": "Ach so. Dann war das heute zu viel für dich?",
+   "rd": "아흐 조. 단 바어 다스 호이테 추 필 퓌어 디히?",
+   "ko": "아, 그렇구나. 그럼 오늘은 너한테 좀 벅찼겠네?",
+   "note": "",
+   "tags": [],
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "so",
+     "so",
+     "조"
+    ],
+    [
+     "Dann",
+     "dann",
+     "단"
+    ],
+    [
+     "heute",
+     "heute",
+     "호이테"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "es": "Nein. Hast du Samstag Zeit? Ich kauf uns Brezeln.",
+   "rd": "나인. 하스트 두 잠스탁 차이트? 이히 카우프 운스 브레첼른.",
+   "ko": "아니. 토요일에 시간 있어? 내가 브레첼 살게.",
+   "note": "",
+   "tags": [],
+   "emotion": "shy",
+   "lemmas": [
+    [
+     "Samstag",
+     "Samstag",
+     "잠스탁"
+    ],
+    [
+     "Zeit",
+     "Zeit",
+     "차이트"
+    ],
+    [
+     "kauf",
+     "kaufen",
+     "카우펜"
+    ],
+    [
+     "Brezeln",
+     "Brezel",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "es": "Echt jetzt? Klar! Brezeln reichen mir völlig.",
+   "rd": "에히트 예츠트? 클라어! 브레첼른 라이헨 미어 푈리히.",
+   "ko": "진짜? 당연하지! 브레첼이면 충분해.",
+   "note": "Echt jetzt? = 진짜?",
+   "tags": [],
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "Echt",
+     "echt",
+     "에히트"
+    ],
+    [
+     "jetzt",
+     "jetzt",
+     "예츠트"
+    ],
+    [
+     "Klar",
+     "klar",
+     "클라어"
+    ],
+    [
+     "Brezeln",
+     "Brezel",
+     ""
+    ],
+    [
+     "reichen",
+     "reichen",
+     "라이헨"
+    ],
+    [
+     "völlig",
+     "völlig",
+     "푈리히"
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "es": "Gut. Um drei am Markt. Ich melde mich morgen noch mal.",
+   "rd": "구트. 움 드라이 암 마어크트. 이히 멜데 미히 모르겐 노흐 말.",
+   "ko": "좋아. 세 시에 시장에서. 내일 다시 연락할게.",
+   "note": "Ich melde mich = 내가 연락할게",
+   "tags": [],
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "Gut",
+     "gut",
+     "구트"
+    ],
+    [
+     "Markt",
+     "Markt",
+     "마어크트"
+    ],
+    [
+     "melde",
+     "melden",
+     "멜덴"
+    ],
+    [
+     "morgen",
+     "Morgen",
+     "모르겐"
+    ],
+    [
+     "noch",
+     "noch",
+     "노흐"
+    ],
+    [
+     "mal",
+     "mal",
+     "말"
+    ]
+   ]
+  }
+ ]
+}
