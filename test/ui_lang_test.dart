@@ -62,8 +62,8 @@ void main() {
     // 새 키가 있으면 그것이 먼저
     SharedPreferences.setMockInitialValues({'de_migrated_v1': true, 'de_app_lang': 'en', 'de_ui_lang': 'th'});
     await UiLang.init();
-    expect(UiLang.code, 'th'); // 태국어 묶음이 아직 없어도 고른 값은 남고 화면은 한국어로 나온다
-    expect(UiLang.tr('저장'), '저장');
+    expect(UiLang.code, 'th'); // 새 키가 옛 키보다 먼저 — 태국어 묶음으로 나온다
+    expect(UiLang.tr('저장'), isNot('저장'));
   });
 
   test('앱에 실린 번역 묶음 — 자리표가 원문과 같고 한글이 남지 않음, 독일어 묶음은 없음', () {
