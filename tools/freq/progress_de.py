@@ -75,6 +75,8 @@ def toks(text, names=()):
 
 EP = []
 for f in sorted(glob.glob(str(ROOT / 'assets/data/dialogues/R*/*/*.json'))):
+    if re.match(r'l[123]_n\d+\.json$', Path(f).name):
+        continue   # 새 회화는 아래 NEW 에서 센다(앱에 넣은 뒤 두 번 세지 않게)
     d = json.load(open(f, encoding='utf-8'))
     names = {x.lower() for s in d['speakers'].values() for x in re.findall(r'[A-Za-zÄÖÜäöüß]+', s)} - {'frau', 'herr'}
     T = [w for t in d['turns'] for w in toks(t['es'], names)]
@@ -149,7 +151,7 @@ now = datetime.datetime.now().strftime('%Y년 %-m월 %-d일 %H:%M')
 out = ['<!DOCTYPE html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">', open(ROOT / 'tools/freq/progress_head.html', encoding='utf-8').read(), '</head><body><main>']
 out.append(f'<header><h1>독일어 절벽구간과 진행률</h1><p class="mut">{now} 기준입니다. ' + (f'확정한 절벽구간 다섯 단계({rng}, 원형 단위)로 회화와 낱말이 어디까지 됐는지 정리했고, 아래쪽에 구간을 끊은 방법과 그래프, 낱말 목록을 붙였습니다. ' + f'{n(END)}위 다음은 학습범위에서 제외합니다. ' + f'회화는 {len(EP)}편입니다.' if CONFIRMED else f'절벽구간은 아직 {state}입니다. 위쪽 두 표는 상위 {n(DENOM)} 원형을 분모로, 베트남어에서 확정한 끊는 법으로 낸 다섯 단계({rng}, 원형 단위)로 채웠습니다. 다른 안은 아래 「고를 안」 표에 있습니다. 회화는 {len(EP)}편입니다.') + '</p></header>')
 # 맨 위 두 줄(12-03 uk 전달 사용자 지시) — 빌드가 끝나면 BUILD 를 (번호, 설치 주소)로 바꾸고 다시 올린다.
-BUILD = None
+BUILD = (39, 'https://apps.talkverse.uk/8itFp/956')
 _nw = len(list((ROOT / 'data/drafts/dialogue/final').glob('l[123]_n*.json'))); _goal = sum(GOAL[l][2] for l in ('L1', 'L2', 'L3'))
 out.append('<section><p style="font-size:17px;margin:0"><b>회화:</b> ' + (f'다 씀 {_nw}편' if _nw >= _goal else f'쓰는 중 {_nw}/{_goal}') + '</p>'
            '<p style="font-size:17px;margin:8px 0 0"><b>빌드:</b> ' + (f'{BUILD[0]} 끝 (<a href="{BUILD[1]}">{BUILD[1]}</a>)' if BUILD else '아직') + '</p></section>')
@@ -179,10 +181,10 @@ rrows = f'<tr><th><span class="dot c0"></span>L0</th><td>문장 {l0n}개</td><td
 dcg = collections.Counter()
 for p in (DD / 'final').glob('l[123]_n*.json'):
     dcg['L' + p.name[1]] += any(t.get('src') != 'base' for t in json.load(open(p, encoding='utf-8'))['turns'])
-rrows += ''.join(f'<tr><th><span class="dot {col[l]}"></span>{l}</th><td class="m">{meter(dfin[l], GOAL[l][2], col[l])}</td><td>{dcg[l]}</td><td>0</td></tr>' for l in ('L1', 'L2', 'L3'))
+rrows += ''.join(f'<tr><th><span class="dot {col[l]}"></span>{l}</th><td class="m">{meter(dfin[l], GOAL[l][2], col[l])}</td><td>{dcg[l]}</td><td>{dfin[l]}</td></tr>' for l in ('L1', 'L2', 'L3'))
 out.append('<section><h2>새 회화 확정 진행</h2><div class="tw"><table><thead><tr><th>레벨</th><th style="text-align:left">밑글 확정 / 목표</th><th>그중 바꿔쓰기 모델을 거친 편</th><th>앱에 넣은 편</th></tr></thead><tbody>'
            + rrows + '</tbody></table></div>'
-           f'<p class="mut" style="margin-top:10px">새 회화는 밑글을 쓰고 한 번 더 읽어 어색한 줄만 고친 뒤 그대로 본문으로 확정합니다(12월 3일부터 바꿔쓰기 모델은 쓰지 않음). {sum(dfin.values())}편을 모두 확정했고, 그중 {sum(dcg.values())}편은 그 전에 바꿔쓰기 모델을 거친 편입니다. 아직 앱에는 넣지 않았습니다.</p></section>')
+           f'<p class="mut" style="margin-top:10px">새 회화는 밑글을 쓰고 한 번 더 읽어 어색한 줄만 고친 뒤 그대로 본문으로 확정합니다(12월 3일부터 바꿔쓰기 모델은 쓰지 않음). {sum(dfin.values())}편을 모두 확정했고, 그중 {sum(dcg.values())}편은 그 전에 바꿔쓰기 모델을 거친 편입니다. 모두 앱에 넣었습니다(빌드 39).</p></section>')
 
 def _art():
     """서버의 낱말 그림·장면 컷 목록에서 수를 센다. 못 받으면 지난번에 센 값을 쓴다."""
@@ -243,10 +245,8 @@ out.append('<h1 style="margin-top:14px">앱 현황</h1><section><h2>무료 범�
            + f'<p class="mut" style="margin-top:10px">낱말 그림은 서버 목록 {n(ART["all"])}장을 낱말 이름으로 맞춰 셌습니다. 회화 장면 컷은 {sum(_ep.values())}편 가운데 {ART["scene_ep"]}편({ART["scene_cut"]}장)에 있습니다. L0 문장 그림은 아직 없습니다(사용자가 시작을 말할 때까지 그리지 않음). 낱말 그림 작업은 멈춰 있습니다.</p>'
            + H('마지막 빌드와 정할 것')
            + T('<th>무엇</th><th style="text-align:left">상태</th>',
-               '<tr><th>안드로이드</th><td class="tx">빌드 31 (11월 23일)</td></tr>'
-               '<tr><th>iOS</th><td class="tx">시험 배포 2611231205 (11월 23일)</td></tr>'
-               '<tr><th>그 뒤 고쳤지만 빌드가 안 된 것</th><td class="tx">L0 자주 쓰는 문장 · L0~L4 구간과 새 낱말 목록 · 새 무료 범위와 편 잠금 · 화면 언어 고르기 · 문장 말하기 건너뛰기 · 학습자 기본 이름</td></tr>'
-               '<tr><th>빌드를 미룬 까닭</th><td class="tx">개발 기계 디스크 여유가 30GB에 못 미침. 넘으면 안드로이드와 iOS를 함께 올림</td></tr>')
+               '<tr><th>안드로이드</th><td class="tx">빌드 39 (12월 3일) — 새 회화 110편, L0~L4 구간, 새 무료 범위, 화면 언어 20개가 들어감</td></tr>'
+               '<tr><th>iOS</th><td class="tx">시험 배포 올리는 중 (그 전 판은 11월 23일)</td></tr>')
            + '<p style="margin-top:10px"><b>사용자가 정할 것</b></p><ul style="margin:6px 0 0 18px">'
              '<li>L3 낱말이 회화에 나온 정도가 목표(95%)에 많이 못 미칩니다. L3 보충 회화를 더 쓸지.</li>'
              '<li>L4 회화를 다섯 주제로 나누는 방법.</li>'
