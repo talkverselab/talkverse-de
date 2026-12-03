@@ -1,6 +1,8 @@
+import 'dart:convert';
+import 'dart:io';
+
 import 'package:flutter_test/flutter_test.dart';
 import 'package:german_universe/core/cliff.dart';
-import 'package:german_universe/core/l10n_dict.dart';
 
 void main() {
   test('절벽 구간 내부 키 R1~R6 → 화면 L0·L0·L1·L2·L3·L4(L0A·L0B 는 쓰지 않음), 다른 키는 그대로', () {
@@ -28,9 +30,13 @@ void main() {
   });
   test('화면 글에 내부 키(R1~R6)·옛 이름(L0A·L0B)이 남지 않음 — 한·일·중 글자 옆도', () {
     final old = RegExp(r'(?<![A-Za-z0-9])(R[1-6]|L0A|L0B)(?![0-9A-Za-z])');
-    for (final d in [kDictEn, kDictJa, kDictZh]) {
+    // 화면 문구 번역 묶음(옛 사전 kDictEn·kDictJa 를 옮긴 것 + 새 번역) 전부
+    final files = Directory('assets/data/i18n').listSync().whereType<File>().where((f) => f.path.endsWith('.json')).toList();
+    expect(files, isNotEmpty);
+    for (final f in files) {
+      final d = (json.decode(f.readAsStringSync()) as Map<String, dynamic>)['s'] as Map<String, dynamic>;
       for (final e in d.entries) {
-        expect(old.hasMatch(e.key) || old.hasMatch(e.value), isFalse, reason: e.value);
+        expect(old.hasMatch(e.key) || old.hasMatch('${e.value}'), isFalse, reason: '${f.path} ${e.value}');
       }
     }
   });

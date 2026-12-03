@@ -1,7 +1,8 @@
 import 'dart:convert';
 
 import '../services/usage.dart';
-import 'package:flutter/material.dart';
+import 'package:flutter/material.dart' hide Text;
+import '../core/tr_text.dart';
 
 import '../core/theme.dart';
 import '../services/script_sync.dart';

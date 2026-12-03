@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """원고를 서버에 올려 깔린 앱이 심사·새 빌드 없이 받게 한다(사용자 지시 2026-11-17). 규격 = docs/CONTENT_SYNC.md §6.
 
-대상: 회화 편 `assets/data/dialogues/R0~R5/**.json` .
+대상: 회화 편 `assets/data/dialogues/R0~R5/**.json` · 문법 · 화면 문구 번역 묶음 `assets/data/i18n/<코드>.json`(tools/i18n/pack_ui.py 가 만든다).
 앱 안 기준표 `assets/data/script_rev.json`(rev·파일별 sha1 앞 12자리)과 지금 파일을 견주어 바뀐 것만 올린다.
 
   python3 tools/script_publish.py             # 무엇이 바뀌었는지만 본다(아무것도 안 올림)
@@ -29,7 +29,7 @@ PREFIX = 'script/de'
 
 
 def current():
-    paths = sorted(glob.glob(str(DATA / 'dialogues/R[0-5]/*/*.json'))) + [str(DATA / 'grammar/sense_course.json')] + sorted(glob.glob(str(DATA / 'grammar/lesson*.json')))  # 문법 스텝 1~10(2026-11-23)
+    paths = sorted(glob.glob(str(DATA / 'dialogues/R[0-5]/*/*.json'))) + [str(DATA / 'grammar/sense_course.json')] + sorted(glob.glob(str(DATA / 'grammar/lesson*.json'))) + sorted(glob.glob(str(DATA / 'i18n/*.json')))  # 문법 스텝 1~10(2026-11-23)
     out = {}
     for p in paths:
         b = Path(p).read_bytes()

@@ -39,7 +39,8 @@ void main() {
     appDb = AppDatabase();
     await SeedLoader(appDb).seedIfNeeded();
     await KoReadingPrefs.load();
-    await AppLangPrefs.load();
+    await UiLang.init();
+    UiLang.chosen = true; // 화면 언어 고르기 화면은 건너뛴다
     await LearnerPrefs.load();
     await AchievementService.instance.load();
     await t.pumpWidget(const GermanUniverseApp());

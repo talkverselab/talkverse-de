@@ -11,6 +11,7 @@ import 'data/entitlement.dart';
 import 'data/purchase.dart';
 import 'screens/main_screen.dart';
 import 'screens/sync_screen.dart';
+import 'screens/ui_lang_select_screen.dart';
 import 'services/achievement_service.dart';
 import 'services/content_sync.dart';
 import 'services/ko_reading.dart';
@@ -39,7 +40,6 @@ Future<void> embedInit({bool standalone = false}) async {
   appDb = AppDatabase();
   await SeedLoader(appDb).seedIfNeeded();
   await KoReadingPrefs.load();
-  await AppLangPrefs.load();
   await LearnerPrefs.load();
   await AchievementService.instance.load();
   // Talkverse ID(로그인 선택) + 평생 이용권 — 2026-11-02, 한자 앱과 같은 공용 클라이언트
@@ -62,6 +62,7 @@ Future<void> embedInit({bool standalone = false}) async {
   try {
     await ScriptSync.instance.refresh().timeout(ScriptSync.startupWait);
   } catch (_) {}
+  await UiLang.init(); // 화면 언어(설명 언어) — 번역 묶음은 서버 원고로도 받으므로 원고 확인 뒤에 읽는다
   // 그림(장면 컷·단어 그림) 기기 내려받기: 버전이 다르면 로딩 화면에서 받고 시작(사용자 지시 2026-11-04)
   final v = WidgetsBinding.instance.platformDispatcher.views.first;
   final wide = v.physicalSize.shortestSide / v.devicePixelRatio >= 600;
@@ -83,10 +84,10 @@ class GermanUniverseApp extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     // 표시 언어가 바뀌면 key 가 바뀌어 앱 전체가 새로 그려진다 (홈으로 돌아감).
-    return ValueListenableBuilder<AppLang>(
-      valueListenable: AppLangPrefs.lang,
+    return ValueListenableBuilder<String>(
+      valueListenable: UiLang.notifier,
       builder: (context, lang, _) => MaterialApp(
-        key: ValueKey(lang),
+        key: ValueKey('app-$lang'),
         title: tr('독일어유니버스'),
         debugShowCheckedModeBanner: false,
         theme: AppTheme.light(),
@@ -101,8 +102,23 @@ class GermanUniverseApp extends StatelessWidget {
             child: child ?? const SizedBox.shrink(),
           );
         },
-        home: syncFirst ? const SyncScreen(next: MainScreen()) : const MainScreen(),
+        // 처음이면 화면 언어부터 고른다(43개국 출시, 2026-12-03) — 그 뒤에 내려받기 화면·홈
+        home: _LangGate(child: syncFirst ? const SyncScreen(next: MainScreen()) : const MainScreen()),
       ),
     );
   }
+}
+
+/// 화면 언어를 아직 고르지 않았으면 고르기 화면을 먼저 보인다. 고른 뒤에는 프로필 · 설정에서 바꾼다.
+class _LangGate extends StatefulWidget {
+  final Widget child;
+  const _LangGate({required this.child});
+  @override
+  State<_LangGate> createState() => _LangGateState();
+}
+
+class _LangGateState extends State<_LangGate> {
+  @override
+  Widget build(BuildContext context) =>
+      UiLang.chosen ? widget.child : UiLangSelectScreen(onDone: () => mounted ? setState(() {}) : null);
 }
