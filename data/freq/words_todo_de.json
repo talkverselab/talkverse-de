@@ -1,0 +1,5988 @@
+{
+"L1": [
+{
+"w": "unser",
+"rank": 93,
+"ko": "우리의"
+},
+{
+"w": "denken",
+"rank": 96,
+"ko": "생각하다"
+},
+{
+"w": "finden",
+"rank": 101,
+"ko": "찾다"
+},
+{
+"w": "heute",
+"rank": 103,
+"ko": "오늘"
+},
+{
+"w": "weil",
+"rank": 104,
+"ko": "~때문에"
+},
+{
+"w": "anderer",
+"rank": 105,
+"ko": ""
+},
+{
+"w": "mussen",
+"rank": 107,
+"ko": ""
+},
+{
+"w": "über",
+"rank": 108,
+"ko": "~위에"
+},
+{
+"w": "etwas",
+"rank": 110,
+"ko": "무언가"
+},
+{
+"w": "euch",
+"rank": 111,
+"ko": ""
+},
+{
+"w": "lassen",
+"rank": 112,
+"ko": "~하게 하다"
+},
+{
+"w": "Kind",
+"rank": 114,
+"ko": "아이"
+},
+{
+"w": "Jahr",
+"rank": 115,
+"ko": "해/년"
+},
+{
+"w": "stehen",
+"rank": 119,
+"ko": "서다"
+},
+{
+"w": "brauchen",
+"rank": 120,
+"ko": "필요하다"
+},
+{
+"w": "Vater",
+"rank": 124,
+"ko": "아버지"
+},
+{
+"w": "gar",
+"rank": 125,
+"ko": "전혀"
+},
+{
+"w": "aller",
+"rank": 126,
+"ko": ""
+},
+{
+"w": "jeder",
+"rank": 129,
+"ko": "각각의"
+},
+{
+"w": "damit",
+"rank": 130,
+"ko": "그것으로"
+},
+{
+"w": "dürfen",
+"rank": 132,
+"ko": "~해도 된다"
+},
+{
+"w": "nehmen",
+"rank": 137,
+"ko": "잡다/가지다"
+},
+{
+"w": "bleiben",
+"rank": 138,
+"ko": "머무르다"
+},
+{
+"w": "zwei",
+"rank": 140,
+"ko": ""
+},
+{
+"w": "Mutter",
+"rank": 141,
+"ko": "어머니"
+},
+{
+"w": "richtig",
+"rank": 142,
+"ko": "옳은"
+},
+{
+"w": "ab",
+"rank": 144,
+"ko": "~부터"
+},
+{
+"w": "weg",
+"rank": 146,
+"ko": "떠나서"
+},
+{
+"w": "sprechen",
+"rank": 147,
+"ko": "말하다"
+},
+{
+"w": "erst",
+"rank": 149,
+"ko": "먼저/겨우"
+},
+{
+"w": "neu",
+"rank": 151,
+"ko": "새로운"
+},
+{
+"w": "Geld",
+"rank": 152,
+"ko": "돈"
+},
+{
+"w": "beide",
+"rank": 153,
+"ko": "둘 다"
+},
+{
+"w": "passieren",
+"rank": 155,
+"ko": "일어나다"
+},
+{
+"w": "fahren",
+"rank": 156,
+"ko": "(차를) 타다"
+},
+{
+"w": "groß",
+"rank": 159,
+"ko": "큰"
+},
+{
+"w": "bringen",
+"rank": 160,
+"ko": "가져오다"
+},
+{
+"w": "Leben",
+"rank": 161,
+"ko": "살다"
+},
+{
+"w": "klein",
+"rank": 163,
+"ko": "작은"
+},
+{
+"w": "ob",
+"rank": 164,
+"ko": "~인지"
+},
+{
+"w": "verstehen",
+"rank": 166,
+"ko": "이해하다"
+},
+{
+"w": "warten",
+"rank": 170,
+"ko": "기다리다"
+},
+{
+"w": "wegen",
+"rank": 171,
+"ko": "~때문에"
+},
+{
+"w": "wieso",
+"rank": 172,
+"ko": "왜"
+},
+{
+"w": "alt",
+"rank": 173,
+"ko": "늙은/오래된"
+},
+{
+"w": "weiter",
+"rank": 175,
+"ko": "계속"
+},
+{
+"w": "hören",
+"rank": 178,
+"ko": "듣다"
+},
+{
+"w": "schnell",
+"rank": 179,
+"ko": "빠른"
+},
+{
+"w": "durch",
+"rank": 180,
+"ko": "~을 통해"
+},
+{
+"w": "lachen",
+"rank": 181,
+"ko": "웃다"
+},
+{
+"w": "Gott",
+"rank": 182,
+"ko": "신"
+},
+{
+"w": "jemand",
+"rank": 184,
+"ko": "누군가"
+},
+{
+"w": "Mensch",
+"rank": 185,
+"ko": "사람"
+},
+{
+"w": "eigentlich",
+"rank": 186,
+"ko": "사실은"
+},
+{
+"w": "sonst",
+"rank": 187,
+"ko": "그렇지 않으면"
+},
+{
+"w": "vieler",
+"rank": 188,
+"ko": ""
+},
+{
+"w": "gerade",
+"rank": 190,
+"ko": "지금 막"
+},
+{
+"w": "seit",
+"rank": 191,
+"ko": "~이래로"
+},
+{
+"w": "Mama",
+"rank": 195,
+"ko": "엄마"
+},
+{
+"w": "letzter",
+"rank": 196,
+"ko": ""
+},
+{
+"w": "gehören",
+"rank": 198,
+"ko": "~의 것이다"
+},
+{
+"w": "morgen",
+"rank": 199,
+"ko": "내일"
+},
+{
+"w": "raus",
+"rank": 200,
+"ko": "밖으로"
+},
+{
+"w": "wohl",
+"rank": 201,
+"ko": "아마"
+},
+{
+"w": "fragen",
+"rank": 202,
+"ko": "묻다"
+},
+{
+"w": "zurück",
+"rank": 204,
+"ko": "뒤로"
+},
+{
+"w": "lange",
+"rank": 205,
+"ko": "오래"
+},
+{
+"w": "möchten",
+"rank": 207,
+"ko": "~하고 싶다"
+},
+{
+"w": "laufen",
+"rank": 209,
+"ko": "달리다/걷다"
+},
+{
+"w": "Leute",
+"rank": 210,
+"ko": "사람들"
+},
+{
+"w": "dafür",
+"rank": 211,
+"ko": "그것을 위해"
+},
+{
+"w": "kurz",
+"rank": 212,
+"ko": "짧은"
+},
+{
+"w": "okay",
+"rank": 213,
+"ko": "오케이 · 알았어"
+},
+{
+"w": "halten",
+"rank": 214,
+"ko": "잡다/멈추다"
+},
+{
+"w": "zusammen",
+"rank": 216,
+"ko": "함께"
+},
+{
+"w": "lang",
+"rank": 217,
+"ko": "긴"
+},
+{
+"w": "arbeiten",
+"rank": 218,
+"ko": "일하다"
+},
+{
+"w": "Papa",
+"rank": 219,
+"ko": "아빠"
+},
+{
+"w": "hin",
+"rank": 220,
+"ko": "저쪽으로"
+},
+{
+"w": "erzählen",
+"rank": 221,
+"ko": "이야기하다"
+},
+{
+"w": "Sache",
+"rank": 222,
+"ko": "일/물건"
+},
+{
+"w": "wann",
+"rank": 223,
+"ko": "언제"
+},
+{
+"w": "bekommen",
+"rank": 224,
+"ko": "받다"
+},
+{
+"w": "einmal",
+"rank": 225,
+"ko": "한 번"
+},
+{
+"w": "unter",
+"rank": 228,
+"ko": "~아래에"
+},
+{
+"w": "suchen",
+"rank": 229,
+"ko": "찾다"
+},
+{
+"w": "erster",
+"rank": 230,
+"ko": ""
+},
+{
+"w": "gestern",
+"rank": 231,
+"ko": "어제"
+},
+{
+"w": "gegen",
+"rank": 232,
+"ko": "~에 맞서"
+},
+{
+"w": "drei",
+"rank": 233,
+"ko": ""
+},
+{
+"w": "davon",
+"rank": 235,
+"ko": "그것에 대해"
+},
+{
+"w": "Mhm",
+"rank": 238,
+"ko": ""
+},
+{
+"w": "paar",
+"rank": 239,
+"ko": "몇몇"
+},
+{
+"w": "rein",
+"rank": 240,
+"ko": "안으로"
+},
+{
+"w": "früh",
+"rank": 242,
+"ko": "이른"
+},
+{
+"w": "gern",
+"rank": 243,
+"ko": "기꺼이"
+},
+{
+"w": "Handy",
+"rank": 244,
+"ko": "휴대폰"
+},
+{
+"w": "allein",
+"rank": 245,
+"ko": "혼자"
+},
+{
+"w": "Fall",
+"rank": 246,
+"ko": "경우/사건"
+},
+{
+"w": "selbst",
+"rank": 247,
+"ko": "스스로"
+},
+{
+"w": "Woche",
+"rank": 248,
+"ko": "주"
+},
+{
+"w": "gerne",
+"rank": 249,
+"ko": ""
+},
+{
+"w": "Frage",
+"rank": 251,
+"ko": "질문"
+},
+{
+"w": "Tür",
+"rank": 252,
+"ko": "문"
+},
+{
+"w": "Angst",
+"rank": 253,
+"ko": "두려움"
+},
+{
+"w": "Sohn",
+"rank": 254,
+"ko": "아들"
+},
+{
+"w": "leben",
+"rank": 255,
+"ko": "살다"
+},
+{
+"w": "Polizei",
+"rank": 257,
+"ko": "경찰"
+},
+{
+"w": "Uhr",
+"rank": 258,
+"ko": "시계/시"
+},
+{
+"w": "spielen",
+"rank": 259,
+"ko": "놀다"
+},
+{
+"w": "Tochter",
+"rank": 260,
+"ko": "딸"
+},
+{
+"w": "Kollege",
+"rank": 261,
+"ko": "동료"
+},
+{
+"w": "schlecht",
+"rank": 262,
+"ko": "나쁜"
+},
+{
+"w": "kriegen",
+"rank": 264,
+"ko": "얻다"
+},
+{
+"w": "Name",
+"rank": 265,
+"ko": "이름"
+},
+{
+"w": "niemand",
+"rank": 266,
+"ko": "아무도"
+},
+{
+"w": "Mal",
+"rank": 268,
+"ko": "한번"
+},
+{
+"w": "ruhig",
+"rank": 269,
+"ko": "조용한"
+},
+{
+"w": "laut",
+"rank": 270,
+"ko": "시끄러운"
+},
+{
+"w": "sofort",
+"rank": 271,
+"ko": "즉시"
+},
+{
+"w": "Familie",
+"rank": 272,
+"ko": "가족"
+},
+{
+"w": "holen",
+"rank": 273,
+"ko": "가져오다"
+},
+{
+"w": "Arbeit",
+"rank": 274,
+"ko": "일"
+},
+{
+"w": "tot",
+"rank": 275,
+"ko": "죽은"
+},
+{
+"w": "schaffen",
+"rank": 276,
+"ko": "해내다"
+},
+{
+"w": "fallen",
+"rank": 277,
+"ko": "떨어지다"
+},
+{
+"w": "Weg",
+"rank": 278,
+"ko": "떠나서"
+},
+{
+"w": "wussen",
+"rank": 279,
+"ko": ""
+},
+{
+"w": "Auto",
+"rank": 280,
+"ko": "자동차"
+},
+{
+"w": "weit",
+"rank": 281,
+"ko": "먼"
+},
+{
+"w": "Scheiße",
+"rank": 282,
+"ko": ""
+},
+{
+"w": "Hand",
+"rank": 284,
+"ko": "손"
+},
+{
+"w": "toll",
+"rank": 285,
+"ko": "멋진"
+},
+{
+"w": "Nee",
+"rank": 286,
+"ko": "아니"
+},
+{
+"w": "lieb",
+"rank": 287,
+"ko": "사랑스러운"
+},
+{
+"w": "rufen",
+"rank": 288,
+"ko": "부르다"
+},
+{
+"w": "dort",
+"rank": 289,
+"ko": "저기"
+},
+{
+"w": "hoch",
+"rank": 292,
+"ko": "높은"
+},
+{
+"w": "dazu",
+"rank": 293,
+"ko": "거기에"
+},
+{
+"w": "Stunde",
+"rank": 294,
+"ko": "시간"
+},
+{
+"w": "schauen",
+"rank": 296,
+"ko": "보다"
+},
+{
+"w": "wichtig",
+"rank": 297,
+"ko": "중요한"
+},
+{
+"w": "vergessen",
+"rank": 298,
+"ko": "잊다"
+},
+{
+"w": "schwer",
+"rank": 299,
+"ko": "무거운/어려운"
+},
+{
+"w": "sterben",
+"rank": 300,
+"ko": "죽다"
+},
+{
+"w": "endlich",
+"rank": 306,
+"ko": "마침내"
+},
+{
+"w": "nun",
+"rank": 307,
+"ko": "이제"
+},
+{
+"w": "treffen",
+"rank": 308,
+"ko": "만나다"
+},
+{
+"w": "fertig",
+"rank": 309,
+"ko": "끝난/준비된"
+},
+{
+"w": "Welt",
+"rank": 310,
+"ko": ""
+},
+{
+"w": "Bitte",
+"rank": 311,
+"ko": "제발"
+},
+{
+"w": "eben",
+"rank": 312,
+"ko": "방금"
+},
+{
+"w": "zeigen",
+"rank": 313,
+"ko": "보여주다"
+},
+{
+"w": "verlieren",
+"rank": 314,
+"ko": "잃다"
+},
+{
+"w": "sitzen",
+"rank": 315,
+"ko": "앉아 있다"
+},
+{
+"w": "Schwester",
+"rank": 316,
+"ko": "자매/누나"
+},
+{
+"w": "versuchen",
+"rank": 317,
+"ko": "시도하다"
+},
+{
+"w": "nix",
+"rank": 319,
+"ko": ""
+},
+{
+"w": "setzen",
+"rank": 321,
+"ko": "앉히다/놓다"
+},
+{
+"w": "überhaupt",
+"rank": 323,
+"ko": "도대체"
+},
+{
+"w": "stellen",
+"rank": 324,
+"ko": "세우다/놓다"
+},
+{
+"w": "Bruder",
+"rank": 326,
+"ko": "형제"
+},
+{
+"w": "bald",
+"rank": 327,
+"ko": "곧"
+},
+{
+"w": "anders",
+"rank": 328,
+"ko": "다르게"
+},
+{
+"w": "nächster",
+"rank": 331,
+"ko": ""
+},
+{
+"w": "schlafen",
+"rank": 334,
+"ko": "자다"
+},
+{
+"w": "damals",
+"rank": 335,
+"ko": "그때"
+},
+{
+"w": "fast",
+"rank": 336,
+"ko": "거의"
+},
+{
+"w": "jung",
+"rank": 337,
+"ko": "젊은"
+},
+{
+"w": "spannend",
+"rank": 338,
+"ko": "흥미진진한"
+},
+{
+"w": "Hilfe",
+"rank": 339,
+"ko": "도움"
+},
+{
+"w": "passen",
+"rank": 340,
+"ko": "맞다"
+},
+{
+"w": "schreiben",
+"rank": 341,
+"ko": "쓰다"
+},
+{
+"w": "Mädchen",
+"rank": 342,
+"ko": "소녀"
+},
+{
+"w": "Junge",
+"rank": 343,
+"ko": "소년"
+},
+{
+"w": "kümmern",
+"rank": 345,
+"ko": "돌보다"
+},
+{
+"w": "Liebe",
+"rank": 346,
+"ko": "사랑"
+},
+{
+"w": "trinken",
+"rank": 347,
+"ko": "마시다"
+},
+{
+"w": "Ding",
+"rank": 348,
+"ko": "물건"
+},
+{
+"w": "Wasser",
+"rank": 349,
+"ko": "물"
+},
+{
+"w": "voll",
+"rank": 350,
+"ko": "가득 찬"
+},
+{
+"w": "ziehen",
+"rank": 351,
+"ko": "당기다"
+},
+{
+"w": "leise",
+"rank": 352,
+"ko": "조용한"
+},
+{
+"w": "Kopf",
+"rank": 353,
+"ko": "머리"
+},
+{
+"w": "halt",
+"rank": 355,
+"ko": "그냥"
+},
+{
+"w": "anrufen",
+"rank": 356,
+"ko": "전화하다"
+},
+{
+"w": "hör",
+"rank": 358,
+"ko": ""
+},
+{
+"w": "kommn",
+"rank": 359,
+"ko": ""
+},
+{
+"w": "deshalb",
+"rank": 360,
+"ko": "그래서"
+},
+{
+"w": "sogar",
+"rank": 361,
+"ko": "심지어"
+},
+{
+"w": "danke",
+"rank": 362,
+"ko": "고마워"
+},
+{
+"w": "wohnen",
+"rank": 363,
+"ko": "살다"
+},
+{
+"w": "zwischen",
+"rank": 364,
+"ko": "~사이에"
+},
+{
+"w": "Auge",
+"rank": 365,
+"ko": "눈"
+},
+{
+"w": "Los",
+"rank": 366,
+"ko": "자!/떨어져"
+},
+{
+"w": "wirst",
+"rank": 367,
+"ko": ""
+},
+{
+"w": "aha",
+"rank": 368,
+"ko": ""
+},
+{
+"w": "Ende",
+"rank": 369,
+"ko": "끝"
+},
+{
+"w": "lieber",
+"rank": 370,
+"ko": ""
+},
+{
+"w": "falsch",
+"rank": 371,
+"ko": "틀린"
+},
+{
+"w": "manchmal",
+"rank": 372,
+"ko": "가끔"
+},
+{
+"w": "Wohnung",
+"rank": 375,
+"ko": "아파트"
+},
+{
+"w": "oben",
+"rank": 376,
+"ko": "위에"
+},
+{
+"w": "selber",
+"rank": 377,
+"ko": ""
+},
+{
+"w": "Eltern",
+"rank": 378,
+"ko": "부모"
+},
+{
+"w": "frei",
+"rank": 379,
+"ko": "자유로운"
+},
+{
+"w": "trotzdem",
+"rank": 382,
+"ko": "그래도"
+},
+{
+"w": "Doktor",
+"rank": 383,
+"ko": "의사/박사"
+},
+{
+"w": "hoffen",
+"rank": 384,
+"ko": "바라다"
+},
+{
+"w": "Freundin",
+"rank": 386,
+"ko": "여자친구"
+},
+{
+"w": "Hund",
+"rank": 387,
+"ko": "개"
+},
+{
+"w": "seufzt",
+"rank": 388,
+"ko": ""
+},
+{
+"w": "drauf",
+"rank": 389,
+"ko": ""
+},
+{
+"w": "könnsten",
+"rank": 390,
+"ko": ""
+},
+{
+"w": "Tod",
+"rank": 391,
+"ko": "죽음"
+},
+{
+"w": "Zimmer",
+"rank": 392,
+"ko": "방"
+},
+{
+"w": "klingeln",
+"rank": 393,
+"ko": "(벨이) 울리다"
+},
+{
+"w": "vorbei",
+"rank": 394,
+"ko": "지나간"
+},
+{
+"w": "Telefon",
+"rank": 396,
+"ko": "전화"
+},
+{
+"w": "eigen",
+"rank": 397,
+"ko": "자신의"
+},
+{
+"w": "ned",
+"rank": 398,
+"ko": ""
+},
+{
+"w": "darauf",
+"rank": 399,
+"ko": "그 위에"
+}
+],
+"L2": [
+{
+"w": "alleine",
+"rank": 400,
+"ko": ""
+},
+{
+"w": "Minute",
+"rank": 401,
+"ko": "분"
+},
+{
+"w": "Monat",
+"rank": 402,
+"ko": "달"
+},
+{
+"w": "Euro",
+"rank": 404,
+"ko": "유로"
+},
+{
+"w": "Arzt",
+"rank": 406,
+"ko": "의사"
+},
+{
+"w": "schlimm",
+"rank": 407,
+"ko": "나쁜"
+},
+{
+"w": "Grund",
+"rank": 408,
+"ko": "이유"
+},
+{
+"w": "schreien",
+"rank": 409,
+"ko": "소리치다"
+},
+{
+"w": "lässt",
+"rank": 410,
+"ko": ""
+},
+{
+"w": "Chef",
+"rank": 411,
+"ko": "상사"
+},
+{
+"w": "deswegen",
+"rank": 412,
+"ko": "그래서"
+},
+{
+"w": "oft",
+"rank": 413,
+"ko": "자주"
+},
+{
+"w": "drin",
+"rank": 415,
+"ko": "안에"
+},
+{
+"w": "nett",
+"rank": 416,
+"ko": "친절한"
+},
+{
+"w": "kaufen",
+"rank": 417,
+"ko": "사다"
+},
+{
+"w": "melden",
+"rank": 419,
+"ko": "알리다"
+},
+{
+"w": "reichen",
+"rank": 420,
+"ko": "충분하다"
+},
+{
+"w": "sondern",
+"rank": 421,
+"ko": "오히려"
+},
+{
+"w": "Wagen",
+"rank": 422,
+"ko": "차"
+},
+{
+"w": "Wort",
+"rank": 423,
+"ko": "단어"
+},
+{
+"w": "lernen",
+"rank": 424,
+"ko": "배우다"
+},
+{
+"w": "Schule",
+"rank": 427,
+"ko": "학교"
+},
+{
+"w": "vorstellen",
+"rank": 428,
+"ko": "소개하다/상상하다"
+},
+{
+"w": "schicken",
+"rank": 429,
+"ko": "보내다"
+},
+{
+"w": "total",
+"rank": 430,
+"ko": "완전히"
+},
+{
+"w": "Foto",
+"rank": 431,
+"ko": "사진"
+},
+{
+"w": "singen",
+"rank": 432,
+"ko": "노래하다"
+},
+{
+"w": "glaub",
+"rank": 433,
+"ko": ""
+},
+{
+"w": "halb",
+"rank": 434,
+"ko": "절반의"
+},
+{
+"w": "daran",
+"rank": 435,
+"ko": "그것에"
+},
+{
+"w": "vier",
+"rank": 436,
+"ko": ""
+},
+{
+"w": "Herz",
+"rank": 438,
+"ko": "심장"
+},
+{
+"w": "darüber",
+"rank": 439,
+"ko": "그것에 대해"
+},
+{
+"w": "irgendwie",
+"rank": 440,
+"ko": "어떻게든"
+},
+{
+"w": "stöhnen",
+"rank": 441,
+"ko": "신음하다"
+},
+{
+"w": "Typ",
+"rank": 442,
+"ko": "녀석"
+},
+{
+"w": "Platz",
+"rank": 443,
+"ko": "자리/광장"
+},
+{
+"w": "Job",
+"rank": 444,
+"ko": ""
+},
+{
+"w": "bevor",
+"rank": 445,
+"ko": "~전에"
+},
+{
+"w": "fühlen",
+"rank": 446,
+"ko": "느끼다"
+},
+{
+"w": "runter",
+"rank": 447,
+"ko": "아래로"
+},
+{
+"w": "atmen",
+"rank": 448,
+"ko": "숨 쉬다"
+},
+{
+"w": "umbringen",
+"rank": 449,
+"ko": "죽이다"
+},
+{
+"w": "verkaufen",
+"rank": 450,
+"ko": "팔다"
+},
+{
+"w": "Chance",
+"rank": 451,
+"ko": "기회"
+},
+{
+"w": "kannstn",
+"rank": 452,
+"ko": ""
+},
+{
+"w": "Halt",
+"rank": 453,
+"ko": "그냥"
+},
+{
+"w": "langsam",
+"rank": 454,
+"ko": "천천히"
+},
+{
+"w": "versprechen",
+"rank": 455,
+"ko": "약속하다"
+},
+{
+"w": "lesen",
+"rank": 456,
+"ko": "읽다"
+},
+{
+"w": "wahrscheinlich",
+"rank": 457,
+"ko": "아마"
+},
+{
+"w": "irgendwas",
+"rank": 458,
+"ko": "뭔가"
+},
+{
+"w": "Klang",
+"rank": 459,
+"ko": "소리"
+},
+{
+"w": "fehlen",
+"rank": 460,
+"ko": "부족하다"
+},
+{
+"w": "Bisschen",
+"rank": 461,
+"ko": "조금"
+},
+{
+"w": "Ähm",
+"rank": 462,
+"ko": ""
+},
+{
+"w": "warst",
+"rank": 464,
+"ko": ""
+},
+{
+"w": "Wiedersehe",
+"rank": 466,
+"ko": ""
+},
+{
+"w": "einzig",
+"rank": 467,
+"ko": "유일한"
+},
+{
+"w": "Spaß",
+"rank": 468,
+"ko": "재미"
+},
+{
+"w": "draußen",
+"rank": 469,
+"ko": "밖에"
+},
+{
+"w": "erklären",
+"rank": 470,
+"ko": "설명하다"
+},
+{
+"w": "traurig",
+"rank": 471,
+"ko": "슬픈"
+},
+{
+"w": "heiraten",
+"rank": 472,
+"ko": "결혼하다"
+},
+{
+"w": "verschwinden",
+"rank": 475,
+"ko": "사라지다"
+},
+{
+"w": "bestimmen",
+"rank": 476,
+"ko": ""
+},
+{
+"w": "erinnern",
+"rank": 477,
+"ko": "기억하다"
+},
+{
+"w": "legen",
+"rank": 479,
+"ko": "놓다"
+},
+{
+"w": "eh",
+"rank": 480,
+"ko": ""
+},
+{
+"w": "darum",
+"rank": 481,
+"ko": "그래서"
+},
+{
+"w": "bitten",
+"rank": 482,
+"ko": "부탁하다"
+},
+{
+"w": "bestimmt",
+"rank": 483,
+"ko": "분명히"
+},
+{
+"w": "leicht",
+"rank": 484,
+"ko": "쉬운"
+},
+{
+"w": "dauern",
+"rank": 485,
+"ko": "걸리다"
+},
+{
+"w": "Geschichte",
+"rank": 486,
+"ko": "이야기"
+},
+{
+"w": "Stadt",
+"rank": 487,
+"ko": "도시"
+},
+{
+"w": "fünf",
+"rank": 488,
+"ko": ""
+},
+{
+"w": "schlagen",
+"rank": 489,
+"ko": "때리다"
+},
+{
+"w": "führen",
+"rank": 490,
+"ko": "이끌다"
+},
+{
+"w": "Mord",
+"rank": 491,
+"ko": "살인"
+},
+{
+"w": "Gefühl",
+"rank": 492,
+"ko": "느낌"
+},
+{
+"w": "Firma",
+"rank": 493,
+"ko": "회사"
+},
+{
+"w": "Bild",
+"rank": 494,
+"ko": "그림"
+},
+{
+"w": "glücklich",
+"rank": 496,
+"ko": "행복한"
+},
+{
+"w": "Schau",
+"rank": 497,
+"ko": ""
+},
+{
+"w": "Dame",
+"rank": 498,
+"ko": "숙녀"
+},
+{
+"w": "zwar",
+"rank": 499,
+"ko": "사실은"
+},
+{
+"w": "ziemlich",
+"rank": 500,
+"ko": "꽤"
+},
+{
+"w": "Leid",
+"rank": 501,
+"ko": "유감/고통"
+},
+{
+"w": "hinter",
+"rank": 502,
+"ko": "뒤에"
+},
+{
+"w": "blöd",
+"rank": 503,
+"ko": "멍청한"
+},
+{
+"w": "solcher",
+"rank": 504,
+"ko": ""
+},
+{
+"w": "stecken",
+"rank": 505,
+"ko": "꽂다"
+},
+{
+"w": "merken",
+"rank": 506,
+"ko": "알아차리다"
+},
+{
+"w": "Seite",
+"rank": 507,
+"ko": "쪽"
+},
+{
+"w": "möglich",
+"rank": 508,
+"ko": "가능한"
+},
+{
+"w": "tja",
+"rank": 509,
+"ko": ""
+},
+{
+"w": "Baby",
+"rank": 510,
+"ko": ""
+},
+{
+"w": "wünschen",
+"rank": 511,
+"ko": "바라다"
+},
+{
+"w": "Schatz",
+"rank": 512,
+"ko": "자기(애칭)"
+},
+{
+"w": "wenig",
+"rank": 513,
+"ko": "적은"
+},
+{
+"w": "Waffe",
+"rank": 514,
+"ko": "무기"
+},
+{
+"w": "entscheiden",
+"rank": 515,
+"ko": "결정하다"
+},
+{
+"w": "am",
+"rank": 517,
+"ko": ""
+},
+{
+"w": "eur",
+"rank": 518,
+"ko": ""
+},
+{
+"w": "Grüß",
+"rank": 519,
+"ko": ""
+},
+{
+"w": "kaum",
+"rank": 520,
+"ko": "거의 ~않다"
+},
+{
+"w": "eher",
+"rank": 521,
+"ko": "오히려"
+},
+{
+"w": "Unfall",
+"rank": 522,
+"ko": "사고"
+},
+{
+"w": "Hotel",
+"rank": 523,
+"ko": "호텔"
+},
+{
+"w": "Schuld",
+"rank": 524,
+"ko": "잘못"
+},
+{
+"w": "tragen",
+"rank": 525,
+"ko": "나르다"
+},
+{
+"w": "Wahrheit",
+"rank": 526,
+"ko": "진실"
+},
+{
+"w": "wär",
+"rank": 527,
+"ko": ""
+},
+{
+"w": "klingen",
+"rank": 528,
+"ko": "~처럼 들리다"
+},
+{
+"w": "willen",
+"rank": 529,
+"ko": ""
+},
+{
+"w": "Opfer",
+"rank": 530,
+"ko": "희생자"
+},
+{
+"w": "Gast",
+"rank": 533,
+"ko": "손님"
+},
+{
+"w": "bin",
+"rank": 534,
+"ko": ""
+},
+{
+"w": "erfahren",
+"rank": 535,
+"ko": "알게 되다"
+},
+{
+"w": "anfangen",
+"rank": 536,
+"ko": "시작하다"
+},
+{
+"w": "normal",
+"rank": 537,
+"ko": "보통의"
+},
+{
+"w": "bauen",
+"rank": 538,
+"ko": "짓다"
+},
+{
+"w": "außerdem",
+"rank": 539,
+"ko": "게다가"
+},
+{
+"w": "froh",
+"rank": 540,
+"ko": "기쁜"
+},
+{
+"w": "danach",
+"rank": 541,
+"ko": "그 후에"
+},
+{
+"w": "stark",
+"rank": 542,
+"ko": "강한"
+},
+{
+"w": "bezahlen",
+"rank": 543,
+"ko": "지불하다"
+},
+{
+"w": "krank",
+"rank": 544,
+"ko": "아픈"
+},
+{
+"w": "ehrlich",
+"rank": 545,
+"ko": "정직한"
+},
+{
+"w": "Klopfen",
+"rank": 546,
+"ko": "두드리다"
+},
+{
+"w": "retten",
+"rank": 547,
+"ko": "구하다"
+},
+{
+"w": "Täter",
+"rank": 548,
+"ko": "범인"
+},
+{
+"w": "Nummer",
+"rank": 549,
+"ko": "번호"
+},
+{
+"w": "völlig",
+"rank": 550,
+"ko": "완전히"
+},
+{
+"w": "vorher",
+"rank": 551,
+"ko": "미리"
+},
+{
+"w": "wen",
+"rank": 552,
+"ko": ""
+},
+{
+"w": "Luft",
+"rank": 554,
+"ko": "공기"
+},
+{
+"w": "wem",
+"rank": 555,
+"ko": ""
+},
+{
+"w": "deutsch",
+"rank": 556,
+"ko": "독일의"
+},
+{
+"w": "zehn",
+"rank": 557,
+"ko": ""
+},
+{
+"w": "erwarten",
+"rank": 558,
+"ko": "기대하다"
+},
+{
+"w": "Alter",
+"rank": 559,
+"ko": ""
+},
+{
+"w": "gucken",
+"rank": 560,
+"ko": "보다"
+},
+{
+"w": "übernehmen",
+"rank": 561,
+"ko": "넘겨받다"
+},
+{
+"w": "Bescheid",
+"rank": 562,
+"ko": "알림"
+},
+{
+"w": "Auftrag",
+"rank": 563,
+"ko": "임무"
+},
+{
+"w": "sanft",
+"rank": 564,
+"ko": "부드러운"
+},
+{
+"w": "plötzlich",
+"rank": 565,
+"ko": "갑자기"
+},
+{
+"w": "Krieg",
+"rank": 566,
+"ko": "전쟁"
+},
+{
+"w": "komisch",
+"rank": 567,
+"ko": "이상한"
+},
+{
+"w": "bloß",
+"rank": 568,
+"ko": "단지"
+},
+{
+"w": "dramatisch",
+"rank": 569,
+"ko": "극적인"
+},
+{
+"w": "direkt",
+"rank": 570,
+"ko": "직접"
+},
+{
+"w": "guck",
+"rank": 571,
+"ko": ""
+},
+{
+"w": "irgendwann",
+"rank": 572,
+"ko": "언젠가"
+},
+{
+"w": "Pass",
+"rank": 573,
+"ko": ""
+},
+{
+"w": "habt",
+"rank": 574,
+"ko": ""
+},
+{
+"w": "Büro",
+"rank": 575,
+"ko": "사무실"
+},
+{
+"w": "wunderbar",
+"rank": 576,
+"ko": "멋진"
+},
+{
+"w": "fest",
+"rank": 577,
+"ko": "단단한"
+},
+{
+"w": "bedeuten",
+"rank": 578,
+"ko": "의미하다"
+},
+{
+"w": "zweiter",
+"rank": 579,
+"ko": ""
+},
+{
+"w": "unten",
+"rank": 580,
+"ko": "아래에"
+},
+{
+"w": "cool",
+"rank": 581,
+"ko": ""
+},
+{
+"w": "verrückt",
+"rank": 582,
+"ko": "미친"
+},
+{
+"w": "ändern",
+"rank": 583,
+"ko": "바꾸다"
+},
+{
+"w": "Schluss",
+"rank": 584,
+"ko": ""
+},
+{
+"w": "zahlen",
+"rank": 585,
+"ko": "지불하다"
+},
+{
+"w": "Untertitel",
+"rank": 586,
+"ko": "자막"
+},
+{
+"w": "gewinnen",
+"rank": 587,
+"ko": "이기다"
+},
+{
+"w": "unterwegs",
+"rank": 588,
+"ko": "가는 중"
+},
+{
+"w": "Spur",
+"rank": 589,
+"ko": "흔적"
+},
+{
+"w": "Termin",
+"rank": 590,
+"ko": "약속"
+},
+{
+"w": "weniger",
+"rank": 591,
+"ko": ""
+},
+{
+"w": "Krankenhaus",
+"rank": 592,
+"ko": "병원"
+},
+{
+"w": "Tschüs",
+"rank": 593,
+"ko": ""
+},
+{
+"w": "fliegen",
+"rank": 594,
+"ko": "날다"
+},
+{
+"w": "etwa",
+"rank": 595,
+"ko": "약"
+},
+{
+"w": "Pferd",
+"rank": 596,
+"ko": "말"
+},
+{
+"w": "Stelle",
+"rank": 597,
+"ko": "자리"
+},
+{
+"w": "Quatsch",
+"rank": 598,
+"ko": "헛소리"
+},
+{
+"w": "Schiff",
+"rank": 599,
+"ko": "배"
+},
+{
+"w": "nimm",
+"rank": 600,
+"ko": ""
+},
+{
+"w": "verdienen",
+"rank": 602,
+"ko": "벌다"
+},
+{
+"w": "wenigstens",
+"rank": 603,
+"ko": "적어도"
+},
+{
+"w": "töten",
+"rank": 604,
+"ko": "죽이다"
+},
+{
+"w": "Stimme",
+"rank": 605,
+"ko": "목소리"
+},
+{
+"w": "wolltest",
+"rank": 606,
+"ko": ""
+},
+{
+"w": "Schritt",
+"rank": 608,
+"ko": "걸음"
+},
+{
+"w": "Plan",
+"rank": 609,
+"ko": "계획"
+},
+{
+"w": "öffnen",
+"rank": 610,
+"ko": "열다"
+},
+{
+"w": "Schlüssel",
+"rank": 611,
+"ko": "열쇠"
+},
+{
+"w": "Fehler",
+"rank": 612,
+"ko": "실수"
+},
+{
+"w": "Spiel",
+"rank": 613,
+"ko": "게임"
+},
+{
+"w": "ernst",
+"rank": 614,
+"ko": "진지한"
+},
+{
+"w": "genauso",
+"rank": 616,
+"ko": "똑같이"
+},
+{
+"w": "Blut",
+"rank": 617,
+"ko": "피"
+},
+{
+"w": "brauch",
+"rank": 618,
+"ko": ""
+},
+{
+"w": "Nachricht",
+"rank": 619,
+"ko": "메시지"
+},
+{
+"w": "all",
+"rank": 620,
+"ko": "모든"
+},
+{
+"w": "hsen",
+"rank": 621,
+"ko": ""
+},
+{
+"w": "einiger",
+"rank": 622,
+"ko": ""
+},
+{
+"w": "tief",
+"rank": 623,
+"ko": "깊은"
+},
+{
+"w": "brauchsen",
+"rank": 624,
+"ko": ""
+},
+{
+"w": "schließen",
+"rank": 625,
+"ko": "닫다"
+},
+{
+"w": "gute",
+"rank": 626,
+"ko": ""
+},
+{
+"w": "schade",
+"rank": 627,
+"ko": "유감인"
+},
+{
+"w": "Macht",
+"rank": 628,
+"ko": ""
+},
+{
+"w": "hängen",
+"rank": 629,
+"ko": "걸다"
+},
+{
+"w": "Oma",
+"rank": 630,
+"ko": ""
+},
+{
+"w": "Zug",
+"rank": 631,
+"ko": "기차"
+},
+{
+"w": "entschuldigen",
+"rank": 632,
+"ko": "사과하다"
+},
+{
+"w": "Stück",
+"rank": 633,
+"ko": "조각"
+},
+{
+"w": "gemeinsam",
+"rank": 634,
+"ko": "함께"
+},
+{
+"w": "erreichen",
+"rank": 635,
+"ko": "도달하다"
+},
+{
+"w": "Leiche",
+"rank": 636,
+"ko": "시체"
+},
+{
+"w": "fangen",
+"rank": 637,
+"ko": "잡다"
+},
+{
+"w": "überall",
+"rank": 638,
+"ko": "어디나"
+},
+{
+"w": "weiß",
+"rank": 639,
+"ko": "하얀"
+},
+{
+"w": "Tier",
+"rank": 641,
+"ko": "동물"
+},
+{
+"w": "sowieso",
+"rank": 642,
+"ko": "어차피"
+},
+{
+"w": "mitnehmen",
+"rank": 643,
+"ko": "가져가다"
+},
+{
+"w": "Teil",
+"rank": 645,
+"ko": "부분"
+},
+{
+"w": "irgendwo",
+"rank": 646,
+"ko": "어딘가"
+},
+{
+"w": "überlegen",
+"rank": 647,
+"ko": "숙고하다"
+},
+{
+"w": "nämlich",
+"rank": 648,
+"ko": "즉"
+},
+{
+"w": "Buch",
+"rank": 649,
+"ko": "책"
+},
+{
+"w": "beginnen",
+"rank": 650,
+"ko": "시작하다"
+},
+{
+"w": "offen",
+"rank": 651,
+"ko": "열린"
+},
+{
+"w": "Ort",
+"rank": 652,
+"ko": "장소"
+},
+{
+"w": "Anwalt",
+"rank": 653,
+"ko": "변호사"
+},
+{
+"w": "übrigens",
+"rank": 654,
+"ko": "그런데"
+},
+{
+"w": "kennenlernen",
+"rank": 656,
+"ko": "알게 되다"
+},
+{
+"w": "Streit",
+"rank": 657,
+"ko": "다툼"
+},
+{
+"w": "Brief",
+"rank": 658,
+"ko": "편지"
+},
+{
+"w": "hoffentlich",
+"rank": 659,
+"ko": "바라건대"
+},
+{
+"w": "erkennen",
+"rank": 660,
+"ko": "알아보다"
+},
+{
+"w": "stören",
+"rank": 661,
+"ko": "방해하다"
+},
+{
+"w": "scheinen",
+"rank": 662,
+"ko": "~처럼 보이다"
+},
+{
+"w": "Person",
+"rank": 663,
+"ko": "사람"
+},
+{
+"w": "recht",
+"rank": 664,
+"ko": "옳은"
+},
+{
+"w": "tote",
+"rank": 665,
+"ko": ""
+},
+{
+"w": "frisch",
+"rank": 666,
+"ko": "신선한"
+},
+{
+"w": "kochen",
+"rank": 667,
+"ko": "요리하다"
+},
+{
+"w": "Professor",
+"rank": 668,
+"ko": "교수"
+},
+{
+"w": "Wald",
+"rank": 669,
+"ko": "숲"
+},
+{
+"w": "weinen",
+"rank": 670,
+"ko": "울다"
+},
+{
+"w": "Straße",
+"rank": 671,
+"ko": "거리"
+},
+{
+"w": "schießen",
+"rank": 672,
+"ko": "쏘다"
+},
+{
+"w": "feiern",
+"rank": 674,
+"ko": "축하하다"
+},
+{
+"w": "danken",
+"rank": 675,
+"ko": "감사하다"
+},
+{
+"w": "wollt",
+"rank": 676,
+"ko": ""
+},
+{
+"w": "servus",
+"rank": 677,
+"ko": "안녕"
+},
+{
+"w": "Patient",
+"rank": 678,
+"ko": "환자"
+},
+{
+"w": "Anfang",
+"rank": 679,
+"ko": "시작"
+},
+{
+"w": "verlieben",
+"rank": 680,
+"ko": "사랑에 빠지다"
+},
+{
+"w": "Urlaub",
+"rank": 681,
+"ko": "휴가"
+},
+{
+"w": "verdammen",
+"rank": 682,
+"ko": ""
+},
+{
+"w": "Geschäft",
+"rank": 683,
+"ko": "가게"
+},
+{
+"w": "düster",
+"rank": 684,
+"ko": "어두운"
+},
+{
+"w": "Fuß",
+"rank": 685,
+"ko": "발"
+},
+{
+"w": "tanzen",
+"rank": 686,
+"ko": "춤추다"
+},
+{
+"w": "besuchen",
+"rank": 687,
+"ko": "방문하다"
+},
+{
+"w": "verstecken",
+"rank": 688,
+"ko": "숨기다"
+},
+{
+"w": "bring",
+"rank": 689,
+"ko": ""
+},
+{
+"w": "Echt",
+"rank": 690,
+"ko": "진짜"
+},
+{
+"w": "brechen",
+"rank": 692,
+"ko": "부수다"
+},
+{
+"w": "musstn",
+"rank": 693,
+"ko": ""
+},
+{
+"w": "funktionieren",
+"rank": 694,
+"ko": "작동하다"
+},
+{
+"w": "besonders",
+"rank": 695,
+"ko": "특히"
+},
+{
+"w": "Mörder",
+"rank": 696,
+"ko": "살인자"
+},
+{
+"w": "interessant",
+"rank": 697,
+"ko": "흥미로운"
+},
+{
+"w": "Bier",
+"rank": 698,
+"ko": ""
+},
+{
+"w": "hinten",
+"rank": 699,
+"ko": "뒤에"
+},
+{
+"w": "Laden",
+"rank": 700,
+"ko": "싣다"
+},
+{
+"w": "Zukunft",
+"rank": 701,
+"ko": "미래"
+},
+{
+"w": "Gesicht",
+"rank": 702,
+"ko": "얼굴"
+},
+{
+"w": "grad",
+"rank": 703,
+"ko": ""
+},
+{
+"w": "Hof",
+"rank": 704,
+"ko": ""
+},
+{
+"w": "kaputt",
+"rank": 705,
+"ko": "고장난"
+},
+{
+"w": "Sinn",
+"rank": 706,
+"ko": "의미"
+},
+{
+"w": "je",
+"rank": 707,
+"ko": "언젠가"
+},
+{
+"w": "Reise",
+"rank": 708,
+"ko": "여행"
+},
+{
+"w": "Tisch",
+"rank": 709,
+"ko": "탁자"
+},
+{
+"w": "Bein",
+"rank": 710,
+"ko": "다리"
+},
+{
+"w": "falls",
+"rank": 711,
+"ko": "만약"
+},
+{
+"w": "wow",
+"rank": 712,
+"ko": ""
+},
+{
+"w": "Kontakt",
+"rank": 713,
+"ko": "연락"
+},
+{
+"w": "sechs",
+"rank": 715,
+"ko": ""
+},
+{
+"w": "niemals",
+"rank": 716,
+"ko": "결코"
+},
+{
+"w": "nnen",
+"rank": 717,
+"ko": ""
+},
+{
+"w": "Jemand",
+"rank": 718,
+"ko": "누군가"
+},
+{
+"w": "außer",
+"rank": 719,
+"ko": "~외에"
+},
+{
+"w": "rum",
+"rank": 720,
+"ko": ""
+}
+],
+"L3": [
+{
+"w": "König",
+"rank": 721,
+"ko": "왕"
+},
+{
+"w": "kalt",
+"rank": 722,
+"ko": "추운"
+},
+{
+"w": "Art",
+"rank": 723,
+"ko": "종류"
+},
+{
+"w": "Bank",
+"rank": 724,
+"ko": "은행"
+},
+{
+"w": "Stein",
+"rank": 725,
+"ko": "돌"
+},
+{
+"w": "vertrauen",
+"rank": 726,
+"ko": "믿다"
+},
+{
+"w": "kosten",
+"rank": 727,
+"ko": "비용이 들다"
+},
+{
+"w": "dringend",
+"rank": 728,
+"ko": "긴급한"
+},
+{
+"w": "gesund",
+"rank": 729,
+"ko": "건강한"
+},
+{
+"w": "Haar",
+"rank": 730,
+"ko": "머리카락"
+},
+{
+"w": "aussehen",
+"rank": 731,
+"ko": "~처럼 보이다"
+},
+{
+"w": "Million",
+"rank": 732,
+"ko": "백만"
+},
+{
+"w": "persönlich",
+"rank": 734,
+"ko": "개인적으로"
+},
+{
+"w": "schaun",
+"rank": 735,
+"ko": ""
+},
+{
+"w": "Beispiel",
+"rank": 736,
+"ko": "예"
+},
+{
+"w": "hart",
+"rank": 737,
+"ko": "단단한"
+},
+{
+"w": "böse",
+"rank": 739,
+"ko": "나쁜"
+},
+{
+"w": "jedenfalls",
+"rank": 740,
+"ko": "어쨌든"
+},
+{
+"w": "drehen",
+"rank": 741,
+"ko": "돌리다"
+},
+{
+"w": "dumm",
+"rank": 742,
+"ko": "멍청한"
+},
+{
+"w": "Mark",
+"rank": 743,
+"ko": "마르크"
+},
+{
+"w": "perfekt",
+"rank": 744,
+"ko": "완벽한"
+},
+{
+"w": "Geburtstag",
+"rank": 746,
+"ko": "생일"
+},
+{
+"w": "See",
+"rank": 747,
+"ko": ""
+},
+{
+"w": "Onkel",
+"rank": 748,
+"ko": "삼촌"
+},
+{
+"w": "interessieren",
+"rank": 749,
+"ko": "관심을 끌다"
+},
+{
+"w": "Küche",
+"rank": 750,
+"ko": "부엌"
+},
+{
+"w": "vermissen",
+"rank": 751,
+"ko": "그리워하다"
+},
+{
+"w": "Arm",
+"rank": 752,
+"ko": "팔"
+},
+{
+"w": "werdn",
+"rank": 753,
+"ko": ""
+},
+{
+"w": "klappen",
+"rank": 754,
+"ko": "잘 되다"
+},
+{
+"w": "Besuch",
+"rank": 755,
+"ko": "방문"
+},
+{
+"w": "nah",
+"rank": 756,
+"ko": "가까운"
+},
+{
+"w": "lustig",
+"rank": 757,
+"ko": "웃긴"
+},
+{
+"w": "Gespräch",
+"rank": 758,
+"ko": "대화"
+},
+{
+"w": "Fräulein",
+"rank": 760,
+"ko": "아가씨"
+},
+{
+"w": "rot",
+"rank": 761,
+"ko": "빨간"
+},
+{
+"w": "obwohl",
+"rank": 762,
+"ko": "비록"
+},
+{
+"w": "Klinik",
+"rank": 763,
+"ko": "병원"
+},
+{
+"w": "Lied",
+"rank": 765,
+"ko": "노래"
+},
+{
+"w": "dagegen",
+"rank": 766,
+"ko": "반대로"
+},
+{
+"w": "unbedingt",
+"rank": 767,
+"ko": "꼭"
+},
+{
+"w": "Entscheidung",
+"rank": 768,
+"ko": "결정"
+},
+{
+"w": "Bleib",
+"rank": 770,
+"ko": ""
+},
+{
+"w": "verletzen",
+"rank": 771,
+"ko": "다치게 하다"
+},
+{
+"w": "schmecken",
+"rank": 772,
+"ko": "맛이 나다"
+},
+{
+"w": "Opa",
+"rank": 773,
+"ko": ""
+},
+{
+"w": "telefonieren",
+"rank": 774,
+"ko": "통화하다"
+},
+{
+"w": "acht",
+"rank": 775,
+"ko": ""
+},
+{
+"w": "ständig",
+"rank": 776,
+"ko": "늘"
+},
+{
+"w": "Schmerz",
+"rank": 777,
+"ko": "고통"
+},
+{
+"w": "Licht",
+"rank": 778,
+"ko": "빛"
+},
+{
+"w": "Arsch",
+"rank": 779,
+"ko": ""
+},
+{
+"w": "bereit",
+"rank": 780,
+"ko": "준비된"
+},
+{
+"w": "Hochzeit",
+"rank": 781,
+"ko": "결혼식"
+},
+{
+"w": "Traum",
+"rank": 782,
+"ko": "꿈"
+},
+{
+"w": "während",
+"rank": 783,
+"ko": "~동안"
+},
+{
+"w": "Zeuge",
+"rank": 784,
+"ko": "증인"
+},
+{
+"w": "Beziehung",
+"rank": 785,
+"ko": "관계"
+},
+{
+"w": "hättest",
+"rank": 786,
+"ko": ""
+},
+{
+"w": "Lust",
+"rank": 787,
+"ko": "의욕"
+},
+{
+"w": "streiten",
+"rank": 789,
+"ko": "다투다"
+},
+{
+"w": "aufhören",
+"rank": 791,
+"ko": "그만두다"
+},
+{
+"w": "miteinander",
+"rank": 792,
+"ko": "서로"
+},
+{
+"w": "ewig",
+"rank": 793,
+"ko": "영원한"
+},
+{
+"w": "schenken",
+"rank": 794,
+"ko": "선물하다"
+},
+{
+"w": "werfen",
+"rank": 795,
+"ko": "던지다"
+},
+{
+"w": "ciao",
+"rank": 796,
+"ko": ""
+},
+{
+"w": "schwarz",
+"rank": 797,
+"ko": "검은"
+},
+{
+"w": "Beweis",
+"rank": 798,
+"ko": "증거"
+},
+{
+"w": "Überraschung",
+"rank": 800,
+"ko": "놀람"
+},
+{
+"w": "trennen",
+"rank": 801,
+"ko": "헤어지다"
+},
+{
+"w": "Gedanke",
+"rank": 802,
+"ko": "생각"
+},
+{
+"w": "dank",
+"rank": 803,
+"ko": "감사"
+},
+{
+"w": "spannungsvoll",
+"rank": 804,
+"ko": "긴장감 있는"
+},
+{
+"w": "moin",
+"rank": 805,
+"ko": ""
+},
+{
+"w": "ruhige",
+"rank": 806,
+"ko": ""
+},
+{
+"w": "hierher",
+"rank": 807,
+"ko": "이쪽으로"
+},
+{
+"w": "Rede",
+"rank": 808,
+"ko": ""
+},
+{
+"w": "Film",
+"rank": 809,
+"ko": "영화"
+},
+{
+"w": "vermutlich",
+"rank": 810,
+"ko": "아마"
+},
+{
+"w": "heut",
+"rank": 811,
+"ko": ""
+},
+{
+"w": "handeln",
+"rank": 812,
+"ko": "행동하다"
+},
+{
+"w": "Alibi",
+"rank": 813,
+"ko": ""
+},
+{
+"w": "nötig",
+"rank": 814,
+"ko": "필요한"
+},
+{
+"w": "ben",
+"rank": 815,
+"ko": ""
+},
+{
+"w": "Jung",
+"rank": 816,
+"ko": "젊은"
+},
+{
+"w": "vorhin",
+"rank": 817,
+"ko": "아까"
+},
+{
+"w": "Polizist",
+"rank": 818,
+"ko": "경찰관"
+},
+{
+"w": "weh",
+"rank": 819,
+"ko": "아픈"
+},
+{
+"w": "sorgen",
+"rank": 820,
+"ko": "걱정하다"
+},
+{
+"w": "Kerl",
+"rank": 821,
+"ko": ""
+},
+{
+"w": "Menge",
+"rank": 822,
+"ko": "양"
+},
+{
+"w": "siehen",
+"rank": 823,
+"ko": ""
+},
+{
+"w": "klären",
+"rank": 824,
+"ko": "해결하다"
+},
+{
+"w": "Schuss",
+"rank": 825,
+"ko": "총성"
+},
+{
+"w": "erledigen",
+"rank": 826,
+"ko": "처리하다"
+},
+{
+"w": "steigen",
+"rank": 827,
+"ko": "오르다"
+},
+{
+"w": "behalten",
+"rank": 828,
+"ko": "간직하다"
+},
+{
+"w": "beweisen",
+"rank": 829,
+"ko": "증명하다"
+},
+{
+"w": "Kannst",
+"rank": 830,
+"ko": ""
+},
+{
+"w": "Vorsicht",
+"rank": 831,
+"ko": "조심"
+},
+{
+"w": "links",
+"rank": 832,
+"ko": "왼쪽에"
+},
+{
+"w": "sieht",
+"rank": 833,
+"ko": ""
+},
+{
+"w": "Boot",
+"rank": 834,
+"ko": "보트"
+},
+{
+"w": "Scheiß",
+"rank": 835,
+"ko": ""
+},
+{
+"w": "solltest",
+"rank": 836,
+"ko": ""
+},
+{
+"w": "Kollegin",
+"rank": 837,
+"ko": "여자 동료"
+},
+{
+"w": "abholen",
+"rank": 838,
+"ko": "데리러 가다"
+},
+{
+"w": "schwierig",
+"rank": 839,
+"ko": "어려운"
+},
+{
+"w": "einladen",
+"rank": 840,
+"ko": "초대하다"
+},
+{
+"w": "verheiraten",
+"rank": 841,
+"ko": ""
+},
+{
+"w": "ran",
+"rank": 842,
+"ko": ""
+},
+{
+"w": "müssten",
+"rank": 843,
+"ko": ""
+},
+{
+"w": "erleben",
+"rank": 844,
+"ko": "경험하다"
+},
+{
+"w": "interessiert",
+"rank": 845,
+"ko": "관심 있는"
+},
+{
+"w": "Karte",
+"rank": 846,
+"ko": "카드"
+},
+{
+"w": "klopfen",
+"rank": 847,
+"ko": "두드리다"
+},
+{
+"w": "Rest",
+"rank": 848,
+"ko": "나머지"
+},
+{
+"w": "neue",
+"rank": 849,
+"ko": ""
+},
+{
+"w": "allerdings",
+"rank": 850,
+"ko": "하지만"
+},
+{
+"w": "längst",
+"rank": 851,
+"ko": "오래전에"
+},
+{
+"w": "Boden",
+"rank": 852,
+"ko": "바닥"
+},
+{
+"w": "Essen",
+"rank": 853,
+"ko": "먹다"
+},
+{
+"w": "Berg",
+"rank": 854,
+"ko": "산"
+},
+{
+"w": "Kapitän",
+"rank": 855,
+"ko": ""
+},
+{
+"w": "arm",
+"rank": 856,
+"ko": "팔"
+},
+{
+"w": "Bord",
+"rank": 857,
+"ko": "선상"
+},
+{
+"w": "erschießen",
+"rank": 858,
+"ko": "쏘아 죽이다"
+},
+{
+"w": "deine",
+"rank": 859,
+"ko": ""
+},
+{
+"w": "besprechen",
+"rank": 860,
+"ko": "의논하다"
+},
+{
+"w": "meister",
+"rank": 861,
+"ko": "장인"
+},
+{
+"w": "erwischen",
+"rank": 862,
+"ko": "붙잡다"
+},
+{
+"w": "gefährlich",
+"rank": 863,
+"ko": "위험한"
+},
+{
+"w": "heiß",
+"rank": 864,
+"ko": "뜨거운"
+},
+{
+"w": "Motor",
+"rank": 866,
+"ko": "엔진"
+},
+{
+"w": "bleibst",
+"rank": 867,
+"ko": ""
+},
+{
+"w": "würdest",
+"rank": 868,
+"ko": ""
+},
+{
+"w": "Tante",
+"rank": 869,
+"ko": "이모"
+},
+{
+"w": "absolut",
+"rank": 871,
+"ko": "절대적으로"
+},
+{
+"w": "nachdenken",
+"rank": 872,
+"ko": "곰곰이 생각하다"
+},
+{
+"w": "Baum",
+"rank": 874,
+"ko": "나무"
+},
+{
+"w": "neben",
+"rank": 875,
+"ko": "옆에"
+},
+{
+"w": "Tasche",
+"rank": 876,
+"ko": "가방"
+},
+{
+"w": "Zeug",
+"rank": 877,
+"ko": "물건"
+},
+{
+"w": "Keller",
+"rank": 878,
+"ko": "지하실"
+},
+{
+"w": "aufpassen",
+"rank": 879,
+"ko": "조심하다"
+},
+{
+"w": "mitbringen",
+"rank": 880,
+"ko": "가져오다"
+},
+{
+"w": "geschehen",
+"rank": 881,
+"ko": "일어나다"
+},
+{
+"w": "Fenster",
+"rank": 882,
+"ko": "창문"
+},
+{
+"w": "Dienst",
+"rank": 883,
+"ko": "근무"
+},
+{
+"w": "hol",
+"rank": 884,
+"ko": ""
+},
+{
+"w": "Prost",
+"rank": 885,
+"ko": "건배"
+},
+{
+"w": "Sorry",
+"rank": 887,
+"ko": ""
+},
+{
+"w": "hübsch",
+"rank": 888,
+"ko": "예쁜"
+},
+{
+"w": "schwanger",
+"rank": 889,
+"ko": "임신한"
+},
+{
+"w": "schuld",
+"rank": 890,
+"ko": "잘못"
+},
+{
+"w": "tatsächlich",
+"rank": 891,
+"ko": "실제로"
+},
+{
+"w": "klauen",
+"rank": 892,
+"ko": "훔치다"
+},
+{
+"w": "Kripo",
+"rank": 893,
+"ko": ""
+},
+{
+"w": "Situation",
+"rank": 894,
+"ko": "상황"
+},
+{
+"w": "bestellen",
+"rank": 895,
+"ko": "주문하다"
+},
+{
+"w": "Fuck",
+"rank": 896,
+"ko": ""
+},
+{
+"w": "Fisch",
+"rank": 897,
+"ko": "생선"
+},
+{
+"w": "Ärger",
+"rank": 898,
+"ko": "골칫거리"
+},
+{
+"w": "teuer",
+"rank": 899,
+"ko": "비싼"
+},
+{
+"w": "Wein",
+"rank": 900,
+"ko": "와인"
+},
+{
+"w": "bereits",
+"rank": 901,
+"ko": "이미"
+},
+{
+"w": "Idiot",
+"rank": 902,
+"ko": ""
+},
+{
+"w": "Glas",
+"rank": 903,
+"ko": "유리잔"
+},
+{
+"w": "wunderschön",
+"rank": 904,
+"ko": "아주 아름다운"
+},
+{
+"w": "solange",
+"rank": 905,
+"ko": "~하는 한"
+},
+{
+"w": "Nähe",
+"rank": 906,
+"ko": "근처"
+},
+{
+"w": "mancher",
+"rank": 907,
+"ko": ""
+},
+{
+"w": "sieben",
+"rank": 908,
+"ko": ""
+},
+{
+"w": "wahnsinnig",
+"rank": 909,
+"ko": "미친 듯이"
+},
+{
+"w": "Klaviermusik",
+"rank": 910,
+"ko": "피아노 음악"
+},
+{
+"w": "Vogel",
+"rank": 911,
+"ko": "새"
+},
+{
+"w": "Blume",
+"rank": 912,
+"ko": "꽃"
+},
+{
+"w": "still",
+"rank": 913,
+"ko": "조용한"
+},
+{
+"w": "Himmel",
+"rank": 914,
+"ko": "하늘"
+},
+{
+"w": "hey",
+"rank": 915,
+"ko": ""
+},
+{
+"w": "Finger",
+"rank": 916,
+"ko": "손가락"
+},
+{
+"w": "Farbe",
+"rank": 918,
+"ko": "색"
+},
+{
+"w": "dahin",
+"rank": 919,
+"ko": "그곳으로"
+},
+{
+"w": "offenbar",
+"rank": 920,
+"ko": "분명히"
+},
+{
+"w": "bestehen",
+"rank": 921,
+"ko": "존재하다"
+},
+{
+"w": "Ruf",
+"rank": 922,
+"ko": ""
+},
+{
+"w": "stolz",
+"rank": 923,
+"ko": "자랑스러운"
+},
+{
+"w": "Wind",
+"rank": 924,
+"ko": "바람"
+},
+{
+"w": "Punkt",
+"rank": 926,
+"ko": "점"
+},
+{
+"w": "Angebot",
+"rank": 927,
+"ko": "제안"
+},
+{
+"w": "operieren",
+"rank": 928,
+"ko": "수술하다"
+},
+{
+"w": "Eins",
+"rank": 929,
+"ko": ""
+},
+{
+"w": "Blick",
+"rank": 930,
+"ko": "시선"
+},
+{
+"w": "überprüfen",
+"rank": 931,
+"ko": "확인하다"
+},
+{
+"w": "lügen",
+"rank": 932,
+"ko": "거짓말하다"
+},
+{
+"w": "baden",
+"rank": 934,
+"ko": ""
+},
+{
+"w": "Kraft",
+"rank": 936,
+"ko": "힘"
+},
+{
+"w": "Schwein",
+"rank": 937,
+"ko": "돼지"
+},
+{
+"w": "packen",
+"rank": 938,
+"ko": "짐을 싸다"
+},
+{
+"w": "Tee",
+"rank": 939,
+"ko": "차"
+},
+{
+"w": "fröhlich",
+"rank": 940,
+"ko": "즐거운"
+},
+{
+"w": "Schuh",
+"rank": 941,
+"ko": "신발"
+},
+{
+"w": "ähm",
+"rank": 942,
+"ko": ""
+},
+{
+"w": "geil",
+"rank": 943,
+"ko": ""
+},
+{
+"w": "Meinung",
+"rank": 944,
+"ko": "의견"
+},
+{
+"w": "husten",
+"rank": 945,
+"ko": "기침하다"
+},
+{
+"w": "Ei",
+"rank": 946,
+"ko": "달걀"
+},
+{
+"w": "benutzen",
+"rank": 947,
+"ko": "사용하다"
+},
+{
+"w": "Wunder",
+"rank": 948,
+"ko": "기적"
+},
+{
+"w": "lösen",
+"rank": 949,
+"ko": "풀다"
+},
+{
+"w": "Entschuldigen",
+"rank": 950,
+"ko": "사과하다"
+},
+{
+"w": "verraten",
+"rank": 951,
+"ko": ""
+},
+{
+"w": "Richtung",
+"rank": 952,
+"ko": "방향"
+},
+{
+"w": "Ehe",
+"rank": 953,
+"ko": ""
+},
+{
+"w": "Meter",
+"rank": 954,
+"ko": "미터"
+},
+{
+"w": "Geschenk",
+"rank": 955,
+"ko": "선물"
+},
+{
+"w": "Aussage",
+"rank": 956,
+"ko": "진술"
+},
+{
+"w": "Gefängnis",
+"rank": 957,
+"ko": "감옥"
+},
+{
+"w": "folgen",
+"rank": 958,
+"ko": "따라가다"
+},
+{
+"w": "find",
+"rank": 959,
+"ko": ""
+},
+{
+"w": "Gericht",
+"rank": 960,
+"ko": "법원"
+},
+{
+"w": "bekannt",
+"rank": 961,
+"ko": "유명한"
+},
+{
+"w": "Feuer",
+"rank": 962,
+"ko": "불"
+},
+{
+"w": "wozu",
+"rank": 963,
+"ko": "왜"
+},
+{
+"w": "probieren",
+"rank": 965,
+"ko": "시도하다"
+},
+{
+"w": "Arschloch",
+"rank": 966,
+"ko": ""
+},
+{
+"w": "bewegen",
+"rank": 967,
+"ko": "움직이다"
+},
+{
+"w": "Richter",
+"rank": 968,
+"ko": "판사"
+},
+{
+"w": "stell",
+"rank": 969,
+"ko": ""
+},
+{
+"w": "wert",
+"rank": 970,
+"ko": "가치 있는"
+},
+{
+"w": "Sonne",
+"rank": 971,
+"ko": "해"
+},
+{
+"w": "privat",
+"rank": 972,
+"ko": "개인적인"
+},
+{
+"w": "fein",
+"rank": 973,
+"ko": "좋은"
+},
+{
+"w": "Anruf",
+"rank": 974,
+"ko": "전화"
+},
+{
+"w": "ermorden",
+"rank": 975,
+"ko": "살해하다"
+},
+{
+"w": "Mund",
+"rank": 976,
+"ko": "입"
+},
+{
+"w": "leisten",
+"rank": 977,
+"ko": "해내다"
+},
+{
+"w": "Nachbar",
+"rank": 978,
+"ko": "이웃"
+},
+{
+"w": "Adresse",
+"rank": 979,
+"ko": "주소"
+},
+{
+"w": "gelten",
+"rank": 980,
+"ko": "유효하다"
+},
+{
+"w": "verändern",
+"rank": 981,
+"ko": "바꾸다"
+},
+{
+"w": "Motiv",
+"rank": 982,
+"ko": "동기"
+},
+{
+"w": "beruhigen",
+"rank": 983,
+"ko": "진정시키다"
+},
+{
+"w": "ah",
+"rank": 984,
+"ko": ""
+},
+{
+"w": "kämpfen",
+"rank": 985,
+"ko": "싸우다"
+},
+{
+"w": "Druck",
+"rank": 986,
+"ko": "압력"
+},
+{
+"w": "drüben",
+"rank": 987,
+"ko": "저쪽에"
+},
+{
+"w": "bisher",
+"rank": 988,
+"ko": "지금까지"
+},
+{
+"w": "wirken",
+"rank": 989,
+"ko": "효과가 있다"
+},
+{
+"w": "informieren",
+"rank": 990,
+"ko": "알리다"
+},
+{
+"w": "drüber",
+"rank": 991,
+"ko": "그 위에"
+},
+{
+"w": "Tatort",
+"rank": 992,
+"ko": "범행 현장"
+},
+{
+"w": "zufällig",
+"rank": 993,
+"ko": "우연히"
+},
+{
+"w": "Ohr",
+"rank": 994,
+"ko": "귀"
+},
+{
+"w": "vergiss",
+"rank": 995,
+"ko": ""
+},
+{
+"w": "Unsinn",
+"rank": 996,
+"ko": "헛소리"
+},
+{
+"w": "Garten",
+"rank": 997,
+"ko": "정원"
+},
+{
+"w": "Flasche",
+"rank": 998,
+"ko": "병"
+},
+{
+"w": "spüren",
+"rank": 999,
+"ko": "느끼다"
+},
+{
+"w": "ansehen",
+"rank": 1000,
+"ko": "바라보다"
+},
+{
+"w": "darfstn",
+"rank": 1001,
+"ko": ""
+},
+{
+"w": "Stopp",
+"rank": 1002,
+"ko": "멈춰"
+},
+{
+"w": "diesmal",
+"rank": 1003,
+"ko": "이번에"
+},
+{
+"w": "Thema",
+"rank": 1004,
+"ko": "주제"
+},
+{
+"w": "Stress",
+"rank": 1005,
+"ko": ""
+},
+{
+"w": "Handyklingel",
+"rank": 1006,
+"ko": ""
+},
+{
+"w": "Möglichkeit",
+"rank": 1007,
+"ko": "가능성"
+},
+{
+"w": "Weihnachten",
+"rank": 1008,
+"ko": "크리스마스"
+},
+{
+"w": "Sicherheit",
+"rank": 1009,
+"ko": "안전"
+},
+{
+"w": "besorgen",
+"rank": 1010,
+"ko": "구해 오다"
+},
+{
+"w": "romantisch",
+"rank": 1011,
+"ko": "낭만적인"
+},
+{
+"w": "hassen",
+"rank": 1012,
+"ko": "미워하다"
+},
+{
+"w": "Winter",
+"rank": 1013,
+"ko": "겨울"
+},
+{
+"w": "vorsichtig",
+"rank": 1014,
+"ko": "조심스러운"
+},
+{
+"w": "zeig",
+"rank": 1015,
+"ko": ""
+},
+{
+"w": "bellen",
+"rank": 1016,
+"ko": "짖다"
+},
+{
+"w": "Erfolg",
+"rank": 1017,
+"ko": "성공"
+},
+{
+"w": "treten",
+"rank": 1018,
+"ko": "차다"
+},
+{
+"w": "worum",
+"rank": 1019,
+"ko": "무엇에 관해"
+},
+{
+"w": "behandeln",
+"rank": 1020,
+"ko": "다루다"
+},
+{
+"w": "planen",
+"rank": 1021,
+"ko": "계획하다"
+},
+{
+"w": "Mach",
+"rank": 1022,
+"ko": ""
+},
+{
+"w": "behaupten",
+"rank": 1023,
+"ko": "주장하다"
+},
+{
+"w": "Zufall",
+"rank": 1024,
+"ko": "우연"
+},
+{
+"w": "studieren",
+"rank": 1025,
+"ko": "대학 공부하다"
+},
+{
+"w": "Zeitung",
+"rank": 1026,
+"ko": "신문"
+},
+{
+"w": "Nase",
+"rank": 1027,
+"ko": "코"
+},
+{
+"w": "Kamera",
+"rank": 1028,
+"ko": "카메라"
+},
+{
+"w": "sin",
+"rank": 1029,
+"ko": ""
+},
+{
+"w": "redest",
+"rank": 1030,
+"ko": ""
+},
+{
+"w": "eins",
+"rank": 1031,
+"ko": ""
+},
+{
+"w": "Türklingel",
+"rank": 1032,
+"ko": "초인종"
+},
+{
+"w": "Wahnsinn",
+"rank": 1034,
+"ko": "미친 짓"
+},
+{
+"w": "stehlen",
+"rank": 1035,
+"ko": "훔치다"
+},
+{
+"w": "sauber",
+"rank": 1036,
+"ko": "깨끗한"
+},
+{
+"w": "Kleid",
+"rank": 1037,
+"ko": "원피스"
+},
+{
+"w": "jawohl",
+"rank": 1038,
+"ko": "네 알겠습니다"
+},
+{
+"w": "sauer",
+"rank": 1039,
+"ko": "화난"
+},
+{
+"w": "unglaublich",
+"rank": 1040,
+"ko": "믿을 수 없는"
+},
+{
+"w": "lasst",
+"rank": 1041,
+"ko": ""
+},
+{
+"w": "Verhältnis",
+"rank": 1042,
+"ko": "관계"
+},
+{
+"w": "verdammt",
+"rank": 1043,
+"ko": ""
+},
+{
+"w": "vorbereiten",
+"rank": 1044,
+"ko": "준비하다"
+},
+{
+"w": "Fahrt",
+"rank": 1045,
+"ko": ""
+},
+{
+"w": "Dorf",
+"rank": 1046,
+"ko": ""
+},
+{
+"w": "zumindest",
+"rank": 1047,
+"ko": "적어도"
+},
+{
+"w": "erlauben",
+"rank": 1048,
+"ko": "허락하다"
+},
+{
+"w": "Gefahr",
+"rank": 1050,
+"ko": "위험"
+},
+{
+"w": "Papier",
+"rank": 1051,
+"ko": "종이"
+},
+{
+"w": "Ziel",
+"rank": 1052,
+"ko": "목표"
+},
+{
+"w": "schrecklich",
+"rank": 1053,
+"ko": "끔찍한"
+},
+{
+"w": "Team",
+"rank": 1054,
+"ko": "팀"
+},
+{
+"w": "untersuchen",
+"rank": 1055,
+"ko": "조사하다"
+},
+{
+"w": "Verdacht",
+"rank": 1056,
+"ko": "의심"
+},
+{
+"w": "Antwort",
+"rank": 1058,
+"ko": "대답"
+},
+{
+"w": "verbieten",
+"rank": 1059,
+"ko": "금지하다"
+},
+{
+"w": "ganze",
+"rank": 1060,
+"ko": ""
+},
+{
+"w": "rechts",
+"rank": 1061,
+"ko": "오른쪽에"
+},
+{
+"w": "riechen",
+"rank": 1062,
+"ko": "냄새 맡다"
+},
+{
+"w": "Preis",
+"rank": 1063,
+"ko": "가격"
+},
+{
+"w": "schluchzen",
+"rank": 1064,
+"ko": "흐느끼다"
+},
+{
+"w": "nachdem",
+"rank": 1065,
+"ko": "~한 후에"
+},
+{
+"w": "Schloss",
+"rank": 1066,
+"ko": ""
+},
+{
+"w": "Aufgabe",
+"rank": 1067,
+"ko": "과제"
+},
+{
+"w": "Achtung",
+"rank": 1068,
+"ko": "주의"
+},
+{
+"w": "ankommen",
+"rank": 1069,
+"ko": "도착하다"
+},
+{
+"w": "entfernt",
+"rank": 1070,
+"ko": "떨어진"
+},
+{
+"w": "leiden",
+"rank": 1071,
+"ko": "고통받다"
+},
+{
+"w": "Klasse",
+"rank": 1072,
+"ko": "반"
+},
+{
+"w": "bieten",
+"rank": 1073,
+"ko": "제공하다"
+},
+{
+"w": "Meer",
+"rank": 1074,
+"ko": "바다"
+},
+{
+"w": "weiße",
+"rank": 1075,
+"ko": ""
+},
+{
+"w": "Party",
+"rank": 1077,
+"ko": ""
+},
+{
+"w": "Wahl",
+"rank": 1078,
+"ko": "선택"
+},
+{
+"w": "aufgeben",
+"rank": 1079,
+"ko": "포기하다"
+},
+{
+"w": "entdecken",
+"rank": 1080,
+"ko": "발견하다"
+},
+{
+"w": "nachher",
+"rank": 1081,
+"ko": "나중에"
+},
+{
+"w": "spinnen",
+"rank": 1082,
+"ko": "정신 나가다"
+},
+{
+"w": "flüstern",
+"rank": 1083,
+"ko": "속삭이다"
+},
+{
+"w": "Liste",
+"rank": 1084,
+"ko": "목록"
+},
+{
+"w": "komplett",
+"rank": 1085,
+"ko": "완전히"
+},
+{
+"w": "öfter",
+"rank": 1086,
+"ko": ""
+},
+{
+"w": "Anzeige",
+"rank": 1087,
+"ko": "신고"
+},
+{
+"w": "großartig",
+"rank": 1088,
+"ko": "훌륭한"
+},
+{
+"w": "Sekunde",
+"rank": 1089,
+"ko": "초"
+},
+{
+"w": "statt",
+"rank": 1090,
+"ko": "~대신"
+},
+{
+"w": "Freude",
+"rank": 1091,
+"ko": "기쁨"
+},
+{
+"w": "Schrei",
+"rank": 1092,
+"ko": "비명"
+},
+{
+"w": "Ton",
+"rank": 1093,
+"ko": "소리"
+},
+{
+"w": "rüber",
+"rank": 1094,
+"ko": "건너로"
+},
+{
+"w": "selbstverständlich",
+"rank": 1095,
+"ko": "당연히"
+},
+{
+"w": "nem",
+"rank": 1096,
+"ko": ""
+},
+{
+"w": "Rolle",
+"rank": 1097,
+"ko": "역할"
+},
+{
+"w": "Vertrag",
+"rank": 1098,
+"ko": "계약"
+},
+{
+"w": "Droge",
+"rank": 1099,
+"ko": "마약"
+},
+{
+"w": "verlangen",
+"rank": 1100,
+"ko": "요구하다"
+},
+{
+"w": "Teufel",
+"rank": 1101,
+"ko": "악마"
+},
+{
+"w": "Setz",
+"rank": 1104,
+"ko": ""
+},
+{
+"w": "selten",
+"rank": 1105,
+"ko": "드물게"
+},
+{
+"w": "wovon",
+"rank": 1106,
+"ko": "무엇에 대해"
+},
+{
+"w": "Taxi",
+"rank": 1107,
+"ko": "택시"
+},
+{
+"w": "Radio",
+"rank": 1108,
+"ko": "라디오"
+},
+{
+"w": "Wunsch",
+"rank": 1109,
+"ko": "소원"
+},
+{
+"w": "Koffer",
+"rank": 1110,
+"ko": "여행 가방"
+},
+{
+"w": "Meinst",
+"rank": 1112,
+"ko": ""
+},
+{
+"w": "Tat",
+"rank": 1113,
+"ko": ""
+},
+{
+"w": "Hintergrund",
+"rank": 1114,
+"ko": "배경"
+},
+{
+"w": "Jubel",
+"rank": 1115,
+"ko": "환호"
+},
+{
+"w": "Ehre",
+"rank": 1116,
+"ko": "명예"
+},
+{
+"w": "Video",
+"rank": 1117,
+"ko": "비디오"
+},
+{
+"w": "Beruf",
+"rank": 1118,
+"ko": "직업"
+},
+{
+"w": "Maschine",
+"rank": 1119,
+"ko": "기계"
+},
+{
+"w": "Geheimnis",
+"rank": 1120,
+"ko": "비밀"
+},
+{
+"w": "enden",
+"rank": 1121,
+"ko": "끝나다"
+},
+{
+"w": "Medikament",
+"rank": 1122,
+"ko": "약"
+},
+{
+"w": "wütend",
+"rank": 1123,
+"ko": "화난"
+},
+{
+"w": "unterschreiben",
+"rank": 1124,
+"ko": "서명하다"
+},
+{
+"w": "ner",
+"rank": 1125,
+"ko": ""
+},
+{
+"w": "überraschen",
+"rank": 1126,
+"ko": "놀라게 하다"
+},
+{
+"w": "stammen",
+"rank": 1127,
+"ko": "유래하다"
+},
+{
+"w": "Bürgermeister",
+"rank": 1128,
+"ko": "시장"
+},
+{
+"w": "angespannt",
+"rank": 1129,
+"ko": "긴장된"
+},
+{
+"w": "Messer",
+"rank": 1130,
+"ko": "칼"
+},
+{
+"w": "Pause",
+"rank": 1131,
+"ko": "휴식"
+},
+{
+"w": "Soldat",
+"rank": 1132,
+"ko": "군인"
+},
+{
+"w": "Wochenende",
+"rank": 1133,
+"ko": "주말"
+},
+{
+"w": "seltsam",
+"rank": 1134,
+"ko": "이상한"
+},
+{
+"w": "Lösung",
+"rank": 1135,
+"ko": "해결책"
+},
+{
+"w": "Frühstück",
+"rank": 1136,
+"ko": "아침 식사"
+},
+{
+"w": "einige",
+"rank": 1137,
+"ko": "몇몇"
+},
+{
+"w": "aufmachen",
+"rank": 1138,
+"ko": "열다"
+},
+{
+"w": "gell",
+"rank": 1139,
+"ko": "그렇지?"
+},
+{
+"w": "Raum",
+"rank": 1140,
+"ko": "방"
+},
+{
+"w": "angeblich",
+"rank": 1141,
+"ko": "소위"
+},
+{
+"w": "wofür",
+"rank": 1142,
+"ko": "무엇을 위해"
+},
+{
+"w": "ruf",
+"rank": 1143,
+"ko": ""
+},
+{
+"w": "drücken",
+"rank": 1144,
+"ko": "누르다"
+},
+{
+"w": "Erde",
+"rank": 1145,
+"ko": ""
+},
+{
+"w": "Paar",
+"rank": 1146,
+"ko": "몇몇"
+},
+{
+"w": "unverständlich",
+"rank": 1147,
+"ko": "알아들을 수 없는"
+},
+{
+"w": "treiben",
+"rank": 1148,
+"ko": "몰다"
+},
+{
+"w": "auffallen",
+"rank": 1149,
+"ko": "눈에 띄다"
+},
+{
+"w": "trauen",
+"rank": 1150,
+"ko": "믿다"
+},
+{
+"w": "aufnehmen",
+"rank": 1152,
+"ko": "녹음하다"
+},
+{
+"w": "hauen",
+"rank": 1153,
+"ko": "때리다"
+},
+{
+"w": "wüssen",
+"rank": 1154,
+"ko": ""
+},
+{
+"w": "furchtbar",
+"rank": 1155,
+"ko": "끔찍한"
+},
+{
+"w": "Feierabend",
+"rank": 1156,
+"ko": "퇴근"
+},
+{
+"w": "Kaiser",
+"rank": 1157,
+"ko": "황제"
+},
+{
+"w": "Verzeihung",
+"rank": 1158,
+"ko": "실례합니다"
+},
+{
+"w": "seid",
+"rank": 1159,
+"ko": ""
+},
+{
+"w": "hätt",
+"rank": 1160,
+"ko": ""
+},
+{
+"w": "bestätigen",
+"rank": 1161,
+"ko": "확인하다"
+},
+{
+"w": "verbringen",
+"rank": 1162,
+"ko": "보내다"
+},
+{
+"w": "warm",
+"rank": 1163,
+"ko": "따뜻한"
+},
+{
+"w": "Applaus",
+"rank": 1164,
+"ko": "박수"
+},
+{
+"w": "verhindern",
+"rank": 1165,
+"ko": "막다"
+},
+{
+"w": "fassen",
+"rank": 1166,
+"ko": "잡다"
+},
+{
+"w": "Prinzessin",
+"rank": 1167,
+"ko": "공주"
+},
+{
+"w": "dick",
+"rank": 1168,
+"ko": ""
+},
+{
+"w": "anbieten",
+"rank": 1169,
+"ko": "제공하다"
+},
+{
+"w": "Lage",
+"rank": 1170,
+"ko": "상황"
+},
+{
+"w": "schick",
+"rank": 1171,
+"ko": ""
+},
+{
+"w": "Verantwortung",
+"rank": 1172,
+"ko": "책임"
+},
+{
+"w": "kennst",
+"rank": 1173,
+"ko": ""
+},
+{
+"w": "immerhin",
+"rank": 1174,
+"ko": "그래도"
+},
+{
+"w": "zufrieden",
+"rank": 1175,
+"ko": "만족한"
+},
+{
+"w": "dritter",
+"rank": 1176,
+"ko": ""
+},
+{
+"w": "Hoffnung",
+"rank": 1177,
+"ko": "희망"
+},
+{
+"w": "Hinweis",
+"rank": 1178,
+"ko": "단서"
+},
+{
+"w": "küssen",
+"rank": 1179,
+"ko": ""
+},
+{
+"w": "Verstehe",
+"rank": 1180,
+"ko": ""
+},
+{
+"w": "annehmen",
+"rank": 1181,
+"ko": "받아들이다"
+},
+{
+"w": "Wand",
+"rank": 1182,
+"ko": "벽"
+},
+{
+"w": "Nachmittag",
+"rank": 1184,
+"ko": "오후"
+},
+{
+"w": "besonderer",
+"rank": 1185,
+"ko": ""
+},
+{
+"w": "wachsen",
+"rank": 1187,
+"ko": "자라다"
+},
+{
+"w": "Hals",
+"rank": 1188,
+"ko": "목"
+},
+{
+"w": "überleben",
+"rank": 1189,
+"ko": "살아남다"
+},
+{
+"w": "blau",
+"rank": 1190,
+"ko": "파란"
+},
+{
+"w": "ausgerechnet",
+"rank": 1191,
+"ko": "하필이면"
+},
+{
+"w": "Lady",
+"rank": 1192,
+"ko": ""
+},
+{
+"w": "russisch",
+"rank": 1193,
+"ko": "러시아의"
+},
+{
+"w": "Körper",
+"rank": 1194,
+"ko": "몸"
+},
+{
+"w": "Tschuldigung",
+"rank": 1195,
+"ko": ""
+},
+{
+"w": "Entschuldige",
+"rank": 1196,
+"ko": ""
+},
+{
+"w": "Kirche",
+"rank": 1197,
+"ko": "교회"
+},
+{
+"w": "überzeugen",
+"rank": 1198,
+"ko": "설득하다"
+},
+{
+"w": "freu",
+"rank": 1199,
+"ko": ""
+},
+{
+"w": "Sommer",
+"rank": 1200,
+"ko": "여름"
+},
+{
+"w": "zählen",
+"rank": 1201,
+"ko": "세다"
+},
+{
+"w": "Regel",
+"rank": 1202,
+"ko": ""
+},
+{
+"w": "pfeifen",
+"rank": 1203,
+"ko": "휘파람 불다"
+},
+{
+"w": "sobald",
+"rank": 1204,
+"ko": "~하자마자"
+},
+{
+"w": "Rücken",
+"rank": 1205,
+"ko": "등"
+},
+{
+"w": "Ergebnis",
+"rank": 1206,
+"ko": "결과"
+},
+{
+"w": "springen",
+"rank": 1207,
+"ko": "뛰다"
+},
+{
+"w": "träumen",
+"rank": 1209,
+"ko": "꿈꾸다"
+},
+{
+"w": "Versuch",
+"rank": 1210,
+"ko": "시도"
+},
+{
+"w": "starten",
+"rank": 1211,
+"ko": "시작하다"
+},
+{
+"w": "gespannt",
+"rank": 1212,
+"ko": "기대되는"
+},
+{
+"w": "Bulle",
+"rank": 1213,
+"ko": "짭새(경찰)"
+},
+{
+"w": "auftauchen",
+"rank": 1214,
+"ko": "나타나다"
+},
+{
+"w": "Bus",
+"rank": 1215,
+"ko": "버스"
+},
+{
+"w": "nachts",
+"rank": 1216,
+"ko": "밤에"
+},
+{
+"w": "möchtest",
+"rank": 1217,
+"ko": ""
+},
+{
+"w": "nutzen",
+"rank": 1218,
+"ko": "이용하다"
+},
+{
+"w": "wach",
+"rank": 1219,
+"ko": "깨어 있는"
+},
+{
+"w": "kleine",
+"rank": 1220,
+"ko": ""
+},
+{
+"w": "Einsatz",
+"rank": 1222,
+"ko": "출동"
+},
+{
+"w": "teilen",
+"rank": 1223,
+"ko": "나누다"
+},
+{
+"w": "reagieren",
+"rank": 1224,
+"ko": "반응하다"
+},
+{
+"w": "Augenblick",
+"rank": 1225,
+"ko": "순간"
+},
+{
+"w": "irgendein",
+"rank": 1226,
+"ko": "어떤"
+},
+{
+"w": "begleiten",
+"rank": 1227,
+"ko": "동행하다"
+},
+{
+"w": "kichern",
+"rank": 1228,
+"ko": "킥킥거리다"
+},
+{
+"w": "lecker",
+"rank": 1229,
+"ko": "맛있는"
+},
+{
+"w": "Mitarbeiter",
+"rank": 1230,
+"ko": "직원"
+},
+{
+"w": "rennen",
+"rank": 1231,
+"ko": "달리다"
+},
+{
+"w": "Wolf",
+"rank": 1232,
+"ko": ""
+},
+{
+"w": "beobachten",
+"rank": 1233,
+"ko": "관찰하다"
+},
+{
+"w": "knapp",
+"rank": 1234,
+"ko": "빠듯한"
+},
+{
+"w": "herum",
+"rank": 1235,
+"ko": "주위에"
+},
+{
+"w": "Grenze",
+"rank": 1236,
+"ko": "국경"
+},
+{
+"w": "deutsche",
+"rank": 1237,
+"ko": ""
+},
+{
+"w": "Erfahrung",
+"rank": 1238,
+"ko": "경험"
+},
+{
+"w": "Information",
+"rank": 1239,
+"ko": "정보"
+},
+{
+"w": "gefällen",
+"rank": 1240,
+"ko": ""
+},
+{
+"w": "Schlag",
+"rank": 1241,
+"ko": ""
+},
+{
+"w": "schützen",
+"rank": 1242,
+"ko": "보호하다"
+},
+{
+"w": "räusperen",
+"rank": 1243,
+"ko": ""
+},
+{
+"w": "rechnen",
+"rank": 1244,
+"ko": "계산하다"
+},
+{
+"w": "reich",
+"rank": 1245,
+"ko": "부유한"
+},
+{
+"w": "findest",
+"rank": 1246,
+"ko": ""
+},
+{
+"w": "erzähl",
+"rank": 1247,
+"ko": ""
+},
+{
+"w": "scheiße",
+"rank": 1248,
+"ko": ""
+},
+{
+"w": "Verbindung",
+"rank": 1249,
+"ko": "연결"
+},
+{
+"w": "Internet",
+"rank": 1250,
+"ko": ""
+},
+{
+"w": "verhaften",
+"rank": 1251,
+"ko": "체포하다"
+},
+{
+"w": "eng",
+"rank": 1252,
+"ko": "좁은"
+},
+{
+"w": "nervös",
+"rank": 1253,
+"ko": "긴장한"
+},
+{
+"w": "mehrere",
+"rank": 1254,
+"ko": "여러"
+},
+{
+"w": "Glaub",
+"rank": 1255,
+"ko": ""
+},
+{
+"w": "mitten",
+"rank": 1256,
+"ko": "한가운데"
+},
+{
+"w": "Pfarrer",
+"rank": 1257,
+"ko": "목사"
+},
+{
+"w": "Hafen",
+"rank": 1258,
+"ko": "항구"
+},
+{
+"w": "zerstören",
+"rank": 1259,
+"ko": "파괴하다"
+},
+{
+"w": "wild",
+"rank": 1260,
+"ko": "야생의"
+},
+{
+"w": "Blödsinn",
+"rank": 1261,
+"ko": "헛소리"
+},
+{
+"w": "Kommissar",
+"rank": 1262,
+"ko": ""
+},
+{
+"w": "witzig",
+"rank": 1263,
+"ko": "웃기는"
+},
+{
+"w": "Gegend",
+"rank": 1264,
+"ko": "지역"
+},
+{
+"w": "Hau",
+"rank": 1265,
+"ko": ""
+},
+{
+"w": "seitdem",
+"rank": 1266,
+"ko": "그 이후로"
+},
+{
+"w": "landen",
+"rank": 1267,
+"ko": "착륙하다"
+},
+{
+"w": "Majestät",
+"rank": 1268,
+"ko": "폐하"
+},
+{
+"w": "Willkommen",
+"rank": 1269,
+"ko": "환영"
+},
+{
+"w": "Fingerabdrück",
+"rank": 1271,
+"ko": ""
+},
+{
+"w": "verpassen",
+"rank": 1272,
+"ko": "놓치다"
+},
+{
+"w": "Gold",
+"rank": 1273,
+"ko": "금"
+},
+{
+"w": "gegessen",
+"rank": 1274,
+"ko": ""
+},
+{
+"w": "Zahl",
+"rank": 1275,
+"ko": ""
+},
+{
+"w": "läuten",
+"rank": 1276,
+"ko": "울리다"
+},
+{
+"w": "Feind",
+"rank": 1277,
+"ko": "적"
+},
+{
+"w": "quietschen",
+"rank": 1278,
+"ko": "삐걱거리다"
+},
+{
+"w": "Ermittlung",
+"rank": 1279,
+"ko": "수사"
+},
+{
+"w": "Kohle",
+"rank": 1280,
+"ko": "돈(속어)"
+},
+{
+"w": "krieg",
+"rank": 1281,
+"ko": "전쟁"
+},
+{
+"w": "aufgeregt",
+"rank": 1282,
+"ko": "흥분한"
+},
+{
+"w": "dunkel",
+"rank": 1283,
+"ko": "어두운"
+},
+{
+"w": "Lehrer",
+"rank": 1284,
+"ko": "선생님"
+},
+{
+"w": "Jungs",
+"rank": 1285,
+"ko": ""
+},
+{
+"w": "unheimlich",
+"rank": 1286,
+"ko": "으스스한"
+},
+{
+"w": "beenden",
+"rank": 1287,
+"ko": "끝내다"
+},
+{
+"w": "Sex",
+"rank": 1288,
+"ko": ""
+},
+{
+"w": "Labor",
+"rank": 1289,
+"ko": "실험실"
+},
+{
+"w": "weder",
+"rank": 1291,
+"ko": "~도 아니다"
+},
+{
+"w": "Brücke",
+"rank": 1292,
+"ko": "다리"
+},
+{
+"w": "prima",
+"rank": 1294,
+"ko": "아주 좋은"
+},
+{
+"w": "Strecke",
+"rank": 1295,
+"ko": ""
+},
+{
+"w": "Stöhnen",
+"rank": 1296,
+"ko": "신음하다"
+},
+{
+"w": "erpressen",
+"rank": 1298,
+"ko": "협박하다"
+},
+{
+"w": "dynamisch",
+"rank": 1299,
+"ko": "역동적인"
+},
+{
+"w": "gibst",
+"rank": 1300,
+"ko": ""
+},
+{
+"w": "Bahnhof",
+"rank": 1301,
+"ko": "기차역"
+},
+{
+"w": "fürchten",
+"rank": 1302,
+"ko": "두려워하다"
+},
+{
+"w": "Kilometer",
+"rank": 1303,
+"ko": "킬로미터"
+},
+{
+"w": "verhalten",
+"rank": 1304,
+"ko": "행동하다"
+},
+{
+"w": "Wert",
+"rank": 1305,
+"ko": "가치 있는"
+},
+{
+"w": "mindestens",
+"rank": 1306,
+"ko": "최소한"
+},
+{
+"w": "Bauer",
+"rank": 1307,
+"ko": "농부"
+},
+{
+"w": "heilig",
+"rank": 1308,
+"ko": "신성한"
+},
+{
+"w": "Praxis",
+"rank": 1309,
+"ko": "진료소"
+},
+{
+"w": "willkommen",
+"rank": 1310,
+"ko": "환영"
+},
+{
+"w": "durcheinander",
+"rank": 1311,
+"ko": "뒤죽박죽"
+},
+{
+"w": "wundern",
+"rank": 1312,
+"ko": "놀라다"
+},
+{
+"w": "entlassen",
+"rank": 1313,
+"ko": "해고하다"
+},
+{
+"w": "unterhalten",
+"rank": 1314,
+"ko": "대화하다"
+},
+{
+"w": "krass",
+"rank": 1315,
+"ko": "대박인"
+},
+{
+"w": "rauchen",
+"rank": 1317,
+"ko": "담배 피우다"
+},
+{
+"w": "ungefähr",
+"rank": 1318,
+"ko": "대략"
+},
+{
+"w": "Interesse",
+"rank": 1319,
+"ko": "관심"
+},
+{
+"w": "ermitteln",
+"rank": 1320,
+"ko": "수사하다"
+},
+{
+"w": "Mutti",
+"rank": 1321,
+"ko": ""
+},
+{
+"w": "extra",
+"rank": 1322,
+"ko": "일부러"
+},
+{
+"w": "Kampf",
+"rank": 1323,
+"ko": "싸움"
+},
+{
+"w": "versteh",
+"rank": 1324,
+"ko": ""
+},
+{
+"w": "freundlich",
+"rank": 1325,
+"ko": "친절한"
+},
+{
+"w": "verklingen",
+"rank": 1326,
+"ko": "잦아들다"
+},
+{
+"w": "ausgehen",
+"rank": 1327,
+"ko": "외출하다"
+},
+{
+"w": "Erinnerung",
+"rank": 1328,
+"ko": "기억"
+},
+{
+"w": "ähnlich",
+"rank": 1329,
+"ko": "비슷한"
+},
+{
+"w": "erhalten",
+"rank": 1330,
+"ko": "받다"
+},
+{
+"w": "Affäre",
+"rank": 1331,
+"ko": "불륜"
+},
+{
+"w": "unmöglich",
+"rank": 1332,
+"ko": "불가능한"
+},
+{
+"w": "hattesben",
+"rank": 1333,
+"ko": ""
+},
+{
+"w": "Prinz",
+"rank": 1334,
+"ko": "왕자"
+},
+{
+"w": "Prozent",
+"rank": 1335,
+"ko": "퍼센트"
+},
+{
+"w": "Hose",
+"rank": 1336,
+"ko": ""
+},
+{
+"w": "Gegenteil",
+"rank": 1337,
+"ko": "반대"
+},
+{
+"w": "verbinden",
+"rank": 1338,
+"ko": "연결하다"
+},
+{
+"w": "scheiden",
+"rank": 1339,
+"ko": ""
+},
+{
+"w": "zwingen",
+"rank": 1340,
+"ko": "강요하다"
+},
+{
+"w": "verstehst",
+"rank": 1341,
+"ko": ""
+},
+{
+"w": "Richtige",
+"rank": 1342,
+"ko": ""
+},
+{
+"w": "Katze",
+"rank": 1343,
+"ko": "고양이"
+},
+{
+"w": "fahr",
+"rank": 1344,
+"ko": ""
+},
+{
+"w": "Geh",
+"rank": 1345,
+"ko": ""
+},
+{
+"w": "Restaurant",
+"rank": 1346,
+"ko": "식당"
+},
+{
+"w": "Stern",
+"rank": 1347,
+"ko": "별"
+},
+{
+"w": "Seele",
+"rank": 1348,
+"ko": "영혼"
+},
+{
+"w": "Jude",
+"rank": 1349,
+"ko": "유대인"
+},
+{
+"w": "Volk",
+"rank": 1350,
+"ko": "민족"
+},
+{
+"w": "Englisch",
+"rank": 1351,
+"ko": "영어의"
+},
+{
+"w": "Insel",
+"rank": 1352,
+"ko": "섬"
+},
+{
+"w": "abhauen",
+"rank": 1353,
+"ko": "도망치다"
+},
+{
+"w": "drohen",
+"rank": 1354,
+"ko": "위협하다"
+},
+{
+"w": "kündigen",
+"rank": 1355,
+"ko": "그만두다"
+},
+{
+"w": "davor",
+"rank": 1356,
+"ko": "그 앞에"
+},
+{
+"w": "Bahn",
+"rank": 1357,
+"ko": "기차"
+},
+{
+"w": "Ring",
+"rank": 1358,
+"ko": "반지"
+},
+{
+"w": "Computer",
+"rank": 1359,
+"ko": "컴퓨터"
+},
+{
+"w": "heraus",
+"rank": 1362,
+"ko": "밖으로"
+},
+{
+"w": "gewiß",
+"rank": 1363,
+"ko": ""
+},
+{
+"w": "ham",
+"rank": 1364,
+"ko": ""
+},
+{
+"w": "raten",
+"rank": 1365,
+"ko": "추측하다"
+},
+{
+"w": "entweder",
+"rank": 1366,
+"ko": "둘 중 하나"
+},
+{
+"w": "verzeihen",
+"rank": 1367,
+"ko": "용서하다"
+},
+{
+"w": "Rechnung",
+"rank": 1368,
+"ko": "계산서"
+},
+{
+"w": "frag",
+"rank": 1369,
+"ko": ""
+},
+{
+"w": "herausfinden",
+"rank": 1370,
+"ko": "알아내다"
+},
+{
+"w": "verstehsen",
+"rank": 1371,
+"ko": ""
+},
+{
+"w": "bravo",
+"rank": 1372,
+"ko": "브라보"
+},
+{
+"w": "inzwischen",
+"rank": 1373,
+"ko": "그 사이에"
+},
+{
+"w": "Geräusch",
+"rank": 1375,
+"ko": ""
+},
+{
+"w": "Zustand",
+"rank": 1376,
+"ko": "상태"
+},
+{
+"w": "Knast",
+"rank": 1378,
+"ko": "감옥"
+},
+{
+"w": "ren",
+"rank": 1379,
+"ko": ""
+},
+{
+"w": "worauf",
+"rank": 1381,
+"ko": "무엇에"
+},
+{
+"w": "Folge",
+"rank": 1382,
+"ko": ""
+},
+{
+"w": "Nerv",
+"rank": 1383,
+"ko": "신경"
+},
+{
+"w": "einfallen",
+"rank": 1384,
+"ko": "생각나다"
+},
+{
+"w": "Unterlage",
+"rank": 1385,
+"ko": ""
+},
+{
+"w": "zuletzt",
+"rank": 1386,
+"ko": "마지막으로"
+},
+{
+"w": "hopp",
+"rank": 1387,
+"ko": "어서"
+},
+{
+"w": "gegenüber",
+"rank": 1388,
+"ko": "맞은편에"
+},
+{
+"w": "Post",
+"rank": 1389,
+"ko": "우편"
+},
+{
+"w": "antun",
+"rank": 1390,
+"ko": "해를 끼치다"
+},
+{
+"w": "Kuh",
+"rank": 1391,
+"ko": "소"
+},
+{
+"w": "anziehen",
+"rank": 1392,
+"ko": "옷을 입다"
+},
+{
+"w": "fällen",
+"rank": 1393,
+"ko": ""
+},
+{
+"w": "Runde",
+"rank": 1394,
+"ko": "한 바퀴"
+},
+{
+"w": "Mädel",
+"rank": 1395,
+"ko": "아가씨"
+},
+{
+"w": "fremd",
+"rank": 1396,
+"ko": "낯선"
+},
+{
+"w": "Theater",
+"rank": 1397,
+"ko": "극장"
+},
+{
+"w": "beeilen",
+"rank": 1399,
+"ko": "서두르다"
+},
+{
+"w": "locker",
+"rank": 1401,
+"ko": "느긋한"
+},
+{
+"w": "warnen",
+"rank": 1402,
+"ko": "경고하다"
+},
+{
+"w": "ergeben",
+"rank": 1403,
+"ko": "결과로 나오다"
+},
+{
+"w": "eindeutig",
+"rank": 1405,
+"ko": "분명한"
+},
+{
+"w": "brennen",
+"rank": 1406,
+"ko": "타다"
+},
+{
+"w": "aufstehen",
+"rank": 1407,
+"ko": "일어나다"
+},
+{
+"w": "grün",
+"rank": 1408,
+"ko": "초록의"
+},
+{
+"w": "rau",
+"rank": 1409,
+"ko": ""
+},
+{
+"w": "Gewissen",
+"rank": 1410,
+"ko": ""
+},
+{
+"w": "Gefallen",
+"rank": 1411,
+"ko": ""
+},
+{
+"w": "verabreden",
+"rank": 1412,
+"ko": "약속하다"
+},
+{
+"w": "hinterher",
+"rank": 1413,
+"ko": "나중에"
+},
+{
+"w": "tte",
+"rank": 1414,
+"ko": ""
+},
+{
+"w": "daß",
+"rank": 1415,
+"ko": ""
+},
+{
+"w": "aufwachen",
+"rank": 1416,
+"ko": "깨어나다"
+},
+{
+"w": "schätzen",
+"rank": 1417,
+"ko": "추정하다"
+},
+{
+"w": "irgendwa",
+"rank": 1419,
+"ko": ""
+},
+{
+"w": "peinlich",
+"rank": 1420,
+"ko": "창피한"
+},
+{
+"w": "Akte",
+"rank": 1421,
+"ko": "서류"
+},
+{
+"w": "Gelächter",
+"rank": 1422,
+"ko": "웃음소리"
+},
+{
+"w": "Befehl",
+"rank": 1423,
+"ko": "명령"
+},
+{
+"w": "Bericht",
+"rank": 1424,
+"ko": "보고서"
+},
+{
+"w": "unterstützen",
+"rank": 1425,
+"ko": "지원하다"
+},
+{
+"w": "Eindruck",
+"rank": 1426,
+"ko": "인상"
+},
+{
+"w": "verschieden",
+"rank": 1427,
+"ko": ""
+},
+{
+"w": "Krankheit",
+"rank": 1428,
+"ko": "병"
+},
+{
+"w": "Freiheit",
+"rank": 1429,
+"ko": "자유"
+},
+{
+"w": "summen",
+"rank": 1430,
+"ko": "흥얼거리다"
+},
+{
+"w": "denk",
+"rank": 1431,
+"ko": ""
+},
+{
+"w": "Tor",
+"rank": 1432,
+"ko": "문"
+},
+{
+"w": "Griff",
+"rank": 1433,
+"ko": ""
+},
+{
+"w": "leg",
+"rank": 1434,
+"ko": ""
+},
+{
+"w": "Zeichen",
+"rank": 1435,
+"ko": "신호"
+},
+{
+"w": "unheilvoll",
+"rank": 1436,
+"ko": "불길한"
+},
+{
+"w": "Deutsch",
+"rank": 1437,
+"ko": "독일의"
+},
+{
+"w": "bemerken",
+"rank": 1438,
+"ko": "알아차리다"
+},
+{
+"w": "Geist",
+"rank": 1439,
+"ko": "유령"
+},
+{
+"w": "Natur",
+"rank": 1440,
+"ko": "자연"
+},
+{
+"w": "leiten",
+"rank": 1442,
+"ko": "이끌다"
+},
+{
+"w": "Band",
+"rank": 1443,
+"ko": "밴드"
+},
+{
+"w": "jaja",
+"rank": 1444,
+"ko": ""
+}
+]
+}

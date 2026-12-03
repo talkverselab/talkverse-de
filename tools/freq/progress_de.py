@@ -108,6 +108,12 @@ allseen = l0seen.union(*seen.values()); cum = set(l0seen); WS = {}
 for l in LV:
     cum |= seen[l]; L = learn[l]
     WS[l] = dict(total=total[l], learn=len(L), ex=total[l] - len(L), upto=sum(w in cum for w in L), any=sum(w in allseen for w in L))
+# 새 회화에 넣을 낱말(레벨마다 아직 못 만난 학습 낱말, 순위순) — tools/dialogue_prompts.py 가 읽는다
+_c = set(l0seen); TODO = {}
+for l in LV:
+    _c |= seen[l]
+    if l in ('L1', 'L2', 'L3'): TODO[l] = [{'w': w, 'rank': rank[w], 'ko': app.get(w.lower(), ('', ''))[1]} for w in learn[l] if w not in _c]
+json.dump(TODO, open(ROOT / 'data/freq/words_todo_de.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=0)
 alltok = [w for x in EP for w in x['toks']]
 known_cum = [sum(1 for w in alltok if w and rank[w] <= t) / len(alltok) * 100 for t in ENDS]
 

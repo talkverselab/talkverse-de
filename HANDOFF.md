@@ -1,5 +1,13 @@
 # HANDOFF — talkverse-de (독일어유니버스)
 
+## 2026-12-03 새 회화 프롬프트 — 섀도잉 구성 기준으로 처음부터 새로 씀 (전자책 세션이 전한 사용자 지시)
+
+- **새로 쓴 것**: 규칙 `docs/DIALOGUE_PROMPT_de.md`(작가가 방 첫 메시지로 한 번 읽음) · 편 계획 `data/drafts/dialogue/plan_de.tsv`(첫 묶음 30편 = L1·L2·L3 각 10편) · 편별 요청문 `data/drafts/dialogue/prompts/<편id>.md`(도구 `tools/dialogue_prompts.py`) · 넣을 낱말 `data/freq/words_todo_de.json`(`tools/freq/progress_de.py` 가 내보냄).
+- **기준으로 삼은 구성**(본문은 옮기지 않음, 참고한 책 이름은 공개 저장소라 적지 않는다): 한 편 = 두 사람의 한 장면 → 듣기 · 읽기(핵심 표현을 쉬운 대상어로 풀이 + 옮김) · 글 보며 동시에 따라 말하기 · 글 없이 따라 말하기 · 녹음, 묶음 끝에 받아쓰기. 그래서 작가 답에 `표현:`(풀이)·`받아쓰기:` 줄이 새로 생겼다.
+- **지운 것**: `tools/prompts/rewrite_grok.md` · `docs/GROK_RULES_de.md` · `tools/rewrite_request.py` · `data/review/grok/*_prompt.md` 26개(옛 R0~R5 재작성 요청). 기록은 git 에 남음(직전 커밋 3612113).
+- **아직 안 한 것**: ① 요청문으로 실제 회화를 쓰는 일 — 쓸 사람(Grok 정지 중 / Claude 초안)이 사용자 결정 전. ② 답(`제목·줄·표현·받아쓰기`)을 편 JSON 으로 옮기는 도구 — 옛 `tools/apply_rewrite.py` 는 `표현`·`받아쓰기` 줄을 모른다. ③ 옛 흐름 도구 `tools/grok_rewrite_run.sh`·`tools/make_drafts.py` 는 지운 `GROK_RULES_de.md` 를 가리켜 그대로는 못 돈다 — 새 흐름에 맞춰 고치거나 지울 것. ④ 앱 안 「AI 회화 작성」 프롬프트(`tools/prompts/custom_script.md`, 가동 중)는 손대지 않음. ⑤ 남은 편 계획(L1 30 · L2 20 · L3 30편).
+- **알아둘 점**: 넣을 낱말을 순위순으로 편에 나눠서 장면과 안 맞는 낱말이 섞인다(작가가 빼고 끝에 적게 함). 30편에 L1 60/222 · L2 90/295 · L3 140/679 낱말이 들어간다 — 목표 편 수를 다 써도 L2·L3 는 낱말이 남는다. 앱의 섀도잉 5단계 화면은 없다(전 언어 일이라 uk 몫).
+
 ## 2026-12-02 절벽구간 확정 (사용자 「2,644 다음은 학습범위 제외라고 하자」)
 
 - **확정: 상위 5,000 원형 분모 · 베트남어 방식(L0~L3)** — L4 끝은 아래 줄대로 2,504 로 다시 정함. 빈도표 `data/freq/de_lemma_freq_top20000.csv`, 계산값 `data/freq/progress_de.json`. 진행률 페이지 확정판으로 다시 게시.
