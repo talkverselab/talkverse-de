@@ -65,7 +65,27 @@
 "dialogues/R5/travel/r5_travel_b1.json": "a2246bc10c49",
 "dialogues/R5/work/r5_work_b1.json": "f9893c1cec1f",
 "grammar/lesson1.json": "bae2568b2a1a",
-"grammar/sense_course.json": "070875ac3ed8"
+"grammar/sense_course.json": "070875ac3ed8",
+"i18n/en.json": "734cb6090ce8",
+"i18n/es.json": "4df9d91f5675",
+"i18n/fil.json": "759750eb4dbb",
+"i18n/fr.json": "4b0b592f7726",
+"i18n/hi.json": "4722eefb94ef",
+"i18n/id.json": "de4f94f0b8c6",
+"i18n/it.json": "8187b396dbcb",
+"i18n/ja.json": "f5b342206b86",
+"i18n/kk.json": "c0ac24675ba7",
+"i18n/km.json": "d899e81abd76",
+"i18n/lo.json": "65c5544f6aa1",
+"i18n/mn.json": "ce5a91b19e24",
+"i18n/ms.json": "ce71a4ac6def",
+"i18n/my.json": "da1b4de94d57",
+"i18n/nl.json": "a07d03a93348",
+"i18n/pt.json": "57357bc6bdf7",
+"i18n/th.json": "ea62a3aeb5b4",
+"i18n/uz.json": "d7ba927a9c95",
+"i18n/vi.json": "f670ad61859d",
+"i18n/zh-Hant.json": "be5ebeca2593"
 },
-"rev": 12
+"rev": 13
 }
