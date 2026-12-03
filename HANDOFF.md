@@ -16,6 +16,16 @@
 - 회화 단계 이름은 그대로(R1~R4 → L1~L4, R0·R5 는 번호 없이 한글 이름) — 편을 확정 구간으로 다시 나누는 일은 안 함.
 - 테스트 69개 통과(전 63), analyze 깨끗. 문서 `docs/DIALOGUE_RULES_de.md`·`docs/APP_STRATEGY_de.md` 의 옛 상한(81·280·822·1,500)은 안 고침.
 
+## 2026-12-03 밤 — 새 회화 확정 · 글쓴이 표시 · 메뉴 다시 옮김 (uk·vi 전달 사용자 지시)
+
+- **새 회화 110편 본문 확정**(「젬마를 돌리지 말고 우리걸로 그냥 써」): 바꿔쓰기 모델은 그만. 밑글 105편을 한 번 더 읽어 29줄 고치고 `python3 tools/dialogue_finalize.py` 로 `data/drafts/dialogue/final/` 에 확정(줄마다 src=base). 앞서 바꿔쓰기를 거친 l3_n01~05 는 그대로. 고친 것은 `json/` 에만 있다 — `tools/dialogue_parse.py` 로 `out/` 에서 다시 만들면 사라진다. **앱에는 아직 안 넣음**(L1~L3 새 틀·무료 범위와 함께 넣을 것). l3_n22 11번 줄 「unten→oben」은 판단으로 바꾼 것.
+- **글쓴이 표시**: `written_by`(c·cg·x·h·?)는 새 회화 초안(`data/drafts/dialogue/json·final`)과 M6 `~/talkverse/train/written_by/de.tsv`(커밋 안 함)에만. 앱에 실리는 `assets/` 와 서버 원고에는 넣지 않는다 — `script_publish.py` 가 그 칸이 든 파일을 막는다. 새 회화를 앱에 넣을 때 칸을 뺄 것.
+- **화면 문구 전부 다시 옮김**(「메뉴전부다시」, 메뉴 = 상위 모델): 538문구 × 20개 언어, 서버 rev 14. 뜻풀이는 영어만(먼저 한 것) — 나머지는 나중에 다른 모델로, 지금 번역하지 않는다. 뜻풀이가 없는 언어는 영어 → 한국어 순으로 대체, 한국어가 아닌 화면에서는 한글 독음·독음 단추·프로필 「한글 독음」 줄을 숨김(`UiLang.showsKoReading`).
+- 요일 「일」은 주제 「일」과 키가 겹쳐 번역 화면에서는 「일요일」 키로 찾는다(`achievement_desk.dart` `_dayName`). 맞춤 회화 예시의 일본 장면을 독일 장면으로 바꿈.
+- **독일어 음성**: 기기 음성 그대로. 녹음 음성은 차례가 오면 예시 몇 줄로 사용자와 다시 정한다(12-03).
+- 진행률 페이지: `~/.venvs/de/bin/python tools/freq/progress_de.py` → 같은 주소로 다시 올림. 「앱 현황」(무료 범위·화면 언어·음성·그림·빌드·정할 것)이 들어 있고 빌드 줄·정할 것은 생성기 안의 글이라 바뀌면 손으로 고친다.
+- **빌드는 여전히 대기**: M6 여유 12GB(12-03 밤). 30GB 가 되면 안드로이드·iOS 함께.
+
 ## 2026-12-03 화면 언어 고르기 (uk 전달, 베트남어 방식)
 
 - **1단계 화면 문구 — 끝**: 처음 켤 때·프로필에서 21개(ko + en·ja·zh-Hant·th·id·ms·fil·my·km·lo·hi·uz·kk·mn·es·pt·fr·it·nl·vi, de 는 뺌) 중 고름. `lib/core/ui_lang.dart`·`tr_text.dart`·`screens/ui_lang_select_screen.dart`. 원문 `data/i18n/ui_src.json`(537), 번역 `data/i18n/tr/<코드>.json`, 묶음 `assets/data/i18n/` — 서버 원고 rev 13 으로 올림. 도구: `python3 tools/i18n/extract_ui.py` → 번역 → `check_tr.py` → `pack_ui.py` → `tools/script_publish.py --publish`.
