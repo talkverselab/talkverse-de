@@ -2,6 +2,7 @@ import 'package:flutter/material.dart' hide Text;
 import '../core/tr_text.dart';
 
 import '../services/usage.dart';
+import '../core/cliff.dart';
 import '../core/l10n.dart';
 import '../core/platform.dart';
 import '../core/pane.dart';
@@ -119,8 +120,10 @@ class _LevelHeader extends StatelessWidget {
   Widget build(BuildContext context) => Padding(
         padding: const EdgeInsets.fromLTRB(4, 10, 4, 6),
         child: Row(children: [
-          GradText(lv, style: const TextStyle(fontSize: 18, fontWeight: FontWeight.w900)),
-          const SizedBox(width: 8),
+          if (levelLabel(lv).isNotEmpty) ...[
+            GradText(levelLabel(lv), style: const TextStyle(fontSize: 18, fontWeight: FontWeight.w900)),
+            const SizedBox(width: 8),
+          ],
           Text(tr(DialogueService.levelKo[lv] ?? lv), style: const TextStyle(fontSize: 13, fontWeight: FontWeight.w800, color: AppColors.sumi)),
           const SizedBox(width: 8),
           Text(trf('{0}편', [count]), style: const TextStyle(fontSize: 11, color: AppColors.muted)),
@@ -181,11 +184,12 @@ class DialogueListScreen extends StatelessWidget {
                 leading: Text(d.emoji, style: const TextStyle(fontSize: 24)),
                 title: Text(d.title, style: const TextStyle(fontSize: 15, fontWeight: FontWeight.w800, color: AppColors.sumi)),
                 subtitle: Text(d.scene, maxLines: 2, overflow: TextOverflow.ellipsis, style: const TextStyle(fontSize: 11, color: AppColors.muted, height: 1.3)),
-                trailing: Column(mainAxisAlignment: MainAxisAlignment.center, crossAxisAlignment: CrossAxisAlignment.end, children: [
+                // IntrinsicWidth — 말투 배지(가운데 맞춤 Container)가 줄 너비를 다 차지해 목록이 빈 화면으로 나오던 것(12-08 화면 찍기에서 발견)
+                trailing: IntrinsicWidth(child: Column(mainAxisAlignment: MainAxisAlignment.center, crossAxisAlignment: CrossAxisAlignment.end, children: [
                   if (!CurriculumService.instance.dialogueFree(d) && !Entitlement.premium) const Icon(Icons.lock_outline, size: 16, color: AppColors.muted),
                   if (d.register != null) RegisterBadge(register: d.register!), // 말투 배지(UX 시안 01 칸 2)
                   Text(trf('{0}턴', [d.turns.length]), style: const TextStyle(fontSize: 11, color: AppColors.muted)),
-                ]),
+                ])),
               ),
             ),
           );
@@ -241,7 +245,7 @@ class _DialogueScreenState extends State<DialogueScreen> {
         title: Column(mainAxisSize: MainAxisSize.min, children: [
           Text('${d.emoji} ${tr(d.title)}', style: const TextStyle(color: AppColors.sumi, fontWeight: FontWeight.w800, fontSize: 15)),
           const SizedBox(height: 2),
-          Text('${tr(DialogueService.levelKo[d.region] ?? d.region)} · ${tr(DialogueService.topicKo[d.topic] ?? d.topic)} · ${d.turns.length}${tr('턴')}',
+          Text('${tr(DialogueService.levelKo[d.region] ?? d.region)} · ${tr(DialogueService.topicKo[d.topic] ?? d.topic)} · ${trf('{0}턴', [d.turns.length])}',
               style: const TextStyle(color: AppColors.muted, fontSize: 10, letterSpacing: 1)),
         ]),
         actions: _locked ? null : [

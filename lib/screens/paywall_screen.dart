@@ -49,6 +49,11 @@ class _PaywallScreenState extends State<PaywallScreen> {
 
   String _terms(Plan p) => p.lifetime ? tr('한 번 결제 · 자동 갱신 없음') : trf('{0}마다 자동 갱신 · 언제든 해지', [p.months == 12 ? tr('1년') : trf('{0}개월', [p.months])]);
 
+  /// 결제 안내 — 스토어 이름은 그 플랫폼 것만. 문자열 안(\${…})에 두면 번역 원본 뽑기에서 빠져 영어 화면에 한국어로 남았다(12-08).
+  String get _payNote => isIOS
+      ? tr('결제는 App Store 에서 처리됩니다. 표시 가격은 스토어 가격을 따르며 세금이 포함될 수 있습니다. 숨은 요금은 없습니다.')
+      : tr('결제는 Google Play 에서 처리됩니다. 표시 가격은 스토어 가격을 따르며 세금이 포함될 수 있습니다. 숨은 요금은 없습니다.');
+
   @override
   Widget build(BuildContext context) => ValueListenableBuilder<String?>(
         valueListenable: Purchase.status,
@@ -141,7 +146,7 @@ class _PaywallScreenState extends State<PaywallScreen> {
                     ),
                     Text(
                       // 스토어 이름은 그 플랫폼 것만(iOS 에 Google Play, 안드로이드에 App Store 가 보이지 않게 — 심사 점검 2026-11-23)
-                      '${isIOS ? tr('결제는 App Store 에서 처리됩니다. 표시 가격은 스토어 가격을 따르며 세금이 포함될 수 있습니다. 숨은 요금은 없습니다.') : tr('결제는 Google Play 에서 처리됩니다. 표시 가격은 스토어 가격을 따르며 세금이 포함될 수 있습니다. 숨은 요금은 없습니다.')} ${Usage.storeRefundLine}',
+                      '$_payNote ${Usage.storeRefundLine}',
                       textAlign: TextAlign.center,
                       style: const TextStyle(fontSize: 11, color: AppColors.tintaLight, height: 1.4),
                     ),

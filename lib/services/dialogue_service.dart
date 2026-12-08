@@ -237,12 +237,13 @@ class DialogueService {
         } catch (_) {}
       }
     } catch (_) {}
-    next.addAll(await _readL1());
+    // 옛 L1 초안 5편은 회화 목록에서 뺐다(12-08 화면 리뷰). L1.json 은 이제 문장 연습용 묶음(무료 회화에서 뽑음)이라 여기 싣지 않는다.
     _all
       ..clear()
       ..addAll(next);
   }
 
+  // ignore: unused_element
   Future<List<Dialogue>> _readL1() async {
     final out = <Dialogue>[];
     try {

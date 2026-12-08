@@ -24,6 +24,7 @@ import 'word_flashcard_screen.dart';
 import 'word_freq_screen.dart';
 import 'word_quiz_screen.dart';
 import '../core/l10n.dart';
+import '../services/learner_prefs.dart';
 
 class MainScreen extends StatefulWidget {
   const MainScreen({super.key});
@@ -351,7 +352,7 @@ class _TodayMissionState extends State<_TodayMission> {
             ),
             const SizedBox(height: 10),
             Text(
-              d.turns.first.tl,
+              LearnerPrefs.fill(d.turns.first.tl),
               maxLines: 1,
               overflow: TextOverflow.ellipsis,
               style: const TextStyle(color: AppColors.cal, fontSize: 14, fontWeight: FontWeight.w700),

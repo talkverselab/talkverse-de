@@ -1,77 +1,306 @@
 {
  "level": "L1",
  "variety": "de_DE",
- "version": "v2-2026-09-11",
+ "version": "v3-practice",
  "schema": "v2-L1-8turn",
- "title": "L1 — 독일어 첫 만남 (초안)",
- "description": "독일어 회화 초안 — 5편 × 8턴. 한글 독음 포함.",
- "kpi": {
-  "episodes_target": 5,
-  "turns_per_episode": 8,
-  "turns_total_target": 40,
-  "turns_total_current": 40,
-  "progress_pct": 100.0
- },
+ "title": "L1",
+ "description": "",
  "characters": {
   "A": {
-   "name": "Alex",
+   "name": "A",
    "role": "",
    "gender": "male"
   },
-  "B": {
-   "name": "Lena",
+  "Bf": {
+   "name": "B",
    "role": "",
    "gender": "female"
+  },
+  "Bm": {
+   "name": "B",
+   "role": "",
+   "gender": "male"
   }
  },
  "function_words": [],
  "episodes": [
   {
-   "id": "ep1",
-   "title": "첫 인사",
-   "emoji": "💕",
-   "scenario": "언어교류 앱에서 처음 말을 건다 — 레나는 알렉스의 메시지가 번역기 같다고 의심한다",
+   "id": "l1_n05",
+   "title": "내일 같이 타자",
+   "emoji": "🚲",
+   "scenario": "Lena 가 올린 자전거 사진에 댓글을 달았더니 Lena 가 먼저 같이 타자고 한다",
    "turns": [
     {
      "num": 1,
      "speaker": "A",
-     "es": "Hallo! Ich bin Alex. Und du?",
-     "rd": "할로! 이히 빈 알렉스. 운트 두?",
-     "ko": "안녕! 나는 알렉스야. 너는?",
-     "note": "인사하고 이름과 상대를 묻기",
+     "es": "Schönes Rad! Ist das neu?",
+     "rd": "쇠네스 라트! 이스트 다스 노이?",
+     "ko": "자전거 예쁘다! 새 거야?",
+     "note": "",
      "tags": [],
-     "lemmas": [],
+     "lemmas": [
+      [
+       "Schönes",
+       "schön",
+       "쇤"
+      ],
+      [
+       "Rad",
+       "Rad",
+       "라트"
+      ],
+      [
+       "neu",
+       "neu",
+       "노이"
+      ]
+     ],
      "emotion": "cheerful"
     },
     {
      "num": 2,
-     "speaker": "B",
-     "es": "Ich bin Lena. Woher kommst du?",
-     "rd": "이히 빈 레나. 보헤어 콤스트 두?",
-     "ko": "나는 레나야. 어디서 왔어?",
-     "note": "이름 말하고 출신 묻는 흐름으로 씀",
+     "speaker": "Bf",
+     "es": "Nee, es ist von meiner Mutter. Richtig alt!",
+     "rd": "네, 에스 이스트 폰 마이너 무터. 리히티히 알트!",
+     "ko": "아니, 우리 엄마 거야. 진짜 오래됐어!",
+     "note": "",
      "tags": [],
      "lemmas": [
       [
-       "Woher",
-       "woher",
-       "보헤어"
+       "Nee",
+       "Nee",
+       "네"
       ],
       [
-       "kommst",
-       "kommen",
-       "코멘"
+       "Mutter",
+       "Mutter",
+       "무터"
+      ],
+      [
+       "Richtig",
+       "richtig",
+       "리히티히"
+      ],
+      [
+       "alt",
+       "alt",
+       "알트"
       ]
      ],
-     "emotion": "curious"
+     "emotion": "amused"
     },
     {
      "num": 3,
      "speaker": "A",
-     "es": "Ich komme aus dem Ausland. Ich lerne Deutsch.",
-     "rd": "이히 콤메 아우스 뎀 아우슬란트. 이히 레어네 도이치.",
-     "ko": "나는 외국에서 왔어. 독일어를 배워.",
-     "note": "출신·독일어 학습을 짧게 넣음",
+     "es": "Sieht aber super aus. Fährst du viel?",
+     "rd": "지트 아버 주퍼 아우스. 페어스트 두 필?",
+     "ko": "그래도 엄청 멋져 보여. 많이 타?",
+     "note": "Sieht aber super aus = 그래도 엄청 멋져 보여",
+     "tags": [],
+     "lemmas": [
+      [
+       "Sieht",
+       "sieht",
+       "지트"
+      ],
+      [
+       "aber",
+       "aber",
+       "아버"
+      ],
+      [
+       "super",
+       "super",
+       "주퍼"
+      ],
+      [
+       "Fährst",
+       "fährst",
+       "페어스트"
+      ]
+     ],
+     "emotion": "neutral"
+    },
+    {
+     "num": 4,
+     "speaker": "Bf",
+     "es": "Jeden Tag. Ohne Rad komme ich hier nicht weg.",
+     "rd": "예덴 탁. 오네 라트 코메 이히 히어 니히트 베크.",
+     "ko": "매일. 자전거 없으면 여기서 못 나가.",
+     "note": "Jeden Tag = 매일",
+     "tags": [],
+     "lemmas": [
+      [
+       "Tag",
+       "Tag",
+       "탁"
+      ],
+      [
+       "Rad",
+       "Rad",
+       "라트"
+      ],
+      [
+       "komme",
+       "kommen",
+       "코멘"
+      ],
+      [
+       "hier",
+       "hier",
+       "히어"
+      ],
+      [
+       "weg",
+       "weg",
+       "베크"
+      ]
+     ],
+     "emotion": "neutral"
+    },
+    {
+     "num": 5,
+     "speaker": "A",
+     "es": "Ich habe erst seit gestern ein Rad.",
+     "rd": "이히 하베 에어스트 자이트 게스턴 아인 라트.",
+     "ko": "난 어제서야 자전거가 생겼어.",
+     "note": "",
+     "tags": [],
+     "lemmas": [
+      [
+       "erst",
+       "erst",
+       "에어스트"
+      ],
+      [
+       "gestern",
+       "gestern",
+       "게스턴"
+      ],
+      [
+       "Rad",
+       "Rad",
+       "라트"
+      ]
+     ],
+     "emotion": "shy"
+    },
+    {
+     "num": 6,
+     "speaker": "Bf",
+     "es": "Dann fahr morgen mit mir! Ab zehn hab ich Zeit.",
+     "rd": "단 파어 모르겐 미트 미어! 압 첸 합 이히 차이트.",
+     "ko": "그럼 내일 나랑 타자! 열 시부터 시간 돼.",
+     "note": "Ab zehn hab ich Zeit = 열 시부터 시간 돼",
+     "tags": [],
+     "lemmas": [
+      [
+       "Dann",
+       "dann",
+       "단"
+      ],
+      [
+       "morgen",
+       "Morgen",
+       "모르겐"
+      ],
+      [
+       "Zeit",
+       "Zeit",
+       "차이트"
+      ]
+     ],
+     "emotion": "cheerful"
+    },
+    {
+     "num": 7,
+     "speaker": "A",
+     "es": "Gern! Aber sprich bitte langsam, ich fahre auch langsam.",
+     "rd": "게언! 아버 슈프리히 비테 랑잠, 이히 파레 아우흐 랑잠.",
+     "ko": "좋아! 근데 천천히 말해 줘, 나 타는 것도 느려.",
+     "note": "",
+     "tags": [],
+     "lemmas": [
+      [
+       "Gern",
+       "gern",
+       "게언"
+      ],
+      [
+       "sprich",
+       "sprich",
+       "슈프리히"
+      ],
+      [
+       "bitte",
+       "bitte",
+       "비테"
+      ],
+      [
+       "langsam",
+       "langsam",
+       "랑잠"
+      ],
+      [
+       "fahre",
+       "fahren",
+       "파렌"
+      ],
+      [
+       "auch",
+       "auch",
+       "아우흐"
+      ],
+      [
+       "langsam",
+       "langsam",
+       "랑잠"
+      ]
+     ],
+     "emotion": "amused"
+    },
+    {
+     "num": 8,
+     "speaker": "Bf",
+     "es": "Kein Problem. Sei aber pünktlich!",
+     "rd": "카인 프로블렘. 자이 아버 퓡크틀리히!",
+     "ko": "문제없어. 대신 시간은 지켜!",
+     "note": "Kein Problem = 문제없어",
+     "tags": [],
+     "lemmas": [
+      [
+       "Problem",
+       "Problem",
+       "프로블렘"
+      ],
+      [
+       "aber",
+       "aber",
+       "아버"
+      ],
+      [
+       "pünktlich",
+       "pünktlich",
+       "퓡크틀리히"
+      ]
+     ],
+     "emotion": "teasing"
+    }
+   ]
+  },
+  {
+   "id": "l1_n07",
+   "title": "지각한 레나",
+   "emoji": "⏰",
+   "scenario": "오 분 늦는다고 문자를 보냈더니 늘 정시에 오던 Lena 가 오늘은 더 늦는다고 한다",
+   "turns": [
+    {
+     "num": 1,
+     "speaker": "A",
+     "es": "Lena, sorry! Ich komme fünf Minuten später.",
+     "rd": "레나, 소리! 이히 코메 퓐프 미누텐 슈페터.",
+     "ko": "레나, 미안! 오 분 늦을 거야.",
+     "note": "",
      "tags": [],
      "lemmas": [
       [
@@ -80,36 +309,567 @@
        "코멘"
       ],
       [
-       "lerne",
-       "lernen",
-       "레어넨"
+       "Minuten",
+       "Minute",
+       "미누테"
       ],
       [
-       "Deutsch",
-       "deutsch",
-       "도이치"
+       "später",
+       "spät",
+       "슈페트"
+      ]
+     ],
+     "emotion": "worried"
+    },
+    {
+     "num": 2,
+     "speaker": "Bf",
+     "es": "Kein Ding. Ich hab auch ein kleines Problem.",
+     "rd": "카인 딩. 이히 합 아우흐 아인 클라이네스 프로블렘.",
+     "ko": "괜찮아. 나도 작은 문제가 있어.",
+     "note": "Kein Ding = 괜찮아",
+     "tags": [],
+     "lemmas": [
+      [
+       "Ding",
+       "Ding",
+       "딩"
+      ],
+      [
+       "auch",
+       "auch",
+       "아우흐"
+      ],
+      [
+       "kleines",
+       "klein",
+       "클라인"
+      ],
+      [
+       "Problem",
+       "Problem",
+       "프로블렘"
+      ]
+     ],
+     "emotion": "flustered"
+    },
+    {
+     "num": 3,
+     "speaker": "A",
+     "es": "Du? Du bist doch nie zu spät!",
+     "rd": "두? 두 비스트 도흐 니 추 슈페트!",
+     "ko": "네가? 넌 절대 안 늦잖아!",
+     "note": "zu spät = 늦은",
+     "tags": [],
+     "lemmas": [
+      [
+       "doch",
+       "doch",
+       "도흐"
+      ],
+      [
+       "nie",
+       "nie",
+       "니"
+      ],
+      [
+       "spät",
+       "spät",
+       "슈페트"
+      ]
+     ],
+     "emotion": "surprised"
+    },
+    {
+     "num": 4,
+     "speaker": "Bf",
+     "es": "Mein Rad hat einen Platten. Zum ersten Mal im Leben!",
+     "rd": "마인 라트 하트 아이넨 플라텐. 춤 에어스텐 말 임 레벤!",
+     "ko": "자전거 바퀴에 펑크가 났어. 살면서 처음이야!",
+     "note": "",
+     "tags": [],
+     "lemmas": [
+      [
+       "Rad",
+       "Rad",
+       "라트"
+      ],
+      [
+       "hat",
+       "haben",
+       "하벤"
+      ],
+      [
+       "Platten",
+       "Platte",
+       ""
+      ],
+      [
+       "ersten",
+       "erste",
+       "에어스테"
+      ],
+      [
+       "Mal",
+       "mal",
+       "말"
+      ],
+      [
+       "Leben",
+       "Leben",
+       "레벤"
+      ]
+     ],
+     "emotion": "annoyed"
+    },
+    {
+     "num": 5,
+     "speaker": "A",
+     "es": "Verstehe. Wie lange brauchst du denn?",
+     "rd": "페어스테. 비 랑에 브라우흐스트 두 덴?",
+     "ko": "그렇구나. 얼마나 걸려?",
+     "note": "Wie lange brauchst du = 얼마나 걸려",
+     "tags": [],
+     "lemmas": [
+      [
+       "Verstehe",
+       "Verstehe",
+       "페어스테"
+      ],
+      [
+       "Wie",
+       "wie",
+       "비"
+      ],
+      [
+       "lange",
+       "lange",
+       "랑에"
+      ],
+      [
+       "brauchst",
+       "brauchen",
+       "브라우헨"
+      ],
+      [
+       "denn",
+       "denn",
+       "덴"
+      ]
+     ],
+     "emotion": "neutral"
+    },
+    {
+     "num": 6,
+     "speaker": "Bf",
+     "es": "Zwanzig Minuten. Ich weiß nicht, ob du warten willst.",
+     "rd": "츠반치히 미누텐. 이히 바이스 니히트, 옵 두 바어텐 빌스트.",
+     "ko": "이십 분. 네가 기다려 줄지 모르겠다.",
+     "note": "",
+     "tags": [],
+     "lemmas": [
+      [
+       "Minuten",
+       "Minute",
+       "미누테"
+      ],
+      [
+       "weiß",
+       "wissen",
+       "비센"
+      ],
+      [
+       "warten",
+       "warten",
+       "바어텐"
+      ],
+      [
+       "willst",
+       "willst",
+       "빌스트"
+      ]
+     ],
+     "emotion": "shy"
+    },
+    {
+     "num": 7,
+     "speaker": "A",
+     "es": "Klar warte ich. Das muss ich sehen!",
+     "rd": "클라어 바어테 이히. 다스 무스 이히 제엔!",
+     "ko": "당연히 기다리지. 그건 꼭 봐야겠어!",
+     "note": "Klar warte ich = 당연히 기다리지",
+     "tags": [],
+     "lemmas": [
+      [
+       "Klar",
+       "klar",
+       "클라어"
+      ],
+      [
+       "warte",
+       "warten",
+       "바어텐"
+      ],
+      [
+       "muss",
+       "muss",
+       "무스"
+      ],
+      [
+       "sehen",
+       "sehen",
+       "제엔"
+      ]
+     ],
+     "emotion": "teasing"
+    },
+    {
+     "num": 8,
+     "speaker": "Bf",
+     "es": "Sehr witzig. Ich bring dir einen Kaffee mit.",
+     "rd": "제어 비치히. 이히 브링 디어 아이넨 카페 미트.",
+     "ko": "참 재밌네. 커피 하나 사 갈게.",
+     "note": "Sehr witzig = 참 재밌네",
+     "tags": [],
+     "lemmas": [
+      [
+       "Sehr",
+       "sehr",
+       "제어"
+      ],
+      [
+       "witzig",
+       "witzig",
+       "비치히"
+      ],
+      [
+       "bring",
+       "bring",
+       "브링"
+      ],
+      [
+       "Kaffee",
+       "Kaffee",
+       "카페"
+      ]
+     ],
+     "emotion": "tsukkomi"
+    }
+   ]
+  },
+  {
+   "id": "l1_n13",
+   "title": "계획 없는 주말",
+   "emoji": "🛋️",
+   "scenario": "주말에 뭐 하냐고 Jonas 에게 물었는데 둘 다 아무 계획이 없어서 계획이 생긴다",
+   "turns": [
+    {
+     "num": 1,
+     "speaker": "A",
+     "es": "Jonas, was machst du am Wochenende?",
+     "rd": "요나스, 바스 마흐스트 두 암 보헨엔데?",
+     "ko": "요나스, 주말에 뭐 해?",
+     "note": "",
+     "tags": [],
+     "lemmas": [
+      [
+       "machst",
+       "machen",
+       "마헨"
+      ],
+      [
+       "Wochenende",
+       "Wochenende",
+       "보헨엔데"
       ]
      ],
      "emotion": "cheerful"
     },
     {
-     "num": 4,
-     "speaker": "B",
-     "es": "Echt? Dein Deutsch ist schon super! Übersetzer?",
-     "rd": "에히트? 다인 도이치 이스트 숀 주퍼! 위베어제처?",
-     "ko": "진짜? 네 독일어가 벌써 완전 좋아! 번역기 쓰니?",
-     "note": "놀리며 번역기 의심하는 톤으로",
+     "num": 2,
+     "speaker": "Bm",
+     "es": "Nichts. Und du?",
+     "rd": "니히츠. 운트 두?",
+     "ko": "아무것도. 너는?",
+     "note": "Und du? = 너는?",
+     "tags": [],
+     "lemmas": [],
+     "emotion": "neutral"
+    },
+    {
+     "num": 3,
+     "speaker": "A",
+     "es": "Auch nichts. Ich muss nicht mal arbeiten.",
+     "rd": "아우흐 니히츠. 이히 무스 니히트 말 아어바이텐.",
+     "ko": "나도 없어. 일도 안 해도 돼.",
+     "note": "nicht mal = ~조차 안",
      "tags": [],
      "lemmas": [
       [
-       "Echt",
-       "echt",
-       "에히트"
+       "Auch",
+       "auch",
+       "아우흐"
       ],
       [
-       "Deutsch",
-       "deutsch",
-       "도이치"
+       "mal",
+       "mal",
+       "말"
+      ],
+      [
+       "arbeiten",
+       "arbeiten",
+       "아어바이텐"
+      ]
+     ],
+     "emotion": "neutral"
+    },
+    {
+     "num": 4,
+     "speaker": "Bm",
+     "es": "Mein Papa wollte kommen. Kommt aber nicht.",
+     "rd": "마인 파파 볼테 코멘. 콤트 아버 니히트.",
+     "ko": "아빠가 오려고 했는데. 안 오신대.",
+     "note": "",
+     "tags": [],
+     "lemmas": [
+      [
+       "Papa",
+       "Papa",
+       "파파"
+      ],
+      [
+       "kommen",
+       "kommen",
+       "코멘"
+      ],
+      [
+       "Kommt",
+       "kommen",
+       "코멘"
+      ],
+      [
+       "aber",
+       "aber",
+       "아버"
+      ]
+     ],
+     "emotion": "sad"
+    },
+    {
+     "num": 5,
+     "speaker": "A",
+     "es": "Dann haben wir zwei lange Tage ohne Plan.",
+     "rd": "단 하벤 비어 츠바이 랑에 타게 오네 플란.",
+     "ko": "그럼 우리 계획 없는 긴 이틀이 생겼네.",
+     "note": "ohne Plan = 계획 없이",
+     "tags": [],
+     "lemmas": [
+      [
+       "Dann",
+       "dann",
+       "단"
+      ],
+      [
+       "lange",
+       "lang",
+       "랑"
+      ],
+      [
+       "Tage",
+       "Tag",
+       "탁"
+      ],
+      [
+       "Plan",
+       "Plan",
+       "플란"
+      ]
+     ],
+     "emotion": "amused"
+    },
+    {
+     "num": 6,
+     "speaker": "Bm",
+     "es": "Machen wir zusammen nichts?",
+     "rd": "마헨 비어 추자멘 니히츠?",
+     "ko": "같이 아무것도 안 할까?",
+     "note": "",
+     "tags": [],
+     "lemmas": [
+      [
+       "Machen",
+       "machen",
+       "마헨"
+      ],
+      [
+       "zusammen",
+       "zusammen",
+       "추자멘"
+      ]
+     ],
+     "emotion": "shy"
+    },
+    {
+     "num": 7,
+     "speaker": "A",
+     "es": "Okay! Was hältst du von Frühstück am See?",
+     "rd": "오케이! 바스 헬트스트 두 폰 프뤼슈튀크 암 제?",
+     "ko": "좋아! 호수에서 아침 먹는 거 어때?",
+     "note": "Was hältst du von = ~ 어때?",
+     "tags": [],
+     "lemmas": [
+      [
+       "Okay",
+       "Okay",
+       "오케이"
+      ],
+      [
+       "Frühstück",
+       "Frühstück",
+       "프뤼슈튀크"
+      ],
+      [
+       "See",
+       "See",
+       "제"
+      ]
+     ],
+     "emotion": "excited"
+    },
+    {
+     "num": 8,
+     "speaker": "Bm",
+     "es": "Gut. Ich bringe Brezeln.",
+     "rd": "구트. 이히 브링에 브레첼른.",
+     "ko": "좋아. 브레첼 가져갈게.",
+     "note": "",
+     "tags": [],
+     "lemmas": [
+      [
+       "Gut",
+       "gut",
+       "구트"
+      ],
+      [
+       "bringe",
+       "bringen",
+       "브링엔"
+      ],
+      [
+       "Brezeln",
+       "Brezel",
+       ""
+      ]
+     ],
+     "emotion": "gentle"
+    }
+   ]
+  },
+  {
+   "id": "l1_n15",
+   "title": "벌써 맡은 자리",
+   "emoji": "🍽️",
+   "scenario": "수업 끝나고 밥 먹자고 Lena 에게 문자했더니 Lena 는 벌써 학생 식당에 두 사람 자리를 잡아 놨다",
+   "turns": [
+    {
+     "num": 1,
+     "speaker": "A",
+     "es": "Lena, essen wir nach dem Kurs was?",
+     "rd": "레나, 에센 비어 나흐 뎀 쿠어스 바스?",
+     "ko": "레나, 수업 끝나고 뭐 먹을까?",
+     "note": "nach dem Kurs = 수업 끝나고",
+     "tags": [],
+     "lemmas": [
+      [
+       "essen",
+       "essen",
+       "에센"
+      ],
+      [
+       "Kurs",
+       "Kurs",
+       "쿠어스"
+      ]
+     ],
+     "emotion": "cheerful"
+    },
+    {
+     "num": 2,
+     "speaker": "Bf",
+     "es": "Klar. Gegen eins in der Mensa?",
+     "rd": "클라어. 게겐 아인스 인 데어 멘자?",
+     "ko": "좋지. 한 시쯤 학생 식당에서?",
+     "note": "Gegen eins = 한 시쯤",
+     "tags": [],
+     "lemmas": [
+      [
+       "Klar",
+       "klar",
+       "클라어"
+      ]
+     ],
+     "emotion": "neutral"
+    },
+    {
+     "num": 3,
+     "speaker": "A",
+     "es": "Gestern habe ich da ewig einen Platz gesucht.",
+     "rd": "게스턴 하베 이히 다 에비히 아이넨 플라츠 게주흐트.",
+     "ko": "어제 거기서 자리 찾느라 한참 걸렸어.",
+     "note": "",
+     "tags": [],
+     "lemmas": [
+      [
+       "Gestern",
+       "gestern",
+       "게스턴"
+      ],
+      [
+       "habe",
+       "haben",
+       "하벤"
+      ],
+      [
+       "da",
+       "da",
+       "다"
+      ],
+      [
+       "ewig",
+       "ewig",
+       "에비히"
+      ],
+      [
+       "Platz",
+       "Platz",
+       "플라츠"
+      ],
+      [
+       "gesucht",
+       "suchen",
+       "주헨"
+      ]
+     ],
+     "emotion": "annoyed"
+    },
+    {
+     "num": 4,
+     "speaker": "Bf",
+     "es": "Heute nicht. Ich sitze schon hier.",
+     "rd": "호이테 니히트. 이히 지체 숀 히어.",
+     "ko": "오늘은 아니야. 나 벌써 여기 앉아 있어.",
+     "note": "",
+     "tags": [],
+     "lemmas": [
+      [
+       "Heute",
+       "heute",
+       "호이테"
+      ],
+      [
+       "sitze",
+       "sitzen",
+       "지첸"
       ],
       [
        "schon",
@@ -117,326 +877,957 @@
        "숀"
       ],
       [
-       "super",
-       "super",
-       ""
-      ],
-      [
-       "Übersetzer",
-       "Übersetzer",
-       ""
+       "hier",
+       "hier",
+       "히어"
       ]
      ],
-     "emotion": "teasing"
+     "emotion": "neutral"
     },
     {
      "num": 5,
      "speaker": "A",
-     "es": "Nein! Ich übe jeden Tag.",
-     "rd": "나인! 이히 위베 예덴 탁.",
-     "ko": "아니야! 나는 매일 연습해.",
-     "note": "펄쩍 뛰며 매일 연습한다고 강조",
+     "es": "Jetzt schon? Es ist doch erst zwölf!",
+     "rd": "예츠트 숀? 에스 이스트 도흐 에어스트 츠뵐프!",
+     "ko": "벌써? 이제 겨우 열두 시인데!",
+     "note": "Jetzt schon? = 벌써?",
      "tags": [],
      "lemmas": [
       [
-       "übe",
-       "üben",
-       "위벤"
+       "Jetzt",
+       "jetzt",
+       "예츠트"
       ],
       [
-       "Tag",
-       "Tag",
-       "탁"
+       "schon",
+       "schon",
+       "숀"
+      ],
+      [
+       "doch",
+       "doch",
+       "도흐"
+      ],
+      [
+       "erst",
+       "erst",
+       "에어스트"
+      ]
+     ],
+     "emotion": "surprised"
+    },
+    {
+     "num": 6,
+     "speaker": "Bf",
+     "es": "Ich war die Erste. Tisch drei, unter der Uhr.",
+     "rd": "이히 바어 디 에어스테. 티슈 드라이, 운터 데어 우어.",
+     "ko": "내가 일 등으로 왔어. 삼 번 테이블, 시계 밑이야.",
+     "note": "",
+     "tags": [],
+     "lemmas": [
+      [
+       "Erste",
+       "erste",
+       "에어스테"
+      ],
+      [
+       "Tisch",
+       "Tisch",
+       "티슈"
+      ],
+      [
+       "Uhr",
+       "Uhr",
+       "우어"
+      ]
+     ],
+     "emotion": "cheerful"
+    },
+    {
+     "num": 7,
+     "speaker": "A",
+     "es": "Hast du etwa auch für mich einen Platz?",
+     "rd": "하스트 두 에트바 아우흐 퓌어 미히 아이넨 플라츠?",
+     "ko": "혹시 내 자리도 있어?",
+     "note": "",
+     "tags": [],
+     "lemmas": [
+      [
+       "Hast",
+       "hast",
+       "하스트"
+      ],
+      [
+       "etwa",
+       "etwa",
+       "에트바"
+      ],
+      [
+       "auch",
+       "auch",
+       "아우흐"
+      ],
+      [
+       "Platz",
+       "Platz",
+       "플라츠"
+      ]
+     ],
+     "emotion": "shy"
+    },
+    {
+     "num": 8,
+     "speaker": "Bf",
+     "es": "Meine Jacke liegt drauf. Beeil dich!",
+     "rd": "마이네 야케 리크트 드라우프. 베일 디히!",
+     "ko": "내 재킷 올려놨어. 빨리 와!",
+     "note": "Beeil dich = 빨리 와",
+     "tags": [],
+     "lemmas": [
+      [
+       "Jacke",
+       "Jacke",
+       "야케"
+      ],
+      [
+       "liegt",
+       "liegen",
+       "리겐"
+      ],
+      [
+       "drauf",
+       "drauf",
+       "드라우프"
+      ],
+      [
+       "Beeil",
+       "beeil",
+       "베일"
+      ]
+     ],
+     "emotion": "teasing"
+    }
+   ]
+  },
+  {
+   "id": "l1_n21",
+   "title": "선물은 시간",
+   "emoji": "🎁",
+   "scenario": "아버지 생신 선물이 안 떠올라 Jonas 에게 물었더니 뜻밖의 한마디가 돌아온다",
+   "turns": [
+    {
+     "num": 1,
+     "speaker": "A",
+     "es": "Mein Vater hat bald Geburtstag. Mir fällt nichts ein.",
+     "rd": "마인 파터 하트 발트 게부어츠탁. 미어 펠트 니히츠 아인.",
+     "ko": "아버지 생신이 곧이야. 아무 생각이 안 나.",
+     "note": "Mir fällt nichts ein = 아무 생각이 안 나",
+     "tags": [],
+     "lemmas": [
+      [
+       "Vater",
+       "Vater",
+       "파터"
+      ],
+      [
+       "hat",
+       "haben",
+       "하벤"
+      ],
+      [
+       "bald",
+       "bald",
+       "발트"
+      ],
+      [
+       "Geburtstag",
+       "Geburtstag",
+       "게부어츠탁"
+      ],
+      [
+       "fällt",
+       "fallen",
+       "팔렌"
+      ],
+      [
+       "ein",
+       "ein",
+       "아인"
+      ]
+     ],
+     "emotion": "worried"
+    },
+    {
+     "num": 2,
+     "speaker": "Bm",
+     "es": "Was mag er?",
+     "rd": "바스 마크 에어?",
+     "ko": "뭘 좋아하셔?",
+     "note": "Was mag er? = 뭘 좋아하셔?",
+     "tags": [],
+     "lemmas": [],
+     "emotion": "neutral"
+    },
+    {
+     "num": 3,
+     "speaker": "A",
+     "es": "Seine Familie. Aber wir sehen uns so selten.",
+     "rd": "자이네 파밀리에. 아버 비어 제엔 운스 조 젤텐.",
+     "ko": "가족. 근데 우린 너무 가끔 봐.",
+     "note": "so selten = 너무 가끔",
+     "tags": [],
+     "lemmas": [
+      [
+       "Familie",
+       "Familie",
+       "파밀리에"
+      ],
+      [
+       "sehen",
+       "sehen",
+       "제엔"
+      ],
+      [
+       "so",
+       "so",
+       "조"
+      ],
+      [
+       "selten",
+       "selten",
+       "젤텐"
+      ]
+     ],
+     "emotion": "sad"
+    },
+    {
+     "num": 4,
+     "speaker": "Bm",
+     "es": "Dann schenk ihm Zeit.",
+     "rd": "단 셴크 임 차이트.",
+     "ko": "그럼 시간을 선물해.",
+     "note": "",
+     "tags": [],
+     "lemmas": [
+      [
+       "Dann",
+       "dann",
+       "단"
+      ],
+      [
+       "schenk",
+       "schenken",
+       "솅켄"
+      ],
+      [
+       "Zeit",
+       "Zeit",
+       "차이트"
+      ]
+     ],
+     "emotion": "gentle"
+    },
+    {
+     "num": 5,
+     "speaker": "A",
+     "es": "Zeit? Nach der Arbeit bin ich immer tot.",
+     "rd": "차이트? 나흐 데어 아어바이트 빈 이히 이머 토트.",
+     "ko": "시간? 나 일 끝나면 늘 녹초인데.",
+     "note": "",
+     "tags": [],
+     "lemmas": [
+      [
+       "Zeit",
+       "Zeit",
+       "차이트"
+      ],
+      [
+       "Arbeit",
+       "Arbeit",
+       "아어바이트"
+      ],
+      [
+       "immer",
+       "immer",
+       "이머"
+      ],
+      [
+       "tot",
+       "tot",
+       "토트"
       ]
      ],
      "emotion": "flustered"
     },
     {
      "num": 6,
-     "speaker": "B",
-     "es": "Wohnst du in Berlin?",
-     "rd": "본스트 두 인 베어린?",
-     "ko": "베를린에 살아?",
-     "note": "시험하듯 짧게 물어봄",
+     "speaker": "Bm",
+     "es": "Eine Stunde am Sonntag. Das schaffst du.",
+     "rd": "아이네 슈툰데 암 존탁. 다스 샤프스트 두.",
+     "ko": "일요일에 한 시간. 넌 할 수 있어.",
+     "note": "Das schaffst du = 넌 할 수 있어",
      "tags": [],
-     "lemmas": [],
-     "emotion": "curious"
+     "lemmas": [
+      [
+       "Stunde",
+       "Stunde",
+       "슈툰데"
+      ],
+      [
+       "Sonntag",
+       "Sonntag",
+       "존탁"
+      ],
+      [
+       "schaffst",
+       "schaffen",
+       "샤펜"
+      ]
+     ],
+     "emotion": "gentle"
     },
     {
      "num": 7,
      "speaker": "A",
-     "es": "Ja, seit zwei Monaten.",
-     "rd": "야, 자이트 츠바이 모나텐.",
-     "ko": "응, 두 달 됐어.",
-     "note": "두 달 사실을 간단히 확인",
+     "es": "Stimmt. Ein langer Anruf, nur er und ich.",
+     "rd": "슈팀트. 아인 랑어 안루프, 누어 에어 운트 이히.",
+     "ko": "맞아. 긴 통화, 아버지랑 나 둘이서만.",
+     "note": "",
      "tags": [],
      "lemmas": [
       [
-       "Monaten",
-       "Monat",
-       "모나트"
+       "Stimmt",
+       "stimmen",
+       "슈티멘"
+      ],
+      [
+       "langer",
+       "lang",
+       "랑"
+      ],
+      [
+       "Anruf",
+       "Anruf",
+       "안루프"
+      ],
+      [
+       "nur",
+       "nur",
+       "누어"
       ]
      ],
      "emotion": "cheerful"
     },
     {
      "num": 8,
-     "speaker": "B",
-     "es": "Na klar! Zeig mir die Stadt. Ich führe dich!",
-     "rd": "나 클라어! 차이히 미어 디 슈타트. 이히 퓌레 디히!",
-     "ko": "그럼! 도시를 보여줘. 내가 안내할게!",
-     "note": "레나가 먼저 만나자고 제안",
+     "speaker": "Bm",
+     "es": "Und ich hol dir danach eine Brezel.",
+     "rd": "운트 이히 홀 디어 다나흐 아이네 브레첼.",
+     "ko": "그러고 나면 내가 브레첼 사다 줄게.",
+     "note": "",
      "tags": [],
      "lemmas": [
       [
-       "klar",
-       "klar",
-       "클라어"
+       "hol",
+       "hol",
+       "홀"
       ],
       [
-       "Zeig",
-       "zeigen",
-       "차이겐"
+       "danach",
+       "danach",
+       "다나흐"
       ],
       [
-       "Stadt",
-       "Stadt",
-       "슈타트"
-      ],
-      [
-       "führe",
-       "führen",
-       "퓌렌"
+       "Brezel",
+       "Brezel",
+       ""
       ]
      ],
-     "emotion": "excited"
+     "emotion": "amused"
     }
    ]
   },
   {
-   "id": "ep2",
-   "title": "카페에서",
-   "emoji": "☕",
-   "scenario": "처음 만나 카페에서 주문한다 — 둘 다 서로 사겠다고 고집한다",
+   "id": "l1_n25",
+   "title": "사진 속 아이",
+   "emoji": "📸",
+   "scenario": "Jonas 가 올린 어릴 때 사진에 댓글을 다는데, 옆에 있는 아이가 아는 사람이다",
    "turns": [
     {
      "num": 1,
-     "speaker": "B",
-     "es": "Was willst du trinken?",
-     "rd": "바스 빌스트 두 트링켄?",
-     "ko": "뭐 마실 거야?",
-     "note": "밝게 물어봄",
+     "speaker": "A",
+     "es": "Bist du das links? Ich sterbe, so süß!",
+     "rd": "비스트 두 다스 링크스? 이히 슈테어베, 조 쥐스!",
+     "ko": "왼쪽이 너야? 나 죽겠다, 너무 귀여워!",
+     "note": "Bist du das links? = 왼쪽이 너야?",
      "tags": [],
      "lemmas": [
       [
-       "willst",
-       "willst",
-       ""
+       "links",
+       "links",
+       "링크스"
       ],
       [
-       "trinken",
-       "trinken",
-       "트링켄"
+       "sterbe",
+       "sterben",
+       "슈테어벤"
+      ],
+      [
+       "so",
+       "so",
+       "조"
+      ],
+      [
+       "süß",
+       "süß",
+       "쥐스"
       ]
      ],
-     "emotion": "cheerful"
+     "emotion": "excited"
     },
     {
      "num": 2,
-     "speaker": "A",
-     "es": "Einen Kaffee. Und du?",
-     "rd": "아이넨 카페. 운트 두?",
-     "ko": "커피 하나. 너는?",
-     "note": "주문하고 되물음",
+     "speaker": "Bm",
+     "es": "Ja. Ich war fünf.",
+     "rd": "야. 이히 바어 퓐프.",
+     "ko": "응. 다섯 살 때야.",
+     "note": "",
      "tags": [],
-     "lemmas": [
-      [
-       "Kaffee",
-       "Kaffee",
-       "카페"
-      ]
-     ],
-     "emotion": "neutral"
+     "lemmas": [],
+     "emotion": "shy"
     },
     {
      "num": 3,
-     "speaker": "B",
-     "es": "Tee mit Milch.",
-     "rd": "테 미트 밀히.",
-     "ko": "우유 넣은 차.",
-     "note": "짧게 답함",
+     "speaker": "A",
+     "es": "Und wer ist das Kind neben dir?",
+     "rd": "운트 베어 이스트 다스 킨트 네벤 디어?",
+     "ko": "그럼 네 옆에 있는 애는 누구야?",
+     "note": "",
      "tags": [],
      "lemmas": [
       [
-       "Tee",
-       "Tee",
-       "테"
-      ],
-      [
-       "Milch",
-       "Milch",
-       "밀히"
+       "Kind",
+       "Kind",
+       "킨트"
       ]
      ],
      "emotion": "neutral"
     },
     {
      "num": 4,
-     "speaker": "A",
-     "es": "Ist der Kuchen hier gut?",
-     "rd": "이스트 데어 쿠헨 히어 구트?",
-     "ko": "여기 케이크 맛있어?",
-     "note": "호기심에 물어봄",
+     "speaker": "Bm",
+     "es": "Rate. Du triffst sie jede Woche.",
+     "rd": "라테. 두 트리프스트 지 예데 보헤.",
+     "ko": "맞혀 봐. 네가 매주 만나는 애야.",
+     "note": "",
      "tags": [],
      "lemmas": [
       [
-       "Kuchen",
-       "Kuchen",
-       "쿠헨"
+       "Rate",
+       "raten",
+       "라텐"
       ],
       [
-       "hier",
-       "hier",
-       "히어"
+       "triffst",
+       "triffst",
+       ""
       ],
       [
-       "gut",
-       "gut",
-       "구트"
-      ]
-     ],
-     "emotion": "cheerful"
-    },
-    {
-     "num": 5,
-     "speaker": "B",
-     "es": "Apfelkuchen! Lecker!",
-     "rd": "아펠쿠헨! 레커!",
-     "ko": "애플케이크! 맛있어!",
-     "note": "최애라며 흥분",
-     "tags": [],
-     "lemmas": [
-      [
-       "Apfelkuchen",
-       "Apfelkuchen",
-       "아펠쿠헨"
-      ]
-     ],
-     "emotion": "excited"
-    },
-    {
-     "num": 6,
-     "speaker": "A",
-     "es": "Gerne. Ich kauf dir ein Stück.",
-     "rd": "게르네. 이히 카우프 디어 아인 슈튁.",
-     "ko": "그래. 케이크 한 조각 사 줄게.",
-     "note": "사 주겠다고 함",
-     "tags": [],
-     "lemmas": [
-      [
-       "Gerne",
-       "gern",
-       "게언"
-      ],
-      [
-       "kauf",
-       "kaufen",
-       "카우펜"
-      ],
-      [
-       "Stück",
-       "Stück",
-       "슈튁"
-      ]
-     ],
-     "emotion": "cheerful"
-    },
-    {
-     "num": 7,
-     "speaker": "B",
-     "es": "Nein, heute zahl ich.",
-     "rd": "나인, 호이테 찰 이히.",
-     "ko": "아니, 오늘은 내가 내.",
-     "note": "장난으로 반대",
-     "tags": [],
-     "lemmas": [
-      [
-       "heute",
-       "heute",
-       "호이테"
-      ],
-      [
-       "zahl",
-       "zahlen",
-       "찰렌"
+       "Woche",
+       "Woche",
+       "보헤"
       ]
      ],
      "emotion": "teasing"
     },
     {
-     "num": 8,
+     "num": 5,
      "speaker": "A",
-     "es": "Auf keinen Fall! Heute zahl ich.",
-     "rd": "아우프 카이넨 팔! 호이테 찰 이히.",
-     "ko": "절대 안 돼! 오늘은 내가 내.",
-     "note": "고집하며 웃음",
+     "es": "Nein! Ist das etwa Mia?",
+     "rd": "나인! 이스트 다스 에트바 미아?",
+     "ko": "설마! 혹시 미아야?",
+     "note": "Ist das etwa = 혹시 ~야?",
      "tags": [],
      "lemmas": [
       [
-       "Fall",
-       "Fall",
-       "팔"
+       "etwa",
+       "etwa",
+       "에트바"
       ],
       [
-       "Heute",
-       "heute",
-       "호이테"
-      ],
-      [
-       "zahl",
-       "zahlen",
-       "찰렌"
+       "Mia",
+       "en",
+       "엔"
       ]
      ],
-     "emotion": "flustered"
+     "emotion": "surprised"
+    },
+    {
+     "num": 6,
+     "speaker": "Bm",
+     "es": "Ja. Sie hat schon damals getrommelt. Auf Töpfen.",
+     "rd": "야. 지 하트 숀 다말스 게트로멜트. 아우프 퇴펜.",
+     "ko": "응. 그때도 벌써 드럼을 쳤어. 냄비로.",
+     "note": "schon damals = 그때도 이미",
+     "tags": [],
+     "lemmas": [
+      [
+       "schon",
+       "schon",
+       "숀"
+      ],
+      [
+       "damals",
+       "damals",
+       "다말스"
+      ],
+      [
+       "getrommelt",
+       "trommeln",
+       ""
+      ],
+      [
+       "Töpfen",
+       "Topf",
+       ""
+      ]
+     ],
+     "emotion": "amused"
+    },
+    {
+     "num": 7,
+     "speaker": "A",
+     "es": "Die Welt ist klein! Nun verstehe ich euch endlich.",
+     "rd": "디 벨트 이스트 클라인! 눈 페어스테 이히 오이히 엔틀리히.",
+     "ko": "세상 좁다! 이제야 너희를 알겠어.",
+     "note": "Die Welt ist klein = 세상 좁다",
+     "tags": [],
+     "lemmas": [
+      [
+       "Welt",
+       "Welt",
+       "벨트"
+      ],
+      [
+       "klein",
+       "klein",
+       "클라인"
+      ],
+      [
+       "Nun",
+       "nun",
+       "눈"
+      ],
+      [
+       "verstehe",
+       "verstehen",
+       "페어슈테엔"
+      ],
+      [
+       "endlich",
+       "endlich",
+       "엔틀리히"
+      ]
+     ],
+     "emotion": "amused"
+    },
+    {
+     "num": 8,
+     "speaker": "Bm",
+     "es": "Fertig mit Lachen? Jetzt will ich dein Kinderfoto.",
+     "rd": "페어티히 미트 라헨? 예츠트 빌 이히 다인 킨데어포토.",
+     "ko": "다 웃었어? 이제 네 어릴 때 사진 보고 싶다.",
+     "note": "",
+     "tags": [],
+     "lemmas": [
+      [
+       "Fertig",
+       "fertig",
+       "페어티히"
+      ],
+      [
+       "Lachen",
+       "lachen",
+       "라헨"
+      ],
+      [
+       "Jetzt",
+       "jetzt",
+       "예츠트"
+      ],
+      [
+       "Kinderfoto",
+       "Kinderfoto",
+       ""
+      ]
+     ],
+     "emotion": "teasing"
     }
    ]
   },
   {
-   "id": "ep3",
-   "title": "길 묻기",
-   "emoji": "🗺️",
-   "scenario": "박물관 가는 길을 헤매다 모르는 사람인 줄 알고 물었는데 레나였다",
+   "id": "r1_friends_a1",
+   "title": "데어? 디? 다스?",
+   "emoji": "🎵",
+   "scenario": "공원에서 독일어 실력을 뽐내려다 관사를 전부 틀리는 학습자와 하나하나 고쳐 주는 Lena",
    "turns": [
     {
      "num": 1,
      "speaker": "A",
-     "es": "Entschuldigung, wo ist das Museum?",
-     "rd": "엔트슐디궁, 보 이스트 다스 무제움?",
-     "ko": "실례합니다, 박물관이 어디예요?",
-     "note": "등을 돌린 사람에게 길을 물음",
+     "es": "Lena, hör mal! Der Musik ist super!",
+     "rd": "레나, 회어 말! 데어 무지크 이스트 주퍼!",
+     "ko": "레나, 들어 봐! 이 음악 최고야!",
+     "note": "공원에서 실력 자랑하다 관사부터 틀리기",
      "tags": [],
      "lemmas": [
       [
-       "Entschuldigung",
-       "Entschuldigung",
-       "엔트슐디궁"
+       "mal",
+       "mal",
+       "말"
       ],
       [
-       "Museum",
-       "Museum",
-       "무제움"
+       "Musik",
+       "Musik",
+       "무지크"
+      ],
+      [
+       "super",
+       "super",
+       ""
       ]
      ],
-     "emotion": "polite"
+     "emotion": "excited"
     },
     {
      "num": 2,
-     "speaker": "B",
-     "es": "Oh Mann! Du bist das!",
-     "rd": "오 만! 두 비스트 다스!",
-     "ko": "이런! 너구나!",
-     "note": "돌아보니 레나, 놀라며",
+     "speaker": "Bf",
+     "es": "Die Musik. Nicht der. Hörst du?",
+     "rd": "디 무지크. 니히트 데어. 회어스트 두?",
+     "ko": "디 무지크야. 데어 말고. 들려?",
+     "note": "바로 정정하며 확인",
+     "tags": [],
+     "lemmas": [
+      [
+       "Musik",
+       "Musik",
+       "무지크"
+      ],
+      [
+       "Hörst",
+       "hören",
+       "회렌"
+      ]
+     ],
+     "emotion": "tsukkomi"
+    },
+    {
+     "num": 3,
+     "speaker": "A",
+     "es": "Okay. Die Musik ist gut. Und die Mann singt!",
+     "rd": "오케이. 디 무지크 이스트 구트. 운트 디 만 징트!",
+     "ko": "오케이. 음악 좋다. 그리고 저 남자 노래 잘해!",
+     "note": "고치고 또 다른 관사 틀리기",
+     "tags": [],
+     "lemmas": [
+      [
+       "Okay",
+       "Okay",
+       "오케이"
+      ],
+      [
+       "Musik",
+       "Musik",
+       "무지크"
+      ],
+      [
+       "gut",
+       "gut",
+       "구트"
+      ],
+      [
+       "Mann",
+       "Mann",
+       "만"
+      ],
+      [
+       "singt",
+       "singen",
+       "징엔"
+      ]
+     ],
+     "emotion": "cheerful"
+    },
+    {
+     "num": 4,
+     "speaker": "Bf",
+     "es": "Der Mann! Oh Mann …",
+     "rd": "데어 만! 오 만 …",
+     "ko": "데어 만! 아이고 참…",
+     "note": "말장난으로 한숨 쉬며",
+     "tags": [],
+     "lemmas": [
+      [
+       "Mann",
+       "Mann",
+       "만"
+      ],
+      [
+       "Mann",
+       "Mann",
+       "만"
+      ]
+     ],
+     "emotion": "tsukkomi"
+    },
+    {
+     "num": 5,
+     "speaker": "A",
+     "es": "Oh Mann? Der Mann, die Musik … und das Frau?",
+     "rd": "오 만? 데어 만, 디 무지크 … 운트 다스 프라우?",
+     "ko": "아이고? 데어 만, 디 무지크… 그럼 여자는 다스?",
+     "note": "더 헷갈려서 물어보기",
+     "tags": [],
+     "lemmas": [
+      [
+       "Mann",
+       "Mann",
+       "만"
+      ],
+      [
+       "Mann",
+       "Mann",
+       "만"
+      ],
+      [
+       "Musik",
+       "Musik",
+       "무지크"
+      ],
+      [
+       "Frau",
+       "Frau",
+       "프라우"
+      ]
+     ],
+     "emotion": "flustered"
+    },
+    {
+     "num": 6,
+     "speaker": "Bf",
+     "es": "Die Frau! Sag mal, machst du das extra?",
+     "rd": "디 프라우! 자크 말, 마흐스트 두 다스 엑스트라?",
+     "ko": "디 프라우! 있잖아, 너 일부러 그러지?",
+     "note": "놀리듯 물어보기",
+     "tags": [],
+     "lemmas": [
+      [
+       "Frau",
+       "Frau",
+       "프라우"
+      ],
+      [
+       "mal",
+       "mal",
+       "말"
+      ],
+      [
+       "machst",
+       "machen",
+       "마헨"
+      ],
+      [
+       "extra",
+       "extra",
+       "엑스트라"
+      ]
+     ],
+     "emotion": "teasing"
+    },
+    {
+     "num": 7,
+     "speaker": "A",
+     "es": "Nein, ich mache das nicht extra! Das ist mein Deutsch.",
+     "rd": "나인, 이히 마헤 다스 니히트 엑스트라! 다스 이스트 마인 도이치.",
+     "ko": "아니, 일부러 아니야! 이게 내 독일어야.",
+     "note": "당황해서 변명",
+     "tags": [],
+     "lemmas": [
+      [
+       "mache",
+       "machen",
+       "마헨"
+      ],
+      [
+       "extra",
+       "extra",
+       "엑스트라"
+      ],
+      [
+       "Deutsch",
+       "deutsch",
+       "도이치"
+      ]
+     ],
+     "emotion": "flustered"
+    },
+    {
+     "num": 8,
+     "speaker": "Bf",
+     "es": "Ach so. Dann ist dein Deutsch ein Witz.",
+     "rd": "아흐 조. 단 이스트 다인 도이치 아인 비츠.",
+     "ko": "아 그렇구나. 그럼 네 독일어가 농담이네.",
+     "note": "마지막에 슬쩍 놀리며",
+     "tags": [],
+     "lemmas": [
+      [
+       "so",
+       "so",
+       "조"
+      ],
+      [
+       "Dann",
+       "dann",
+       "단"
+      ],
+      [
+       "Deutsch",
+       "deutsch",
+       "도이치"
+      ],
+      [
+       "Witz",
+       "Witz",
+       "비츠"
+      ]
+     ],
+     "emotion": "teasing"
+    }
+   ]
+  },
+  {
+   "id": "r1_friends_a2",
+   "title": "하나만 달랬지!",
+   "emoji": "🥨",
+   "scenario": "공원 벤치에서 브레첼을 먹는 Jonas. 하나만 달라고 했더니 봉투째 나온다",
+   "turns": [
+    {
+     "num": 1,
+     "speaker": "A",
+     "es": "Hallo Jonas! Was machst du hier?",
+     "rd": "할로 요나스! 바스 마흐스트 두 히어?",
+     "ko": "안녕 요나스! 여기서 뭐 해?",
+     "note": "공원 벤치에서 먼저 인사하기",
+     "tags": [],
+     "lemmas": [
+      [
+       "machst",
+       "machen",
+       "마헨"
+      ],
+      [
+       "hier",
+       "hier",
+       "히어"
+      ]
+     ],
+     "emotion": "cheerful"
+    },
+    {
+     "num": 2,
+     "speaker": "Bm",
+     "es": "Ich esse. Und du?",
+     "rd": "이히 에세. 운트 두?",
+     "ko": "먹어. 넌?",
+     "note": "말수 적게 짧게 대답",
+     "tags": [],
+     "lemmas": [
+      [
+       "esse",
+       "essen",
+       "에센"
+      ]
+     ],
+     "emotion": "neutral"
+    },
+    {
+     "num": 3,
+     "speaker": "A",
+     "es": "Na ja, nichts. Was isst du da?",
+     "rd": "나 야, 니히츠. 바스 이스트 두 다?",
+     "ko": "뭐, 그냥. 거기 뭐 먹는데?",
+     "note": "궁금해서 물어보기",
+     "tags": [],
+     "lemmas": [
+      [
+       "isst",
+       "issen",
+       ""
+      ],
+      [
+       "da",
+       "da",
+       "다"
+      ]
+     ],
+     "emotion": "cheerful"
+    },
+    {
+     "num": 4,
+     "speaker": "Bm",
+     "es": "Eine Brezel. Willst du auch eine?",
+     "rd": "아이네 브레첼. 빌스트 두 아우흐 아이네?",
+     "ko": "브레첼. 너도 하나 줄까?",
+     "note": "다정하게 하나 제안",
+     "tags": [],
+     "lemmas": [
+      [
+       "Brezel",
+       "Brezel",
+       ""
+      ],
+      [
+       "auch",
+       "auch",
+       "아우흐"
+      ]
+     ],
+     "emotion": "gentle"
+    },
+    {
+     "num": 5,
+     "speaker": "A",
+     "es": "Ja, bitte. Aber nur eine!",
+     "rd": "야, 비테. 아버 누어 아이네!",
+     "ko": "응, 줘. 근데 딱 하나만!",
+     "note": "하나만 달라고 강조",
+     "tags": [],
+     "lemmas": [
+      [
+       "nur",
+       "nur",
+       "누어"
+      ]
+     ],
+     "emotion": "cheerful"
+    },
+    {
+     "num": 6,
+     "speaker": "Bm",
+     "es": "Eine für dich, eine für mich, eine für dich …",
+     "rd": "아이네 퓌어 디히, 아이네 퓌어 미히, 아이네 퓌어 디히 …",
+     "ko": "하나는 너, 하나는 나, 하나는 너…",
+     "note": "하나 달라는데 계속 주기 시작",
+     "tags": [],
+     "lemmas": [],
+     "emotion": "amused"
+    },
+    {
+     "num": 7,
+     "speaker": "A",
+     "es": "Oh Mann! Er gibt und gibt … Jonas, nur eine!",
+     "rd": "오 만! 에어 깁트 운트 깁트 … 요나스, 누어 아이네!",
+     "ko": "아 진짜! 주고 또 주고… 요나스, 하나만!",
+     "note": "당황해서 말리기",
      "tags": [],
      "lemmas": [
       [
@@ -448,282 +1839,67 @@
        "Mann",
        "Mann",
        "만"
-      ]
-     ],
-     "emotion": "surprised"
-    },
-    {
-     "num": 3,
-     "speaker": "A",
-     "es": "Sorry, ich wusste nicht.",
-     "rd": "조뤼, 이히 부스테 니히트.",
-     "ko": "미안, 몰랐어.",
-     "note": "민망해하며 사과",
-     "tags": [],
-     "lemmas": [
-      [
-       "wusste",
-       "wussten",
-       ""
-      ]
-     ],
-     "emotion": "flustered"
-    },
-    {
-     "num": 4,
-     "speaker": "B",
-     "es": "Geradeaus, dann links.",
-     "rd": "게라데아우스, 단 링크스.",
-     "ko": "곧장 가다 왼쪽.",
-     "note": "길을 알려줌",
-     "tags": [],
-     "lemmas": [
-      [
-       "Geradeaus",
-       "geradeaus",
-       "게라데아우스"
       ],
       [
-       "dann",
-       "dann",
-       "단"
+       "gibt",
+       "geben",
+       "게벤"
       ],
       [
-       "links",
-       "links",
-       "링크스"
-      ]
-     ],
-     "emotion": "cheerful"
-    },
-    {
-     "num": 5,
-     "speaker": "A",
-     "es": "Ist es weit?",
-     "rd": "이스트 에스 바이트?",
-     "ko": "멀어?",
-     "note": "거리를 물어봄",
-     "tags": [],
-     "lemmas": [
-      [
-       "weit",
-       "weit",
-       "바이트"
-      ]
-     ],
-     "emotion": "neutral"
-    },
-    {
-     "num": 6,
-     "speaker": "B",
-     "es": "Fünf Minuten zu Fuß. Bis achtzehn Uhr.",
-     "rd": "퓐프 미누텐 추 푸스. 비스 아흐첸 우어.",
-     "ko": "걸어서 5분. 18시까지.",
-     "note": "시간과 거리를 알려줌",
-     "tags": [],
-     "lemmas": [
-      [
-       "Minuten",
-       "Minute",
-       "미누테"
+       "gibt",
+       "geben",
+       "게벤"
       ],
       [
-       "Fuß",
-       "Fuß",
-       "푸스"
-      ],
-      [
-       "Uhr",
-       "Uhr",
-       "우어"
+       "nur",
+       "nur",
+       "누어"
       ]
      ],
-     "emotion": "neutral"
-    },
-    {
-     "num": 7,
-     "speaker": "A",
-     "es": "Kommst du mit?",
-     "rd": "콤스트 두 미트?",
-     "ko": "같이 갈래?",
-     "note": "수줍게 제안",
-     "tags": [],
-     "lemmas": [
-      [
-       "Kommst",
-       "kommen",
-       "코멘"
-      ]
-     ],
-     "emotion": "shy"
+     "emotion": "tsukkomi"
     },
     {
      "num": 8,
-     "speaker": "B",
-     "es": "Gerne! Ich mag Kunst.",
-     "rd": "게르네! 이히 마크 쿤스트.",
-     "ko": "좋아! 예술을 좋아해.",
-     "note": "흥분하며 동의",
+     "speaker": "Bm",
+     "es": "Ich weiß. Du willst eine, ich gebe alle.",
+     "rd": "이히 바이스. 두 빌스트 아이네, 이히 게베 알레.",
+     "ko": "알아. 넌 하나 원하고, 난 다 줘.",
+     "note": "알고도 다 주는 다정함",
      "tags": [],
      "lemmas": [
       [
-       "Gerne",
-       "gern",
-       "게언"
+       "weiß",
+       "wissen",
+       "비센"
       ],
       [
-       "mag",
-       "mögen",
-       "뫼겐"
+       "willst",
+       "willn",
+       ""
       ],
       [
-       "Kunst",
-       "Kunst",
-       "쿤스트"
+       "gebe",
+       "geben",
+       "게벤"
       ]
      ],
-     "emotion": "excited"
+     "emotion": "gentle"
     }
    ]
   },
   {
-   "id": "ep4",
-   "title": "약속 잡기",
-   "emoji": "📅",
-   "scenario": "주말 약속을 잡는다 — 만날 곳을 정했는데 서로 다른 곳을 떠올린다",
+   "id": "r1_friends_a3",
+   "title": "나도 집 앞이야!",
+   "emoji": "🚲",
+   "scenario": "약속 시간에 칼같은 Lena 의 전화. 학습자는 벌써 도착했다고 둘러대는데…",
    "turns": [
     {
      "num": 1,
-     "speaker": "B",
-     "es": "Hast du am Samstag Zeit?",
-     "rd": "하스트 두 암 잠스탁 차이트?",
-     "ko": "토요일에 시간 있어?",
-     "note": "직접적으로 시간 물어봄",
-     "tags": [],
-     "lemmas": [
-      [
-       "Samstag",
-       "Samstag",
-       "잠스탁"
-      ],
-      [
-       "Zeit",
-       "Zeit",
-       "차이트"
-      ]
-     ],
-     "emotion": "cheerful"
-    },
-    {
-     "num": 2,
      "speaker": "A",
-     "es": "Ja, ich hab frei. Was willst du machen?",
-     "rd": "야, 이히 합 프라이. 바스 빌스트 두 마헨?",
-     "ko": "응, 나 쉬어. 너는 뭐 하고 싶어?",
-     "note": "의사 물어봄",
-     "tags": [],
-     "lemmas": [
-      [
-       "hab",
-       "haben",
-       "하벤"
-      ],
-      [
-       "frei",
-       "frei",
-       "프라이"
-      ],
-      [
-       "willst",
-       "willst",
-       ""
-      ],
-      [
-       "machen",
-       "machen",
-       "마헨"
-      ]
-     ],
-     "emotion": "cheerful"
-    },
-    {
-     "num": 3,
-     "speaker": "B",
-     "es": "Ich will ins Kino.",
-     "rd": "이히 빌 인스 키노.",
-     "ko": "나 영화 보고 싶어.",
-     "note": "직설적으로 제안",
-     "tags": [],
-     "lemmas": [
-      [
-       "Kino",
-       "Kino",
-       "키노"
-      ]
-     ],
-     "emotion": "excited"
-    },
-    {
-     "num": 4,
-     "speaker": "A",
-     "es": "Gute Idee. Um wie viel Uhr?",
-     "rd": "구테 이데. 움 비 필 우어?",
-     "ko": "좋은 생각. 몇 시야?",
-     "note": "동의하고 시간 확인",
-     "tags": [],
-     "lemmas": [
-      [
-       "Gute",
-       "gut",
-       "구트"
-      ],
-      [
-       "Idee",
-       "Idee",
-       "이데"
-      ],
-      [
-       "Uhr",
-       "Uhr",
-       "우어"
-      ]
-     ],
-     "emotion": "cheerful"
-    },
-    {
-     "num": 5,
-     "speaker": "B",
-     "es": "Um sieben Uhr. Danach essen?",
-     "rd": "움 지벤 우어. 다나흐 에센?",
-     "ko": "일곱 시. 그다음에 먹을래?",
-     "note": "시간 정하고 식사 제안",
-     "tags": [],
-     "lemmas": [
-      [
-       "Uhr",
-       "Uhr",
-       "우어"
-      ],
-      [
-       "Danach",
-       "danach",
-       "다나흐"
-      ],
-      [
-       "essen",
-       "essen",
-       "에센"
-      ]
-     ],
-     "emotion": "cheerful"
-    },
-    {
-     "num": 6,
-     "speaker": "A",
-     "es": "Wo treffen?",
-     "rd": "보 트레펜?",
-     "ko": "어디서 만나?",
-     "note": "장소 짧게 물어봄",
+     "es": "Hallo Lena! Wo bist du jetzt?",
+     "rd": "할로 레나! 보 비스트 두 예츠트?",
+     "ko": "안녕 레나! 지금 어디야?",
+     "note": "약속 시간에 먼저 위치 물어보기",
      "tags": [],
      "lemmas": [
       [
@@ -732,37 +1908,47 @@
        "보"
       ],
       [
-       "treffen",
-       "treffen",
-       "트레펜"
+       "jetzt",
+       "jetzt",
+       "예츠트"
       ]
      ],
-     "emotion": "neutral"
+     "emotion": "cheerful"
     },
     {
-     "num": 7,
-     "speaker": "B",
-     "es": "Vor dem Bahnhof am Alexanderplatz.",
-     "rd": "포어 뎀 반호프 암 아레칸데어플라츠.",
-     "ko": "알렉산더광장 역 앞에서.",
-     "note": "구체적 장소 말함",
+     "num": 2,
+     "speaker": "Bf",
+     "es": "Auf dem Fahrrad. Und du? Schon bei Mia?",
+     "rd": "아우프 뎀 파라트. 운트 두? 숀 바이 미아?",
+     "ko": "자전거 타는 중. 너는? 벌써 미아네야?",
+     "note": "칼같이 도착 확인하며",
      "tags": [],
      "lemmas": [
       [
-       "Bahnhof",
-       "Bahnhof",
-       "반호프"
+       "Fahrrad",
+       "fahren",
+       "파렌"
+      ],
+      [
+       "Schon",
+       "schon",
+       "숀"
+      ],
+      [
+       "Mia",
+       "Mia",
+       ""
       ]
      ],
      "emotion": "neutral"
     },
     {
-     "num": 8,
+     "num": 3,
      "speaker": "A",
-     "es": "Alles klar. Viele Ausgänge. Ruf mich an! Bis dann.",
-     "rd": "알레스 클라어. 피레 아우스겡에. 루프 미히 안! 비스 단.",
-     "ko": "알았어. 출구 많아. 전화해! 그때 봐.",
-     "note": "걱정하다가 전화하라고 하고 끝냄",
+     "es": "Na klar! Ich bin schon bei Mia.",
+     "rd": "나 클라어! 이히 빈 숀 바이 미아.",
+     "ko": "당연하지! 벌써 미아네 와 있어.",
+     "note": "둘러대며 거짓말로 대답",
      "tags": [],
      "lemmas": [
       [
@@ -771,166 +1957,2592 @@
        "클라어"
       ],
       [
-       "Ausgänge",
-       "Ausgang",
+       "schon",
+       "schon",
+       "숀"
+      ],
+      [
+       "Mia",
+       "Mia",
        ""
-      ],
-      [
-       "Ruf",
-       "rufen",
-       "루펜"
-      ],
-      [
-       "dann",
-       "dann",
-       "단"
       ]
      ],
-     "segs": [
-      [
-       "worried",
-       "Alles klar. Viele Ausgänge."
-      ],
-      [
-       "cheerful",
-       "Ruf mich an! Bis dann."
-      ]
-     ]
-    }
-   ]
-  },
-  {
-   "id": "ep5",
-   "title": "감정 말하기",
-   "emoji": "💬",
-   "scenario": "영화를 보고 나서 마음을 전한다 — 슬픈 결말에 레나가 울었다는 걸 알렉스가 눈치챈다",
-   "turns": [
+     "emotion": "cheerful"
+    },
     {
-     "num": 1,
-     "speaker": "A",
-     "es": "Der Film war echt gut.",
-     "rd": "데어 필름 바어 에히트 구트.",
-     "ko": "영화 정말 좋았어.",
-     "note": "칭찬하며 말함",
+     "num": 4,
+     "speaker": "Bf",
+     "es": "Echt? Sag mal … ich bin vor deinem Haus.",
+     "rd": "에히트? 자크 말 … 이히 빈 포어 다이넴 하우스.",
+     "ko": "진짜? 있잖아… 나 지금 너네 집 앞인데.",
+     "note": "집 앞이라고 밝혀 거짓말 들통",
      "tags": [],
      "lemmas": [
       [
-       "Film",
-       "Film",
-       "필름"
-      ],
-      [
-       "echt",
+       "Echt",
        "echt",
        "에히트"
       ],
       [
-       "gut",
+       "mal",
+       "mal",
+       "말"
+      ],
+      [
+       "Haus",
+       "Haus",
+       "하우스"
+      ]
+     ],
+     "emotion": "teasing"
+    },
+    {
+     "num": 5,
+     "speaker": "A",
+     "es": "Vor meinem Haus? … Ach so. Ich auch!",
+     "rd": "포어 마이넴 하우스? … 아흐 조. 이히 아우흐!",
+     "ko": "우리 집 앞? …아 그래. 나도!",
+     "note": "당황해서 급히 맞장구",
+     "tags": [],
+     "lemmas": [
+      [
+       "Haus",
+       "Haus",
+       "하우스"
+      ],
+      [
+       "so",
+       "so",
+       "조"
+      ],
+      [
+       "auch",
+       "auch",
+       "아우흐"
+      ]
+     ],
+     "emotion": "flustered"
+    },
+    {
+     "num": 6,
+     "speaker": "Bf",
+     "es": "Ja, klar. Im Bett, oder?",
+     "rd": "야, 클라어. 임 베트, 오더?",
+     "ko": "그래, 퍽이나. 침대 속이겠지?",
+     "note": "바로 눈치채고 놀리기",
+     "tags": [],
+     "lemmas": [
+      [
+       "klar",
+       "klar",
+       "클라어"
+      ],
+      [
+       "Bett",
+       "Bett",
+       "베트"
+      ]
+     ],
+     "emotion": "tsukkomi"
+    },
+    {
+     "num": 7,
+     "speaker": "A",
+     "es": "Nein, nein! Ich komme gleich. Mit dir!",
+     "rd": "나인, 나인! 이히 코메 글라이히. 미트 디어!",
+     "ko": "아니, 아니! 바로 나갈게. 너랑 같이!",
+     "note": "변명하며 나가겠다고",
+     "tags": [],
+     "lemmas": [
+      [
+       "komme",
+       "kommen",
+       "코멘"
+      ],
+      [
+       "gleich",
+       "gleich",
+       "글라이히"
+      ]
+     ],
+     "emotion": "flustered"
+    },
+    {
+     "num": 8,
+     "speaker": "Bf",
+     "es": "Gut. Und mach mal die Musik aus.",
+     "rd": "구트. 운트 마흐 말 디 무지크 아우스.",
+     "ko": "좋아. 그리고 음악 좀 꺼.",
+     "note": "다 알고 있다는 듯 마지막 한 마디",
+     "tags": [],
+     "lemmas": [
+      [
+       "Gut",
        "gut",
        "구트"
+      ],
+      [
+       "mach",
+       "machen",
+       "마헨"
+      ],
+      [
+       "mal",
+       "mal",
+       "말"
+      ],
+      [
+       "Musik",
+       "Musik",
+       "무지크"
+      ]
+     ],
+     "emotion": "teasing"
+    }
+   ]
+  },
+  {
+   "id": "r1_friends_a4",
+   "title": "한 판 더",
+   "emoji": "🎮",
+   "scenario": "Jonas 집에서 게임. 말수 적은 Jonas 가 계속 이긴다",
+   "turns": [
+    {
+     "num": 1,
+     "speaker": "A",
+     "es": "Noch eine Runde? Komm schon!",
+     "rd": "노흐 아이네 룬데? 콤 숀!",
+     "ko": "한 판 더? 어서!",
+     "note": "한 판 더 할 거냐고 묻기",
+     "tags": [],
+     "lemmas": [
+      [
+       "Noch",
+       "noch",
+       "노흐"
+      ],
+      [
+       "Runde",
+       "Runde",
+       "룬데"
+      ],
+      [
+       "Komm",
+       "kommen",
+       "코멘"
+      ],
+      [
+       "schon",
+       "schon",
+       "숀"
+      ]
+     ],
+     "emotion": "excited"
+    },
+    {
+     "num": 2,
+     "speaker": "Bm",
+     "es": "Ja.",
+     "rd": "야.",
+     "ko": "응.",
+     "note": "좋다고 한 단어로 답",
+     "tags": [],
+     "lemmas": [],
+     "emotion": "neutral"
+    },
+    {
+     "num": 3,
+     "speaker": "A",
+     "es": "Ich gewinne diesmal!",
+     "rd": "이히 게비네 디스말!",
+     "ko": "이번엔 내가 이겨!",
+     "note": "이번엔 내가 이긴다고 큰소리침",
+     "tags": [],
+     "lemmas": [
+      [
+       "gewinne",
+       "gewinnen",
+       "게빈넨"
+      ],
+      [
+       "diesmal",
+       "diesmal",
+       "디스말"
+      ]
+     ],
+     "emotion": "excited"
+    },
+    {
+     "num": 4,
+     "speaker": "Bm",
+     "es": "Wieder gewonnen. Noch mal?",
+     "rd": "비더 게보넨. 노흐 말?",
+     "ko": "또 이겼어. 한 판 더?",
+     "note": "또 이기고 한 판 더냐고",
+     "tags": [],
+     "lemmas": [
+      [
+       "Wieder",
+       "wieder",
+       "비더"
+      ],
+      [
+       "gewonnen",
+       "gewinnen",
+       "게빈넨"
+      ],
+      [
+       "Noch",
+       "noch",
+       "노흐"
+      ],
+      [
+       "mal",
+       "mal",
+       "말"
+      ]
+     ],
+     "emotion": "teasing"
+    },
+    {
+     "num": 5,
+     "speaker": "A",
+     "es": "Hör auf! Wie gewinnst du immer?",
+     "rd": "회어 아우프! 비 게빈스트 두 이머?",
+     "ko": "그만! 어떻게 매번 이겨?",
+     "note": "어떻게 매번 이기냐고",
+     "tags": [],
+     "lemmas": [
+      [
+       "Hör",
+       "hören",
+       "회렌"
+      ],
+      [
+       "Wie",
+       "wie",
+       "비"
+      ],
+      [
+       "gewinnst",
+       "gewinnen",
+       "게빈넨"
+      ],
+      [
+       "immer",
+       "immer",
+       "이머"
+      ]
+     ],
+     "emotion": "annoyed"
+    },
+    {
+     "num": 6,
+     "speaker": "Bm",
+     "es": "Dein Controller war aus.",
+     "rd": "다인 콘트롤러 바어 아우스.",
+     "ko": "네 컨트롤러가 꺼져 있었어.",
+     "note": "처음부터 꺼져 있었다고",
+     "tags": [],
+     "lemmas": [
+      [
+       "Controller",
+       "Controller",
+       ""
+      ]
+     ],
+     "emotion": "amused"
+    },
+    {
+     "num": 7,
+     "speaker": "A",
+     "es": "Oh Mann! Ich habe allein gedrückt?",
+     "rd": "오 만! 이히 하베 알라인 게드뤼크트?",
+     "ko": "오 맨! 나 혼자 눌렀어?",
+     "note": "현재완료로 나 혼자 계속 눌렀냐고 놀람",
+     "tags": [],
+     "lemmas": [
+      [
+       "Oh",
+       "Oh",
+       ""
+      ],
+      [
+       "Mann",
+       "Mann",
+       "만"
+      ],
+      [
+       "allein",
+       "allein",
+       "알라인"
+      ],
+      [
+       "gedrückt",
+       "drücken",
+       "드뤼켄"
+      ]
+     ],
+     "emotion": "surprised"
+    },
+    {
+     "num": 8,
+     "speaker": "Bm",
+     "es": "Jetzt an. Richtig spielen.",
+     "rd": "예츠트 안. 리히티히 슈필렌.",
+     "ko": "이제 켜. 제대로 하자.",
+     "note": "켜 주며 이제 진짜 한 판이라고",
+     "tags": [],
+     "lemmas": [
+      [
+       "Jetzt",
+       "jetzt",
+       "예츠트"
+      ],
+      [
+       "Richtig",
+       "richtig",
+       "리히티히"
+      ],
+      [
+       "spielen",
+       "spielen",
+       "슈필렌"
+      ]
+     ],
+     "emotion": "gentle"
+    }
+   ]
+  },
+  {
+   "id": "r1_friends_a5",
+   "title": "공은 어디로",
+   "emoji": "⚽",
+   "scenario": "마당에서 Jonas 와 공차기. 학습자가 찬 공이 Felix 방 창문 쪽으로 날아간다",
+   "turns": [
+    {
+     "num": 1,
+     "speaker": "A",
+     "es": "Gib mir den Ball!",
+     "rd": "기프 미어 덴 발!",
+     "ko": "공 줘!",
+     "note": "Jonas에게 공을 달라고",
+     "tags": [],
+     "lemmas": [
+      [
+       "Gib",
+       "Gib",
+       ""
+      ],
+      [
+       "Ball",
+       "Ball",
+       "발"
+      ]
+     ],
+     "emotion": "excited"
+    },
+    {
+     "num": 2,
+     "speaker": "Bm",
+     "es": "Hier.",
+     "rd": "히어.",
+     "ko": "여기.",
+     "note": "공을 줌",
+     "tags": [],
+     "lemmas": [
+      [
+       "Hier",
+       "hier",
+       "히어"
+      ]
+     ],
+     "emotion": "neutral"
+    },
+    {
+     "num": 3,
+     "speaker": "A",
+     "es": "Ich schieße stark!",
+     "rd": "이히 시세 슈타어크!",
+     "ko": "세게 찰게!",
+     "note": "세게 찬다고 큰소리침",
+     "tags": [],
+     "lemmas": [
+      [
+       "schieße",
+       "schießen",
+       "쉬센"
+      ],
+      [
+       "stark",
+       "stark",
+       "슈타어크"
+      ]
+     ],
+     "emotion": "excited"
+    },
+    {
+     "num": 4,
+     "speaker": "Bm",
+     "es": "Oh Mann! Oben!",
+     "rd": "오 만! 오벤!",
+     "ko": "오 맨! 위로!",
+     "note": "공이 위로 간다고 짧게",
+     "tags": [],
+     "lemmas": [
+      [
+       "Oh",
+       "Oh",
+       ""
+      ],
+      [
+       "Mann",
+       "Mann",
+       "만"
+      ],
+      [
+       "Oben",
+       "oben",
+       "오벤"
+      ]
+     ],
+     "emotion": "surprised"
+    },
+    {
+     "num": 5,
+     "speaker": "Bm",
+     "es": "Ist das deiner?",
+     "rd": "이스트 다스 다이너?",
+     "ko": "이거 네 거야?",
+     "note": "창문에서 공 들고 네 거냐고",
+     "tags": [],
+     "lemmas": [
+      [
+       "deiner",
+       "dein",
+       "다인"
+      ]
+     ],
+     "emotion": "annoyed"
+    },
+    {
+     "num": 6,
+     "speaker": "A",
+     "es": "Mist! Fenster okay?",
+     "rd": "미스트! 펜스터 오케이?",
+     "ko": "젠장! 창문 괜찮아?",
+     "note": "창문 괜찮냐고",
+     "tags": [],
+     "lemmas": [
+      [
+       "Fenster",
+       "Fenster",
+       "펜스터"
+      ]
+     ],
+     "emotion": "worried"
+    },
+    {
+     "num": 7,
+     "speaker": "Bm",
+     "es": "Fenster okay. Kaffee kaputt.",
+     "rd": "펜스터 오케이. 카페 카푸트.",
+     "ko": "창문 괜찮아. 커피 쏟아졌어.",
+     "note": "창문은 괜찮고 커피가 쏟아졌다고",
+     "tags": [],
+     "lemmas": [
+      [
+       "Fenster",
+       "Fenster",
+       "펜스터"
+      ],
+      [
+       "Kaffee",
+       "Kaffee",
+       "카페"
+      ],
+      [
+       "kaputt",
+       "kaputt",
+       "카푸트"
+      ]
+     ],
+     "emotion": "tsukkomi"
+    },
+    {
+     "num": 8,
+     "speaker": "Bm",
+     "es": "Keine Sorge. Ich kaufe Kaffee.",
+     "rd": "카이네 조어게. 이히 카우페 카페.",
+     "ko": "걱정 마. 내가 커피 살게.",
+     "note": "내가 커피 산다고 한 마디",
+     "tags": [],
+     "lemmas": [
+      [
+       "Sorge",
+       "Sorge",
+       "조어게"
+      ],
+      [
+       "kaufe",
+       "kaufen",
+       "카우펜"
+      ],
+      [
+       "Kaffee",
+       "Kaffee",
+       "카페"
+      ]
+     ],
+     "emotion": "gentle"
+    }
+   ]
+  },
+  {
+   "id": "l1_n02",
+   "title": "쉬는 날의 카페",
+   "emoji": "☕",
+   "scenario": "카페 여는 시간을 묻자 Mia 가 오늘은 쉬는 날이라면서도 문을 열어 주겠다고 한다",
+   "turns": [
+    {
+     "num": 1,
+     "speaker": "A",
+     "es": "Hey Mia, wann macht ihr heute auf?",
+     "rd": "헤이 미아, 반 마흐트 이어 호이테 아우프?",
+     "ko": "미아, 오늘 너희 몇 시에 열어?",
+     "note": "",
+     "tags": [],
+     "lemmas": [
+      [
+       "macht",
+       "machen",
+       "마헨"
+      ],
+      [
+       "heute",
+       "heute",
+       "호이테"
+      ]
+     ],
+     "emotion": "neutral"
+    },
+    {
+     "num": 2,
+     "speaker": "Bf",
+     "es": "Heute gar nicht. Montags haben wir zu.",
+     "rd": "호이테 가어 니히트. 몬타크스 하벤 비어 추.",
+     "ko": "오늘은 안 열어. 월요일은 쉬어.",
+     "note": "",
+     "tags": [],
+     "lemmas": [
+      [
+       "Heute",
+       "heute",
+       "호이테"
+      ],
+      [
+       "gar",
+       "gar",
+       "가어"
+      ],
+      [
+       "Montags",
+       "Montag",
+       "몬탁"
+      ],
+      [
+       "haben",
+       "haben",
+       "하벤"
+      ]
+     ],
+     "emotion": "neutral"
+    },
+    {
+     "num": 3,
+     "speaker": "A",
+     "es": "Schade. Ich muss etwas lernen und brauche Kaffee.",
+     "rd": "샤데. 이히 무스 에트바스 레어넨 운트 브라우헤 카페.",
+     "ko": "아쉽다. 공부할 게 있어서 커피가 필요한데.",
+     "note": "",
+     "tags": [],
+     "lemmas": [
+      [
+       "Schade",
+       "schade",
+       "샤데"
+      ],
+      [
+       "lernen",
+       "lernen",
+       "레어넨"
+      ],
+      [
+       "brauche",
+       "brauchen",
+       "브라우헨"
+      ],
+      [
+       "Kaffee",
+       "Kaffee",
+       "카페"
+      ]
+     ],
+     "emotion": "sad"
+    },
+    {
+     "num": 4,
+     "speaker": "Bf",
+     "es": "Weißt du was? Ich lass dich rein.",
+     "rd": "바이스트 두 바스? 이히 라스 디히 라인.",
+     "ko": "있잖아, 내가 들여보내 줄게.",
+     "note": "Weißt du was? = 있잖아 · Ich lass dich rein = 내가 들여보내 줄게",
+     "tags": [],
+     "lemmas": [
+      [
+       "Weißt",
+       "weißen",
+       "바이센"
+      ],
+      [
+       "lass",
+       "lass",
+       "라스"
+      ],
+      [
+       "rein",
+       "rein",
+       "라인"
+      ]
+     ],
+     "emotion": "teasing"
+    },
+    {
+     "num": 5,
+     "speaker": "A",
+     "es": "Echt jetzt? Ich freu mich wie ein Kind!",
+     "rd": "에히트 예츠트? 이히 프로이 미히 비 아인 킨트!",
+     "ko": "진짜로? 애처럼 신난다!",
+     "note": "Echt jetzt? = 진짜로?",
+     "tags": [],
+     "lemmas": [
+      [
+       "Echt",
+       "echt",
+       "에히트"
+      ],
+      [
+       "jetzt",
+       "jetzt",
+       "예츠트"
+      ],
+      [
+       "freu",
+       "freu",
+       "프로이"
+      ],
+      [
+       "Kind",
+       "Kind",
+       "킨트"
+      ]
+     ],
+     "emotion": "excited"
+    },
+    {
+     "num": 6,
+     "speaker": "Bf",
+     "es": "Ich bin eh hier und putze die Maschine.",
+     "rd": "이히 빈 에 히어 운트 푸체 디 마시네.",
+     "ko": "어차피 여기서 기계 닦고 있거든.",
+     "note": "Ich bin eh hier = 어차피 여기 있어",
+     "tags": [],
+     "lemmas": [
+      [
+       "eh",
+       "eh",
+       "에"
+      ],
+      [
+       "hier",
+       "hier",
+       "히어"
+      ],
+      [
+       "putze",
+       "putzen",
+       "푸첸"
+      ],
+      [
+       "Maschine",
+       "Maschine",
+       "마시네"
+      ]
+     ],
+     "emotion": "amused"
+    },
+    {
+     "num": 7,
+     "speaker": "A",
+     "es": "Super, ich bin in zehn Minuten bei euch.",
+     "rd": "주퍼, 이히 빈 인 첸 미누텐 바이 오이히.",
+     "ko": "좋아, 십 분 뒤에 너희 가게로 갈게.",
+     "note": "",
+     "tags": [],
+     "lemmas": [
+      [
+       "Minuten",
+       "Minute",
+       "미누테"
+      ]
+     ],
+     "emotion": "cheerful"
+    },
+    {
+     "num": 8,
+     "speaker": "Bf",
+     "es": "Ich freu mich über Besuch. Klopf zweimal!",
+     "rd": "이히 프로이 미히 위버 베주흐. 클로프 츠바이말!",
+     "ko": "손님 오면 좋지. 두 번 두드려!",
+     "note": "",
+     "tags": [],
+     "lemmas": [
+      [
+       "freu",
+       "freu",
+       "프로이"
+      ],
+      [
+       "Besuch",
+       "Besuch",
+       "베주흐"
+      ],
+      [
+       "Klopf",
+       "Klopfen",
+       "클로펜"
+      ],
+      [
+       "zweimal",
+       "zweimal",
+       "츠바이말"
+      ]
+     ],
+     "emotion": "cheerful"
+    }
+   ]
+  },
+  {
+   "id": "l1_n03",
+   "title": "브레첼 두 개",
+   "emoji": "🥨",
+   "scenario": "빵집에 줄 선 학습자가 Jonas 에게 뭐 사다 줄지 묻는데, 답은 내내 한마디뿐이다",
+   "turns": [
+    {
+     "num": 1,
+     "speaker": "A",
+     "es": "Ich stehe gerade beim Bäcker. Brauchst du was?",
+     "rd": "이히 슈테 게라데 바임 베커. 브라우흐스트 두 바스?",
+     "ko": "나 지금 빵집이야. 뭐 필요해?",
+     "note": "Brauchst du was? = 뭐 필요해?",
+     "tags": [],
+     "lemmas": [
+      [
+       "stehe",
+       "stehen",
+       "슈테엔"
+      ],
+      [
+       "gerade",
+       "gerade",
+       "게라데"
+      ],
+      [
+       "Bäcker",
+       "Bäcker",
+       ""
+      ],
+      [
+       "Brauchst",
+       "brauchst",
+       "브라우흐스트"
       ]
      ],
      "emotion": "cheerful"
     },
     {
      "num": 2,
-     "speaker": "B",
-     "es": "Ja, aber das Ende war traurig.",
-     "rd": "야, 아버 다스 엔데 바어 트라우리히.",
-     "ko": "응, 근데 결말이 슬펐어.",
-     "note": "슬픈 결말 언급, 괜찮은 척",
+     "speaker": "Bm",
+     "es": "Brezel.",
+     "rd": "브레첼.",
+     "ko": "브레첼.",
+     "note": "",
      "tags": [],
-     "lemmas": [
-      [
-       "Ende",
-       "Ende",
-       "엔데"
-      ],
-      [
-       "traurig",
-       "traurig",
-       "트라우리히"
-      ]
-     ],
-     "emotion": "sad"
+     "lemmas": [],
+     "emotion": "neutral"
     },
     {
      "num": 3,
      "speaker": "A",
-     "es": "Hast du geweint?",
-     "rd": "하스트 두 게바인트?",
-     "ko": "너 울었어?",
-     "note": "조심스레 물어봄",
+     "es": "Nur eine? Sonst gar nichts?",
+     "rd": "누어 아이네? 존스트 가어 니히츠?",
+     "ko": "하나만? 다른 건 전혀 없고?",
+     "note": "Sonst gar nichts? = 다른 건 전혀 없고?",
      "tags": [],
      "lemmas": [
       [
-       "geweint",
-       "geweinen",
+       "Nur",
+       "nur",
+       "누어"
+      ],
+      [
+       "Sonst",
+       "sonst",
+       "존스트"
+      ],
+      [
+       "gar",
+       "gar",
+       "가어"
+      ]
+     ],
+     "emotion": "amused"
+    },
+    {
+     "num": 4,
+     "speaker": "Bm",
+     "es": "Zwei.",
+     "rd": "츠바이.",
+     "ko": "두 개.",
+     "note": "",
+     "tags": [],
+     "lemmas": [],
+     "emotion": "neutral"
+    },
+    {
+     "num": 5,
+     "speaker": "A",
+     "es": "Okay. Die Schlange ist lang, alle wollen Brot.",
+     "rd": "오케이. 디 슐랑에 이스트 랑, 알레 볼렌 브로트.",
+     "ko": "알았어. 줄이 길어, 다들 빵 사려고 해.",
+     "note": "Die Schlange ist lang = 줄이 길어",
+     "tags": [],
+     "lemmas": [
+      [
+       "Okay",
+       "Okay",
+       "오케이"
+      ],
+      [
+       "Schlange",
+       "Schlange",
        ""
+      ],
+      [
+       "lang",
+       "lang",
+       "랑"
+      ],
+      [
+       "Brot",
+       "Brot",
+       "브로트"
+      ]
+     ],
+     "emotion": "neutral"
+    },
+    {
+     "num": 6,
+     "speaker": "Bm",
+     "es": "Bester Bäcker seit Jahren. Sagt mein Vater.",
+     "rd": "베스터 베커 자이트 야렌. 자크트 마인 파터.",
+     "ko": "몇 년째 최고의 빵집이래. 우리 아버지 말씀.",
+     "note": "",
+     "tags": [],
+     "lemmas": [
+      [
+       "Bester",
+       "bester",
+       ""
+      ],
+      [
+       "Bäcker",
+       "Bäcker",
+       ""
+      ],
+      [
+       "Jahren",
+       "Jahr",
+       "야어"
+      ],
+      [
+       "Sagt",
+       "sagen",
+       "자겐"
+      ],
+      [
+       "Vater",
+       "Vater",
+       "파터"
+      ]
+     ],
+     "emotion": "neutral"
+    },
+    {
+     "num": 7,
+     "speaker": "A",
+     "es": "Wow, zwei ganze Sätze von dir!",
+     "rd": "와우, 츠바이 간체 제체 폰 디어!",
+     "ko": "와, 네가 문장을 두 개나 썼네!",
+     "note": "",
+     "tags": [],
+     "lemmas": [
+      [
+       "ganze",
+       "ganz",
+       "간츠"
+      ],
+      [
+       "Sätze",
+       "Satz",
+       "자츠"
+      ]
+     ],
+     "emotion": "teasing"
+    },
+    {
+     "num": 8,
+     "speaker": "Bm",
+     "es": "Die zweite ist für dich. Schön, dass es dich gibt.",
+     "rd": "디 츠바이테 이스트 퓌어 디히. 쇤, 다스 에스 디히 깁트.",
+     "ko": "두 번째는 네 거야. 네가 있어서 좋아.",
+     "note": "Schön, dass es dich gibt = 네가 있어서 좋아",
+     "tags": [],
+     "lemmas": [
+      [
+       "zweite",
+       "zweite",
+       "츠바이테"
+      ],
+      [
+       "Schön",
+       "schön",
+       "쇤"
+      ],
+      [
+       "gibt",
+       "geben",
+       "게벤"
+      ]
+     ],
+     "emotion": "gentle"
+    }
+   ]
+  },
+  {
+   "id": "l1_n08",
+   "title": "우산은 핑계",
+   "emoji": "☂️",
+   "scenario": "비가 온다며 Jonas 가 우산을 들고 도서관으로 오겠다고 하는데, 비는 이미 그쳤다",
+   "turns": [
+    {
+     "num": 1,
+     "speaker": "Bm",
+     "es": "Es regnet. Hast du einen Schirm?",
+     "rd": "에스 레크네트. 하스트 두 아이넨 시엄?",
+     "ko": "비 와. 우산 있어?",
+     "note": "",
+     "tags": [],
+     "lemmas": [
+      [
+       "regnet",
+       "regnen",
+       "레크넨"
+      ],
+      [
+       "Hast",
+       "hast",
+       "하스트"
+      ],
+      [
+       "Schirm",
+       "Schirm",
+       ""
+      ]
+     ],
+     "emotion": "worried"
+    },
+    {
+     "num": 2,
+     "speaker": "A",
+     "es": "Nein. Ich sitze noch in der Bibliothek.",
+     "rd": "나인. 이히 지체 노흐 인 데어 비블리오테크.",
+     "ko": "아니. 아직 도서관에 있어.",
+     "note": "",
+     "tags": [],
+     "lemmas": [
+      [
+       "sitze",
+       "sitzen",
+       "지첸"
+      ],
+      [
+       "noch",
+       "noch",
+       "노흐"
+      ],
+      [
+       "Bibliothek",
+       "Bibliothek",
+       ""
+      ]
+     ],
+     "emotion": "neutral"
+    },
+    {
+     "num": 3,
+     "speaker": "Bm",
+     "es": "Lern ruhig weiter. Ich komme schnell vorbei.",
+     "rd": "레언 루이히 바이터. 이히 코메 슈넬 포어바이.",
+     "ko": "계속 공부해. 내가 얼른 들를게.",
+     "note": "Lern ruhig weiter = 계속 공부해 · Ich komme schnell vorbei = 얼른 들를게",
+     "tags": [],
+     "lemmas": [
+      [
+       "Lern",
+       "lernen",
+       "레어넨"
+      ],
+      [
+       "ruhig",
+       "ruhig",
+       "루이히"
+      ],
+      [
+       "weiter",
+       "weiter",
+       "바이터"
+      ],
+      [
+       "komme",
+       "kommen",
+       "코멘"
+      ],
+      [
+       "schnell",
+       "schnell",
+       "슈넬"
+      ],
+      [
+       "vorbei",
+       "vorbei",
+       "포어바이"
       ]
      ],
      "emotion": "gentle"
     },
     {
      "num": 4,
-     "speaker": "B",
-     "es": "Nein... Ehrlich? Ein bisschen.",
-     "rd": "나인... 에얼리히? 아인 비스헨.",
-     "ko": "아니... 진짜? 조금.",
-     "note": "부정하다 조금 울었다고 인정",
+     "speaker": "A",
+     "es": "Wegen mir? Im Regen? Wieso das denn?",
+     "rd": "베겐 미어? 임 레겐? 비조 다스 덴?",
+     "ko": "나 때문에? 빗속에? 왜?",
+     "note": "",
      "tags": [],
      "lemmas": [
       [
-       "Ehrlich",
-       "ehrlich",
-       "에얼리히"
+       "Regen",
+       "Regen",
+       "레겐"
       ],
       [
-       "bisschen",
-       "bisschen",
-       "비스헨"
+       "Wieso",
+       "wieso",
+       "비조"
+      ],
+      [
+       "denn",
+       "denn",
+       "덴"
       ]
      ],
-     "segs": [
+     "emotion": "surprised"
+    },
+    {
+     "num": 5,
+     "speaker": "Bm",
+     "es": "Mein Schirm ist alt, aber groß.",
+     "rd": "마인 시엄 이스트 알트, 아버 그로스.",
+     "ko": "내 우산 낡았지만 커.",
+     "note": "",
+     "tags": [],
+     "lemmas": [
       [
-       "flustered",
-       "Nein..."
+       "Schirm",
+       "Schirm",
+       ""
       ],
       [
-       "shy",
-       "Ehrlich? Ein bisschen."
+       "alt",
+       "alt",
+       "알트"
+      ],
+      [
+       "groß",
+       "groß",
+       "그로스"
       ]
-     ]
+     ],
+     "emotion": "neutral"
+    },
+    {
+     "num": 6,
+     "speaker": "A",
+     "es": "Jonas, hör mal. Es regnet gar nicht mehr.",
+     "rd": "요나스, 회어 말. 에스 레크네트 가어 니히트 메어.",
+     "ko": "요나스, 있잖아. 비 이제 하나도 안 와.",
+     "note": "hör mal = 있잖아 · gar nicht mehr = 이제 전혀 안",
+     "tags": [],
+     "lemmas": [
+      [
+       "hör",
+       "hör",
+       "회어"
+      ],
+      [
+       "mal",
+       "mal",
+       "말"
+      ],
+      [
+       "regnet",
+       "regnen",
+       "레크넨"
+      ],
+      [
+       "gar",
+       "gar",
+       "가어"
+      ],
+      [
+       "mehr",
+       "mehr",
+       "메어"
+      ]
+     ],
+     "emotion": "amused"
+    },
+    {
+     "num": 7,
+     "speaker": "Bm",
+     "es": "Ich weiß. Ich wollte dich einfach sehen.",
+     "rd": "이히 바이스. 이히 볼테 디히 아인파흐 제엔.",
+     "ko": "알아. 그냥 널 보고 싶었어.",
+     "note": "",
+     "tags": [],
+     "lemmas": [
+      [
+       "weiß",
+       "wissen",
+       "비센"
+      ],
+      [
+       "einfach",
+       "einfach",
+       "아인파흐"
+      ],
+      [
+       "sehen",
+       "sehen",
+       "제엔"
+      ]
+     ],
+     "emotion": "shy"
+    },
+    {
+     "num": 8,
+     "speaker": "A",
+     "es": "Dann komm trotzdem. Mit Schirm!",
+     "rd": "단 콤 트로츠뎀. 미트 시엄!",
+     "ko": "그럼 그래도 와. 우산 들고!",
+     "note": "",
+     "tags": [],
+     "lemmas": [
+      [
+       "Dann",
+       "dann",
+       "단"
+      ],
+      [
+       "komm",
+       "kommn",
+       "콤느"
+      ],
+      [
+       "trotzdem",
+       "trotzdem",
+       "트로츠뎀"
+      ],
+      [
+       "Schirm",
+       "Schirm",
+       ""
+      ]
+     ],
+     "emotion": "cheerful"
+    }
+   ]
+  },
+  {
+   "id": "l1_n20",
+   "title": "문 앞의 차",
+   "emoji": "🍵",
+   "scenario": "아파서 누워 있는데 Mia 가 안부를 묻더니 당장 문 앞에 나가 보라고 한다",
+   "turns": [
+    {
+     "num": 1,
+     "speaker": "Bf",
+     "es": "Na, wie geht's dir? Immer noch krank?",
+     "rd": "나, 비 게트스 디어? 이머 노흐 크랑크?",
+     "ko": "좀 어때? 아직도 아파?",
+     "note": "wie geht's dir? = 좀 어때? · Immer noch krank? = 아직도 아파?",
+     "tags": [],
+     "lemmas": [
+      [
+       "geht's",
+       "gehen",
+       "게엔"
+      ],
+      [
+       "Immer",
+       "immer",
+       "이머"
+      ],
+      [
+       "noch",
+       "noch",
+       "노흐"
+      ],
+      [
+       "krank",
+       "krank",
+       "크랑크"
+      ]
+     ],
+     "emotion": "worried"
+    },
+    {
+     "num": 2,
+     "speaker": "A",
+     "es": "Ja. Ich liege im Bett. Niemand ist da.",
+     "rd": "야. 이히 리게 임 베트. 니만트 이스트 다.",
+     "ko": "응. 침대에 누워 있어. 아무도 없어.",
+     "note": "",
+     "tags": [],
+     "lemmas": [
+      [
+       "liege",
+       "liegen",
+       "리겐"
+      ],
+      [
+       "Bett",
+       "Bett",
+       "베트"
+      ],
+      [
+       "da",
+       "da",
+       "다"
+      ]
+     ],
+     "emotion": "sad"
+    },
+    {
+     "num": 3,
+     "speaker": "Bf",
+     "es": "Dann geh mal sofort zur Tür.",
+     "rd": "단 게 말 조포어트 추어 튀어.",
+     "ko": "그럼 지금 바로 문 앞에 가 봐.",
+     "note": "",
+     "tags": [],
+     "lemmas": [
+      [
+       "Dann",
+       "dann",
+       "단"
+      ],
+      [
+       "mal",
+       "mal",
+       "말"
+      ],
+      [
+       "sofort",
+       "sofort",
+       "조포어트"
+      ],
+      [
+       "Tür",
+       "Tür",
+       "튀어"
+      ]
+     ],
+     "emotion": "teasing"
+    },
+    {
+     "num": 4,
+     "speaker": "A",
+     "es": "Wieso? Hat es geklingelt? Ich hab nichts gehört.",
+     "rd": "비조? 하트 에스 게클링엘트? 이히 합 니히츠 게회어트.",
+     "ko": "왜? 초인종 울렸어? 아무 소리도 못 들었는데.",
+     "note": "",
+     "tags": [],
+     "lemmas": [
+      [
+       "Wieso",
+       "wieso",
+       "비조"
+      ],
+      [
+       "geklingelt",
+       "klingeln",
+       "클링엘른"
+      ],
+      [
+       "gehört",
+       "gehören",
+       "게회렌"
+      ]
+     ],
+     "emotion": "surprised"
+    },
+    {
+     "num": 5,
+     "speaker": "Bf",
+     "es": "Ich war nicht laut. Schau einfach nach!",
+     "rd": "이히 바어 니히트 라우트. 샤우 아인파흐 나흐!",
+     "ko": "내가 조용히 했거든. 그냥 가서 봐!",
+     "note": "Schau einfach nach = 그냥 가서 봐",
+     "tags": [],
+     "lemmas": [
+      [
+       "laut",
+       "laut",
+       "라우트"
+      ],
+      [
+       "Schau",
+       "Schau",
+       "샤우"
+      ],
+      [
+       "einfach",
+       "einfach",
+       "아인파흐"
+      ]
+     ],
+     "emotion": "amused"
+    },
+    {
+     "num": 6,
+     "speaker": "A",
+     "es": "Da steht Tee! Und ein Zettel mit meinem Namen.",
+     "rd": "다 슈테트 테! 운트 아인 체텔 미트 마이넴 나멘.",
+     "ko": "차가 놓여 있네! 내 이름이 적힌 쪽지도.",
+     "note": "",
+     "tags": [],
+     "lemmas": [
+      [
+       "Da",
+       "da",
+       "다"
+      ],
+      [
+       "steht",
+       "stehen",
+       "슈테엔"
+      ],
+      [
+       "Tee",
+       "Tee",
+       "테"
+      ],
+      [
+       "Zettel",
+       "Zettel",
+       "체텔"
+      ],
+      [
+       "Namen",
+       "Name",
+       "나메"
+      ]
+     ],
+     "emotion": "surprised"
+    },
+    {
+     "num": 7,
+     "speaker": "Bf",
+     "es": "Trink ihn warm und bleib ruhig im Bett.",
+     "rd": "트린크 인 바엄 운트 블라이프 루이히 임 베트.",
+     "ko": "따뜻할 때 마시고 그냥 침대에 있어.",
+     "note": "",
+     "tags": [],
+     "lemmas": [
+      [
+       "Trink",
+       "trinken",
+       "트링켄"
+      ],
+      [
+       "warm",
+       "warm",
+       "바엄"
+      ],
+      [
+       "ruhig",
+       "ruhig",
+       "루이히"
+      ],
+      [
+       "Bett",
+       "Bett",
+       "베트"
+      ]
+     ],
+     "emotion": "gentle"
+    },
+    {
+     "num": 8,
+     "speaker": "A",
+     "es": "Danke, Mia. Nächstes Mal koche ich für dich.",
+     "rd": "당케, 미아. 네히스테스 말 코헤 이히 퓌어 디히.",
+     "ko": "고마워, 미아. 다음엔 내가 요리해 줄게.",
+     "note": "Nächstes Mal = 다음엔",
+     "tags": [],
+     "lemmas": [
+      [
+       "Danke",
+       "danke",
+       "당케"
+      ],
+      [
+       "Mia",
+       "en",
+       "엔"
+      ],
+      [
+       "Nächstes",
+       "nächst",
+       "네히스트"
+      ],
+      [
+       "Mal",
+       "mal",
+       "말"
+      ],
+      [
+       "koche",
+       "kochen",
+       "코헨"
+      ]
+     ],
+     "emotion": "shy"
+    }
+   ]
+  },
+  {
+   "id": "l1_n24",
+   "title": "이미 가게 앞",
+   "emoji": "💘",
+   "scenario": "일을 마친 Mia 가 데리러 올 수 있냐고 묻는데, 학습자는 이미 가게 앞에서 기다리고 있다",
+   "turns": [
+    {
+     "num": 1,
+     "speaker": "Bf",
+     "es": "Endlich Feierabend! Kannst du mich abholen?",
+     "rd": "엔틀리히 파이어아벤트! 칸스트 두 미히 압홀렌?",
+     "ko": "드디어 퇴근! 나 데리러 올 수 있어?",
+     "note": "Endlich Feierabend = 드디어 퇴근 · Kannst du mich abholen? = 나 데리러 올 수 있어?",
+     "tags": [],
+     "lemmas": [
+      [
+       "Endlich",
+       "endlich",
+       "엔틀리히"
+      ],
+      [
+       "Feierabend",
+       "Feierabend",
+       "파이어아벤트"
+      ],
+      [
+       "Kannst",
+       "kannst",
+       "칸스트"
+      ],
+      [
+       "abholen",
+       "abholen",
+       "압홀렌"
+      ]
+     ],
+     "emotion": "cheerful"
+    },
+    {
+     "num": 2,
+     "speaker": "A",
+     "es": "Wann denn? In einer Stunde?",
+     "rd": "반 덴? 인 아이너 슈툰데?",
+     "ko": "언제? 한 시간 뒤에?",
+     "note": "",
+     "tags": [],
+     "lemmas": [
+      [
+       "Wann",
+       "wann",
+       "반"
+      ],
+      [
+       "denn",
+       "denn",
+       "덴"
+      ],
+      [
+       "Stunde",
+       "Stunde",
+       "슈툰데"
+      ]
+     ],
+     "emotion": "teasing"
+    },
+    {
+     "num": 3,
+     "speaker": "Bf",
+     "es": "Nein, jetzt! Meine Tasche ist so schwer heute.",
+     "rd": "나인, 예츠트! 마이네 타셰 이스트 조 슈베어 호이테.",
+     "ko": "아니, 지금! 오늘 가방이 너무 무거워.",
+     "note": "",
+     "tags": [],
+     "lemmas": [
+      [
+       "jetzt",
+       "jetzt",
+       "예츠트"
+      ],
+      [
+       "Tasche",
+       "Tasche",
+       "타셰"
+      ],
+      [
+       "so",
+       "so",
+       "조"
+      ],
+      [
+       "schwer",
+       "schwer",
+       "슈베어"
+      ],
+      [
+       "heute",
+       "heute",
+       "호이테"
+      ]
+     ],
+     "emotion": "annoyed"
+    },
+    {
+     "num": 4,
+     "speaker": "A",
+     "es": "Ist das denn so wichtig?",
+     "rd": "이스트 다스 덴 조 비히티히?",
+     "ko": "그게 그렇게 중요해?",
+     "note": "",
+     "tags": [],
+     "lemmas": [
+      [
+       "denn",
+       "denn",
+       "덴"
+      ],
+      [
+       "so",
+       "so",
+       "조"
+      ],
+      [
+       "wichtig",
+       "wichtig",
+       "비히티히"
+      ]
+     ],
+     "emotion": "teasing"
+    },
+    {
+     "num": 5,
+     "speaker": "Bf",
+     "es": "Ja! Vergiss es, ich nehme den Bus.",
+     "rd": "야! 페어기스 에스, 이히 네메 덴 부스.",
+     "ko": "응! 됐어, 버스 탈게.",
+     "note": "Vergiss es = 됐어",
+     "tags": [],
+     "lemmas": [
+      [
+       "nehme",
+       "nehmen",
+       "네멘"
+      ],
+      [
+       "Bus",
+       "Bus",
+       "부스"
+      ]
+     ],
+     "emotion": "annoyed"
+    },
+    {
+     "num": 6,
+     "speaker": "A",
+     "es": "Warte. Schau mal aus dem Fenster.",
+     "rd": "바어테. 샤우 말 아우스 뎀 펜스터.",
+     "ko": "잠깐. 창밖 좀 봐.",
+     "note": "",
+     "tags": [],
+     "lemmas": [
+      [
+       "Warte",
+       "Wart",
+       "바어트"
+      ],
+      [
+       "Schau",
+       "Schau",
+       "샤우"
+      ],
+      [
+       "mal",
+       "mal",
+       "말"
+      ],
+      [
+       "Fenster",
+       "Fenster",
+       "펜스터"
+      ]
+     ],
+     "emotion": "amused"
+    },
+    {
+     "num": 7,
+     "speaker": "Bf",
+     "es": "Du stehst ja schon da! Seit wann?",
+     "rd": "두 슈테스트 야 숀 다! 자이트 반?",
+     "ko": "너 벌써 거기 서 있네! 언제부터?",
+     "note": "Seit wann? = 언제부터?",
+     "tags": [],
+     "lemmas": [
+      [
+       "stehst",
+       "stehen",
+       "슈테엔"
+      ],
+      [
+       "ja",
+       "ja",
+       "야"
+      ],
+      [
+       "schon",
+       "schon",
+       "숀"
+      ],
+      [
+       "da",
+       "da",
+       "다"
+      ],
+      [
+       "wann",
+       "wann",
+       "반"
+      ]
+     ],
+     "emotion": "surprised"
+    },
+    {
+     "num": 8,
+     "speaker": "A",
+     "es": "Ich trage die Tasche. Und dazu gibt's ein Eis.",
+     "rd": "이히 트라게 디 타셰. 운트 다추 기프트스 아인 아이스.",
+     "ko": "가방은 내가 들게. 덤으로 아이스크림도 사 줄게.",
+     "note": "",
+     "tags": [],
+     "lemmas": [
+      [
+       "trage",
+       "tragen",
+       "트라겐"
+      ],
+      [
+       "Tasche",
+       "Tasche",
+       "타셰"
+      ],
+      [
+       "dazu",
+       "dazu",
+       "다추"
+      ],
+      [
+       "gibt's",
+       "gib",
+       "기프"
+      ],
+      [
+       "Eis",
+       "Eis",
+       "아이스"
+      ]
+     ],
+     "emotion": "gentle"
+    }
+   ]
+  },
+  {
+   "id": "l1_n28",
+   "title": "다음 커피로 갚아",
+   "emoji": "☕",
+   "scenario": "Mia 가 일하는 카페에 돈 없이 앉아 버린 학습자가 대신 내 달라고 문자한다",
+   "turns": [
+    {
+     "num": 1,
+     "speaker": "A",
+     "es": "Mia, ich sitze in deinem Café. Ohne Geld!",
+     "rd": "미아, 이히 지체 인 다이넴 카페. 오네 겔트!",
+     "ko": "미아, 나 너희 카페에 앉아 있어. 돈 없이!",
+     "note": "",
+     "tags": [],
+     "lemmas": [
+      [
+       "Mia",
+       "en",
+       "엔"
+      ],
+      [
+       "sitze",
+       "sitzen",
+       "지첸"
+      ],
+      [
+       "Café",
+       "Café",
+       ""
+      ],
+      [
+       "Geld",
+       "Geld",
+       "겔트"
+      ]
+     ],
+     "emotion": "flustered"
+    },
+    {
+     "num": 2,
+     "speaker": "Bf",
+     "es": "Schläfst du noch? Fast wie damals im Kino!",
+     "rd": "슐레프스트 두 노흐? 파스트 비 다말스 임 키노!",
+     "ko": "아직 자는 거야? 그때 영화관이랑 거의 똑같네!",
+     "note": "",
+     "tags": [],
+     "lemmas": [
+      [
+       "noch",
+       "noch",
+       "노흐"
+      ],
+      [
+       "Fast",
+       "fast",
+       "파스트"
+      ],
+      [
+       "damals",
+       "damals",
+       "다말스"
+      ],
+      [
+       "Kino",
+       "Kino",
+       "키노"
+      ]
+     ],
+     "emotion": "teasing"
+    },
+    {
+     "num": 3,
+     "speaker": "A",
+     "es": "Ich weiß. Kannst du bitte für mich zahlen?",
+     "rd": "이히 바이스. 칸스트 두 비테 퓌어 미히 찰렌?",
+     "ko": "알아. 나 대신 좀 내 줄 수 있어?",
+     "note": "",
+     "tags": [],
+     "lemmas": [
+      [
+       "weiß",
+       "wissen",
+       "비센"
+      ],
+      [
+       "Kannst",
+       "kannst",
+       "칸스트"
+      ],
+      [
+       "bitte",
+       "bitte",
+       "비테"
+      ],
+      [
+       "zahlen",
+       "zahlen",
+       "찰렌"
+      ]
+     ],
+     "emotion": "shy"
+    },
+    {
+     "num": 4,
+     "speaker": "Bf",
+     "es": "Schon gemacht. Mein Kollege weiß Bescheid.",
+     "rd": "숀 게마흐트. 마인 콜레게 바이스 베샤이트.",
+     "ko": "벌써 했어. 내 동료한테 말해 놨어.",
+     "note": "Schon gemacht = 벌써 했어 · weiß Bescheid = 알고 있어",
+     "tags": [],
+     "lemmas": [
+      [
+       "Schon",
+       "schon",
+       "숀"
+      ],
+      [
+       "gemacht",
+       "machen",
+       "마헨"
+      ],
+      [
+       "Kollege",
+       "Kollege",
+       "콜레게"
+      ],
+      [
+       "weiß",
+       "wissen",
+       "비센"
+      ],
+      [
+       "Bescheid",
+       "Bescheid",
+       "베샤이트"
+      ]
+     ],
+     "emotion": "cheerful"
     },
     {
      "num": 5,
      "speaker": "A",
-     "es": "Mit dir ist der Film nett.",
-     "rd": "미트 디어 이스트 데어 필름 네트.",
-     "ko": "너랑 보면 영화가 좋아.",
-     "note": "수줍게 말함",
+     "es": "Danke! Ich geb's dir bald zurück.",
+     "rd": "당케! 이히 게프스 디어 발트 추뤽.",
+     "ko": "고마워! 곧 갚을게.",
+     "note": "Ich geb's dir bald zurück = 곧 갚을게",
      "tags": [],
      "lemmas": [
       [
-       "Film",
-       "Film",
-       "필름"
+       "Danke",
+       "danke",
+       "당케"
       ],
       [
-       "nett",
-       "nett",
-       "네트"
+       "geb's",
+       "geben",
+       "게벤"
+      ],
+      [
+       "bald",
+       "bald",
+       "발트"
+      ],
+      [
+       "zurück",
+       "zurück",
+       "추뤽"
+      ]
+     ],
+     "emotion": "cheerful"
+    },
+    {
+     "num": 6,
+     "speaker": "Bf",
+     "es": "Nee, das machen wir anders.",
+     "rd": "네, 다스 마헨 비어 안더스.",
+     "ko": "아니, 우린 다르게 하자.",
+     "note": "das machen wir anders = 우린 다르게 하자",
+     "tags": [],
+     "lemmas": [
+      [
+       "Nee",
+       "Nee",
+       "네"
+      ],
+      [
+       "machen",
+       "machen",
+       "마헨"
+      ],
+      [
+       "anders",
+       "anders",
+       "안더스"
+      ]
+     ],
+     "emotion": "teasing"
+    },
+    {
+     "num": 7,
+     "speaker": "A",
+     "es": "Wie denn?",
+     "rd": "비 덴?",
+     "ko": "어떻게?",
+     "note": "",
+     "tags": [],
+     "lemmas": [
+      [
+       "Wie",
+       "wie",
+       "비"
+      ],
+      [
+       "denn",
+       "denn",
+       "덴"
+      ]
+     ],
+     "emotion": "surprised"
+    },
+    {
+     "num": 8,
+     "speaker": "Bf",
+     "es": "Der nächste Kaffee geht auf dich. Mit mir zusammen!",
+     "rd": "데어 네히스테 카페 게트 아우프 디히. 미트 미어 추자멘!",
+     "ko": "다음 커피는 네가 사. 나랑 같이!",
+     "note": "geht auf dich = 네가 사",
+     "tags": [],
+     "lemmas": [
+      [
+       "nächste",
+       "nächst",
+       "네히스트"
+      ],
+      [
+       "Kaffee",
+       "Kaffee",
+       "카페"
+      ],
+      [
+       "geht",
+       "gehen",
+       "게엔"
+      ],
+      [
+       "zusammen",
+       "zusammen",
+       "추자멘"
+      ]
+     ],
+     "emotion": "shy"
+    }
+   ]
+  },
+  {
+   "id": "l1_n33",
+   "title": "같은 대답",
+   "emoji": "💭",
+   "scenario": "도서관 열람실에서 떨어져 앉은 채 Jonas 와 문자로 지금 무슨 생각을 하는지 주고받는다",
+   "turns": [
+    {
+     "num": 1,
+     "speaker": "A",
+     "es": "Jonas, du schaust so. Was denkst du gerade?",
+     "rd": "요나스, 두 샤우스트 조. 바스 덴크스트 두 게라데?",
+     "ko": "요나스, 그렇게 쳐다보네. 지금 무슨 생각 해?",
+     "note": "Was denkst du gerade? = 지금 무슨 생각 해?",
+     "tags": [],
+     "lemmas": [
+      [
+       "schaust",
+       "schauen",
+       "샤우엔"
+      ],
+      [
+       "so",
+       "so",
+       "조"
+      ],
+      [
+       "denkst",
+       "denken",
+       "뎅켄"
+      ],
+      [
+       "gerade",
+       "gerade",
+       "게라데"
+      ]
+     ],
+     "emotion": "teasing"
+    },
+    {
+     "num": 2,
+     "speaker": "Bm",
+     "es": "Nichts. Zwischen uns sitzen zu viele Leute.",
+     "rd": "니히츠. 츠비셴 운스 지첸 추 피레 로이테.",
+     "ko": "아무것도. 우리 사이에 사람이 너무 많이 앉아 있어.",
+     "note": "",
+     "tags": [],
+     "lemmas": [
+      [
+       "sitzen",
+       "sitzen",
+       "지첸"
+      ],
+      [
+       "Leute",
+       "Leute",
+       "로이테"
+      ]
+     ],
+     "emotion": "flustered"
+    },
+    {
+     "num": 3,
+     "speaker": "A",
+     "es": "Deshalb schreibe ich ja. Los, sag schon!",
+     "rd": "데스할프 슈라이베 이히 야. 로스, 자크 숀!",
+     "ko": "그래서 문자하는 거잖아. 자, 얼른 말해!",
+     "note": "Los, sag schon = 자, 얼른 말해",
+     "tags": [],
+     "lemmas": [
+      [
+       "Deshalb",
+       "deshalb",
+       "데스할프"
+      ],
+      [
+       "schreibe",
+       "schreiben",
+       "슈라이벤"
+      ],
+      [
+       "ja",
+       "ja",
+       "야"
+      ],
+      [
+       "schon",
+       "schon",
+       "숀"
+      ]
+     ],
+     "emotion": "cheerful"
+    },
+    {
+     "num": 4,
+     "speaker": "Bm",
+     "es": "Du zuerst. Oder beide zusammen?",
+     "rd": "두 추에어스트. 오더 바이데 추자멘?",
+     "ko": "너 먼저. 아니면 둘이 같이?",
+     "note": "Du zuerst = 너 먼저",
+     "tags": [],
+     "lemmas": [
+      [
+       "zuerst",
+       "zuerst",
+       "추에어스트"
+      ],
+      [
+       "zusammen",
+       "zusammen",
+       "추자멘"
+      ]
+     ],
+     "emotion": "shy"
+    },
+    {
+     "num": 5,
+     "speaker": "A",
+     "es": "Okay. Eins, zwei, drei: an dich.",
+     "rd": "오케이. 아인스, 츠바이, 드라이: 안 디히.",
+     "ko": "좋아. 하나, 둘, 셋. 네 생각.",
+     "note": "An dich = 네 생각",
+     "tags": [],
+     "lemmas": [
+      [
+       "Okay",
+       "Okay",
+       "오케이"
       ]
      ],
      "emotion": "shy"
     },
     {
      "num": 6,
-     "speaker": "B",
-     "es": "Ich auch. Du bist nett.",
-     "rd": "이히 아우흐. 두 비스트 네트.",
-     "ko": "나도. 너 참 다정해.",
-     "note": "나도 동의하고 다정하다고",
+     "speaker": "Bm",
+     "es": "An dich.",
+     "rd": "안 디히.",
+     "ko": "네 생각.",
+     "note": "An dich = 네 생각",
+     "tags": [],
+     "lemmas": [],
+     "emotion": "shy"
+    },
+    {
+     "num": 7,
+     "speaker": "A",
+     "es": "Aha! Und jetzt wirst du rot. Ich sehe es!",
+     "rd": "아하! 운트 예츠트 비어스트 두 로트. 이히 제 에스!",
+     "ko": "아하! 너 지금 얼굴 빨개진다. 다 보여!",
+     "note": "",
+     "tags": [],
+     "lemmas": [
+      [
+       "Aha",
+       "aha",
+       "아하"
+      ],
+      [
+       "jetzt",
+       "jetzt",
+       "예츠트"
+      ],
+      [
+       "rot",
+       "rot",
+       "로트"
+      ],
+      [
+       "sehe",
+       "sehen",
+       "제엔"
+      ]
+     ],
+     "emotion": "teasing"
+    },
+    {
+     "num": 8,
+     "speaker": "Bm",
+     "es": "Schau mir nicht in die Augen. Am Ende lache ich.",
+     "rd": "샤우 미어 니히트 인 디 아우겐. 암 엔데 라헤 이히.",
+     "ko": "내 눈 보지 마. 그러다 나 웃어 버려.",
+     "note": "Am Ende = 그러다 결국",
+     "tags": [],
+     "lemmas": [
+      [
+       "Schau",
+       "Schau",
+       "샤우"
+      ],
+      [
+       "Augen",
+       "Auge",
+       "아우게"
+      ],
+      [
+       "Ende",
+       "Ende",
+       "엔데"
+      ],
+      [
+       "lache",
+       "lachen",
+       "라헨"
+      ]
+     ],
+     "emotion": "amused"
+    }
+   ]
+  },
+  {
+   "id": "l1_n36",
+   "title": "잘못 보낸 문자",
+   "emoji": "💌",
+   "scenario": "Mia 에게서 뜻밖의 문자가 오고, Mia 는 잘못 보냈다고 둘러대다가 사실을 털어놓는다",
+   "turns": [
+    {
+     "num": 1,
+     "speaker": "Bf",
+     "es": "Ich denk an dich. Könntest du heute kommen?",
+     "rd": "이히 덴크 안 디히. 쾬테스트 두 호이테 코멘?",
+     "ko": "네 생각 하고 있어. 오늘 올 수 있어?",
+     "note": "Ich denk an dich = 네 생각 하고 있어",
+     "tags": [],
+     "lemmas": [
+      [
+       "denk",
+       "denk",
+       "덴크"
+      ],
+      [
+       "Könntest",
+       "könntest",
+       "쾬테스트"
+      ],
+      [
+       "heute",
+       "heute",
+       "호이테"
+      ],
+      [
+       "kommen",
+       "kommen",
+       "코멘"
+      ]
+     ],
+     "emotion": "shy"
+    },
+    {
+     "num": 2,
+     "speaker": "A",
+     "es": "Mia? Ist die Nachricht wirklich für mich?",
+     "rd": "미아? 이스트 디 나흐리히트 비어클리히 퓌어 미히?",
+     "ko": "미아? 이 문자 진짜 나한테 보낸 거야?",
+     "note": "",
+     "tags": [],
+     "lemmas": [
+      [
+       "Mia",
+       "en",
+       "엔"
+      ],
+      [
+       "Nachricht",
+       "Nachricht",
+       "나흐리히트"
+      ],
+      [
+       "wirklich",
+       "wirklich",
+       "비어클리히"
+      ]
+     ],
+     "emotion": "surprised"
+    },
+    {
+     "num": 3,
+     "speaker": "Bf",
+     "es": "Ups. Die war für meinen Hund.",
+     "rd": "웁스. 디 바어 퓌어 마이넨 훈트.",
+     "ko": "앗. 그거 우리 개한테 보낸 거야.",
+     "note": "",
+     "tags": [],
+     "lemmas": [
+      [
+       "Hund",
+       "Hund",
+       "훈트"
+      ]
+     ],
+     "emotion": "flustered"
+    },
+    {
+     "num": 4,
+     "speaker": "A",
+     "es": "Dein Hund hat ein Handy? Cool.",
+     "rd": "다인 훈트 하트 아인 헨디? 쿨.",
+     "ko": "너희 개가 휴대폰이 있어? 멋지네.",
+     "note": "",
+     "tags": [],
+     "lemmas": [
+      [
+       "Hund",
+       "Hund",
+       "훈트"
+      ],
+      [
+       "hat",
+       "haben",
+       "하벤"
+      ],
+      [
+       "Handy",
+       "Handy",
+       "헨디"
+      ]
+     ],
+     "emotion": "teasing"
+    },
+    {
+     "num": 5,
+     "speaker": "Bf",
+     "es": "Na gut. Ich langweile mich hier zu Tode.",
+     "rd": "나 구트. 이히 랑바이레 미히 히어 추 토데.",
+     "ko": "알았어. 나 여기서 심심해 죽겠어.",
+     "note": "Na gut = 알았어 · Ich langweile mich hier zu Tode = 나 여기서 심심해 죽겠어",
+     "tags": [],
+     "lemmas": [
+      [
+       "gut",
+       "gut",
+       "구트"
+      ],
+      [
+       "langweile",
+       "langweilen",
+       ""
+      ],
+      [
+       "hier",
+       "hier",
+       "히어"
+      ],
+      [
+       "Tode",
+       "Tod",
+       "토트"
+      ]
+     ],
+     "emotion": "annoyed"
+    },
+    {
+     "num": 6,
+     "speaker": "A",
+     "es": "Also war sie doch für mich?",
+     "rd": "알조 바어 지 도흐 퓌어 미히?",
+     "ko": "그럼 결국 나한테 보낸 거였어?",
+     "note": "",
+     "tags": [],
+     "lemmas": [
+      [
+       "Also",
+       "also",
+       "알조"
+      ],
+      [
+       "doch",
+       "doch",
+       "도흐"
+      ]
+     ],
+     "emotion": "amused"
+    },
+    {
+     "num": 7,
+     "speaker": "Bf",
+     "es": "Ja. Dein Name stand schon richtig drauf.",
+     "rd": "야. 다인 나메 슈탄트 숀 리히티히 드라우프.",
+     "ko": "응. 네 이름은 처음부터 제대로 적혀 있었어.",
+     "note": "",
+     "tags": [],
+     "lemmas": [
+      [
+       "Name",
+       "Name",
+       "나메"
+      ],
+      [
+       "stand",
+       "stehen",
+       "슈테엔"
+      ],
+      [
+       "schon",
+       "schon",
+       "숀"
+      ],
+      [
+       "richtig",
+       "richtig",
+       "리히티히"
+      ],
+      [
+       "drauf",
+       "drauf",
+       "드라우프"
+      ]
+     ],
+     "emotion": "shy"
+    },
+    {
+     "num": 8,
+     "speaker": "A",
+     "es": "Ich komme. Räum schon mal dein Zimmer auf!",
+     "rd": "이히 코메. 로임 숀 말 다인 치머 아우프!",
+     "ko": "갈게. 네 방 미리 치워 놔!",
+     "note": "schon mal = 미리",
+     "tags": [],
+     "lemmas": [
+      [
+       "komme",
+       "kommen",
+       "코멘"
+      ],
+      [
+       "schon",
+       "schon",
+       "숀"
+      ],
+      [
+       "mal",
+       "mal",
+       "말"
+      ],
+      [
+       "Zimmer",
+       "Zimmer",
+       "치머"
+      ]
+     ],
+     "emotion": "cheerful"
+    }
+   ]
+  },
+  {
+   "id": "l1_n40",
+   "title": "새해 첫 문자",
+   "emoji": "🎆",
+   "scenario": "한 해 마지막 밤, 자정 십 분 전에 Mia 와 문자를 주고받다가 둘 다 같은 일을 하고 있었다는 걸 안다",
+   "turns": [
+    {
+     "num": 1,
+     "speaker": "Bf",
+     "es": "Noch zehn Minuten! Wo feierst du?",
+     "rd": "노흐 첸 미누텐! 보 파이에어스트 두?",
+     "ko": "십 분 남았어! 어디서 보내고 있어?",
+     "note": "Noch zehn Minuten = 십 분 남았어 · Wo feierst du? = 어디서 보내고 있어?",
+     "tags": [],
+     "lemmas": [
+      [
+       "Noch",
+       "noch",
+       "노흐"
+      ],
+      [
+       "Minuten",
+       "Minute",
+       "미누테"
+      ],
+      [
+       "Wo",
+       "wo",
+       "보"
+      ],
+      [
+       "feierst",
+       "Feier",
+       "파이어"
+      ]
+     ],
+     "emotion": "excited"
+    },
+    {
+     "num": 2,
+     "speaker": "A",
+     "es": "Auf dem Balkon, mit Felix. Und du?",
+     "rd": "아우프 뎀 발콘, 미트 페리크스. 운트 두?",
+     "ko": "발코니에서, 펠릭스랑. 너는?",
+     "note": "",
+     "tags": [],
+     "lemmas": [
+      [
+       "Balkon",
+       "Balkon",
+       ""
+      ]
+     ],
+     "emotion": "cheerful"
+    },
+    {
+     "num": 3,
+     "speaker": "Bf",
+     "es": "Im Proberaum. Die Band macht gleich Krach.",
+     "rd": "임 프로베라움. 디 반트 마흐트 글라이히 크라흐.",
+     "ko": "연습실에서. 밴드가 곧 시끄럽게 할 거야.",
+     "note": "",
+     "tags": [],
+     "lemmas": [
+      [
+       "Proberaum",
+       "Proberaum",
+       ""
+      ],
+      [
+       "Band",
+       "Band",
+       "반트"
+      ],
+      [
+       "macht",
+       "machen",
+       "마헨"
+      ],
+      [
+       "gleich",
+       "gleich",
+       "글라이히"
+      ],
+      [
+       "Krach",
+       "krachen",
+       "크라헨"
+      ]
+     ],
+     "emotion": "amused"
+    },
+    {
+     "num": 4,
+     "speaker": "A",
+     "es": "Ich tippe gerade schon eine Nachricht für Mitternacht.",
+     "rd": "이히 티페 게라데 숀 아이네 나흐리히트 퓌어 미터나흐트.",
+     "ko": "나 지금 자정에 보낼 문자를 미리 쓰고 있어.",
+     "note": "",
+     "tags": [],
+     "lemmas": [
+      [
+       "tippe",
+       "Tipp",
+       "티프"
+      ],
+      [
+       "gerade",
+       "gerade",
+       "게라데"
+      ],
+      [
+       "schon",
+       "schon",
+       "숀"
+      ],
+      [
+       "Nachricht",
+       "Nachricht",
+       "나흐리히트"
+      ],
+      [
+       "Mitternacht",
+       "Mitternacht",
+       "미터나흐트"
+      ]
+     ],
+     "emotion": "neutral"
+    },
+    {
+     "num": 5,
+     "speaker": "Bf",
+     "es": "Ich auch! An wen schreibst du denn?",
+     "rd": "이히 아우흐! 안 벤 슈라이프스트 두 덴?",
+     "ko": "나도! 누구한테 쓰는데?",
+     "note": "An wen schreibst du = 누구한테 쓰는데",
      "tags": [],
      "lemmas": [
       [
@@ -939,31 +4551,204 @@
        "아우흐"
       ],
       [
-       "nett",
-       "nett",
-       "네트"
+       "schreibst",
+       "schreiben",
+       "슈라이벤"
+      ],
+      [
+       "denn",
+       "denn",
+       "덴"
+      ]
+     ],
+     "emotion": "surprised"
+    },
+    {
+     "num": 6,
+     "speaker": "A",
+     "es": "An dich. Du sollst die Erste sein.",
+     "rd": "안 디히. 두 졸스트 디 에어스테 자인.",
+     "ko": "너한테. 네가 첫 번째였으면 해서.",
+     "note": "",
+     "tags": [],
+     "lemmas": [
+      [
+       "Erste",
+       "erste",
+       "에어스테"
       ]
      ],
      "emotion": "shy"
     },
     {
      "num": 7,
-     "speaker": "A",
-     "es": "Nächste Woche wieder?",
-     "rd": "네히스테 보헤 비더?",
-     "ko": "다음 주에 또?",
-     "note": "다음 약속 물어봄",
+     "speaker": "Bf",
+     "es": "Lustig. Meine ist auch für dich.",
+     "rd": "루스티히. 마이네 이스트 아우흐 퓌어 디히.",
+     "ko": "재밌네. 내 것도 너한테 보낼 거야.",
+     "note": "",
      "tags": [],
      "lemmas": [
       [
-       "Nächste",
-       "nächst",
-       "네히스트"
+       "Lustig",
+       "lustig",
+       "루스티히"
       ],
       [
-       "Woche",
-       "Woche",
-       "보헤"
+       "auch",
+       "auch",
+       "아우흐"
+      ]
+     ],
+     "emotion": "shy"
+    },
+    {
+     "num": 8,
+     "speaker": "A",
+     "es": "Dann schicken wir beide um Punkt zwölf. Guten Rutsch!",
+     "rd": "단 쉬켄 비어 바이데 움 풍크트 츠뵐프. 구텐 루치!",
+     "ko": "그럼 우리 둘 다 열두 시 정각에 보내자. 새해 복 많이 받아!",
+     "note": "Guten Rutsch = 새해 복 많이 받아",
+     "tags": [],
+     "lemmas": [
+      [
+       "Dann",
+       "dann",
+       "단"
+      ],
+      [
+       "schicken",
+       "schicken",
+       "쉬켄"
+      ],
+      [
+       "Punkt",
+       "Punkt",
+       "풍크트"
+      ],
+      [
+       "Guten",
+       "gut",
+       "구트"
+      ],
+      [
+       "Rutsch",
+       "Rutsch",
+       ""
+      ]
+     ],
+     "emotion": "excited"
+    }
+   ]
+  },
+  {
+   "id": "r1_love_a3",
+   "title": "드럼 스틱",
+   "emoji": "🎁",
+   "scenario": "공연 뒤 Mia 가 학습자에게 작은 선물을 준다",
+   "turns": [
+    {
+     "num": 1,
+     "speaker": "Bf",
+     "es": "Für dich.",
+     "rd": "퓌어 디히.",
+     "ko": "너 주려고.",
+     "note": "너 주려고 가져왔다며 뭔가를 내밈",
+     "tags": [],
+     "lemmas": [],
+     "emotion": "shy"
+    },
+    {
+     "num": 2,
+     "speaker": "A",
+     "es": "Wirklich? Süß!",
+     "rd": "비어클리히? 쥐스!",
+     "ko": "진짜? 귀여워!",
+     "note": "선물이냐고 묻기",
+     "tags": [],
+     "lemmas": [
+      [
+       "Wirklich",
+       "wirklich",
+       "비어클리히"
+      ],
+      [
+       "Süß",
+       "süß",
+       "쥐스"
+      ]
+     ],
+     "emotion": "surprised"
+    },
+    {
+     "num": 3,
+     "speaker": "Bf",
+     "es": "Ein Stick.",
+     "rd": "아인 슈티크.",
+     "ko": "스틱 하나.",
+     "note": "드럼 스틱 하나라고",
+     "tags": [],
+     "lemmas": [
+      [
+       "Stick",
+       "Stick",
+       ""
+      ]
+     ],
+     "emotion": "cheerful"
+    },
+    {
+     "num": 4,
+     "speaker": "A",
+     "es": "Ich habe kein Schlagzeug!",
+     "rd": "이히 하베 카인 슐라크초이크!",
+     "ko": "나 드럼 없어!",
+     "note": "나는 드럼이 없는데, 하고 웃음",
+     "tags": [],
+     "lemmas": [
+      [
+       "habe",
+       "haben",
+       "하벤"
+      ],
+      [
+       "Schlagzeug",
+       "Schlagzeug",
+       ""
+      ]
+     ],
+     "emotion": "amused"
+    },
+    {
+     "num": 5,
+     "speaker": "Bf",
+     "es": "Ich habe einen.",
+     "rd": "이히 하베 아이넨.",
+     "ko": "나는 하나 있어.",
+     "note": "하나는 자기가 갖고 있다고",
+     "tags": [],
+     "lemmas": [
+      [
+       "habe",
+       "haben",
+       "하벤"
+      ]
+     ],
+     "emotion": "teasing"
+    },
+    {
+     "num": 6,
+     "speaker": "Bf",
+     "es": "Einer für dich. Einer für mich. Komm wieder.",
+     "rd": "아이너 퓌어 디히. 아이너 퓌어 미히. 콤 비더.",
+     "ko": "하나는 네 거. 하나는 내 거. 또 와.",
+     "note": "하나는 네 거 하나는 내 거 — 다음 공연에도 오라는 뜻",
+     "tags": [],
+     "lemmas": [
+      [
+       "Komm",
+       "kommen",
+       "코멘"
       ],
       [
        "wieder",
@@ -974,18 +4759,40 @@
      "emotion": "shy"
     },
     {
-     "num": 8,
-     "speaker": "B",
-     "es": "Klar. Schlaf gut. Bis bald.",
-     "rd": "클라어. 슐라프 구트. 비스 발트.",
-     "ko": "당연하지. 잘 자. 곧 봐.",
-     "note": "긍정하고 인사",
+     "num": 7,
+     "speaker": "A",
+     "es": "Ich behalte ihn. Immer.",
+     "rd": "이히 베할테 인. 이머.",
+     "ko": "꼭 가지고 다닐게.",
+     "note": "그럼 꼭 가지고 다니겠다고",
      "tags": [],
      "lemmas": [
       [
-       "Klar",
-       "klar",
-       "클라어"
+       "behalte",
+       "behalten",
+       "베할텐"
+      ],
+      [
+       "Immer",
+       "immer",
+       "이머"
+      ]
+     ],
+     "emotion": "gentle"
+    },
+    {
+     "num": 8,
+     "speaker": "Bf",
+     "es": "Nicht verlieren! Schlaf gut.",
+     "rd": "니히트 페어리렌! 슐라프 구트.",
+     "ko": "잃어버리면 안 돼! 잘 자.",
+     "note": "잃어버리면 안 된다고 다짐받음",
+     "tags": [],
+     "lemmas": [
+      [
+       "verlieren",
+       "verlieren",
+       "페어리렌"
       ],
       [
        "Schlaf",
@@ -996,14 +4803,198 @@
        "gut",
        "gut",
        "구트"
-      ],
-      [
-       "bald",
-       "bald",
-       "발트"
       ]
      ],
-     "emotion": "cheerful"
+     "emotion": "teasing"
+    }
+   ]
+  },
+  {
+   "id": "r1_survival_s1",
+   "title": "네, 네, 네",
+   "emoji": "🥨",
+   "scenario": "베를린 빵집. 브레첼 하나만 사러 왔는데 「Ja, bitte」밖에 말을 못 한다",
+   "turns": [
+    {
+     "num": 1,
+     "speaker": "Bf",
+     "es": "Was darf’s sein?",
+     "rd": "바스 다어프’스 자인?",
+     "ko": "뭘 드릴까요?",
+     "note": "주어 없는 가게 표현으로 자연스럽게",
+     "tags": [],
+     "lemmas": [
+      [
+       "’s",
+       "’s",
+       ""
+      ]
+     ],
+     "emotion": "polite"
+    },
+    {
+     "num": 2,
+     "speaker": "A",
+     "es": "Eine Brezel, bitte.",
+     "rd": "아이네 브레첼, 비테.",
+     "ko": "브레첼 하나만 주세요.",
+     "note": "최소한으로 주문",
+     "tags": [],
+     "lemmas": [
+      [
+       "Brezel",
+       "Brezel",
+       ""
+      ],
+      [
+       "bitte",
+       "bitte",
+       "비테"
+      ]
+     ],
+     "emotion": "stiff"
+    },
+    {
+     "num": 3,
+     "speaker": "Bf",
+     "es": "Mit Butter?",
+     "rd": "미트 부터?",
+     "ko": "버터 바를까요?",
+     "note": "추가 옵션 제안",
+     "tags": [],
+     "lemmas": [
+      [
+       "Butter",
+       "Butter",
+       ""
+      ]
+     ],
+     "emotion": "polite"
+    },
+    {
+     "num": 4,
+     "speaker": "A",
+     "es": "Wie bitte? Ja, gerne.",
+     "rd": "비 비테? 야, 게어네.",
+     "ko": "뭐라고요? 네, 좋아요.",
+     "note": "못 알아듣고 그냥 수락",
+     "tags": [],
+     "lemmas": [
+      [
+       "Wie",
+       "wie",
+       "비"
+      ],
+      [
+       "bitte",
+       "bitte",
+       "비테"
+      ],
+      [
+       "gerne",
+       "gern",
+       "게언"
+      ]
+     ],
+     "emotion": "stiff"
+    },
+    {
+     "num": 5,
+     "speaker": "Bf",
+     "es": "Noch einen Kaffee?",
+     "rd": "노흐 아이넨 카페?",
+     "ko": "커피도 드릴까요?",
+     "note": "또 권유",
+     "tags": [],
+     "lemmas": [
+      [
+       "Noch",
+       "noch",
+       "노흐"
+      ],
+      [
+       "Kaffee",
+       "Kaffee",
+       "카페"
+      ]
+     ],
+     "emotion": "polite"
+    },
+    {
+     "num": 6,
+     "speaker": "A",
+     "es": "Ja, gerne.",
+     "rd": "야, 게어네.",
+     "ko": "네, 좋아요.",
+     "note": "또 반사적으로 동의",
+     "tags": [],
+     "lemmas": [
+      [
+       "gerne",
+       "gern",
+       "게언"
+      ]
+     ],
+     "emotion": "flustered"
+    },
+    {
+     "num": 7,
+     "speaker": "Bf",
+     "es": "Und ein Stück Kuchen. Zwölf Euro, bitte.",
+     "rd": "운트 아인 슈튁 쿠헨. 츠뵐프 오이로, 비테.",
+     "ko": "케이크 한 조각까지요. 십이 유로입니다.",
+     "note": "금액 크게 올림",
+     "tags": [],
+     "lemmas": [
+      [
+       "Stück",
+       "Stück",
+       "슈튁"
+      ],
+      [
+       "Kuchen",
+       "Kuchen",
+       "쿠헨"
+      ],
+      [
+       "Euro",
+       "Euro",
+       "오이로"
+      ],
+      [
+       "bitte",
+       "bitte",
+       "비테"
+      ]
+     ],
+     "emotion": "polite"
+    },
+    {
+     "num": 8,
+     "speaker": "A",
+     "es": "Zwölf Euro? Stimmt so.",
+     "rd": "츠뵐프 오이로? 슈팀트 조.",
+     "ko": "십이 유로요? 잔돈은 됐어요.",
+     "note": "놀라 되묻고 결국 수락, 웃음",
+     "tags": [],
+     "lemmas": [
+      [
+       "Euro",
+       "Euro",
+       "오이로"
+      ],
+      [
+       "Stimmt",
+       "stimmen",
+       "슈티멘"
+      ],
+      [
+       "so",
+       "so",
+       "조"
+      ]
+     ],
+     "emotion": null
     }
    ]
   }

@@ -102,8 +102,8 @@ class GermanUniverseApp extends StatelessWidget {
             child: child ?? const SizedBox.shrink(),
           );
         },
-        // 처음이면 화면 언어부터 고른다(43개국 출시, 2026-12-03) — 그 뒤에 내려받기 화면·홈
-        home: _LangGate(child: syncFirst ? const SyncScreen(next: MainScreen()) : const MainScreen()),
+        // 첫 실행 = 내려받기 → 화면 언어 고르기 → 홈(전 언어 통일, 2026-12-08). 두 번째부터는 바로 홈
+        home: syncFirst ? const SyncScreen(next: _LangGate(child: MainScreen())) : const _LangGate(child: MainScreen()),
       ),
     );
   }
