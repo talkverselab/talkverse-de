@@ -5,7 +5,7 @@
  "kind": "chat",
  "title": "지금 뭐 해?",
  "emoji": "💬",
- "scene": "Mia 가 지금 뭐 하냐고 묻고, 학습자가 보낸 사진에 Mia 가 이미 찍혀 있다",
+ "scene": "Mia 가 지금 뭐 하냐고 묻고, 내가 보낸 사진에 Mia 가 이미 찍혀 있다",
  "speakers": {
   "A": "{name}",
   "B": "Mia"

@@ -6,7 +6,7 @@
  "kind": "short",
  "title": "여기야!",
  "emoji": "🚆",
- "scene": "기차역. 학습자가 Jonas 를 마중 나왔는데 모르는 사람에게 먼저 손을 흔든다",
+ "scene": "기차역. 내가 Jonas 를 마중 나왔는데 모르는 사람에게 먼저 손을 흔든다",
  "speakers": {
   "A": "{name}",
   "B": "Jonas"

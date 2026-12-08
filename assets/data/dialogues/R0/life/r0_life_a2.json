@@ -6,7 +6,7 @@
  "kind": "short",
  "title": "여보세요?",
  "emoji": "📱",
- "scene": "저녁. 학습자에게 Felix 의 전화가 오는데, Felix 는 바로 옆방에 있다",
+ "scene": "저녁. 나에게 Felix 의 전화가 오는데, Felix 는 바로 옆방에 있다",
  "speakers": {
   "A": "{name}",
   "B": "Felix"

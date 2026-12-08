@@ -5,7 +5,7 @@
  "kind": "long",
  "title": "어린이 표",
  "emoji": "🚌",
- "scene": "버스에 탄 학습자가 기사에게 표를 보여 주는데 잘못 산 표다",
+ "scene": "버스에 탄 내가 기사에게 표를 보여 주는데 잘못 산 표다",
  "speakers": {
   "A": "{name}",
   "B": "Busfahrer"

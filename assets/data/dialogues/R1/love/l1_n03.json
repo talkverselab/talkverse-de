@@ -6,7 +6,7 @@
  "kind": "chat",
  "title": "브레첼 두 개",
  "emoji": "🥨",
- "scene": "빵집에 줄 선 학습자가 Jonas 에게 뭐 사다 줄지 묻는데, 답은 내내 한마디뿐이다",
+ "scene": "빵집에 줄 선 내가 Jonas 에게 뭐 사다 줄지 묻는데, 답은 내내 한마디뿐이다",
  "speakers": {
   "A": "{name}",
   "B": "Jonas"

@@ -6,7 +6,7 @@
  "kind": "chat",
  "title": "보낼 데를 잘못",
  "emoji": "💬",
- "scene": "학습자가 Lena 생일 선물 얘기를 Jonas 에게 보낸다는 게 Lena 에게 보낸다",
+ "scene": "내가 Lena 생일 선물 얘기를 Jonas 에게 보낸다는 게 Lena 에게 보낸다",
  "speakers": {
   "A": "{name}",
   "B": "Lena"

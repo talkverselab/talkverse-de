@@ -6,7 +6,7 @@
  "kind": "short",
  "title": "오늘이야?",
  "emoji": "🎂",
- "scene": "Lena 가 케이크를 들고 있다. 학습자는 오늘이 Lena 생일인 줄 몰랐다",
+ "scene": "Lena 가 케이크를 들고 있다. 나는 오늘이 Lena 생일인 줄 몰랐다",
  "speakers": {
   "A": "{name}",
   "B": "Lena"

@@ -5,7 +5,7 @@
  "kind": "chat",
  "title": "장 볼 목록",
  "emoji": "💬",
- "scene": "Felix 가 장 보러 간 학습자에게 목록을 하나씩 늘려 보낸다",
+ "scene": "Felix 가 장 보러 간 나에게 목록을 하나씩 늘려 보낸다",
  "speakers": {
   "A": "{name}",
   "B": "Felix"

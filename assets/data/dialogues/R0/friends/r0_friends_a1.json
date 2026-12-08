@@ -6,7 +6,7 @@
  "kind": "short",
  "title": "좋아, 고마워!",
  "emoji": "👋",
- "scene": "파티에서 Lena 가 이름을 묻는데, 학습자는 안부 인사로 알아듣는다",
+ "scene": "파티에서 Lena 가 이름을 묻는데, 나는 안부 인사로 알아듣는다",
  "speakers": {
   "A": "{name}",
   "B": "Lena"

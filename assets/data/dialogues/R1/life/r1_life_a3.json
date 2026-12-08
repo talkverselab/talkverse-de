@@ -5,7 +5,7 @@
  "kind": "short",
  "title": "열쇠 어디 있어?",
  "emoji": "🚪",
- "scene": "현관 앞. 학습자가 열쇠가 없다며 Lena 에게 전화한다",
+ "scene": "현관 앞. 내가 열쇠가 없다며 Lena 에게 전화한다",
  "speakers": {
   "A": "{name}",
   "B": "Lena"
