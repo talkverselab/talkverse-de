@@ -1,3 +1,4 @@
+import '../core/ui_lang.dart';
 import '../core/embed_env.dart';
 import 'dart:convert';
 
@@ -305,3 +306,9 @@ class DialogueService {
 
   int count(String region) => _all.where((d) => d.region == region).length;
 }
+
+/// 장면 설명을 화면에 낼 때 — 한국어 화면에서는 「학습자」를 「나」로 바꿔 보인다(12-08 화면 리뷰).
+/// 원고의 글자는 그대로 둔다: 뜻풀이 번역 20개 언어가 원문 글자를 열쇠로 찾기 때문.
+String sceneText(String s) => UiLang.code != 'ko'
+    ? UiLang.tr(s)
+    : s.replaceAll('학습자가', '내가').replaceAll('학습자는', '나는').replaceAll('학습자에게', '나에게').replaceAll('학습자의', '내').replaceAll('학습자', '나');

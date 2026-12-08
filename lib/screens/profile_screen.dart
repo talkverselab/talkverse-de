@@ -56,7 +56,7 @@ class ProfileScreen extends StatelessWidget {
                       ),
                       SizedBox(height: 4),
                       Text(
-                        tr('Tag 1 · 입문 (A1)'),
+                        '${trf('{0}일차', [1])} · A1',
                         style: TextStyle(
                           color: AppColors.gualdaBright,
                           fontSize: 13,

@@ -92,7 +92,7 @@ class _TodayCut extends StatelessWidget {
       const SizedBox(height: 2),
       Text('${tr(DialogueService.levelKo[d.region] ?? d.region)} · ${tr(DialogueService.topicKo[d.topic] ?? d.topic)} · ${trf('{0}턴', [d.turns.length])}', style: const TextStyle(fontSize: 11, color: AppColors.muted)),
       const SizedBox(height: 6),
-      Text(d.scene, maxLines: 2, overflow: TextOverflow.ellipsis, style: const TextStyle(fontSize: 12, color: AppColors.sumiLight, height: 1.4)),
+      Text(sceneText(d.scene), maxLines: 2, overflow: TextOverflow.ellipsis, style: const TextStyle(fontSize: 12, color: AppColors.sumiLight, height: 1.4)),
       const SizedBox(height: 10),
       FilledButton.icon(
         onPressed: () => openDialogue(context, d),
@@ -183,7 +183,7 @@ class DialogueListScreen extends StatelessWidget {
                 onTap: () => openDialogue(context, d),
                 leading: Text(d.emoji, style: const TextStyle(fontSize: 24)),
                 title: Text(d.title, style: const TextStyle(fontSize: 15, fontWeight: FontWeight.w800, color: AppColors.sumi)),
-                subtitle: Text(d.scene, maxLines: 2, overflow: TextOverflow.ellipsis, style: const TextStyle(fontSize: 11, color: AppColors.muted, height: 1.3)),
+                subtitle: Text(sceneText(d.scene), maxLines: 2, overflow: TextOverflow.ellipsis, style: const TextStyle(fontSize: 11, color: AppColors.muted, height: 1.3)),
                 // IntrinsicWidth — 말투 배지(가운데 맞춤 Container)가 줄 너비를 다 차지해 목록이 빈 화면으로 나오던 것(12-08 화면 찍기에서 발견)
                 trailing: IntrinsicWidth(child: Column(mainAxisAlignment: MainAxisAlignment.center, crossAxisAlignment: CrossAxisAlignment.end, children: [
                   if (!CurriculumService.instance.dialogueFree(d) && !Entitlement.premium) const Icon(Icons.lock_outline, size: 16, color: AppColors.muted),
@@ -279,7 +279,7 @@ class _DialogueScreenState extends State<DialogueScreen> {
               ),
               Padding(
                 padding: const EdgeInsets.fromLTRB(20, 4, 20, 4),
-                child: Text(d.scene, style: const TextStyle(fontSize: 12, color: AppColors.sumiLight, height: 1.4)),
+                child: Text(sceneText(d.scene), style: const TextStyle(fontSize: 12, color: AppColors.sumiLight, height: 1.4)),
               ),
               const BrushDivider(height: 2),
               Expanded(
@@ -349,7 +349,7 @@ class _Bubble extends StatelessWidget {
                 ]),
                 const SizedBox(height: 4),
                 GenderText(LearnerPrefs.fill(t.tl), nouns: const [], lemmas: t.lemmas, style: const TextStyle(fontSize: 17, fontWeight: FontWeight.w800, color: AppColors.sumi, height: 1.4)),
-                if (t.gloss.isNotEmpty) Text(t.gloss, style: const TextStyle(fontSize: 11.5, color: AppColors.ai, fontWeight: FontWeight.w600)),
+                if (t.gloss.isNotEmpty && t.gloss != t.note) Text(t.gloss, style: const TextStyle(fontSize: 11.5, color: AppColors.ai, fontWeight: FontWeight.w600)),
                 if (t.rd.isNotEmpty) KoReadingText(LearnerPrefs.fill(t.rd, ko: true), style: const TextStyle(fontSize: 12, color: AppColors.muted)),
                 const SizedBox(height: 3),
                 Text(LearnerPrefs.fill(t.ko, ko: true), style: const TextStyle(fontSize: 13, color: AppColors.sumiLight, height: 1.35)),

@@ -519,7 +519,7 @@ class _CurriculumPracticeScreenState extends State<CurriculumPracticeScreen> {
           : ListView(
         padding: const EdgeInsets.fromLTRB(16, 8, 16, 16),
         children: [
-          if (d.scene.isNotEmpty) Text(d.scene, style: const TextStyle(fontSize: 12.5, color: AppColors.muted)),
+          if (d.scene.isNotEmpty) Text(sceneText(d.scene), style: const TextStyle(fontSize: 12.5, color: AppColors.muted)),
           const SizedBox(height: 4),
           Text(tr('① 전체 듣기 ② 줄을 눌러 따라 말하기 ③ 확인 문제'), style: const TextStyle(fontSize: 12, color: AppColors.sumiLight, fontWeight: FontWeight.w600)),
           const SizedBox(height: 8),

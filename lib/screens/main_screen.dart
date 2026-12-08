@@ -369,17 +369,17 @@ class _MenuGrid extends StatelessWidget {
   Widget build(BuildContext context) {
     final groups = <(String, List<_MenuItem>)>[
       (tr('정규과정'), [
-        _MenuItem(label: tr('토크버스 커리큘럼'), sub: 'Curriculum', badge: 'TC', color: AppColors.rojoDeep,
+        _MenuItem(label: tr('토크버스 커리큘럼'), sub: '', badge: 'TC', color: AppColors.rojoDeep,
           builder: (_) => const CurriculumScreen()),
-        _MenuItem(label: tr('언어감각 과정'), sub: 'Sprachgefühl', badge: 'Gf', color: AppColors.ai,
+        _MenuItem(label: tr('언어감각 과정'), sub: '', badge: 'Gf', color: AppColors.ai,
           builder: (_) => const SenseCourseScreen()),
       ]),
       (tr('기초'), [
-        _MenuItem(label: tr('알파벳과 발음'), sub: 'Alphabet', badge: 'ü', color: AppColors.er,
+        _MenuItem(label: tr('알파벳과 발음'), sub: '', badge: 'ü', color: AppColors.er,
           builder: (_) => const AlphabetScreen()),
       ]),
       (tr('문법'), [
-        _MenuItem(label: tr('문법'), sub: 'Grammatik', badge: 'G', color: AppColors.rojoDeep,
+        _MenuItem(label: tr('문법'), sub: '', badge: 'G', color: AppColors.rojoDeep,
           builder: (_) => const GrammarHubScreen()),
         // 「동사 활용」 타일은 숨김(2026-12-08, uk 공지) — 독일어 동사 자료(verbs_core.json)가 비어 끝없는 로딩이 나오고,
         // 화면(verb_screen.dart)이 스페인어 앱의 -ar·-er·-ir 묶음·Presente 표 그대로다. 독일어 자료·묶음으로 다시 만든 뒤에 넣는다.
@@ -387,19 +387,19 @@ class _MenuGrid extends StatelessWidget {
       ]),
       (tr('회화'), [
         // L0 자주 쓰는 문장(2026-12-02) — 회화에 앞서 가장 많이 쓰는 문장부터. 전부 무료.
-        _MenuItem(label: tr('L0 자주 쓰는 문장'), sub: 'Sätze', badge: 'L0', color: AppColors.oliva,
+        _MenuItem(label: tr('L0 자주 쓰는 문장'), sub: '', badge: 'L0', color: AppColors.oliva,
           builder: (_) => const L0CourseScreen()),
-        _MenuItem(label: tr('회화'), sub: 'Gespräch', badge: 'Ch', color: AppColors.rojo,
+        _MenuItem(label: tr('회화'), sub: '', badge: 'Ch', color: AppColors.rojo,
           builder: (_) => const DialogueHomeScreen()),
         // AI 회화 작성(일본어앱 맞춤 회화 이식, CURRICULUM_SPEC §11) — kCustomScriptLive 로 켜고 끔(2026-11-29 공개)
         if (kCustomScriptLive)
-          _MenuItem(label: tr('AI 회화 작성'), sub: 'KI-Dialog', badge: 'AI', color: AppColors.rojoDeep,
+          _MenuItem(label: tr('AI 회화 작성'), sub: '', badge: 'AI', color: AppColors.rojoDeep,
             builder: (_) => const CustomScriptScreen()),
         _MenuItem(label: tr('문장 말하기'), sub: tr('한글 보고 독일어로'), badge: '🎙', color: AppColors.rojo,
           builder: (_) => const SpeakingPracticeScreen()),
-        _MenuItem(label: tr('문장 카드'), sub: 'Sätze', badge: 'S', color: AppColors.tinta,
+        _MenuItem(label: tr('문장 카드'), sub: '', badge: 'S', color: AppColors.tinta,
           builder: (_) => const SentenceFlashcardScreen()),
-        _MenuItem(label: tr('표현'), sub: 'Ausdruck', badge: 'E', color: AppColors.rojoLight,
+        _MenuItem(label: tr('표현'), sub: '', badge: 'E', color: AppColors.rojoLight,
           builder: (_) => TopicVocabScreen(
               title: tr('주제별 표현'),
               asset: 'assets/data/vocab/travel_expressions.json')),
@@ -407,15 +407,15 @@ class _MenuGrid extends StatelessWidget {
       (tr('단어'), [
         _MenuItem(label: tr('절벽 단어'), sub: 'L0~L4', badge: 'F', color: AppColors.mar,
           builder: (_) => const WordFreqScreen()),
-        _MenuItem(label: tr('주제별 단어'), sub: 'Wortschatz', badge: 'W', color: AppColors.oliva,
+        _MenuItem(label: tr('주제별 단어'), sub: '', badge: 'W', color: AppColors.oliva,
           builder: (_) => const TopicVocabScreen()),
-        _MenuItem(label: tr('단어 카드'), sub: 'Karten', badge: 'R', color: AppColors.gualdaDeep,
+        _MenuItem(label: tr('단어 카드'), sub: '', badge: 'R', color: AppColors.gualdaDeep,
           builder: (_) => const WordFlashcardScreen()),
-        _MenuItem(label: tr('단어 복습 퀴즈'), sub: 'Quiz', badge: 'Q', color: AppColors.oliva,
+        _MenuItem(label: tr('단어 복습 퀴즈'), sub: '', badge: 'Q', color: AppColors.oliva,
           builder: (_) => const WordQuizScreen()),
       ]),
       (tr('참고'), [
-        _MenuItem(label: tr('청크 검색'), sub: 'Suche', badge: '🔍', color: AppColors.gualdaDeep,
+        _MenuItem(label: tr('청크 검색'), sub: '', badge: '🔍', color: AppColors.gualdaDeep,
           builder: (_) => const ChunkSearchScreen()),
       ]),
     ];
@@ -496,12 +496,15 @@ class _MenuTile extends StatelessWidget {
                   color: AppColors.tinta,
                 ),
               ),
-              const SizedBox(height: 2),
-              Text(
-                item.sub,
-                style: const TextStyle(fontSize: 10, color: AppColors.tintaLight),
-                overflow: TextOverflow.ellipsis,
-              ),
+              // 밑줄 글(배우는 말로 쓴 메뉴 이름)은 뺐다 — 화면 언어에 섞이지 않게(12-08 화면 리뷰). 남은 것은 L0~L4 뿐.
+              if (item.sub.isNotEmpty) ...[
+                const SizedBox(height: 2),
+                Text(
+                  item.sub,
+                  style: const TextStyle(fontSize: 10, color: AppColors.tintaLight),
+                  overflow: TextOverflow.ellipsis,
+                ),
+              ],
             ],
           ),
         ),
