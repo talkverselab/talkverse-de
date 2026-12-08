@@ -1,5 +1,16 @@
 # HANDOFF — talkverse-de (독일어유니버스)
 
+## 2026-12-08 — 뜻풀이 20개 언어 끝 · 「동사 활용」 숨김 · 화면 찍기는 줄 서는 중 (uk 공지, 사용자 지시 「심사하고 필요한 거 있으면 빌드」)
+
+- **뜻풀이 번역 20/20 끝**(`data/i18n/content_tr/<코드>/c1…c12.json`, 언어마다 6,191문장, Sonnet). 전부 `check_content.py` 통과, 서버(`script/de/`)에 올림. 원어민 검수는 없음 — 미얀마어가 가장 거칠다고 번역자가 적음.
+  - 줄 밀림(옆 줄 번역이 한 칸씩 들어간 것)을 필리핀어 c4·인도네시아어 c5 에서 찾아 고침. 영어와 문장 끝 부호·로마자 낱말을 맞대 본 검사라, 로마자가 없는 평서 대사만 밀린 경우(my km lo th ja zh-Hant hi)는 못 잡는다.
+  - 번역을 다시 돌릴 때: `tools/i18n/num_content.py show/merge`(번호로 주고받기), 끝난 언어만 묶기 `pack_content.py <코드…>`, 올리기 `script_publish.py --publish` 뒤 `data/i18n/content_rev.json` 커밋.
+- **「동사 활용」 메뉴 숨김**(`lib/screens/main_screen.dart`). `assets/data/grammar/verbs_core.json` 의 동사가 0개라 로딩만 돌고, `verb_screen.dart` 는 스페인어 앱 그대로(-ar·-er·-ir 칩, Presente·Pretérito 표). 독일어 자료(약변화·강변화·혼합·불규칙, Präsens·Präteritum·Perfekt)로 다시 만든 뒤에 메뉴에 넣는다.
+- **독일어 원문 4곳 고침**(r4_culture_b1 #5, r5_culture_b1 #11·#13·#16), r4_love_b1 #13 한국어 뜻 고침, 12+ 로 낱말 3개 숨김(betrunken·Club·nackt → 배우는 낱말 2,148개), 스토어 문서 평생권 65,000 — uk 판정 반영(빌드 40).
+- **화면 찍기**: 테스트 `integration_test/review_shots_test.dart`(한국어 24컷 + 영어 8컷). 실행 `python3 tools/pane_shots.py <UDID> ~/talkverse/READY/shots/de integration_test/review_shots_test.dart`. 시뮬레이터는 `~/talkverse/READY/shots/.queue` 줄 서기(NOTICES 12-08 14:45) — `de` 를 줄에 넣어 둠. 찍은 뒤 JPG(긴 변 1,600)·모아 보기(`sheet_N.jpg`)·`README.md` 를 만들고 uk 에 한 줄. 숨긴 「동사 활용」 화면도 컷에 넣는다(테스트가 화면을 직접 연다).
+- 남은 것: 화면 찍기 → uk 리뷰(`REVIEW.md`) 반영. `check_dialogues.py` 가 짚는 말투 섞임 2편(r4_culture_b1 12번째 줄 Sie, r5_work_b1 12번째 줄 du)은 예전부터 있던 것 — 고치지 않음.
+- 커밋 안 된 13개 파일은 빌드 도구가 바꾼 것(gradle·xcconfig·플러그인 등록 파일) — uk 공통 규칙대로 그대로 둠.
+
 ## 2026-12-03 확정 구간을 앱에 반영 + 새 무료 범위 (사용자 승인, 커밋·푸시·빌드·서버 올리기는 아직 안 함)
 
 - **절벽 단어 = L0~L4 다섯 단계**(화면에 L0A·L0B 없음): L0 1~70 · L1 71~399 · L2 400~720 · L3 721~1,444 · L4 1,445~2,504, 2,505위부터 학습범위 밖. 숫자 한 곳 `lib/core/cliff.dart`(`kCliffBands`·`kWordCliffs`).
