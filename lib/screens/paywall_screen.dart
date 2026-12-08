@@ -1,4 +1,6 @@
 import 'package:flutter/material.dart' hide Text;
+import 'grammar_lesson_screen.dart';
+import 'sense_course_screen.dart';
 import '../services/curriculum_service.dart';
 import '../core/tr_text.dart';
 
@@ -37,6 +39,43 @@ class PaywallScreen extends StatefulWidget {
 }
 
 class _PaywallScreenState extends State<PaywallScreen> {
+  // 무료 한도 위에 실제 내용이 있는 항목만 혜택 줄에 낸다 — 없는 것을 파는 문구가 되지 않게(12-09 화면 리뷰).
+  // 강의·단계가 늘면 저절로 다시 나온다. 한도 숫자는 서버 커리큘럼 값 그대로.
+  int _grammarN = 0, _senseN = 0;
+
+  @override
+  void initState() {
+    super.initState();
+    _countContent();
+  }
+
+  Future<void> _countContent() async {
+    try {
+      await CurriculumService.instance.ensureLoaded();
+      final g = (await GrammarLesson.loadAll()).length;
+      final s = SenseCourse.levelIds(await SenseCourse.load()).length;
+      if (mounted) setState(() { _grammarN = g; _senseN = s; });
+    } catch (_) {/* 못 세면 그 항목은 혜택 줄에 안 낸다 */}
+  }
+
+  String? get _paidLine {
+    final cs = CurriculumService.instance;
+    final g = _grammarN > cs.freeSteps, s = _senseN > cs.freeSenseLevels;
+    if (g && s) return trf('문법 {0}단계부터 · 언어감각 {1}단계부터', [cs.freeSteps + 1, cs.freeSenseLevels + 1]);
+    if (g) return trf('문법 {0}단계부터', [cs.freeSteps + 1]);
+    if (s) return trf('언어감각 {0}단계부터', [cs.freeSenseLevels + 1]);
+    return null;
+  }
+
+  String get _freeLine {
+    final cs = CurriculumService.instance;
+    final parts = [tr('커리큘럼 1단계'), tr('왕초보 회화와 단계마다 무료 편')];
+    if (_grammarN > 0) parts.add(_grammarN > cs.freeSteps ? trf('문법 {0}단계까지', [cs.freeSteps]) : tr('문법 전부'));
+    if (_senseN > 0) parts.add(_senseN > cs.freeSenseLevels ? trf('언어감각 {0}단계까지', [cs.freeSenseLevels]) : tr('언어감각 전부'));
+    final head = tr('무료'); // 문자열 안(\${…})에 두면 번역 원본 뽑기에서 빠진다
+    return '$head: ${parts.join(' · ')}';
+  }
+
   String? _sel; // 미리 고르지 않는다
 
   String _title(Plan p) => switch ((p.bundle, p.months)) {
@@ -81,12 +120,12 @@ class _PaywallScreenState extends State<PaywallScreen> {
                     // 혜택 = PAYWALL_SPEC §2 의 유료 목록 그대로
                     _row(Icons.check_circle, tr('커리큘럼 2단계 이상')),
                     _row(Icons.check_circle, tr('회화 2단계 이상 편')),
-                    _row(Icons.check_circle, trf('문법 {0}단계부터 · 언어감각 {1}단계부터', [CurriculumService.instance.freeSteps + 1, CurriculumService.instance.freeSenseLevels + 1])),
+                    if (_paidLine != null) _row(Icons.check_circle, _paidLine!),
                     if (kCustomScriptLive) _row(Icons.check_circle, tr('맞춤 회화')),
                     _row(Icons.check_circle, tr('로그인하면 다른 기기에서도 그대로')),
                     const SizedBox(height: 6),
                     // 무료로 남는 범위 한 줄(12-09 화면 리뷰)
-                    Text(trf('무료: 커리큘럼 1단계 · 왕초보 회화와 단계마다 무료 편 · 문법 {0}단계까지 · 언어감각 {1}단계까지', [CurriculumService.instance.freeSteps, CurriculumService.instance.freeSenseLevels]), style: const TextStyle(fontSize: 11.5, color: AppColors.tintaLight, height: 1.4)),
+                    Text(_freeLine, style: const TextStyle(fontSize: 11.5, color: AppColors.tintaLight, height: 1.4)),
                     const SizedBox(height: 10),
                     Text('Talkverse', style: const TextStyle(fontSize: 12.5, fontWeight: FontWeight.w800, color: AppColors.tintaLight)),
                     const SizedBox(height: 6),
