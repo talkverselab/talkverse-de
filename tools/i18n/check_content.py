@@ -41,7 +41,7 @@ def main():
     if not codes: print('번역 원고 없음 — data/i18n/content_tr/<코드>/')
     for code in codes:
         got, errs = {}, []
-        files = [tr_dir / code / f'{chunk}.json'] if chunk else sorted((tr_dir / code).glob('*.json'))
+        files = [tr_dir / code / f'{chunk}.json'] if chunk else [p for p in sorted((tr_dir / code).glob('*.json')) if p.name != 'word_extra.json']
         for p in files:
             try:
                 d = json.loads(p.read_text(encoding='utf-8'))

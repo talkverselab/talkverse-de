@@ -61,6 +61,21 @@ void main() {
     await wait(t, 800);
   }
 
+  /// 이용권은 앱에서처럼 시트로 연다(전체 화면으로 열면 검은 바탕이 된다) — 위쪽·맨 아래 두 장.
+  Future<void> paywall(WidgetTester t) async {
+    PaywallScreen.show(nav(t).context);
+    await wait(t, 4000);
+    await shot(t, 'paywall_top');
+    final sc = find.descendant(of: find.byType(PaywallScreen), matching: find.byType(Scrollable));
+    if (sc.evaluate().isNotEmpty) {
+      await t.drag(sc.first, const Offset(0, -1400));
+      await wait(t, 800);
+    }
+    await shot(t, 'paywall_bottom');
+    nav(t).pop();
+    await wait(t, 800);
+  }
+
   Future<void> tab(WidgetTester t, int i) async {
     await t.tap(find.byType(NavigationDestination).at(i));
     await wait(t, 1200);
@@ -114,7 +129,7 @@ void main() {
     await open(t, 'verbs', () => const VerbScreen());
     await open(t, 'chunk_search', () => const ChunkSearchScreen());
     await open(t, 'ui_language_select', () => const UiLangSelectScreen());
-    await open(t, 'paywall', () => const PaywallScreen(), ms: 4000);
+    await paywall(t);
     await open(t, 'login', () => const LoginScreen());
 
     // ── 영어 화면
@@ -127,7 +142,7 @@ void main() {
     await open(t, 'words_cliff', () => const WordFreqScreen(), ms: 3500);
     await open(t, 'word_cards', () => const WordFlashcardScreen(), ms: 3500);
     await open(t, 'episode_locked', () => DialogueScreen(dialogue: locked));
-    await open(t, 'paywall', () => const PaywallScreen(), ms: 4000);
+    await paywall(t);
     await UiLang.set('ko');
   });
 }

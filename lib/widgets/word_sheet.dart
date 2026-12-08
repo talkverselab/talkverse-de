@@ -36,7 +36,7 @@ class WordSheet extends StatelessWidget {
           ]),
           if (w.reading.isNotEmpty) Text(w.reading, style: const TextStyle(fontSize: 13, color: AppColors.muted)),
           const SizedBox(height: 10),
-          Text(w.ko, style: const TextStyle(fontSize: 17, fontWeight: FontWeight.w700, color: AppColors.sumiLight, height: 1.4)),
+          Text(UiLang.trWord(w.ko), style: const TextStyle(fontSize: 17, fontWeight: FontWeight.w700, color: AppColors.sumiLight, height: 1.4)),
           const SizedBox(height: 12),
           Wrap(spacing: 6, runSpacing: 6, children: [
             if (w.pos.isNotEmpty) _tag(w.pos),

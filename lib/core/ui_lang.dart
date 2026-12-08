@@ -56,8 +56,10 @@ class UiLang {
 
   static Map<String, String> _s = const {};
   static List<(RegExp, String)> _t = const [];
+  static Map<String, String> _c = const {}; // 화면 문구와 한국어가 겹치는 낱말 뜻(「나」= Me / I, 「금」= Fri / gold)
   static final Map<String, String> _memo = {};
   static final _hangul = RegExp('[가-힣]');
+  static final _lead = RegExp(r'^([^\p{L}\p{N}]+)(\p{L}[\s\S]*)$', unicode: true);
 
   /// 한글 독음(독일어 발음을 한글로 적은 것)을 보일 화면 언어인가 — 한국어 화면에서만. 한글을 못 읽는 사람에게는 뜻 없는 글자다.
   static bool get showsKoReading => code == 'ko';
@@ -103,6 +105,7 @@ class UiLang {
     _memo.clear();
     _s = const {};
     _t = const [];
+    _c = const {};
     final c = code;
     if (c == 'ko') return;
     // 화면 문구 묶음(앱 안 + 서버 원고) → 그 위에 학습 자료 뜻풀이 묶음(기기에 받아 둔 것, 고른 언어 것 → 없는 문장은 영어 것)
@@ -135,10 +138,14 @@ class UiLang {
   static void useBundle(String text, {String? content, String? fallback}) {
     final s = <String, String>{};
     final t = <(RegExp, String)>[];
+    final c = <String, String>{};
     void add(String text) {
       final j = json.decode(text) as Map<String, dynamic>;
       (j['s'] as Map<String, dynamic>? ?? const {}).forEach((k, v) {
         if (v is String && v.isNotEmpty) s.putIfAbsent(k, () => v);
+      });
+      (j['c'] as Map<String, dynamic>? ?? const {}).forEach((k, v) {
+        if (v is String && v.isNotEmpty) c.putIfAbsent(k, () => v);
       });
       for (final e in (j['t'] as List? ?? const [])) {
         final ko = e[0] as String, tr = e[1] as String;
@@ -165,6 +172,7 @@ class UiLang {
     _memo.clear();
     _s = s;
     _t = t;
+    _c = c;
   }
 
   /// 시험용 — 저장·묶음 없이 언어만 바꾼다.
@@ -174,8 +182,12 @@ class UiLang {
     _memo.clear();
     _s = const {};
     _t = const [];
+    _c = const {};
     if (bundle != null || content != null || fallback != null) useBundle(bundle ?? '{}', content: content, fallback: fallback);
   }
+
+  /// 낱말 뜻(학습 자료)을 고른 화면 언어로 — 같은 한국어가 화면 문구에도 있으면(「나」·「금」) 학습 자료 쪽 번역을 쓴다.
+  static String trWord(String ko) => code == 'ko' ? ko : (_c[ko] ?? _c[ko.trim()] ?? tr(ko));
 
   /// 한국어 문장을 고른 화면 언어로. 표에 없으면 그대로.
   static String tr(String ko) {
@@ -195,6 +207,14 @@ class UiLang {
         if (mm == null) continue;
         out = tpl.replaceAllMapped(RegExp('\u0001(\\d+)\u0002'), (x) => tr(mm.group(int.parse(x[1]!) + 1) ?? ''));
         break;
+      }
+      // 「💡 …」「☕ 수업 끝나고」처럼 앞에 그림 글자·기호가 붙은 글 — 앞을 떼고 뒤만 옮긴다
+      if (identical(out, ko)) {
+        final pm = _lead.firstMatch(trimmed);
+        if (pm != null) {
+          final rest = tr(pm[2]!);
+          if (rest != pm[2]) out = ko.replaceFirst(trimmed, '${pm[1]}$rest');
+        }
       }
     }
     if (_memo.length > 4000) _memo.clear();

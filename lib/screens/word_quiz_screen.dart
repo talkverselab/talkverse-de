@@ -129,7 +129,7 @@ class _WordQuizScreenState extends State<WordQuizScreen> {
               for (final w in _missed)
                 Padding(
                   padding: const EdgeInsets.symmetric(vertical: 2),
-                  child: Text('${quizShown(w)}  ·  ${tr(w.ko)}',
+                  child: Text('${quizShown(w)}  ·  ${UiLang.trWord(w.ko)}',
                       textAlign: TextAlign.center, style: const TextStyle(fontSize: 14, fontWeight: FontWeight.w700, color: AppColors.sumi)),
                 ),
             ],
@@ -152,7 +152,7 @@ class _WordQuizScreenState extends State<WordQuizScreen> {
         Text('${tr(q.toKo ? '뜻' : '독일어')} · ${_i + 1} / $n', style: const TextStyle(fontSize: 12, color: AppColors.sumiLight)),
         const SizedBox(height: 14),
         Text(
-          q.toKo ? quizShown(w) : w.ko,
+          q.toKo ? quizShown(w) : UiLang.trWord(w.ko),
           key: const ValueKey('wq-stem'),
           style: const TextStyle(fontSize: 28, fontWeight: FontWeight.w900, color: AppColors.sumi),
         ),
@@ -203,7 +203,7 @@ class _WordQuizScreenState extends State<WordQuizScreen> {
           SizedBox(width: 26, child: Text('${k + 1}', style: const TextStyle(fontSize: 15, fontWeight: FontWeight.w800, color: AppColors.sumiLight))),
           Expanded(
             child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-              Text(q.toKo ? o.ko : quizShown(o), style: TextStyle(fontSize: q.toKo ? 16 : 19, fontWeight: FontWeight.w800, color: AppColors.sumi)),
+              Text(q.toKo ? UiLang.trWord(o.ko) : quizShown(o), style: TextStyle(fontSize: q.toKo ? 16 : 19, fontWeight: FontWeight.w800, color: AppColors.sumi)),
               if (!q.toKo && o.reading.isNotEmpty) KoReadingText(o.reading, style: readingStyle),
             ]),
           ),

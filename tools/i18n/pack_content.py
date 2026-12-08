@@ -8,7 +8,7 @@
 앱(lib/core/ui_lang.dart)은 고른 언어의 묶음만 받아(ScriptSync.refreshContent) 화면 문구 묶음 위에 얹는다 — 화면 문구와 같은 키는 뺀다(화면 문구가 이긴다).
 뺀다: 원본에 없는 키 · 빈 값 · 한글이 남은 번역 · 자리표({name}·{조각|번호}…)가 원문과 다른 번역 — 앱에서는 한국어로 나온다.
 `{name}` 이 든 문장도 문장(s) 그대로 싣는다 — 이 앱은 이름을 넣기 전에 번역을 찾는다(LearnerPrefs.fill).
-묶음 형식 {"s": {한국어: 번역}, "t": []}. index.json = {코드: 묶음 sha1 앞 12자리} — 앱이 이것으로 새 묶음인지 안다.
+묶음 형식 {"s": {한국어: 번역}, "t": [], "c": {낱말 뜻: 번역}} — c 는 화면 문구·한글 독음과 글자가 같은 낱말 뜻(원고 word_extra.json + 화면 문구와 겹친 것). index.json = {코드: 묶음 sha1 앞 12자리} — 앱이 이것으로 새 묶음인지 안다.
 올리기 = tools/script_publish.py --publish (서버 script/de/i18n_content/). 이 앱이 가르치는 독일어(de)는 묶지 않는다.
 """
 import hashlib
@@ -39,6 +39,8 @@ def source():
 def main():
     src = source()
     ui = set(json.loads((ROOT / 'data/i18n/ui_src.json').read_text(encoding='utf-8'))['s'])
+    import csv
+    words = {r['ko'] for r in csv.DictReader((ROOT / 'assets/data/freq/lang_de_top.csv').open(encoding='utf-8')) if r['ko'] and not r['ex']}
     out_dir = ROOT / 'build/i18n_content'
     out_dir.mkdir(parents=True, exist_ok=True)
     for old in out_dir.glob('*.json'): old.unlink()
@@ -49,9 +51,13 @@ def main():
         if sys.argv[1:] and d.name not in sys.argv[1:]: continue
         if d.name not in CODES:
             print(f'{d.name}: 화면 언어 목록에 없음 — 건너뜀'); continue
-        s, empty, han, ph, extra = {}, 0, 0, 0, 0
+        s, c, empty, han, ph, extra = {}, {}, 0, 0, 0, 0
         for p in sorted(d.glob('*.json')):
             for ko, tr in json.loads(p.read_text(encoding='utf-8')).items():
+                if p.name == 'word_extra.json' or (ko in ui and ko in words):
+                    # 낱말 뜻인데 화면 문구(「나」= Me, 「금」= Fri)나 한글 독음(「말」= mal)과 글자가 같은 것 — 따로 실어 낱말 화면(UiLang.trWord)에서만 쓴다
+                    if tr and ko in words and not HAN.search(tr): c[ko] = tr
+                    continue
                 if ko in ui: continue
                 if ko not in src: extra += 1; continue
                 if not tr: empty += 1; continue
@@ -59,9 +65,9 @@ def main():
                 if phs(ko) != phs(tr): ph += 1; continue
                 s[ko] = tr
         f = out_dir / f'{d.name}.json'
-        f.write_text(json.dumps({'s': s, 't': []}, ensure_ascii=False, separators=(',', ':')), encoding='utf-8')
+        f.write_text(json.dumps({'s': s, 't': [], 'c': c}, ensure_ascii=False, separators=(',', ':')), encoding='utf-8')
         index[d.name] = hashlib.sha1(f.read_bytes()).hexdigest()[:12]
-        print(f'{d.name}: 문장 {len(s)}/{len(src - ui)} · 빈 값 {empty} · 한글 남아 뺌 {han} · 자리표 달라 뺌 {ph} · 원본에 없어 뺌 {extra} · {f.stat().st_size // 1024}KB')
+        print(f'{d.name}: 문장 {len(s)}/{len(src - ui)} · 겹친 낱말 뜻 {len(c)} · 빈 값 {empty} · 한글 남아 뺌 {han} · 자리표 달라 뺌 {ph} · 원본에 없어 뺌 {extra} · {f.stat().st_size // 1024}KB')
     (out_dir / 'index.json').write_text(json.dumps(index, ensure_ascii=False, sort_keys=True), encoding='utf-8')
     print(f'묶음 {len(index)}개 → {out_dir.relative_to(ROOT)}/ (올리기: python3 tools/script_publish.py --publish)')
 

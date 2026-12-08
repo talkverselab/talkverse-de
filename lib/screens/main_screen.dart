@@ -5,16 +5,14 @@ import 'l0_course_screen.dart';
 import '../core/pane.dart';
 import '../core/platform.dart';
 import '../core/theme.dart';
-import '../embed.dart';
 import '../widgets/spanish_decor.dart';
 import 'alphabet_screen.dart';
 import 'about_screen.dart';
 import 'chunk_search_screen.dart';
-import 'conversation_screen.dart';
 import 'curriculum_screen.dart';
 import 'custom_script_screen.dart';
 import 'dialogue_screen.dart';
-import 'episode_screen.dart';
+import '../services/dialogue_service.dart';
 import 'grammar_lesson_screen.dart';
 import 'profile_screen.dart';
 import 'sentence_flashcard_screen.dart';
@@ -40,7 +38,7 @@ class _MainScreenState extends State<MainScreen> {
 
   static const List<Widget> _screens = [
     HomeScreen(),
-    ConversationScreen(),
+    DialogueHomeScreen(),
     ProgressScreen(),
     ProfileScreen(),
   ];
@@ -287,9 +285,8 @@ class _TodayMission extends StatefulWidget {
 }
 
 class _TodayMissionState extends State<_TodayMission> {
-  EpisodeMeta? _meta;
-  int _learned = 0;
-  int _total = 40;
+  Dialogue? _d;
+  bool _resume = false;
 
   @override
   void initState() {
@@ -297,43 +294,31 @@ class _TodayMissionState extends State<_TodayMission> {
     _load();
   }
 
+  /// 검수된 회화에서 고른다 — 마지막으로 연 편, 없으면 첫 편(무료). 옛 스타터 편(L1 · 첫 인사, 초안 5편)은 쓰지 않는다(12-08 화면 리뷰).
   Future<void> _load() async {
-    await EpisodeCatalog.instance.ensureLoaded();
-    final all = EpisodeCatalog.instance.all;
-    if (all.isEmpty) return;
-    final turns = await appDb.select(appDb.turns).get();
-    final progress = await appDb.select(appDb.userProgress).get();
-    final learnedIds = progress.where((p) => p.learned).map((p) => p.turnId).toSet();
-    for (final meta in all) {
-      final epTurns = turns
-          .where((t) => t.level == meta.level && t.episodeId == meta.id)
-          .toList();
-      final total = epTurns.length;
-      final learned = epTurns.where((t) => learnedIds.contains(t.id)).length;
-      if (total == 0 || learned < total || meta == all.last) {
-        if (mounted) {
-          setState(() {
-            _meta = meta;
-            _learned = learned;
-            _total = total == 0 ? 40 : total;
-          });
-        }
-        return;
-      }
+    final svc = DialogueService.instance;
+    await svc.ensureLoaded();
+    final last = svc.lastOpenedId != null ? svc.byId(svc.lastOpenedId!) : null;
+    final d = last ?? (svc.all.isNotEmpty ? svc.all.first : null);
+    if (mounted) {
+      setState(() {
+        _d = d;
+        _resume = last != null;
+      });
     }
   }
 
   @override
   Widget build(BuildContext context) {
-    final meta = _meta;
-    if (meta == null) return const SizedBox(height: 120);
-    final ratio = _total == 0 ? 0.0 : _learned / _total;
+    final d = _d;
+    if (d == null) return const SizedBox(height: 120);
     return InkWell(
       onTap: () async {
-        await openPane(context, (_) => EpisodeScreen(meta: meta));
+        await openDialogue(context, d);
         _load();
       },
       child: Container(
+        width: double.infinity,
         padding: const EdgeInsets.all(16),
         clipBehavior: Clip.antiAlias,
         decoration: BoxDecoration(
@@ -349,42 +334,27 @@ class _TodayMissionState extends State<_TodayMission> {
           crossAxisAlignment: CrossAxisAlignment.start,
           children: [
             Text(
-              meta.level == 'L1' ? 'ANFÄNGER 1' : meta.level,
-              style: const TextStyle(
-                color: AppColors.gualdaBright,
-                fontSize: 11,
-                fontWeight: FontWeight.w800,
-                letterSpacing: 2,
-              ),
+              tr(_resume ? '이어서 읽기' : '오늘의 컷'),
+              style: const TextStyle(color: AppColors.gualdaBright, fontSize: 11, fontWeight: FontWeight.w800, letterSpacing: 2),
             ),
             const SizedBox(height: 6),
             Text(
-              '${meta.level} · ${tr(meta.title)}',
-              style: const TextStyle(
-                color: AppColors.cal,
-                fontSize: 19,
-                fontWeight: FontWeight.w900,
-              ),
+              '${d.emoji} ${tr(d.title)}',
+              maxLines: 2,
+              overflow: TextOverflow.ellipsis,
+              style: const TextStyle(color: AppColors.cal, fontSize: 19, fontWeight: FontWeight.w900),
             ),
-            const SizedBox(height: 2),
+            const SizedBox(height: 4),
             Text(
-              trf('Alex & Lena 스토리 {0}', [meta.emoji]),
+              '${tr(DialogueService.levelKo[d.region] ?? d.region)} · ${tr(DialogueService.topicKo[d.topic] ?? d.topic)} · ${trf('{0}턴', [d.turns.length])}',
               style: TextStyle(color: AppColors.cal.withValues(alpha: 0.85), fontSize: 12),
             ),
-            const SizedBox(height: 12),
-            ClipRRect(
-              borderRadius: BorderRadius.circular(3),
-              child: LinearProgressIndicator(
-                value: ratio,
-                minHeight: 6,
-                backgroundColor: AppColors.rojoDeep,
-                color: Colors.white,
-              ),
-            ),
-            const SizedBox(height: 6),
+            const SizedBox(height: 10),
             Text(
-              '$_learned / $_total turn',
-              style: const TextStyle(color: AppColors.cal, fontSize: 11, fontWeight: FontWeight.w600),
+              d.turns.first.tl,
+              maxLines: 1,
+              overflow: TextOverflow.ellipsis,
+              style: const TextStyle(color: AppColors.cal, fontSize: 14, fontWeight: FontWeight.w700),
             ),
           ],
         ),
@@ -393,7 +363,6 @@ class _TodayMissionState extends State<_TodayMission> {
   }
 }
 
-/// 메뉴 — 정규과정(언어감각 과정, 일본어앱처럼 맨 위) → 기초 → 문법 → 회화 → 단어 → 참고(일본어앱 2026-11-07 순서). 「문장 말하기」는 회화 바로 다음(태국어앱).
 class _MenuGrid extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
