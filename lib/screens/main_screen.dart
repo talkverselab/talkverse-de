@@ -22,7 +22,6 @@ import 'speaking_practice_screen.dart';
 import 'progress_screen.dart';
 import 'sense_course_screen.dart';
 import 'topic_vocab_screen.dart';
-import 'verb_screen.dart';
 import 'word_flashcard_screen.dart';
 import 'word_freq_screen.dart';
 import 'word_quiz_screen.dart';
@@ -412,8 +411,8 @@ class _MenuGrid extends StatelessWidget {
       (tr('문법'), [
         _MenuItem(label: tr('문법'), sub: 'Grammatik', badge: 'G', color: AppColors.rojoDeep,
           builder: (_) => const GrammarHubScreen()),
-        _MenuItem(label: tr('동사 활용'), sub: 'Konjugation', badge: 'V', color: AppColors.irregular,
-          builder: (_) => const VerbScreen()),
+        // 「동사 활용」 타일은 숨김(2026-12-08, uk 공지) — 독일어 동사 자료(verbs_core.json)가 비어 끝없는 로딩이 나오고,
+        // 화면(verb_screen.dart)이 스페인어 앱의 -ar·-er·-ir 묶음·Presente 표 그대로다. 독일어 자료·묶음으로 다시 만든 뒤에 넣는다.
         // 「성·수」 타일은 빈 화면이라 심사 전에 뺌(2026-11-22) — 화면이 생기면 다시 넣는다.
       ]),
       (tr('회화'), [
