@@ -9,7 +9,7 @@
 | `lang_de_1m` | 독일어 1개월 | 자동 갱신 구독 | 1개월 | 5,500 | **3,900** |
 | `lang_de_3m` | 독일어 3개월 | 자동 갱신 구독 | 3개월 | 12,900 | **9,000** |
 | `lang_de_1y` | 독일어 1년 | 자동 갱신 구독 | 1년 | 28,500 | **19,900** |
-| `lang_de_life` | 독일어 평생 이용권(서비스 운영 기간 동안) | 비소모성 | — | 69,900 | **49,000** |
+| `lang_de_life` | 독일어 평생 이용권(서비스 운영 기간 동안) | 비소모성 | — | 92,900 | **65,000** |
 | `all_1y` | 종합 패키지 1년 — 모든 언어 | 자동 갱신 구독 | 1년 | 112,900 | **79,000** |
 | `all_life` | 종합 패키지 평생 — 모든 언어(서비스 운영 기간 동안) | 비소모성 | — | 469,000 | **329,000** |
 
@@ -47,15 +47,15 @@
 - 회화: 앱 5편(옛 초안) / R 초안 28편·332턴(목표 — 출시 판 숫자로 바꿀 것). 음성 줄: 0(보류).
 
 ### 심사 메모 문단(영문, 지금 참인 숫자만 — [ ] 는 출시 판에서 채움)
-> This app is one of a family of language-specific apps by Universal Talking Lab (Talkverse). Each app is built from scratch for one target language for Korean speakers and is NOT a re-skin: the German app has its own alphabet & pronunciation module (53 units in 6 groups — vowels with long/short contrast, umlauts and ß, diphthongs, consonants, clusters such as the two "ch" sounds [ç]/[x], sch and initial sp/st, and syllable-final rules like final-devoicing and vocalised -er — each with IPA, a place-of-articulation picture, a comparison with Korean sounds and auto-play), its own grammar tools [fill with the lessons actually shipped — planned: verb-second inversion, separable verbs sent to the end of the clause, articles by gender and case, the du/Sie switch], nouns always shown with their colour-coded article (der/die/das), a conversation reader where every word opens its dictionary form (separable and inflected verbs map back to the infinitive), [N] original conversation episodes written for this language, and a vocabulary list measured from a German conversation corpus (89 / 130 / 317 / 1,084 lemmas cover 55 / 60 / 70 / 80 %). Content, curriculum and UI flows differ between apps; we keep them separate because learners search for and buy one language at a time.
+> This app is one of a family of language-specific apps by Universal Talking Lab (Talkverse). Each app is built from scratch for one target language for Korean speakers and is NOT a re-skin: the German app has its own alphabet & pronunciation module (53 units in 6 groups — vowels with long/short contrast, umlauts and ß, diphthongs, consonants, clusters such as the two "ch" sounds [ç]/[x], sch and initial sp/st, and syllable-final rules like final-devoicing and vocalised -er — each with IPA, a place-of-articulation picture, a comparison with Korean sounds and auto-play), its own grammar lesson on basic German sentence patterns plus a "language sense" course on word order and articles, nouns always shown with their colour-coded article (der/die/das), a conversation reader where every word opens its dictionary form (separable and inflected verbs map back to the infinitive), 179 original conversation episodes written for this language, and a vocabulary list measured from a German conversation corpus (70 / 399 / 720 / 1,444 / 2,504 lemmas cover about 60 / 82 / 87 / 93 / 96 % of everyday speech). Content, curriculum and UI flows differ between apps; we keep them separate because learners search for and buy one language at a time.
 
 - 문법 칸: 지금 앱 강의는 기본 문형 10패턴 1개뿐이라 V2·분리동사·관사 격을 "있다"고 쓸 수 없다 — 그 강의를 넣은 판에서 대괄호를 실제 강의 이름으로 바꾼다.
-- 녹음 음성이 들어간 판이면 "[N] original conversation episodes **with recorded audio**" 로 바꾼다. 지금은 "with recorded audio" 를 쓰지 않는다.
+- 녹음 음성이 들어간 판이면 "179 original conversation episodes **with recorded audio**" 로 바꾼다. 지금은 "with recorded audio" 를 쓰지 않는다.
 
 ### 스크린샷 순서(고유 화면 먼저)
 1. 알파벳과 발음 — 묶음 칩·격자(ü 배지) (iPad 촬영본 `15_alphabet`)
 2. 알파벳과 발음 — ü 발음 시트(IPA·조음 위치·「이·우」 모음 비교·한국어 비교) (`16_alphabet_sheet_u`)
-3. 절벽 단어 — 89/130/317/1,084 표와 20어 단원 타일 (`12_word_units`)
+3. 절벽 단어 — L0~L4(70/399/720/1,444/2,504위) 표와 20어 단원 타일 (`12_word_units`)
 4. 회화 리더 — 낱말 탭 단어창(분리동사·활용형 → 원형) — R 회화 연결 뒤 촬영
 5. 문법 강의(V2 어순·분리동사 패턴)
 6. 결제 시트(정가 취소선·할인가) — 마지막. 홈·프로필로 시작하지 않는다.

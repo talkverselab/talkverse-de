@@ -396,8 +396,8 @@
   {
    "num": 11,
    "speaker": "A",
-   "es": "Gib den Remote zurück! Sofort!",
-   "rd": "기프 덴 레모테 추뤽! 조포어트!",
+   "es": "Gib die Fernbedienung zurück! Sofort!",
+   "rd": "기프 디 페른베디눙 추뤽! 조포어트!",
    "ko": "리모컨 돌려줘! 당장!",
    "note": "소리침",
    "tags": [],
@@ -405,8 +405,13 @@
    "lemmas": [
     [
      "Gib",
-     "Gib",
+     "geben",
      ""
+    ],
+    [
+     "Fernbedienung",
+     "Fernbedienung",
+     "페른베디눙"
     ],
     [
      "zurück",
@@ -460,8 +465,8 @@
   {
    "num": 13,
    "speaker": "C",
-   "es": "Der Mörder hat die Trennung nicht gemacht, und du auch nicht!",
-   "rd": "데어 뫼어더 하트 디 트레눙 니히트 게마흐트, 운트 두 아우흐 니히트!",
+   "es": "Der Mörder hat den Müll nicht getrennt – und du auch nicht!",
+   "rd": "데어 뫼어더 하트 덴 뮐 니히트 게트렌트 – 운트 두 아우흐 니히트!",
    "ko": "범인이 분리를 안 했고, 너도 안 했어!",
    "note": "지적",
    "tags": [],
@@ -473,14 +478,14 @@
      "뫼어더"
     ],
     [
-     "Trennung",
-     "trennen",
-     "트렌넨"
+     "Müll",
+     "Müll",
+     "뮐"
     ],
     [
-     "gemacht",
-     "machen",
-     "마헨"
+     "getrennt",
+     "trennen",
+     "트렌넨"
     ],
     [
      "auch",
@@ -563,8 +568,8 @@
   {
    "num": 16,
    "speaker": "C",
-   "es": "Nächstes Mal verstecken wir den Remote vor dir.",
-   "rd": "네히스테스 말 페어슈테켄 비어 덴 레모테 포어 디어.",
+   "es": "Nächstes Mal verstecken wir die Fernbedienung vor dir.",
+   "rd": "네히스테스 말 페어슈테켄 비어 디 페른베디눙 포어 디어.",
    "ko": "다음엔 너한테서 리모컨을 숨길 거야.",
    "note": "웃으며",
    "tags": [],
@@ -577,13 +582,18 @@
     ],
     [
      "Mal",
-     "mal",
+     "Mal",
      "말"
     ],
     [
      "verstecken",
      "verstecken",
      "페어슈테켄"
+    ],
+    [
+     "Fernbedienung",
+     "Fernbedienung",
+     "페른베디눙"
     ]
    ]
   }

@@ -2,6 +2,7 @@
 """학습 자료 뜻풀이 번역 원고 → 서버 묶음.
 
   python3 tools/i18n/pack_content.py          # build/i18n_content/<코드>.json + index.json 을 만들고 수를 본다(올리지 않는다)
+  python3 tools/i18n/pack_content.py en ja    # 고른 언어만 묶는다(번역이 끝난 언어만 올릴 때 — 덜 된 언어는 빼고)
 
 원고 = data/i18n/content_tr/<코드>/*.json {한국어: 번역}. 원본 = data/i18n/content_src/*.json(tools/i18n/extract_content.py).
 앱(lib/core/ui_lang.dart)은 고른 언어의 묶음만 받아(ScriptSync.refreshContent) 화면 문구 묶음 위에 얹는다 — 화면 문구와 같은 키는 뺀다(화면 문구가 이긴다).
@@ -11,6 +12,7 @@
 올리기 = tools/script_publish.py --publish (서버 script/de/i18n_content/). 이 앱이 가르치는 독일어(de)는 묶지 않는다.
 """
 import hashlib
+import sys
 import json
 import re
 from pathlib import Path
@@ -44,6 +46,7 @@ def main():
     tr_dir = ROOT / 'data/i18n/content_tr'
     for d in sorted(tr_dir.iterdir()) if tr_dir.exists() else []:
         if not d.is_dir(): continue
+        if sys.argv[1:] and d.name not in sys.argv[1:]: continue
         if d.name not in CODES:
             print(f'{d.name}: 화면 언어 목록에 없음 — 건너뜀'); continue
         s, empty, han, ph, extra = {}, 0, 0, 0, 0

@@ -1780,7 +1780,7 @@ rank,word,reading,ko,en,pos,level,picturable,ex
 1779,klingt,클링트,,,,R6,N,활용형
 1780,Treppe,트레페,계단,stairs,noun-f,R6,Y,
 1781,aussuchen,아우스주헨,고르다,pick,verb,R6,N,
-1782,betrunken,베트룽켄,술 취한,drunk,adj,R6,Y,
+1782,betrunken,베트룽켄,술 취한,drunk,adj,R6,N,비속어·수위
 1783,kenn,켄,,,,R6,N,활용형
 1784,Herrschaft,헤어샤프트,지배/(복수) 신사 숙녀,rule,noun-f,R6,N,
 1785,beschützen,베쉬첸,보호하다,protect,verb,R6,N,
@@ -1903,7 +1903,7 @@ rank,word,reading,ko,en,pos,level,picturable,ex
 1902,scheiß,샤이스,,,,R6,N,비속어·수위
 1903,Ehemann,에에만,남편,husband,noun-m,R6,Y,
 1904,verschieben,페어시벤,미루다,postpone,verb,R6,N,
-1905,Club,클룹,클럽,club,noun-m,R6,Y,
+1905,Club,클룹,클럽,club,noun-m,R6,N,비속어·수위
 1906,Akt,악트,막(연극)/행위,act,noun-m,R6,N,
 1907,stinken,슈팅켄,악취가 나다,stink,verb,R6,N,
 1908,Geduld,게둘트,인내,patience,noun-f,R6,N,
@@ -2201,7 +2201,7 @@ rank,word,reading,ko,en,pos,level,picturable,ex
 2200,lauter,라우터,온통/순전히,nothing but,adv,R6,N,
 2201,Höhe,회에,높이,height,noun-f,R6,N,
 2202,Uniform,우니폼,제복,uniform,noun-f,R6,Y,
-2203,nackt,낙트,벌거벗은,naked,adj,R6,N,
+2203,nackt,낙트,벌거벗은,naked,adj,R6,N,비속어·수위
 2204,Schnee,슈네,눈(내리는),snow,noun-m,R6,Y,
 2205,arabisch,아라비슈,아랍의,Arabic,adj,R6,N,
 2206,beeindrucken,베아인드루켄,감명을 주다,impress,verb,R6,N,

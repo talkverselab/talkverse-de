@@ -152,8 +152,8 @@
   {
    "num": 5,
    "speaker": "B",
-   "es": "Hallo Leute! Der nächste Song heißt „Der Brezel, der nie wegging“.",
-   "rd": "할로 로이테! 데어 네히스테 종 하이스트 „데어 브레첼, 데어 니 베깅“.",
+   "es": "Hallo Leute! Der nächste Song heißt „Die Brezel, die nie wegging“.",
+   "rd": "할로 로이테! 데어 네히스테 송 하이스트 „디 브레첼, 디 니 베크깅“.",
    "ko": "안녕 얘들아! 다음 곡은 ‘떠나지 않은 브레첼’이야.",
    "note": "흥분해서 소개",
    "tags": [],
@@ -166,13 +166,18 @@
     ],
     [
      "Song",
-     "so",
-     "조"
+     "Song",
+     "송"
     ],
     [
      "heißt",
      "heißen",
      "하이센"
+    ],
+    [
+     "Brezel",
+     "Brezel",
+     ""
     ],
     [
      "nie",
@@ -181,8 +186,8 @@
     ],
     [
      "wegging",
-     "weggangen",
-     ""
+     "weggehen",
+     "베크게엔"
     ]
    ]
   },
@@ -254,7 +259,7 @@
    "num": 8,
    "speaker": "B",
    "es": "Der Typ im Song ist groß und isst immer Brezeln. Süß, oder?",
-   "rd": "데어 튑 임 종 이스트 그로스 운트 이스트 이머 브레첼느. 쥐스, 오더?",
+   "rd": "데어 튑 임 송 이스트 그로스 운트 이스트 이머 브레첼른. 쥐스, 오더?",
    "ko": "노래 속 남자는 크고 항상 브레첼을 먹어. 귀엽지?",
    "note": "부드럽게 설명",
    "tags": [],
@@ -267,8 +272,8 @@
     ],
     [
      "Song",
-     "so",
-     "조"
+     "Song",
+     "송"
     ],
     [
      "groß",
@@ -277,7 +282,7 @@
     ],
     [
      "isst",
-     "isst",
+     "essen",
      ""
     ],
     [
