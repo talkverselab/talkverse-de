@@ -307,5 +307,11 @@ class DialogueService {
   int count(String region) => _all.where((d) => d.region == region).length;
 }
 
+const _sceneNames = {'Lena': '레나', 'Mia': '미아', 'Jonas': '요나스', 'Felix': '펠릭스', 'Frau Becker': '베커 씨', 'Herr Wagner': '바그너 씨'};
+final _sceneNameRe = RegExp('(${_sceneNames.keys.join('|')}) ?(?=[가-힣])');
+
 /// 장면 설명을 화면에 낼 때 — 화면 언어로 옮긴다. 원고가 「나」로 쓰여 있다(12-08 화면 리뷰: 「학습자」→「나」, 번역은 2인칭).
-String sceneText(String s) => UiLang.tr(s);
+/// 한국어 화면에서는 로마자 이름을 한글로 바꿔 조사에 붙인다(「Lena 와」→「레나와」, 12-09). 원고 글자는 번역 열쇠라 그대로 둔다.
+String sceneText(String s) => UiLang.code != 'ko'
+    ? UiLang.tr(s)
+    : s.replaceAllMapped(_sceneNameRe, (m) => _sceneNames[m.group(1)]!).replaceAllMapped(RegExp(_sceneNames.keys.join('|')), (m) => _sceneNames[m.group(0)]!);

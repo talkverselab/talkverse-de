@@ -54,6 +54,10 @@ def main():
         s, c, empty, han, ph, extra = {}, {}, 0, 0, 0, 0
         for p in sorted(d.glob('*.json')):
             for ko, tr in json.loads(p.read_text(encoding='utf-8')).items():
+                if p.name == 'word_homonym.json':
+                    # 한국어 뜻은 같은데 낱말이 다른 것(차 = Wagen·Tee) — 열쇠 「낱말<탭>한국어 뜻」으로 따로 싣는다(UiLang.trWord 가 낱말을 주면 먼저 찾음, 12-09)
+                    if tr and not HAN.search(tr): c[ko] = tr
+                    continue
                 if p.name == 'word_extra.json' or (ko in ui and ko in words):
                     # 낱말 뜻인데 화면 문구(「나」= Me, 「금」= Fri)나 한글 독음(「말」= mal)과 글자가 같은 것 — 따로 실어 낱말 화면(UiLang.trWord)에서만 쓴다
                     if tr and ko in words and not HAN.search(tr): c[ko] = tr

@@ -110,7 +110,7 @@ class ProfileScreen extends StatelessWidget {
                 title: tr('앱 소개'),
                 subtitle: tr('절벽구간 — 이 앱이 단어를 나누는 기준'),
                 onTap: () => openPane(context, (_) => const AboutScreen())),
-            _SettingItem(icon: Icons.info_outline, title: tr('앱 버전'), subtitle: '0.1.0 · alpha'),
+            _SettingItem(icon: Icons.info_outline, title: tr('앱 버전'), subtitle: '0.1.0'),
             _SettingItem(icon: Icons.copyright, title: tr('저작권'), subtitle: tr('독일어유니버스 · 2026')),
           ]),
           const SizedBox(height: 20),

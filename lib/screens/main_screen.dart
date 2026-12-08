@@ -53,7 +53,11 @@ class _MainScreenState extends State<MainScreen> {
 
   @override
   Widget build(BuildContext context) {
-    final stack = IndexedStack(index: _index, children: _screens);
+    // 뜻풀이 묶음을 새로 받으면(contentRev) 탭 화면을 다시 만든다 — 화면 언어를 바꾼 직후 홈 카드 제목이 한국어로 남던 것(12-09)
+    final stack = ValueListenableBuilder<int>(
+      valueListenable: UiLang.contentRev,
+      builder: (_, rev, _) => IndexedStack(key: ValueKey('tabs-$rev'), index: _index, children: _screens),
+    );
     // 폰(한 화면): 하단 탭 + 내용 전체 화면
     if (!isWide(context)) {
       return Scaffold(

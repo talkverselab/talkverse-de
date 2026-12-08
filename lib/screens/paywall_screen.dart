@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart' hide Text;
+import '../services/curriculum_service.dart';
 import '../core/tr_text.dart';
 
 import '../services/usage.dart';
@@ -47,7 +48,7 @@ class _PaywallScreenState extends State<PaywallScreen> {
         (true, _) => tr('종합 패키지 평생 — 모든 언어(서비스 운영 기간 동안)'),
       };
 
-  String _terms(Plan p) => p.lifetime ? tr('한 번 결제 · 자동 갱신 없음') : trf('{0}마다 자동 갱신 · 언제든 해지', [p.months == 12 ? tr('1년') : trf('{0}개월', [p.months])]);
+  String _terms(Plan p) => p.lifetime ? tr('한 번 결제 · 자동 갱신 없음') : trf('{0}마다 자동 갱신 · 언제든 해지', [p.months == 12 ? tr('1년') : p.months == 1 ? tr('1개월') : p.months == 3 ? tr('3개월') : trf('{0}개월', [p.months])]);
 
   /// 결제 안내 — 스토어 이름은 그 플랫폼 것만. 문자열 안(\${…})에 두면 번역 원본 뽑기에서 빠져 영어 화면에 한국어로 남았다(12-08).
   String get _payNote => isIOS
@@ -80,9 +81,12 @@ class _PaywallScreenState extends State<PaywallScreen> {
                     // 혜택 = PAYWALL_SPEC §2 의 유료 목록 그대로
                     _row(Icons.check_circle, tr('커리큘럼 2단계 이상')),
                     _row(Icons.check_circle, tr('회화 2단계 이상 편')),
-                    _row(Icons.check_circle, tr('문법 3스텝 이후 · 언어감각 2급 이상')),
+                    _row(Icons.check_circle, trf('문법 {0}단계부터 · 언어감각 {1}단계부터', [CurriculumService.instance.freeSteps + 1, CurriculumService.instance.freeSenseLevels + 1])),
                     if (kCustomScriptLive) _row(Icons.check_circle, tr('맞춤 회화')),
                     _row(Icons.check_circle, tr('로그인하면 다른 기기에서도 그대로')),
+                    const SizedBox(height: 6),
+                    // 무료로 남는 범위 한 줄(12-09 화면 리뷰)
+                    Text(trf('무료: 커리큘럼 1단계 · 왕초보 회화와 단계마다 무료 편 · 문법 {0}단계까지 · 언어감각 {1}단계까지', [CurriculumService.instance.freeSteps, CurriculumService.instance.freeSenseLevels]), style: const TextStyle(fontSize: 11.5, color: AppColors.tintaLight, height: 1.4)),
                     const SizedBox(height: 10),
                     Text('Talkverse', style: const TextStyle(fontSize: 12.5, fontWeight: FontWeight.w800, color: AppColors.tintaLight)),
                     const SizedBox(height: 6),

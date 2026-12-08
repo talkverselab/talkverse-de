@@ -13,13 +13,13 @@ import 'package:german_universe/screens/dialogue_screen.dart';
 import 'package:german_universe/screens/grammar_lesson_screen.dart';
 import 'package:german_universe/screens/l0_course_screen.dart';
 import 'package:german_universe/screens/login_screen.dart';
+import 'package:german_universe/data/purchase.dart';
 import 'package:german_universe/screens/paywall_screen.dart';
 import 'package:german_universe/screens/sense_course_screen.dart';
 import 'package:german_universe/screens/sentence_flashcard_screen.dart';
 import 'package:german_universe/screens/speaking_practice_screen.dart';
 import 'package:german_universe/screens/topic_vocab_screen.dart';
 import 'package:german_universe/screens/ui_lang_select_screen.dart';
-import 'package:german_universe/screens/verb_screen.dart';
 import 'package:german_universe/screens/word_flashcard_screen.dart';
 import 'package:german_universe/screens/word_freq_screen.dart';
 import 'package:german_universe/services/achievement_service.dart';
@@ -64,7 +64,11 @@ void main() {
   /// 이용권은 앱에서처럼 시트로 연다(전체 화면으로 열면 검은 바탕이 된다) — 위쪽·맨 아래 두 장.
   Future<void> paywall(WidgetTester t) async {
     PaywallScreen.show(nav(t).context);
-    await wait(t, 4000);
+    // 상품 받기가 끝난 상태(상품 목록 또는 실패 안내)로 찍는다 — 돌림표 도는 중에 찍지 않게
+    for (var i = 0; i < 40 && !Purchase.productsTried.value && Purchase.products.value.isEmpty; i++) {
+      await wait(t, 500);
+    }
+    await wait(t, 1500);
     await shot(t, 'paywall_top');
     final sc = find.descendant(of: find.byType(PaywallScreen), matching: find.byType(Scrollable));
     if (sc.evaluate().isNotEmpty) {
@@ -126,7 +130,7 @@ void main() {
     await open(t, 'alphabet', () => const AlphabetScreen());
     await open(t, 'sense_course', () => const SenseCourseScreen());
     await open(t, 'grammar', () => const GrammarHubScreen());
-    await open(t, 'verbs', () => const VerbScreen());
+    // 「동사 활용」은 메뉴에서 숨긴 화면이라 찍지 않는다(스페인어 꼴의 옛 화면, 독일어 자료 없음)
     await open(t, 'chunk_search', () => const ChunkSearchScreen());
     await open(t, 'ui_language_select', () => const UiLangSelectScreen());
     await paywall(t);
@@ -142,6 +146,7 @@ void main() {
     await open(t, 'words_cliff', () => const WordFreqScreen(), ms: 3500);
     await open(t, 'word_cards', () => const WordFlashcardScreen(), ms: 3500);
     await open(t, 'episode_locked', () => DialogueScreen(dialogue: locked));
+    await open(t, 'sense_course', () => const SenseCourseScreen());
     await paywall(t);
     await UiLang.set('ko');
   });

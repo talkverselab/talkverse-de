@@ -121,6 +121,9 @@ class UiLang {
   }
 
   /// 뜻풀이 묶음(고른 언어 것 + 영어 것)을 서버에서 확인해 새것이면 받아 둔다 — 아직 그 언어를 쓰고 있으면 바로 표에 얹어 다음에 그리는 화면부터 쓴다.
+  /// 뜻풀이 묶음을 새로 받아 얹을 때마다 오른다 — 앱 뿌리가 듣고 다시 그린다.
+  static final contentRev = ValueNotifier<int>(0);
+
   static Future<void> _fetchContent(String c) async {
     var fresh = false;
     for (final x in {c, 'en'}) {
@@ -128,7 +131,10 @@ class UiLang {
         if (await ScriptSync.instance.refreshContent(x)) fresh = true;
       } catch (_) {/* 없거나 끊기면 다음에 */}
     }
-    if (fresh && c == code) await _load(fetch: false);
+    if (fresh && c == code) {
+      await _load(fetch: false);
+      contentRev.value++; // 떠 있는 화면(홈 카드 제목 등)을 새 뜻풀이로 다시 그리게(12-09)
+    }
   }
 
   /// 번역 묶음 글 `{"s": {한국어: 번역}, "t": [[한국어 틀, 번역 틀]]}` 을 지금 표로 쓴다.
@@ -187,7 +193,8 @@ class UiLang {
   }
 
   /// 낱말 뜻(학습 자료)을 고른 화면 언어로 — 같은 한국어가 화면 문구에도 있으면(「나」·「금」) 학습 자료 쪽 번역을 쓴다.
-  static String trWord(String ko) => code == 'ko' ? ko : (_c[ko] ?? _c[ko.trim()] ?? tr(ko));
+  /// [word] = 배우는 말 낱말 — 한국어 뜻이 같은 다른 낱말(차 = Wagen·Tee)을 가려 찾는다(묶음 c 의 「낱말<탭>뜻」).
+  static String trWord(String ko, [String? word]) => code == 'ko' ? ko : ((word == null ? null : _c['$word\t${ko.trim()}']) ?? _c[ko] ?? _c[ko.trim()] ?? tr(ko));
 
   /// 한국어 문장을 고른 화면 언어로. 표에 없으면 그대로.
   static String tr(String ko) {

@@ -96,7 +96,7 @@ class _WordFreqScreenState extends State<WordFreqScreen> {
     final q = _query.trim().toLowerCase();
     final shown = pool.where((w) {
       if (!_inChip(w, _filter)) return false;
-      return q.isEmpty || w.word.toLowerCase().contains(q) || w.ko.contains(q) || UiLang.trWord(w.ko).toLowerCase().contains(q) || w.reading.contains(q);
+      return q.isEmpty || w.word.toLowerCase().contains(q) || w.ko.contains(q) || UiLang.trWord(w.ko, w.word).toLowerCase().contains(q) || w.reading.contains(q);
     }).toList();
     // 단원은 단계 안에서 20어씩 — 단계가 바뀌면 새 단원(한 단원에 두 단계가 섞이지 않게).
     final units = <List<_Word>>[];
@@ -112,7 +112,7 @@ class _WordFreqScreenState extends State<WordFreqScreen> {
         title: Column(mainAxisSize: MainAxisSize.min, children: [
           Text(tr('절벽 단어'), style: const TextStyle(color: AppColors.sumi, fontSize: 16, fontWeight: FontWeight.w800)),
           const SizedBox(height: 2),
-          Text(trf('회화 빈도 {0}위 · {1}어 단원 · 탭하면 발음', [top, kWordUnit]), style: const TextStyle(color: AppColors.sumiLight, fontSize: 10, letterSpacing: 1)),
+          FittedBox(fit: BoxFit.scaleDown, child: Text(trf('회화 빈도 {0}위 · {1}어 단원 · 탭하면 발음', [top, kWordUnit]), style: const TextStyle(color: AppColors.sumiLight, fontSize: 10, letterSpacing: 1))),
         ]),
         actions: const [KoReadingToggleAction()],
       ),
@@ -271,7 +271,7 @@ class _WordTile extends StatelessWidget {
             Expanded(child: _WordArt(word: w.word)), // 그림은 낱말로만 찾는다 — 그림 목록의 순위는 옛 단어표 순위라 새 순위로 찾으면 다른 낱말 그림이 나온다
             if (w.article.isNotEmpty) Text(w.article, style: TextStyle(fontSize: 9, height: 1.1, fontWeight: FontWeight.w800, color: articleColor(w.article))),
             FittedBox(fit: BoxFit.scaleDown, child: Text(w.word, style: const TextStyle(fontSize: 16, fontWeight: FontWeight.w800, color: AppColors.sumi))),
-            if (w.ko.isNotEmpty) Text(UiLang.trWord(w.ko), maxLines: 1, overflow: TextOverflow.ellipsis, textAlign: TextAlign.center, style: const TextStyle(fontSize: 10, color: AppColors.sumiLight)),
+            if (w.ko.isNotEmpty) Text(UiLang.trWord(w.ko, w.word), maxLines: 1, overflow: TextOverflow.ellipsis, textAlign: TextAlign.center, style: const TextStyle(fontSize: 10, color: AppColors.sumiLight)),
         ]),
       ),
     );
