@@ -63,9 +63,9 @@ class _PaywallScreenState extends State<PaywallScreen> {
   String? get _paidLine {
     final cs = CurriculumService.instance;
     final g = _grammarN > cs.freeSteps, s = _senseN > cs.freeSenseLevels;
-    if (g && s) return trf('문법 {0}단계부터 · 언어감각 {1}단계부터', [cs.freeSteps + 1, cs.freeSenseLevels + 1]);
+    if (g && s) return trf('문법 {0}단계부터 · 언어감각 S{1}부터', [cs.freeSteps + 1, cs.freeSenseLevels + 1]);
     if (g) return trf('문법 {0}단계부터', [cs.freeSteps + 1]);
-    if (s) return trf('언어감각 {0}단계부터', [cs.freeSenseLevels + 1]);
+    if (s) return trf('언어감각 S{0}부터', [cs.freeSenseLevels + 1]);
     return null;
   }
 
@@ -73,7 +73,7 @@ class _PaywallScreenState extends State<PaywallScreen> {
     final cs = CurriculumService.instance;
     final parts = [tr('커리큘럼 1단계'), tr('왕초보 회화와 단계마다 무료 편')];
     if (_grammarN > 0) parts.add(_grammarN > cs.freeSteps ? trf('문법 {0}단계까지', [cs.freeSteps]) : tr('문법 전부'));
-    if (_senseN > 0) parts.add(_senseN > cs.freeSenseLevels ? trf('언어감각 {0}단계까지', [cs.freeSenseLevels]) : tr('언어감각 전부'));
+    if (_senseN > 0) parts.add(_senseN > cs.freeSenseLevels ? trf('언어감각 S1~S{0}', [cs.freeSenseLevels]) : tr('언어감각 전부'));
     final head = tr('무료'); // 문자열 안(\${…})에 두면 번역 원본 뽑기에서 빠진다
     return '$head: ${parts.join(' · ')}';
   }
@@ -116,7 +116,7 @@ class _PaywallScreenState extends State<PaywallScreen> {
                 child: SingleChildScrollView(
                   padding: EdgeInsets.fromLTRB(20, 0, 20, 16 + bottomInset(context)),
                   child: Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
-                    Text('Talkverse', style: const TextStyle(fontSize: 13, fontWeight: FontWeight.w800, color: AppColors.rojo)),
+                    Text(tr('독일어유니버스'), style: const TextStyle(fontSize: 13, fontWeight: FontWeight.w800, color: AppColors.rojo)),
                     Text(tr('이용권 선택'), style: const TextStyle(fontSize: 22, fontWeight: FontWeight.w900, color: AppColors.tinta)),
                     const SizedBox(height: 10),
                     // 혜택 = PAYWALL_SPEC §2 의 유료 목록 그대로
@@ -129,7 +129,7 @@ class _PaywallScreenState extends State<PaywallScreen> {
                     // 무료로 남는 범위 한 줄(12-09 화면 리뷰)
                     Text(_freeLine, style: const TextStyle(fontSize: 11.5, color: AppColors.tintaLight, height: 1.4)),
                     const SizedBox(height: 10),
-                    Text('Talkverse', style: const TextStyle(fontSize: 12.5, fontWeight: FontWeight.w800, color: AppColors.tintaLight)),
+                    Text(tr('독일어유니버스'), style: const TextStyle(fontSize: 12.5, fontWeight: FontWeight.w800, color: AppColors.tintaLight)),
                     const SizedBox(height: 6),
                     if (Purchase.products.value.isEmpty) ...[
                       // 스토어 연결 실패·상품 미등록 — 끝없이 돌지 않게(PAYWALL_SPEC §3)

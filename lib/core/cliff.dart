@@ -1,4 +1,3 @@
-import 'l10n.dart';
 /// 절벽구간 숫자 한 곳 — 절벽 단어 화면·앱 소개가 같이 쓴다.
 /// 2026-12-02 확정(자주 쓰는 5,000 원형을 100%로 본 낱말 단위 다섯 단계): L0 1~70 · L1 71~399 · L2 400~720 · L3 721~1,444 · L4 1,445~2,504,
 /// 2,505위부터는 학습범위 밖. 단어표 `assets/data/freq/lang_de_top.csv` 는 tools/freq/app_wordlist_de.py 가 이 끝 순위로 만든다 — 바꾸면 둘을 같이.
@@ -48,13 +47,13 @@ String levelLabel(String key) {
   return m == null ? key : 'L${m.group(1)}';
 }
 
-/// 언어감각 급 → 화면 「1단계」(영어 Stage 1). 「S」「급」「스텝」은 쓰지 않는다 — 이용권 혜택 줄과 같은 이름(12-09 화면 리뷰).
-/// 내부 id·열람 기록 id 는 `L<n>` 그대로. 번호 = 원고에 놓인 차례([ids] = 화면에 보이는 급 id 를 차례대로, 1부터). [ids] 에 없으면 id 의 숫자.
+/// 언어감각 급 → 화면 S1~S10(S = 세션, VI_STANDARD §2 — 12-10 uk 정정으로 되돌림). 내부 id·열람 기록 id 는 `L<n>` 그대로.
+/// 번호 = 원고에 놓인 차례([ids] = 화면에 보이는 급 id 를 차례대로, 1부터). [ids] 에 없으면 id 의 숫자.
 String senseLabel(String id, [List<String> ids = const []]) {
   final pos = ids.indexOf(id);
-  if (pos >= 0) return trf('{0}단계', [pos + 1]);
+  if (pos >= 0) return 'S${pos + 1}';
   final m = RegExp(r'^L(\d+)$').firstMatch(id);
-  return m == null ? id : trf('{0}단계', [int.parse(m.group(1)!)]);
+  return m == null ? id : 'S${m.group(1)}';
 }
 
 /// 한 단원 = 20어.

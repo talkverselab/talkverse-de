@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart' hide Text;
+import '../widgets/legal_links.dart';
 import '../core/tr_text.dart';
 import 'package:sign_in_with_apple/sign_in_with_apple.dart';
 
@@ -96,6 +97,8 @@ class _LoginScreenState extends State<LoginScreen> {
                     const SizedBox(height: 8),
                     Text(error!, textAlign: TextAlign.center, style: const TextStyle(color: Colors.redAccent, fontSize: 13)),
                   ],
+                  // 로그인 동의 안내(출시 점검 2026-11-09, 12-10 화면 리뷰에서 빠진 것 발견)
+                  LegalLinks(lead: tr('로그인하면 이용약관에 동의하고, 개인정보처리방침에 따른 정보(이메일·이름·계정 ID) 수집에 동의하는 것으로 봅니다.')),
                   // 이메일 로그인 — App Store 심사자용 데모 계정 등 서버가 허용한 계정만(사용자 지시 2026-11-02). 항상 작게 둔다.
                   const SizedBox(height: 18),
                   Center(
