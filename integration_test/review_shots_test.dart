@@ -148,6 +148,7 @@ void main() {
     await open(t, 'episode_locked', () => DialogueScreen(dialogue: locked));
     await open(t, 'sense_course', () => const SenseCourseScreen());
     await paywall(t);
+    await open(t, 'login', () => const LoginScreen());
     await UiLang.set('ko');
   });
 }
