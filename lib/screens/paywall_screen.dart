@@ -47,6 +47,8 @@ class _PaywallScreenState extends State<PaywallScreen> {
   void initState() {
     super.initState();
     _countContent();
+    // 상품을 아직 한 번도 못 물어봤으면 여기서 묻는다 — 돌림표가 끝없이 돌지 않게(15초 뒤 실패 안내 + 다시 시도·닫기)
+    if (!Purchase.productsTried.value && Purchase.products.value.isEmpty) Purchase.reloadProducts();
   }
 
   Future<void> _countContent() async {

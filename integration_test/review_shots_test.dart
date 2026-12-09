@@ -65,7 +65,7 @@ void main() {
   Future<void> paywall(WidgetTester t) async {
     PaywallScreen.show(nav(t).context);
     // 상품 받기가 끝난 상태(상품 목록 또는 실패 안내)로 찍는다 — 돌림표 도는 중에 찍지 않게
-    for (var i = 0; i < 40 && !Purchase.productsTried.value && Purchase.products.value.isEmpty; i++) {
+    for (var i = 0; i < 60 && !Purchase.productsTried.value && Purchase.products.value.isEmpty; i++) {
       await wait(t, 500);
     }
     await wait(t, 1500);

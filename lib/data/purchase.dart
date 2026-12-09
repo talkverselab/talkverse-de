@@ -99,7 +99,7 @@ class Purchase {
   /// 스토어 상품을 다시 불러온다(결제 화면의 「다시 시도」).
   static Future<void> reloadProducts() async {
     try {
-      if (!(isIOS || isAndroid) || !await InAppPurchase.instance.isAvailable()) return;
+      if (!(isIOS || isAndroid) || !await InAppPurchase.instance.isAvailable().timeout(const Duration(seconds: 10))) return;
       final r = await InAppPurchase.instance.queryProductDetails({for (final x in plans) x.id}).timeout(const Duration(seconds: 15));
       products.value = {for (final d in r.productDetails) d.id: d};
     } catch (_) {

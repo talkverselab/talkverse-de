@@ -159,8 +159,9 @@ class _SenseCourseScreenState extends State<SenseCourseScreen> {
                 child: Row(children: [
                   SizedBox(
                     width: 44,
-                    child: Text(isRef(ls) ? tr('참고') : trf('{0}회', [n]),
-                        style: const TextStyle(fontSize: 13, fontWeight: FontWeight.w800, color: AppColors.ai)),
+                    // 영어 「Lesson 1」「Reference」가 두 줄로 쪼개지던 것 — 한 줄로 줄여 넣는다(12-10 화면 찍기)
+                    child: FittedBox(fit: BoxFit.scaleDown, alignment: Alignment.centerLeft, child: Text(isRef(ls) ? tr('참고') : trf('{0}회', [n]), maxLines: 1,
+                        style: const TextStyle(fontSize: 13, fontWeight: FontWeight.w800, color: AppColors.ai))),
                   ),
                   Expanded(
                     child: Text(ls['title'] as String,
