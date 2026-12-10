@@ -1,5 +1,14 @@
 # HANDOFF — talkverse-de (독일어유니버스)
 
+## 지금 상태 (2026-12-10, 세션 닫음 — uk 전달 사용자 지시 「화면 리뷰 끝난 세션은 일단 닫기」)
+- **최종 빌드 49** (9832b72) — https://apps.talkverse.uk/8itFp/1220 · PC `D:\OneDrive\app project\german_universe\german_universe-latest.apk` · BUILD_DONE.tsv 에 있음. **화면 리뷰 통과**(uk, 5차 컷). 사람이 실제 기기에서 확인한 것은 아님 — 이용권 상품 목록은 시뮬레이터에서 안 와 아직 아무도 못 봄.
+- **서버 원고 rev 22**(`assets/data/script_rev.json`) — 화면 문구 20개 언어 + 뜻풀이 묶음(`data/i18n/content_rev.json`) 올라가 있음. 그 뒤 원고 변경 없음.
+- 커밋 안 된 파일 = 빌드 도구가 바꾸는 것뿐(xcconfig·generated_plugin·gradle.properties·analysis_options·ui_where.json·Podfile 등) — 일부러 안 올림.
+- 컷: `~/talkverse/READY/shots/de/`(5차 37장 + sheet·README·REVIEW). 원본 PNG·build/ 는 지움.
+- **남은 작은 것**: ① 영어 로그인 컷 한 장 — 찍기 목록에 더해 둠, 다음 찍기 때 같이(uk: 따로 줄 설 필요 없음) ② 동음이의어 낱말 뜻 중 mn·lo·km·my·kk 는 원어민 검수가 필요하다는 에이전트 의견 ③ 미얀마어 장면 설명 한 줄 오타로 보이는 곳(「မ တင်သည်」) 미확인 ④ 영어 언어감각 「Lesson 1」 글자가 칸에 맞춰 작게 보임(uk: 괜찮음).
+- **다시 열면**: `~/logs/rc/start_de_lab.sh` → `~/talkverse/CHANGES.md`·`NOTICES.md` 에서 12-10 이후 공지 확인 → 빌드는 push(`[skip ci]` 없이) → CI 「Release APK」 → `bash tools/zealot_push.sh --ci "<한 줄>"` → scp PC 백업 → `rm -rf build/zealot build/i18n_content` → BUILD_DONE 줄. 원고를 바꾸면 `python3 tools/script_publish.py --publish` 뒤 `script_rev.json`·`content_rev.json` 커밋. 화면 찍기는 `python3 tools/shots_round.py` 한 명령(줄 서기 → 찍기 → 끄기 → done, 25분 제한).
+- 정해진 것: 「동사 활용」은 만들지 않고 메뉴에서 숨긴 채 출시(사용자, 12-09) · 언어감각 이름은 S1~S10(VI_STANDARD §2) · 이용권 혜택 줄은 무료 한도 위에 실제 내용이 있는 항목만(지금 「언어감각 S6부터」), 한도 숫자는 서버 커리큘럼 값(바꾸려면 사용자 「커리큘럼 바꿔」) · 구독 그룹·묶음 이름 「Talkverse」는 그대로.
+
 ## 2026-12-10 — 화면 리뷰 2·3차 반영 · 빌드 46~48 · 4차 컷 (uk 리뷰)
 - 빌드: 46(ae5e5ea 2차 리뷰) · 47(3ed558e 이용권 혜택 줄 규칙) · 48(83c481d 3차 컷에서 찾은 것). Zealot·PC 백업·BUILD_DONE. 사람이 기기에서 확인한 것은 아님.
 - 2차 리뷰: 언어감각·이용권 이름 「단계」 통일(「S」「급」「스텝」 안 씀, 영어 Stage) · 이용권 혜택 줄은 **무료 한도 위에 실제 내용이 있는 항목만**(지금 「언어감각 6단계부터」, 문법은 강의 1개라 무료 범위 「문법 전부」 — 한도 숫자는 서버 커리큘럼 값, 바꾸려면 사용자 「커리큘럼 바꿔」) · 장면 설명 이름 한글(한국어 화면만, 조사 앞에서 붙임) · 뜻풀이 받은 뒤 탭 화면 다시 그림(UiLang.contentRev) · 동음이의어 낱말 뜻 29개를 「낱말<탭>뜻」 열쇠로(`content_tr/<코드>/word_homonym.json`, `UiLang.trWord(ko, word)`).
