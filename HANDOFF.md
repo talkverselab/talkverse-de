@@ -1,5 +1,11 @@
 # HANDOFF — talkverse-de (독일어유니버스)
 
+## 2026-12-10 오후 2 — 영어 화면 네 곳 확인(uk READY/EN_SCREEN_CHECK.md, 사용자 지시)
+- 컷 `READY/shots/de/en_check/`(12장 + en_check.jpg), 찍기 `python3 tools/shots_round.py --en`(integration_test/en_check_shots_test.dart).
+- 고침: 문법 목록 「패턴 10 · 예문 30」(보간 안이라 안 뽑히던 것) · 글자 창 머리 한글 독음과 모음 그림의 한국어 점·범례는 한국어 화면에서만(제목 「📍 모음 위치」) · trf 가 수 1이면 뒤 낱말 단수(en·es·pt·fr·it·nl) · 언어감각 「Lesson 1」과 제목 사이 띄움.
+- 커리큘럼 단계 이름·설명·편 수는 영어로 나옴(○). 어근·접사 사전 메뉴는 없음.
+- 원고 rev 24, 빌드 51(767f560) https://apps.talkverse.uk/8itFp/1297 — 고친 뒤 다시 찍어 확인함. PC 백업은 PC 옮기는 중이라 미룸.
+
 ## 2026-12-10 오후 — 닫기 전 점검(uk 전달 사용자 지시 「번역 안 한 거 있으면 마저 해」)
 - **번역**: 뜻풀이·문법 설명·언어감각 설명·글자 소리 설명·회화·코스 본문 = 20개 언어 모두 원고 있음(check_content 전부 통과, en·es 만 있는 설명 없음). 화면 문구 빈칸이던 한글독음 단추 「한」(fr·id·it·nl·vi) = 「KO」로 채움. 남은 미번역 키는 한국어 화면 전용 상수(인물 한글 이름·정규식)와 개발 로그뿐.
 - **독음이 낱말 뜻으로 옮겨지던 것(ms 알림)**: 한글 독음을 보이는 4곳(낱말 창·글자 예시·회화 2곳)을 번역하지 않는 m.Text 로. 글자 창의 「한국어와 비교」·한글 글자 이름은 한국어 화면에서만. 독음과 글자가 같아 원본에서 빠지던 대사 뜻 3줄(「브레첼.」「오케이.」「미아? 👀」)은 `content_tr/<코드>/line_extra.json`(20개 언어)으로 묶음에 실음.
@@ -8,7 +14,7 @@
 
 ## 지금 상태 (2026-12-10, 세션 닫음 — uk 전달 사용자 지시 「화면 리뷰 끝난 세션은 일단 닫기」)
 - **최종 빌드 49** (9832b72) — https://apps.talkverse.uk/8itFp/1220 · PC `D:\OneDrive\app project\german_universe\german_universe-latest.apk` · BUILD_DONE.tsv 에 있음. **화면 리뷰 통과**(uk, 5차 컷). 사람이 실제 기기에서 확인한 것은 아님 — 이용권 상품 목록은 시뮬레이터에서 안 와 아직 아무도 못 봄.
-- **서버 원고 rev 23**(12-10 오후 점검 뒤)(`assets/data/script_rev.json`) — 화면 문구 20개 언어 + 뜻풀이 묶음(`data/i18n/content_rev.json`) 올라가 있음. 그 뒤 원고 변경 없음.
+- **서버 원고 rev 24**(12-10 영어 화면 확인 뒤)(`assets/data/script_rev.json`) — 화면 문구 20개 언어 + 뜻풀이 묶음(`data/i18n/content_rev.json`) 올라가 있음. 그 뒤 원고 변경 없음.
 - 커밋 안 된 파일 = 빌드 도구가 바꾸는 것뿐(xcconfig·generated_plugin·gradle.properties·analysis_options·ui_where.json·Podfile 등) — 일부러 안 올림.
 - 컷: `~/talkverse/READY/shots/de/`(5차 37장 + sheet·README·REVIEW). 원본 PNG·build/ 는 지움.
 - **남은 작은 것**: ① 영어 로그인 컷 한 장 — 찍기 목록에 더해 둠, 다음 찍기 때 같이(uk: 따로 줄 설 필요 없음) ② 동음이의어 낱말 뜻 중 mn·lo·km·my·kk 는 원어민 검수가 필요하다는 에이전트 의견 ③ 미얀마어 장면 설명 한 줄 오타로 보이는 곳(「မ တင်သည်」) 미확인 ④ 영어 언어감각 「Lesson 1」 글자가 칸에 맞춰 작게 보임(uk: 괜찮음).
