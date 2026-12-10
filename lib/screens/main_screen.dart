@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart' hide Text;
+import 'package:flutter/material.dart' as m show Text;
 import '../core/tr_text.dart';
 
 import 'l0_course_screen.dart';
@@ -492,14 +493,8 @@ class _MenuTile extends StatelessWidget {
             children: [
               TileBadge(text: item.badge, size: 44, color: item.color),
               const SizedBox(height: 8),
-              Text(
-                item.label,
-                style: const TextStyle(
-                  fontSize: 13,
-                  fontWeight: FontWeight.w800,
-                  color: AppColors.tinta,
-                ),
-              ),
+              // 낱말 중간에서 끊지 않는다 — 가장 긴 낱말이 타일 폭에 들어가게 글자를 줄인다(NOTICES 12-10 00:40, 「커리큘/럼」「pronunciatio/n」)
+              _WordSafeLabel(item.label, style: const TextStyle(fontSize: 13, fontWeight: FontWeight.w800, color: AppColors.tinta)),
               // 밑줄 글(배우는 말로 쓴 메뉴 이름)은 뺐다 — 화면 언어에 섞이지 않게(12-08 화면 리뷰). 남은 것은 L0~L4 뿐.
               if (item.sub.isNotEmpty) ...[
                 const SizedBox(height: 2),
@@ -515,4 +510,24 @@ class _MenuTile extends StatelessWidget {
       ),
     );
   }
+}
+
+/// 낱말 안에서는 줄을 바꾸지 않는 타일 이름 — 글자 사이에 줄바꿈 금지 표시(U+2060)를 넣고, 가장 긴 낱말이 폭에 들어가도록 글자 크기를 줄인다.
+class _WordSafeLabel extends StatelessWidget {
+  final String text;
+  final TextStyle style;
+  const _WordSafeLabel(this.text, {required this.style});
+
+  @override
+  Widget build(BuildContext context) => LayoutBuilder(builder: (context, c) {
+        final words = text.split(' ').where((w) => w.isNotEmpty).toList();
+        var widest = 0.0;
+        for (final w in words) {
+          final tp = TextPainter(text: TextSpan(text: w, style: style), textDirection: TextDirection.ltr, textScaler: MediaQuery.textScalerOf(context))..layout();
+          if (tp.width > widest) widest = tp.width;
+        }
+        final scale = (c.maxWidth.isFinite && widest > c.maxWidth && widest > 0) ? (c.maxWidth / widest) * 0.98 : 1.0;
+        final joined = words.map((w) => w.characters.join('\u2060')).join(' ');
+        return m.Text(joined, textAlign: TextAlign.center, maxLines: 3, style: style.copyWith(fontSize: (style.fontSize ?? 13) * scale));
+      });
 }

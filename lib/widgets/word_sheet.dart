@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart' hide Text;
+import 'package:flutter/material.dart' as m show Text; // 한글 독음은 화면 언어로 옮기지 않는다(같은 글자의 낱말 뜻과 겹침, ms 알림 12-10)
 import '../core/tr_text.dart';
 
 import '../core/cliff.dart';
@@ -34,7 +35,7 @@ class WordSheet extends StatelessWidget {
             Expanded(child: Text(head, style: const TextStyle(fontSize: 24, fontWeight: FontWeight.w900, color: AppColors.sumi))),
             IconButton(onPressed: () => TtsService.instance.speak(head), icon: const Icon(Icons.volume_up, color: AppColors.beni, size: 28)),
           ]),
-          if (w.reading.isNotEmpty) Text(w.reading, style: const TextStyle(fontSize: 13, color: AppColors.muted)),
+          if (w.reading.isNotEmpty) m.Text(w.reading, style: const TextStyle(fontSize: 13, color: AppColors.muted)),
           const SizedBox(height: 10),
           Text(UiLang.trWord(w.ko, w.word), style: const TextStyle(fontSize: 17, fontWeight: FontWeight.w700, color: AppColors.sumiLight, height: 1.4)),
           const SizedBox(height: 12),

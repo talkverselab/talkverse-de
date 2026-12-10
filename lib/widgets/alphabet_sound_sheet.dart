@@ -107,7 +107,7 @@ class _AlphabetSoundSheetState extends State<AlphabetSoundSheet> {
                           style: const TextStyle(fontSize: 16, fontWeight: FontWeight.w700, color: AppColors.sumi)),
                       if (u.name != null) ...[
                         const SizedBox(height: 2),
-                        Text(trf('글자 이름: {0} ({1})', [u.name, u.nameKo]),
+                        Text(UiLang.code == 'ko' ? trf('글자 이름: {0} ({1})', [u.name, u.nameKo]) : trf('글자 이름: {0}', [u.name]),
                             style: const TextStyle(fontSize: 12, color: AppColors.sumiLight)),
                       ],
                     ],
@@ -144,8 +144,11 @@ class _AlphabetSoundSheetState extends State<AlphabetSoundSheet> {
               if (_showPlaceImage) _picture('assets/images/ipa/places_of_articulation.png', 960 / 1200, place.marks, color: color),
             ],
             const SizedBox(height: 14),
-            _section(tr('🇰🇷 한국어와 비교'), Text(trf('비슷한 소리: {0}\n\n{1}', [u.korSim, tr(u.korDiff)]), style: _body), color),
-            const SizedBox(height: 14),
+            // 한국어와 비교(한글 소리 예시)는 한국어 화면에서만 — 한글 독음이 같은 글자의 낱말 뜻으로 옮겨지지 않게(NOTICES 12-08 22:50 ②, ms 알림)
+            if (UiLang.code == 'ko') ...[
+              _section(tr('🇰🇷 한국어와 비교'), Text(trf('비슷한 소리: {0}\n\n{1}', [u.korSim, tr(u.korDiff)]), style: _body), color),
+              const SizedBox(height: 14),
+            ],
             _section(
               tr('🔊 예시 단어'),
               Column(children: [for (final e in u.ex) _exampleRow(e, color)]),
@@ -174,7 +177,7 @@ class _AlphabetSoundSheetState extends State<AlphabetSoundSheet> {
                 crossAxisAlignment: WrapCrossAlignment.center,
                 children: [
                   Text(e.word, style: const TextStyle(fontSize: 16, fontWeight: FontWeight.w800, color: AppColors.sumi)),
-                  Text(e.reading, style: TextStyle(fontSize: 13, color: color, fontWeight: FontWeight.w700)),
+                  m.Text(e.reading, style: TextStyle(fontSize: 13, color: color, fontWeight: FontWeight.w700)),
                   Text(e.ko, style: const TextStyle(fontSize: 13, color: AppColors.sumiLight)),
                 ],
               ),

@@ -54,6 +54,10 @@ def main():
         s, c, empty, han, ph, extra = {}, {}, 0, 0, 0, 0
         for p in sorted(d.glob('*.json')):
             for ko, tr in json.loads(p.read_text(encoding='utf-8')).items():
+                if p.name == 'line_extra.json':
+                    # 대사 번역 줄인데 한글 독음과 글자가 같아 원본 뽑기에서 빠진 것(「브레첼.」「오케이.」) — 독음은 앱이 옮기지 않으므로(m.Text) 문장 표에 싣는다(12-10)
+                    if tr and not HAN.search(PH.sub('', tr)): s[ko] = tr
+                    continue
                 if p.name == 'word_homonym.json':
                     # 한국어 뜻은 같은데 낱말이 다른 것(차 = Wagen·Tee) — 열쇠 「낱말<탭>한국어 뜻」으로 따로 싣는다(UiLang.trWord 가 낱말을 주면 먼저 찾음, 12-09)
                     if tr and not HAN.search(tr): c[ko] = tr

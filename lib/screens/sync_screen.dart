@@ -18,6 +18,8 @@ class SyncScreen extends StatefulWidget {
 
 class _SyncScreenState extends State<SyncScreen> {
   bool _left = false;
+  /// 한 번 지나갔으면 다시 보이지 않는다 — 화면 언어를 바꾸면 앱 뿌리가 새로 그려져 내려받기 화면이 다시 나오던 것(NOTICES 12-10 00:55, id 1b633d7 방식)
+  static bool passed = false;
 
   @override
   void initState() {
@@ -29,6 +31,7 @@ class _SyncScreenState extends State<SyncScreen> {
 
   void _go() {
     _left = true;
+    passed = true;
     Navigator.of(context).pushReplacement(PageRouteBuilder(
       pageBuilder: (_, _, _) => widget.next,
       transitionsBuilder: (_, a, _, child) => FadeTransition(opacity: a, child: child),
@@ -38,6 +41,7 @@ class _SyncScreenState extends State<SyncScreen> {
 
   @override
   Widget build(BuildContext context) {
+    if (passed) return widget.next;
     final (n, mb) = ContentSync.instance.estimate;
     return Scaffold(
       backgroundColor: AppColors.washi,
