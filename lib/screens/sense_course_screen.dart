@@ -163,6 +163,7 @@ class _SenseCourseScreenState extends State<SenseCourseScreen> {
                     child: FittedBox(fit: BoxFit.scaleDown, alignment: Alignment.centerLeft, child: Text(isRef(ls) ? tr('참고') : trf('{0}회', [n]), maxLines: 1,
                         style: const TextStyle(fontSize: 13, fontWeight: FontWeight.w800, color: AppColors.ai))),
                   ),
+                  const SizedBox(width: 8), // 「Lesson 1」과 제목이 붙어 보이던 것(영어 화면 확인 12-10)
                   Expanded(
                     child: Text(ls['title'] as String,
                         style: const TextStyle(fontSize: 15, fontWeight: FontWeight.w700, color: AppColors.sumi)),

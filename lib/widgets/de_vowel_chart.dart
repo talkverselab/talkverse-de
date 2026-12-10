@@ -35,7 +35,7 @@ class DeVowelChart extends StatelessWidget {
           spacing: 12,
           children: [
             _legendDot(AppColors.beni, tr('독일어')),
-            _legendDot(AppColors.ai, tr('한국어')),
+            if (data.ko.isNotEmpty) _legendDot(AppColors.ai, tr('한국어')),
           ],
         ),
         const SizedBox(height: 4),

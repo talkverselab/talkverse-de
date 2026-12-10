@@ -101,8 +101,11 @@ class _AlphabetSoundSheetState extends State<AlphabetSoundSheet> {
                   child: Column(
                     crossAxisAlignment: CrossAxisAlignment.start,
                     children: [
-                      m.Text(u.ko, style: TextStyle(fontSize: 20, fontWeight: FontWeight.w800, color: color)),
-                      const SizedBox(height: 4),
+                      // 한글 독음은 한국어 화면에서만(영어 화면 확인 12-10)
+                      if (UiLang.code == 'ko') ...[
+                        m.Text(u.ko, style: TextStyle(fontSize: 20, fontWeight: FontWeight.w800, color: color)),
+                        const SizedBox(height: 4),
+                      ],
                       Text('IPA [${u.ipa}]',
                           style: const TextStyle(fontSize: 16, fontWeight: FontWeight.w700, color: AppColors.sumi)),
                       if (u.name != null) ...[
@@ -126,7 +129,10 @@ class _AlphabetSoundSheetState extends State<AlphabetSoundSheet> {
             _section(tr('👄 소리 내는 법'), Text(u.how, style: _body), color),
             if (u.vowel != null) ...[
               const SizedBox(height: 14),
-              _section(tr('📍 모음 위치 — 독일어 vs 한국어'), DeVowelChart(data: u.vowel!), color),
+              // 한국어 모음 점(한글 이름표)은 한국어 화면에서만 — 다른 화면 언어에서는 독일어 모음 위치만(영어 화면 확인 12-10)
+              UiLang.code == 'ko'
+                  ? _section(tr('📍 모음 위치 — 독일어 vs 한국어'), DeVowelChart(data: u.vowel!), color)
+                  : _section(tr('📍 모음 위치'), DeVowelChart(data: DeVowelChartData(de: u.vowel!.de, ko: const [], note: u.vowel!.note, glide: u.vowel!.glide)), color),
               _toggle(tr('IPA 모음 사각도 그림 보기'), _showVowelImage,
                   () => setState(() => _showVowelImage = !_showVowelImage), color),
               if (_showVowelImage) _picture('assets/images/ipa/ipa_vowel_chart.png', 960 / 778, const []),

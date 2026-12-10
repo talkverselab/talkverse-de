@@ -2,6 +2,7 @@
 """화면 찍기 한 차례를 한 명령으로 — 줄 서기 → 찍기 → 시뮬레이터 끄기 → 차례 넘기기(NOTICES 12-09 22:50).
 
   python3 tools/shots_round.py            # ~/talkverse/READY/shots/de_raw 에 PNG
+  python3 tools/shots_round.py --en       # 영어 네 곳 확인 컷 → READY/shots/de/en_check
 
 차례를 받은 뒤 25분이 넘으면 찍기를 멈추고 시뮬레이터를 끈 뒤 차례를 넘긴다(끄기 → 꺼짐 확인 → done 순서, NOTICES 12-08 21:00).
 """
@@ -11,9 +12,9 @@ from pathlib import Path
 UDID = 'F31F852B-262C-4F8C-9AF6-801243D48582'
 ROOT = Path(__file__).resolve().parents[1]
 SHOTS = Path.home() / 'talkverse/READY/shots'
-OUT = SHOTS / 'de_raw'
+OUT = SHOTS / ('de/en_check' if '--en' in sys.argv else 'de_raw')
 LIMIT = 25 * 60
-TESTS = ['integration_test/first_run_shots_test.dart', 'integration_test/review_shots_test.dart']
+TESTS = ['integration_test/en_check_shots_test.dart'] if '--en' in sys.argv else ['integration_test/first_run_shots_test.dart', 'integration_test/review_shots_test.dart']
 
 
 def run(cmd, **kw):

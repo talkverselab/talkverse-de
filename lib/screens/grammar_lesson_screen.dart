@@ -124,7 +124,7 @@ class _GrammarHubScreenState extends State<GrammarHubScreen> {
                           title: Text(l.title,
                               style: const TextStyle(fontWeight: FontWeight.w800)),
                           subtitle: Text(
-                              '${l.subtitle.isEmpty ? '' : '${tr(l.subtitle)}\n'}${trf('패턴 {0} · 예문 {1}', [l.patterns.length, l.exampleCount])}',
+                              '${l.subtitle.isEmpty ? '' : '${tr(l.subtitle)}\n'}${_countLine(l)}',
                               style: const TextStyle(fontSize: 12, height: 1.4)),
                           trailing: IconButton(
                             tooltip: tr('테스트'),
@@ -272,3 +272,6 @@ class _PatternCard extends StatelessWidget {
     );
   }
 }
+
+/// 「패턴 N · 예문 N」 — 보간 안에 두면 문구 뽑기에 안 걸려 번역되지 않던 것(영어 화면 확인 12-10)
+String _countLine(GrammarLesson l) => trf('패턴 {0} · 예문 {1}', [l.patterns.length, l.exampleCount]);
