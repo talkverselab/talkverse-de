@@ -1,0 +1,164 @@
+{
+ "ep": "l3_n07",
+ "cast": {
+  "B": "mia"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "sad",
+     "Mia, schlechte Nachricht: Ich war vorhin beim Supermarkt, und der hat zu."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "amused",
+     "Na logisch, heute ist Sonntag."
+    ],
+    [
+     "amused",
+     "Da hat alles zu."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "flustered",
+     "Das vergesse ich jedes Mal!"
+    ],
+    [
+     "flustered",
+     "Und mein Kühlschrank ist total leer."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "gentle",
+     "Mach dir keine Sorgen."
+    ],
+    [
+     "gentle",
+     "Lass mich mal sehen, was noch da ist."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "sad",
+     "Drei Eier, eine Zwiebel, ein bisschen Käse und altes Brot."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "excited",
+     "Das ist doch eine Menge!"
+    ],
+    [
+     "excited",
+     "Hast du auch Butter und Milch?"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "neutral",
+     "Butter ja, und einen Schuss Milch für den Kaffee."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "cheerful",
+     "Perfekt, mehr ist gar nicht nötig."
+    ],
+    [
+     "cheerful",
+     "Ich erledige das."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "surprised",
+     "Was wird das denn?"
+    ],
+    [
+     "surprised",
+     "Du schneidest ja das alte Brot."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "teasing",
+     "Warte ab. Das kommt alles zusammen in die Pfanne."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "excited",
+     "Das riecht richtig gut."
+    ],
+    [
+     "excited",
+     "Die Spannung steigt!"
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "cheerful",
+     "So, fertig. Probier mal, aber Vorsicht, heiß!"
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "surprised",
+     "Wow! Das ist ehrlich das beste Essen seit Wochen."
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "teasing",
+     "Siehst du? Und das an einem Sonntag ohne Einkaufen."
+    ]
+   ]
+  },
+  "15": {
+   "segs": [
+    [
+     "teasing",
+     "Ab jetzt lasse ich meinen Kühlschrank immer leer, wenn du kommst."
+    ]
+   ]
+  },
+  "16": {
+   "segs": [
+    [
+     "tsukkomi",
+     "Nichts da! Nächsten Samstag gehen wir zusammen einkaufen, das klären wir gleich."
+    ]
+   ]
+  }
+ }
+}

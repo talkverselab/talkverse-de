@@ -1,0 +1,140 @@
+{
+ "ep": "l3_n31",
+ "cast": {
+  "B": "woman_y"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "polite",
+     "So, nehmen Sie Platz."
+    ],
+    [
+     "polite",
+     "Darf ich Ihnen einen Kaffee anbieten?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "polite",
+     "Nein danke. Ich hätte gern nur die Spitzen geschnitten, bitte."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "neutral",
+     "Verstehe. Also nur ein bisschen?"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "worried",
+     "Genau, nur ein bisschen."
+    ],
+    [
+     "worried",
+     "Meine Haare sind ziemlich dick, deshalb bitte vorsichtig."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "cheerful",
+     "Keine Sorge, ich übernehme die volle Verantwortung."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "gentle",
+     "Gut. Dann mache ich kurz die Augen zu."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "cheerful",
+     "So, fertig! Schauen Sie mal in den Spiegel."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "surprised",
+     "Oh. Das ist aber mehr als ein bisschen."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "surprised",
+     "Wirklich? Das waren doch nur fünf Zentimeter."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "tsukkomi",
+     "Fünf? Ich dachte an einen, höchstens."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "flustered",
+     "Oh je. Für mich sind fünf Zentimeter ein bisschen."
+    ],
+    [
+     "flustered",
+     "Das tut mir leid."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "gentle",
+     "Na ja. Immerhin sieht es schick aus."
+    ],
+    [
+     "gentle",
+     "Und es wächst ja wieder."
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "worried",
+     "Es steht Ihnen wirklich."
+    ],
+    [
+     "worried",
+     "Sind Sie trotzdem zufrieden?"
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "teasing",
+     "Doch, schon. Aber nächstes Mal zeige ich es Ihnen mit den Fingern."
+    ]
+   ]
+  }
+ }
+}

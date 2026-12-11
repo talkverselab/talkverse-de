@@ -1,0 +1,144 @@
+{
+ "ep": "l2_n30",
+ "cast": {
+  "B": "mia"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "teasing",
+     "Fünf Uhr morgens."
+    ],
+    [
+     "teasing",
+     "Für dich steh ich sogar so früh auf."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "gentle",
+     "Danke, dass du mich zum Bahnhof bringst."
+    ],
+    [
+     "gentle",
+     "Meine Füße schlafen noch."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "sad",
+     "Musst du wirklich drei Tage weg? Ohne mich?"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "gentle",
+     "Ich besuche nur meine Tante."
+    ],
+    [
+     "gentle",
+     "Ich bin schnell wieder da."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "sad",
+     "Drei Tage sind lang."
+    ],
+    [
+     "sad",
+     "Wer tanzt dann mit mir in der Küche?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "sad",
+     "Mach es mir nicht so schwer."
+    ],
+    [
+     "sad",
+     "Du brichst mir das Herz."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "teasing",
+     "Der Automat da funktioniert übrigens wieder."
+    ],
+    [
+     "teasing",
+     "Ich hab ihn gerade getestet."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "surprised",
+     "Warum testest du den Automaten?"
+    ],
+    [
+     "surprised",
+     "Ich hab doch schon ein Ticket."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "teasing",
+     "Du schon. Aber was verstecke ich wohl hinter meinem Rücken?"
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "excited",
+     "Echt? Ein zweites Ticket?"
+    ],
+    [
+     "excited",
+     "Du kommst mit?"
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "cheerful",
+     "Ich hab frei bekommen."
+    ],
+    [
+     "cheerful",
+     "Deine Tante mag doch Musik, oder?"
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "excited",
+     "Sie wird dich lieben."
+    ],
+    [
+     "excited",
+     "Komm, unser Zug fährt gleich!"
+    ]
+   ]
+  }
+ }
+}

@@ -1,0 +1,108 @@
+{
+ "ep": "l2_n27",
+ "cast": {
+  "B": "lena"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "teasing",
+     "Kurze Frage, ich will nicht stören."
+    ],
+    [
+     "teasing",
+     "Seid ihr zwei jetzt zusammen?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "flustered",
+     "Wer, wir? Wie kommst du denn darauf?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "amused",
+     "Ihr scheint nur noch zu zweit unterwegs zu sein."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "amused",
+     "Wir hatten letzte Woche sogar Streit."
+    ],
+    [
+     "amused",
+     "Wegen einer Pizza."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "teasing",
+     "Streit wegen Pizza?"
+    ],
+    [
+     "teasing",
+     "Das klingt schon sehr nach Paar."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "shy",
+     "Warte kurz. Ich schick dir was."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "surprised",
+     "Ein Foto? Zwei Hände und ein Brief mit Herz. Moment!"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "teasing",
+     "Erkennst du die zweite Person?"
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "excited",
+     "Den Ring kenn ich!"
+    ],
+    [
+     "excited",
+     "Also hatte ich recht. Seit wann?"
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "shy",
+     "Seit gestern."
+    ],
+    [
+     "shy",
+     "Hoffentlich bist du nicht sauer, weil ich nichts gesagt hab."
+    ]
+   ]
+  }
+ }
+}

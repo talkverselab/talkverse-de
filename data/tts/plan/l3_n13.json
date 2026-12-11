@@ -1,0 +1,136 @@
+{
+ "ep": "l3_n13",
+ "cast": {
+  "B": "mia"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "cheerful",
+     "Hey {name}, bist du bereit?"
+    ],
+    [
+     "cheerful",
+     "Gleich nimmst du deine erste Bestellung auf."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "worried",
+     "Ich bin wahnsinnig nervös."
+    ],
+    [
+     "worried",
+     "Was, wenn ich alles falsch verstehe?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "gentle",
+     "Solange du lächelst, ist alles gut."
+    ],
+    [
+     "gentle",
+     "Manche Gäste merken das gar nicht."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "worried",
+     "Und wenn jemand ganz schnell spricht?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "gentle",
+     "Dann fragst du einfach nach."
+    ],
+    [
+     "gentle",
+     "Ich bleibe in deiner Nähe."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "flustered",
+     "Okay. Oh Himmel, da setzt sich schon jemand an Tisch sieben!"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "teasing",
+     "Schau doch mal genau hin."
+    ],
+    [
+     "teasing",
+     "Den kennst du."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "surprised",
+     "Das ist ja Jonas!"
+    ],
+    [
+     "surprised",
+     "Hast du ihm etwa Bescheid gesagt?"
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "amused",
+     "Vielleicht."
+    ],
+    [
+     "amused",
+     "Er wollte unbedingt dein erster Gast sein."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "shy",
+     "Wie süß. Und ich weiß sogar schon, was er nimmt."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "teasing",
+     "Na, was denn?"
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "cheerful",
+     "Eine Brezel und ein Glas Apfelschorle, wie immer."
+    ],
+    [
+     "cheerful",
+     "Ich geh dann mal!"
+    ]
+   ]
+  }
+ }
+}

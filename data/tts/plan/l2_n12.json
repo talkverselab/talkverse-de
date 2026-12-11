@@ -1,0 +1,132 @@
+{
+ "ep": "l2_n12",
+ "cast": {
+  "B": "mia"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "cheerful",
+     "Da bist du ja!"
+    ],
+    [
+     "cheerful",
+     "Komm rein, das ist unser Proberaum."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "excited",
+     "Wow, euer Raum ist ja riesig."
+    ],
+    [
+     "excited",
+     "Wo soll ich sitzen?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "gentle",
+     "Am besten dort am Fenster."
+    ],
+    [
+     "gentle",
+     "Da ist es ein wenig leiser."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "neutral",
+     "Alles klar. Sind die anderen aus der Band noch nicht da?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "cheerful",
+     "Die kommen später."
+    ],
+    [
+     "cheerful",
+     "Ich soll dich von ihnen grüßen."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "surprised",
+     "Danke. Sag mal, warum zittern deine Hände so?"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "flustered",
+     "Tun sie nicht!"
+    ],
+    [
+     "flustered",
+     "Okay, doch. Ich hab kaum geschlafen."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "surprised",
+     "Du? Du spielst doch jede Woche vor hundert Leuten!"
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "shy",
+     "Hundert Leute sind mir egal."
+    ],
+    [
+     "shy",
+     "Vor dir bin ich eher nervös."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "gentle",
+     "Ach, Schatz. Ich finde dich immer toll."
+    ],
+    [
+     "gentle",
+     "Auch mit Fehlern."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "cheerful",
+     "Gut. Dann entscheide du: schnell oder langsam?"
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "excited",
+     "Schnell! Zeig mir, was du kannst."
+    ]
+   ]
+  }
+ }
+}

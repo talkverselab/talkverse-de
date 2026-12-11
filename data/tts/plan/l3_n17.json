@@ -1,0 +1,140 @@
+{
+ "ep": "l3_n17",
+ "cast": {
+  "B": "man_o"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "polite",
+     "Kommen Sie rein."
+    ],
+    [
+     "polite",
+     "Das ist das Zimmer, von dem ich am Telefon erzählt habe."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "stiff",
+     "Danke. Oh, es ist ziemlich klein."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "cheerful",
+     "Klein, aber fein."
+    ],
+    [
+     "cheerful",
+     "Hier können Sie das Bett hinstellen und dort den Schreibtisch."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "worried",
+     "Und dann kann ich mich kaum noch bewegen, oder?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "amused",
+     "Na ja, zum Tanzen reicht es nicht."
+    ],
+    [
+     "amused",
+     "Bad und Küche teilen Sie mit zwei anderen."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "neutral",
+     "Verstehe. Und wie viel kostet das Zimmer im Monat?"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "neutral",
+     "Vierhundertfünfzig Euro, warm."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "worried",
+     "Hm. Ehrlich gesagt weiß ich nicht, ob es das wert ist."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "gentle",
+     "Probieren Sie mal etwas: Machen Sie bitte das Fenster auf."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "surprised",
+     "Wozu denn? Oh, man sieht ja den ganzen Fluss!"
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "gentle",
+     "Und abends geht die Sonne genau dort hinter der Brücke unter."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "excited",
+     "Das ist ja unglaublich."
+    ],
+    [
+     "excited",
+     "Mir bleibt der Mund offen stehen."
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "amused",
+     "Das sagen alle."
+    ],
+    [
+     "amused",
+     "Die meisten vergessen dann, wie klein das Zimmer ist."
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "cheerful",
+     "Ich auch. Wann könnte ich einziehen?"
+    ]
+   ]
+  }
+ }
+}

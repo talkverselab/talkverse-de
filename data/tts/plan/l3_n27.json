@@ -1,0 +1,164 @@
+{
+ "ep": "l3_n27",
+ "cast": {
+  "B": "woman_o"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "polite",
+     "Guten Abend!"
+    ],
+    [
+     "polite",
+     "Ich habe gehört, Sie haben mein Paket angenommen."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "cheerful",
+     "Guten Abend, Frau Becker."
+    ],
+    [
+     "cheerful",
+     "Ja, einen Moment, es steht hier im Flur."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "annoyed",
+     "Das ist wirklich nett."
+    ],
+    [
+     "annoyed",
+     "Der Bote wartet ja nie, das macht mich jedes Mal wütend."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "amused",
+     "Das kenne ich."
+    ],
+    [
+     "amused",
+     "Vorsicht, es ist schwer wie ein Koffer."
+    ],
+    [
+     "amused",
+     "Was ist denn da drin?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "shy",
+     "Eine Maschine, mit der man Nudeln machen kann."
+    ],
+    [
+     "shy",
+     "Das war ein alter Wunsch von mir."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "gentle",
+     "Wie schön! Soll ich Ihnen das Paket nach oben tragen?"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "surprised",
+     "Das würden Sie tun?"
+    ],
+    [
+     "surprised",
+     "Dann habe ich aber auch etwas für Sie."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "flustered",
+     "Für mich? Das wäre doch nicht nötig gewesen."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "cheerful",
+     "Doch, doch. Ein Stück Apfelkuchen, heute Nachmittag gebacken."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "excited",
+     "Der riecht ja wunderbar."
+    ],
+    [
+     "excited",
+     "Verraten Sie mir das Rezept?"
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "teasing",
+     "Nein, das bleibt mein Geheimnis."
+    ],
+    [
+     "teasing",
+     "Aber ich habe eine bessere Idee."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "amused",
+     "Ach ja? Was meinen Sie?"
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "gentle",
+     "Kommen Sie am Sonntag zum Essen."
+    ],
+    [
+     "gentle",
+     "Dann probieren wir die neue Maschine zusammen aus."
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "cheerful",
+     "Sehr gern, das ist mir eine Ehre!"
+    ],
+    [
+     "cheerful",
+     "Ich bringe dann den Nachtisch mit."
+    ]
+   ]
+  }
+ }
+}

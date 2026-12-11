@@ -1,0 +1,88 @@
+{
+ "ep": "l1_n05",
+ "cast": {
+  "B": "lena"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "cheerful",
+     "Schönes Rad! Ist das neu?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "amused",
+     "Nee, es ist von meiner Mutter."
+    ],
+    [
+     "amused",
+     "Richtig alt!"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "neutral",
+     "Sieht aber super aus."
+    ],
+    [
+     "neutral",
+     "Fährst du viel?"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "neutral",
+     "Jeden Tag. Ohne Rad komme ich hier nicht weg."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "shy",
+     "Ich habe erst seit gestern ein Rad."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "cheerful",
+     "Dann fahr morgen mit mir!"
+    ],
+    [
+     "cheerful",
+     "Ab zehn hab ich Zeit."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "amused",
+     "Gern! Aber sprich bitte langsam, ich fahre auch langsam."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "teasing",
+     "Kein Problem."
+    ],
+    [
+     "teasing",
+     "Sei aber pünktlich!"
+    ]
+   ]
+  }
+ }
+}

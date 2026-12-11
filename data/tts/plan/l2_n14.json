@@ -1,0 +1,128 @@
+{
+ "ep": "l2_n14",
+ "cast": {
+  "B": "jonas"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "gentle",
+     "Komm rein. Du bist heute mein Gast, also setz dich."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "worried",
+     "Danke! Hier riecht es aber komisch."
+    ],
+    [
+     "worried",
+     "Ist das normal?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "flustered",
+     "Nein. Ich hab zu früh angefangen und dann den Ofen vergessen."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "amused",
+     "Oh nein. Zeig mal."
+    ],
+    [
+     "amused",
+     "Was sollte das werden?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "sad",
+     "Ein Auflauf."
+    ],
+    [
+     "sad",
+     "Jetzt ist es eher Kohle."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "teasing",
+     "Ich bin ehrlich: Das können wir nicht mehr essen."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "sad",
+     "Ich weiß. Ich hab Mist gebaut."
+    ],
+    [
+     "sad",
+     "Der Abend ist kaputt."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "cheerful",
+     "Gar nicht! Außerdem hab ich gerade etwas Neues erfahren."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "stiff",
+     "Was denn? Dass ich nicht kochen kann?"
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "gentle",
+     "Dass du für mich drei Stunden in der Küche stehst."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "shy",
+     "Hm. Dann bin ich froh, dass du da bist."
+    ],
+    [
+     "shy",
+     "Brezeln hab ich noch."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "cheerful",
+     "Perfekt. Brezeln, und danach bestellen wir Pizza."
+    ],
+    [
+     "cheerful",
+     "Bester Abend."
+    ]
+   ]
+  }
+ }
+}

@@ -1,0 +1,112 @@
+{
+ "ep": "l2_n01",
+ "cast": {
+  "B": "mia"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "teasing",
+     "Sag mal, du warst heute drei Stunden bei uns im Café."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "flustered",
+     "Echt, so lange?"
+    ],
+    [
+     "flustered",
+     "Ich hab nur einen Kaffee für drei Euro bestellt."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "amused",
+     "Eben! Und du hast alle fünf Minuten zur Theke geschaut."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "shy",
+     "Na ja, zu Hause sitze ich halt nicht gern alleine."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "teasing",
+     "Seit einem Monat kommst du jeden Tag."
+    ],
+    [
+     "teasing",
+     "Ist das der einzige Grund?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "worried",
+     "Ist das schlimm?"
+    ],
+    [
+     "worried",
+     "Soll ich lieber woanders hingehen?"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "amused",
+     "Quatsch! Mein Chef schreit nur, wenn jemand nichts bestellt."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "shy",
+     "Okay, ehrlich: Der Kaffee ist mir egal."
+    ],
+    [
+     "shy",
+     "Ich komme wegen dir."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "shy",
+     "Das hab ich gehofft."
+    ],
+    [
+     "shy",
+     "Dein Blick lässt mich nämlich auch nicht los."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "cheerful",
+     "Dann komm ich morgen wieder."
+    ],
+    [
+     "cheerful",
+     "Aber diesmal bleib ich bis zum Schluss."
+    ]
+   ]
+  }
+ }
+}

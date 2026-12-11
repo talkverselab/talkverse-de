@@ -1,0 +1,132 @@
+{
+ "ep": "l3_n04",
+ "cast": {
+  "B": "lena"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "annoyed",
+     "Da bist du ja endlich!"
+    ],
+    [
+     "annoyed",
+     "Ich warte schon seit acht Uhr und hab dir einen Platz gesichert."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "sad",
+     "Danke, du bist echt ein Traum."
+    ],
+    [
+     "sad",
+     "Ich habe fast gar nicht geschlafen."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "neutral",
+     "Geh ans Fenster, da ist das Licht besser."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "worried",
+     "Bist du bereit für morgen?"
+    ],
+    [
+     "worried",
+     "Ich hab ständig Panik, dass ich alles vergesse."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "surprised",
+     "Für morgen? Was ist denn da los?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "tsukkomi",
+     "Na, die Prüfung!"
+    ],
+    [
+     "tsukkomi",
+     "Warum sonst sitzen wir denn hier?"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "amused",
+     "{name}, die Prüfung ist erst nächste Woche."
+    ],
+    [
+     "amused",
+     "Schau mal in den Plan."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "shout",
+     "Im Ernst? Ich hab die komplette Nacht gelernt!"
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "teasing",
+     "Tja. Dann hast du jetzt halt einen Vorsprung von einer Woche."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "tsukkomi",
+     "Und weshalb bist du dann schon seit acht Uhr da?"
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "gentle",
+     "Ich lerne immer früh."
+    ],
+    [
+     "gentle",
+     "Bleib einfach hier, wir lernen gemeinsam weiter."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "amused",
+     "Gute Entscheidung."
+    ],
+    [
+     "amused",
+     "Aber erst hole ich mir einen Kaffee, egal wie er schmeckt."
+    ]
+   ]
+  }
+ }
+}

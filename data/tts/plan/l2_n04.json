@@ -1,0 +1,112 @@
+{
+ "ep": "l2_n04",
+ "cast": {
+  "B": "lena"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "worried",
+     "Lena, bist du noch wach?"
+    ],
+    [
+     "worried",
+     "Ich glaub, ich hab ein Problem."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "annoyed",
+     "Es ist halb zwölf."
+    ],
+    [
+     "annoyed",
+     "Aber gut, was ist los?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "shy",
+     "Ich denke seit vier Tagen nur an eine Person."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "teasing",
+     "Aha. Und was sagt dein Herz?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "flustered",
+     "Es klopft irgendwie zu schnell."
+    ],
+    [
+     "flustered",
+     "Eigentlich gar nicht mein Typ!"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "teasing",
+     "Lass mich raten: Die Person sitzt im Kurs immer neben dir."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "surprised",
+     "Woher weißt du das?"
+    ],
+    [
+     "surprised",
+     "Ich hab nie darüber gesprochen!"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "amused",
+     "Du redest seit Wochen von nichts anderem."
+    ],
+    [
+     "amused",
+     "Ich wusste es längst."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "worried",
+     "Und was mach ich jetzt?"
+    ],
+    [
+     "worried",
+     "Ich muss ständig daran denken."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "tsukkomi",
+     "Hör auf zu stöhnen und schreib einfach Hallo. Jetzt."
+    ]
+   ]
+  }
+ }
+}

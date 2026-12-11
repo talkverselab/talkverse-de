@@ -1,0 +1,145 @@
+{
+ "ep": "l3_n10",
+ "cast": {
+  "B": "man_m"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "polite",
+     "Hat es Ihnen geschmeckt?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "cheerful",
+     "Ja, absolut! Ihr Koch ist ein Meister, nur die Suppe war sehr heiß."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "polite",
+     "Das freut mich."
+    ],
+    [
+     "polite",
+     "Darf es noch ein Nachtisch sein?"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "polite",
+     "Oh ja. Wir hätten gern den Apfelkuchen und dann die Rechnung."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "polite",
+     "Sehr gern. Zusammen oder getrennt?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "flustered",
+     "Äh, das müssen wir kurz besprechen … geteilt, bitte.",
+     "Äh, das müssen wir kurz besprechen, geteilt, bitte."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "cheerful",
+     "Geteilt, alles klar."
+    ],
+    [
+     "cheerful",
+     "Ich bin gleich wieder da."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "surprised",
+     "Entschuldigung, warum bringen Sie einen Kuchen mit zwei Gabeln und nur eine Rechnung?"
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "surprised",
+     "Sie haben doch geteilt gesagt."
+    ],
+    [
+     "surprised",
+     "Also teilen Sie sich den Kuchen, oder?"
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "flustered",
+     "Oh nein! Ich meinte, jeder zahlt für sich."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "amused",
+     "Ach, getrennt!"
+    ],
+    [
+     "amused",
+     "Das Wort erwischt fast jeden am Anfang."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "polite",
+     "Getrennt, genau."
+    ],
+    [
+     "polite",
+     "Würden Sie die Rechnung bitte noch einmal machen?"
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "teasing",
+     "Natürlich. Und der Kuchen bleibt, wie er ist, mit zwei Gabeln."
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "amused",
+     "Einverstanden."
+    ],
+    [
+     "amused",
+     "Der schmeckt geteilt sowieso besser."
+    ]
+   ]
+  }
+ }
+}

@@ -1,0 +1,156 @@
+{
+ "ep": "l3_n29",
+ "cast": {
+  "B": "man_m"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "polite",
+     "Guten Morgen."
+    ],
+    [
+     "polite",
+     "Fährt dieser Bus zum Stadtpark?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "neutral",
+     "Ja, da fahr ich hin."
+    ],
+    [
+     "neutral",
+     "Zeigen Sie mal Ihren Fahrschein, bitte."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "cheerful",
+     "Hier, bitte. Den habe ich gerade am Automaten gekauft."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "stiff",
+     "Hm. Das ist eine Kinderkarte."
+    ],
+    [
+     "stiff",
+     "Die gilt für Sie leider nicht."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "flustered",
+     "Was? Oh nein. Der Automat war für mich komplett unverständlich."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "amused",
+     "Das geht vielen so."
+    ],
+    [
+     "amused",
+     "Die Dinger versteht angeblich nicht mal mein Chef."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "worried",
+     "Und jetzt? Muss ich wieder aussteigen?"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "gentle",
+     "Ach was. Zahlen Sie einfach den Rest bei mir nach, dann passt das."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "shy",
+     "Vielen Dank!"
+    ],
+    [
+     "shy",
+     "Ich bin neu hier und habe mich nicht getraut zu fragen."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "cheerful",
+     "Fragen kostet nichts."
+    ],
+    [
+     "cheerful",
+     "Wo genau wollen Sie denn hin?"
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "polite",
+     "Zum Sprachkurs am Stadtpark."
+    ],
+    [
+     "polite",
+     "Muss ich vorher den Knopf drücken?"
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "gentle",
+     "Brauchen Sie nicht."
+    ],
+    [
+     "gentle",
+     "Es sind nur ein paar Haltestellen, ich rufe Sie dann."
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "surprised",
+     "Wirklich? Das ist mir noch nie passiert."
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "teasing",
+     "Setzen Sie sich ruhig hin."
+    ],
+    [
+     "teasing",
+     "Bei mir geht keiner verloren, gell?"
+    ]
+   ]
+  }
+ }
+}

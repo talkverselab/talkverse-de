@@ -1,0 +1,156 @@
+{
+ "ep": "l3_n30",
+ "cast": {
+  "B": "jonas"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "gentle",
+     "Morgen. Schön, dass du da bist."
+    ],
+    [
+     "gentle",
+     "Hier ist deine Schürze."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "tsukkomi",
+     "Morgen, Jonas."
+    ],
+    [
+     "tsukkomi",
+     "Es ist halb vier."
+    ],
+    [
+     "tsukkomi",
+     "Ich kann es selbst kaum fassen."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "cheerful",
+     "Man gewöhnt sich dran."
+    ],
+    [
+     "cheerful",
+     "Fass mal den Teig an, der ist noch warm."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "excited",
+     "Oh, der fühlt sich gut an."
+    ],
+    [
+     "excited",
+     "Und wie macht man daraus eine Brezel?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "neutral",
+     "Rollen, drehen, andrücken."
+    ],
+    [
+     "neutral",
+     "Nicht hauen, ganz sanft."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "flustered",
+     "So? Oh nein. Meine sieht furchtbar aus, wie ein Knoten."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "amused",
+     "Hm. Ja. Die ist besonders."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "sad",
+     "Wenn ich das gewusst hätte, hätt ich vorher geübt."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "gentle",
+     "Egal. Wir backen sie trotzdem mit."
+    ],
+    [
+     "gentle",
+     "Wegwerfen gibt's bei mir nicht."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "surprised",
+     "Jonas, schau mal!"
+    ],
+    [
+     "surprised",
+     "Die erste Kundin zeigt genau auf meine Brezel."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "cheerful",
+     "Sie hat gesagt, die sieht aus wie ein Herz. Verkauft."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "excited",
+     "Echt jetzt? Meine kaputte Brezel war als erste weg?"
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "teasing",
+     "Applaus für dich."
+    ],
+    [
+     "teasing",
+     "Morgen machst du zehn Stück davon."
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "tsukkomi",
+     "Morgen? Ich dachte, nach heute hab ich für immer Feierabend."
+    ]
+   ]
+  }
+ }
+}

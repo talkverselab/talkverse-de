@@ -1,0 +1,84 @@
+{
+ "ep": "l1_n21",
+ "cast": {
+  "B": "jonas"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "worried",
+     "Mein Vater hat bald Geburtstag."
+    ],
+    [
+     "worried",
+     "Mir fällt nichts ein."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "neutral",
+     "Was mag er?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "sad",
+     "Seine Familie."
+    ],
+    [
+     "sad",
+     "Aber wir sehen uns so selten."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "gentle",
+     "Dann schenk ihm Zeit."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "flustered",
+     "Zeit? Nach der Arbeit bin ich immer tot."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "gentle",
+     "Eine Stunde am Sonntag."
+    ],
+    [
+     "gentle",
+     "Das schaffst du."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "cheerful",
+     "Stimmt. Ein langer Anruf, nur er und ich."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "amused",
+     "Und ich hol dir danach eine Brezel."
+    ]
+   ]
+  }
+ }
+}

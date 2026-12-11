@@ -1,0 +1,120 @@
+{
+ "ep": "l2_n06",
+ "cast": {
+  "B": "mia"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "gentle",
+     "Du bist ja noch wach."
+    ],
+    [
+     "gentle",
+     "Kannst du auch nicht schlafen?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "neutral",
+     "Nein. Ich hab versucht zu lesen, aber es hilft nicht."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "sad",
+     "Mir fehlt irgendwas."
+    ],
+    [
+     "sad",
+     "Wahrscheinlich das Schlagzeug, heute war keine Probe."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "teasing",
+     "Erzähl mir halt was."
+    ],
+    [
+     "teasing",
+     "Deine Stimme macht mich müde."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "tsukkomi",
+     "Hey! Das ist kein Kompliment."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "shy",
+     "Doch. Ich mag den Klang, wenn du langsam redest."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "flustered",
+     "Okay. Jetzt bin ich ganz wach."
+    ],
+    [
+     "flustered",
+     "Leg du auf, es ist spät."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "shy",
+     "Nein, leg du auf."
+    ],
+    [
+     "shy",
+     "Ich kann das nicht."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "gentle",
+     "Ich auch nicht."
+    ],
+    [
+     "gentle",
+     "Dann bleiben wir dran, bis einer schläft."
+    ],
+    [
+     "gentle",
+     "Versprochen?"
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "amused",
+     "Versprochen."
+    ],
+    [
+     "amused",
+     "Aber wenn ich schnarche, sagst du es keinem."
+    ]
+   ]
+  }
+ }
+}

@@ -1,0 +1,112 @@
+{
+ "ep": "l2_n19",
+ "cast": {
+  "B": "jonas"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "annoyed",
+     "Brr, meine Finger!"
+    ],
+    [
+     "annoyed",
+     "Ich hab meine Handschuhe zu Hause vergessen."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "gentle",
+     "Hier. Nimm einen von mir."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "amused",
+     "Nur einen? Und was mache ich mit der zweiten Hand?"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "shy",
+     "Die halte ich."
+    ],
+    [
+     "shy",
+     "Wenn du willst."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "flustered",
+     "Jonas! Das ist verrückt."
+    ],
+    [
+     "flustered",
+     "Aber schön warm."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "gentle",
+     "Gut. Dann ändern wir daran nichts mehr."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "cheerful",
+     "Cool. Komm, da unten gibt es heiße Schokolade."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "amused",
+     "Wer zuerst da ist, gewinnt."
+    ],
+    [
+     "amused",
+     "Der andere zahlt."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "tsukkomi",
+     "Wir halten uns doch an der Hand."
+    ],
+    [
+     "tsukkomi",
+     "Keiner kann gewinnen!"
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "gentle",
+     "Genau. Dann zahlen wir zusammen."
+    ],
+    [
+     "gentle",
+     "Schluss mit kalten Fingern."
+    ]
+   ]
+  }
+ }
+}

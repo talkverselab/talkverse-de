@@ -1,0 +1,140 @@
+{
+ "ep": "l3_n11",
+ "cast": {
+  "B": "lena"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "annoyed",
+     "So ein Mist! Der Laden hat zu, und mein Reifen ist platt."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "worried",
+     "Oh nein. Was ist denn passiert?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "annoyed",
+     "Ich hab nicht aufgepasst und bin über Glas gefahren."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "neutral",
+     "Im Fenster hängt ein Zettel: Heute geschlossen."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "worried",
+     "Na super. Und ich hab in zwanzig Minuten Dienst in der Bibliothek."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "neutral",
+     "Lass mich kurz nachdenken."
+    ],
+    [
+     "neutral",
+     "Hast du Flickzeug dabei?"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "flustered",
+     "Ja, in der Tasche."
+    ],
+    [
+     "flustered",
+     "Aber ich hab das Zeug noch nie benutzt."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "surprised",
+     "Du? Du fährst doch jeden Tag Fahrrad!"
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "shy",
+     "Sorry, sonst macht das immer mein Bruder."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "cheerful",
+     "Dann hol es mal raus."
+    ],
+    [
+     "cheerful",
+     "Ich hab das früher oft gemacht."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "surprised",
+     "Echt jetzt? Du kannst Reifen flicken?"
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "cheerful",
+     "Klar. Stell das Rad neben den Baum und halt es fest."
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "excited",
+     "Wow, das ging ja schnell."
+    ],
+    [
+     "excited",
+     "Ich bin echt beeindruckt."
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "teasing",
+     "Gern geschehen."
+    ],
+    [
+     "teasing",
+     "Dafür bringst du mir morgen einen Kaffee mit."
+    ]
+   ]
+  }
+ }
+}

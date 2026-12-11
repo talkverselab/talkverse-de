@@ -1,0 +1,84 @@
+{
+ "ep": "l1_n15",
+ "cast": {
+  "B": "lena"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "cheerful",
+     "Lena, essen wir nach dem Kurs was?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "neutral",
+     "Klar. Gegen eins in der Mensa?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "annoyed",
+     "Gestern habe ich da ewig einen Platz gesucht."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "neutral",
+     "Heute nicht."
+    ],
+    [
+     "neutral",
+     "Ich sitze schon hier."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "surprised",
+     "Jetzt schon?"
+    ],
+    [
+     "surprised",
+     "Es ist doch erst zwölf!"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "cheerful",
+     "Ich war die Erste."
+    ],
+    [
+     "cheerful",
+     "Tisch drei, unter der Uhr."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "shy",
+     "Hast du etwa auch für mich einen Platz?"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "teasing",
+     "Meine Jacke liegt drauf. Beeil dich!"
+    ]
+   ]
+  }
+ }
+}

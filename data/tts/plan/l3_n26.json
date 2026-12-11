@@ -1,0 +1,136 @@
+{
+ "ep": "l3_n26",
+ "cast": {
+  "B": "felix"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "shout",
+     "Felix! Wach auf!"
+    ],
+    [
+     "shout",
+     "Was ist das für ein schrecklicher Ton?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "flustered",
+     "Ich bin wach."
+    ],
+    [
+     "flustered",
+     "Das ist der Rauchmelder, glaub ich."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "worried",
+     "Brennt es? Sollen wir rüber zu den Nachbarn laufen?"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "stiff",
+     "Nein, nein, bleib ruhig."
+    ],
+    [
+     "stiff",
+     "Es brennt nichts, es ist nur ein bisschen Rauch."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "tsukkomi",
+     "Ein bisschen Rauch?"
+    ],
+    [
+     "tsukkomi",
+     "Wovon denn, mitten in der Nacht?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "shy",
+     "Na ja. Ich hatte Hunger und wollte mir schnell einen Toast machen."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "surprised",
+     "Was zum Teufel?"
+    ],
+    [
+     "surprised",
+     "Der ist ja komplett schwarz!"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "flustered",
+     "Ich hab mich kurz hingesetzt und bin eingeschlafen."
+    ],
+    [
+     "flustered",
+     "Das passiert mir echt selten."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "annoyed",
+     "Mach das Fenster auf, ich drück den Knopf."
+    ],
+    [
+     "annoyed",
+     "So, endlich Ruhe."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "polite",
+     "Danke. Morgen entschuldige ich mich selbstverständlich im ganzen Haus."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "teasing",
+     "Gute Idee. Und schreib bitte eine neue Regel an den Kühlschrank."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "amused",
+     "Kein Toast nach Mitternacht."
+    ],
+    [
+     "amused",
+     "Die Regel hab ich verdient."
+    ]
+   ]
+  }
+ }
+}

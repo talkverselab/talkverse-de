@@ -1,0 +1,88 @@
+{
+ "ep": "l1_n06",
+ "cast": {
+  "B": "mia"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "excited",
+     "Ich fahr gleich zur Probe und hab kein Geld dabei!"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "flustered",
+     "Zu schnell, Mia!"
+    ],
+    [
+     "flustered",
+     "Schreib das bitte noch mal langsam."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "gentle",
+     "Sorry! Ich fahre zur Probe."
+    ],
+    [
+     "gentle",
+     "Mein Geld ist zu Hause."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "neutral",
+     "Ach so! Danke."
+    ],
+    [
+     "neutral",
+     "Neue Wörter sind schwer für mich."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "gentle",
+     "Ich weiß. Das passiert mir auch jeden Tag."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "surprised",
+     "Dir? Wieso das denn?"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "shy",
+     "Ich lerne heimlich deine Sprache."
+    ],
+    [
+     "shy",
+     "Großes Geheimnis!"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "amused",
+     "Echt? Dann sind wir beide Anfänger!"
+    ]
+   ]
+  }
+ }
+}

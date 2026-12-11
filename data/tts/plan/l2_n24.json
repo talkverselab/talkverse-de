@@ -1,0 +1,128 @@
+{
+ "ep": "l2_n24",
+ "cast": {
+  "B": "jonas"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "excited",
+     "Wow. So viele Sterne hab ich noch nie gesehen."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "gentle",
+     "Meine Oma hat immer gesagt: Die hängen dort nur für uns."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "sad",
+     "Schön. Schade, dass der letzte Zug schon um elf fährt."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "gentle",
+     "Den erreichen wir schon."
+    ],
+    [
+     "gentle",
+     "Wir haben noch Zeit."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "worried",
+     "Entschuldige, ich rede zu viel, oder?"
+    ],
+    [
+     "worried",
+     "Du bist so still."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "gentle",
+     "Macht nichts."
+    ],
+    [
+     "gentle",
+     "Ich höre dir gern zu."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "teasing",
+     "Aber bei dir weiß ich nie, was du denkst."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "amused",
+     "Hier. Ein Stück Brezel."
+    ],
+    [
+     "amused",
+     "Das denke ich."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "teasing",
+     "Du teilst deine Brezel mit mir?"
+    ],
+    [
+     "teasing",
+     "Das ist ja fast Liebe."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "shy",
+     "Nicht fast."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "flustered",
+     "Oh. Jetzt weiß ich nicht mehr, was ich sagen soll."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "gentle",
+     "Dann sagen wir nichts."
+    ],
+    [
+     "gentle",
+     "Gemeinsam still sein ist auch schön."
+    ]
+   ]
+  }
+ }
+}

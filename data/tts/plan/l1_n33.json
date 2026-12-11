@@ -1,0 +1,84 @@
+{
+ "ep": "l1_n33",
+ "cast": {
+  "B": "jonas"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "teasing",
+     "Jonas, du schaust so."
+    ],
+    [
+     "teasing",
+     "Was denkst du gerade?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "flustered",
+     "Nichts. Zwischen uns sitzen zu viele Leute."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "cheerful",
+     "Deshalb schreibe ich ja."
+    ],
+    [
+     "cheerful",
+     "Los, sag schon!"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "shy",
+     "Du zuerst. Oder beide zusammen?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "shy",
+     "Okay. Eins, zwei, drei: an dich."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "shy",
+     "An dich."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "teasing",
+     "Aha! Und jetzt wirst du rot. Ich sehe es!"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "amused",
+     "Schau mir nicht in die Augen."
+    ],
+    [
+     "amused",
+     "Am Ende lache ich."
+    ]
+   ]
+  }
+ }
+}

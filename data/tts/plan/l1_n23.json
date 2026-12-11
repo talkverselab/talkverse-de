@@ -1,0 +1,92 @@
+{
+ "ep": "l1_n23",
+ "cast": {
+  "B": "lena"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "excited",
+     "Und? Wie war die Prüfung?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "gentle",
+     "Erst mal: Danke, Lena."
+    ],
+    [
+     "gentle",
+     "Ohne dich geht das nicht."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "shy",
+     "Das ist lieb."
+    ],
+    [
+     "shy",
+     "Aber jetzt sag schon!"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "teasing",
+     "Rate mal. Hoch oder niedrig?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "tsukkomi",
+     "Nee, ich rate nicht."
+    ],
+    [
+     "tsukkomi",
+     "Die Zahl, bitte!"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "excited",
+     "Neunzig Punkte!"
+    ],
+    [
+     "excited",
+     "Ich habe dort laut Ja gerufen."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "cheerful",
+     "Toll! Ich hab es gewusst."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "cheerful",
+     "Ich lade dich ein."
+    ],
+    [
+     "cheerful",
+     "Du wählst das Eis."
+    ]
+   ]
+  }
+ }
+}

@@ -1,0 +1,80 @@
+{
+ "ep": "l1_n37",
+ "cast": {
+  "B": "jonas"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "excited",
+     "Jonas! Eben hat mein Telefon geklingelt. Rate mal!"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "surprised",
+     "Der Job?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "excited",
+     "Ja! Ich hab ihn!"
+    ],
+    [
+     "excited",
+     "Die Suche ist endlich vorbei."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "gentle",
+     "Stark. Darauf habe ich gewartet."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "cheerful",
+     "Ich bekomme sogar einen eigenen Schreibtisch."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "neutral",
+     "Und was kaufst du vom ersten Gehalt?"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "gentle",
+     "Brezeln. Eine ganze Tüte, nur für dich."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "shy",
+     "Bester Plan."
+    ],
+    [
+     "shy",
+     "Ich bin stolz auf dich."
+    ]
+   ]
+  }
+ }
+}

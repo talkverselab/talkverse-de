@@ -337,3 +337,4 @@ _2026-11-03 새로 씀. 앞 판(2026-10-11 메모·Zealot 확인 필요)은 이 
 - 뜻풀이(새로 뽑음 6,191문장, 묶음 c1…c12): en·ja 끝(커밋됨), zh-Hant·es 는 돌던 에이전트가 끝나면 커밋. 나머지 16개(th id ms fil my km lo hi uz kk mn pt fr it nl vi) 안 함.
 - 이어 할 때: `python3 tools/i18n/extract_content.py`(묶음은 커밋 안 됨) → 언어마다 Sonnet 에이전트(동시 2개, `data/i18n/TRANSLATE_CONTENT_BRIEF.md`, `tools/i18n/num_content.py`) → check_content → pack_content → `tools/script_publish.py --publish` → 빌드·Zealot·TestFlight → TR_DONE.tsv.
 - 번역 중 발견한 독일어 원고 오류(안 고침, 옛 편): r4_culture_b1 「Der Brezel, der nie wegging」(die Brezel), r5_culture_b1 「den Remote」 두 곳(die Fernbedienung)·「Der Mörder hat die Trennung nicht gemacht」, r4_love_b1 한국어 뜻에 영어 「somehow」.
+- 12-11 문법 세션: 새 회화 170편 음성을 2060 VoxCPM2 로(후처리 2단계). 조연 10명 목소리 추가(voices.json cast), 진행기 vox 모드·TTS_EPS·PAUSE, pack.py TTS_POST·engine/post 기록. 작업 폴더 M6 ~/tts_work/de/run_1211(go.sh).

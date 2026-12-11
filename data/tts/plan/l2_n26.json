@@ -1,0 +1,120 @@
+{
+ "ep": "l2_n26",
+ "cast": {
+  "B": "jonas"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "annoyed",
+     "Da fährt er. Unser letzter Zug. Na super."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "gentle",
+     "Zu Fuß sind es nur vierzig Minuten. Komm."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "worried",
+     "Vierzig? Puh."
+    ],
+    [
+     "worried",
+     "Hat hier noch irgendwas offen?"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "cheerful",
+     "Der Kiosk an der Ecke."
+    ],
+    [
+     "cheerful",
+     "Da gibt es übrigens gute Brezeln."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "teasing",
+     "Natürlich weißt du das."
+    ],
+    [
+     "teasing",
+     "Kennst du jeden Ort mit Brezeln?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "gentle",
+     "Fast jeden. Hier in der Straße hab ich als Kind gewohnt."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "surprised",
+     "Wirklich? Das hast du mir nie erzählt!"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "gentle",
+     "Da oben, das Fenster."
+    ],
+    [
+     "gentle",
+     "Dort hab ich mein erstes Buch gelesen."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "gentle",
+     "Heute lerne ich dich ganz neu kennen."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "shy",
+     "Ich hab nämlich überlegt, ob ich dir das mal zeige."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "cheerful",
+     "Dann bin ich froh, dass wir den Zug verpasst haben."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "shy",
+     "Ich auch. Vielleicht beginnt hier ja etwas Neues."
+    ]
+   ]
+  }
+ }
+}

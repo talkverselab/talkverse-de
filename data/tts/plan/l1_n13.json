@@ -1,0 +1,80 @@
+{
+ "ep": "l1_n13",
+ "cast": {
+  "B": "jonas"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "cheerful",
+     "Jonas, was machst du am Wochenende?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "neutral",
+     "Nichts. Und du?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "neutral",
+     "Auch nichts."
+    ],
+    [
+     "neutral",
+     "Ich muss nicht mal arbeiten."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "sad",
+     "Mein Papa wollte kommen."
+    ],
+    [
+     "sad",
+     "Kommt aber nicht."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "amused",
+     "Dann haben wir zwei lange Tage ohne Plan."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "shy",
+     "Machen wir zusammen nichts?"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "excited",
+     "Okay! Was hältst du von Frühstück am See?"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "gentle",
+     "Gut. Ich bringe Brezeln."
+    ]
+   ]
+  }
+ }
+}

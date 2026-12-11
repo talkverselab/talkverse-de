@@ -1,0 +1,112 @@
+{
+ "ep": "l2_n08",
+ "cast": {
+  "B": "jonas"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "cheerful",
+     "Und, wie fandest du den Film?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "stiff",
+     "Gut. Glaub ich."
+    ],
+    [
+     "stiff",
+     "Am Ende haben die zwei geheiratet, oder?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "surprised",
+     "Geheiratet?"
+    ],
+    [
+     "surprised",
+     "Ich dachte, der Mann ist einfach verschwunden."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "flustered",
+     "Hm. Dann erinnere ich mich wohl nicht richtig."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "shy",
+     "Ich mich auch nicht."
+    ],
+    [
+     "shy",
+     "Ich hab eh kaum hingeschaut."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "surprised",
+     "Warum nicht?"
+    ],
+    [
+     "surprised",
+     "Du hast doch bestimmt, welchen Film wir sehen."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "shy",
+     "Du hast deinen Arm auf die Lehne gelegt. Darum."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "shy",
+     "Oh. Ich wollte eigentlich deine Hand nehmen."
+    ],
+    [
+     "shy",
+     "Ich hab mich nicht getraut."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "gentle",
+     "Dann darfst du jetzt."
+    ],
+    [
+     "gentle",
+     "Du musst nicht mal darum bitten."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "amused",
+     "Gut. Und den Film schauen wir bestimmt noch mal."
+    ]
+   ]
+  }
+ }
+}

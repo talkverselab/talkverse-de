@@ -1,0 +1,80 @@
+{
+ "ep": "l1_n04",
+ "cast": {
+  "B": "felix"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "annoyed",
+     "{name}, wer hat meine Milch genommen?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "neutral",
+     "Ich nicht. Ich war den ganzen Tag weg."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "stiff",
+     "Jeder darf nur seine Sachen nehmen."
+    ],
+    [
+     "stiff",
+     "Das ist die Regel!"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "teasing",
+     "Und dein Kakao gestern Abend?"
+    ],
+    [
+     "teasing",
+     "Zwei große Tassen?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "flustered",
+     "Oh. Stimmt. Damit war die Milch leer."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "amused",
+     "Aha! Der Dieb bist du selbst."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "shy",
+     "Erwischt. Ich kaufe neue, bleib du zu Hause."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "cheerful",
+     "Gut. Und bring mir bitte auch Kakao mit!"
+    ]
+   ]
+  }
+ }
+}

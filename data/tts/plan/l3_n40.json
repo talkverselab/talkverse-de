@@ -1,0 +1,164 @@
+{
+ "ep": "l3_n40",
+ "cast": {
+  "B": "mia"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "gentle",
+     "Noch eine Stunde, dann ist das Jahr vorbei."
+    ],
+    [
+     "gentle",
+     "Verrückt, oder?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "neutral",
+     "Total. Bei mir war dieses Jahr alles ziemlich durcheinander."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "cheerful",
+     "Bei mir auch."
+    ],
+    [
+     "cheerful",
+     "Aber sag mal, was war dein schönster Tag?"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "teasing",
+     "Hm. Da muss ich nicht lange überlegen."
+    ],
+    [
+     "teasing",
+     "Aber du zuerst."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "amused",
+     "Na gut. Der Tag, an dem wir den letzten Zug verpasst haben."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "surprised",
+     "Am Bahnhof, im Regen?"
+    ],
+    [
+     "surprised",
+     "Das wundert mich jetzt aber."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "cheerful",
+     "Wieso? Wir sind mindestens acht Kilometer zu Fuß nach Hause gelaufen."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "amused",
+     "Und haben uns die ganze Nacht unterhalten."
+    ],
+    [
+     "amused",
+     "Meine Füße tun heute noch weh."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "gentle",
+     "Meine auch. Aber ich hab selten so viel gelacht."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "shy",
+     "Ich fürchte, jetzt wird es peinlich."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "excited",
+     "Warum? Los, raus damit!"
+    ],
+    [
+     "excited",
+     "Welcher Tag war es bei dir?"
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "shy",
+     "Derselbe. Genau dieser Tag."
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "surprised",
+     "Im Ernst? Du sagst das nicht nur, weil ich es gesagt hab?"
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "gentle",
+     "Nein. Der Abend war mir mehr wert als jeder Urlaub."
+    ]
+   ]
+  },
+  "15": {
+   "segs": [
+    [
+     "flustered",
+     "Okay, jetzt werd ich rot."
+    ],
+    [
+     "flustered",
+     "Dann verpassen wir nächstes Jahr wieder einen Zug."
+    ]
+   ]
+  },
+  "16": {
+   "segs": [
+    [
+     "teasing",
+     "Gern. Aber diesmal mit besseren Schuhen."
+    ]
+   ]
+  }
+ }
+}

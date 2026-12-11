@@ -1,0 +1,164 @@
+{
+ "ep": "l3_n16",
+ "cast": {
+  "B": "jonas"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "excited",
+     "Jonas, hier! Ich hab uns zwei Plätze direkt vor dem Bildschirm besorgt."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "cheerful",
+     "Super. Zwei Meter vom Fernseher, besser geht's nicht."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "excited",
+     "Das wird spannend heute."
+    ],
+    [
+     "excited",
+     "Ich bin schon total nervös."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "worried",
+     "Ich auch. Wir brauchen heute ein Wunder."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "surprised",
+     "Wieso ein Wunder?"
+    ],
+    [
+     "surprised",
+     "Wir gewinnen das locker!"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "neutral",
+     "Na gut, wenn du meinst."
+    ],
+    [
+     "neutral",
+     "Da, es geht los!"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "shout",
+     "Tor! Jaaa, eins zu null!"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "sad",
+     "Oh nein, wieder in die falsche Richtung."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "surprised",
+     "Moment mal. Warum freust du dich nicht?"
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "tsukkomi",
+     "Warum freust du dich?"
+    ],
+    [
+     "tsukkomi",
+     "Das Tor war gegen uns."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "surprised",
+     "Gegen uns? Ich bin doch für die Roten!"
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "stiff",
+     "Und ich für die Blauen, schon seit ich klein bin."
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "tsukkomi",
+     "Das hast du mir nie verraten!"
+    ],
+    [
+     "tsukkomi",
+     "Ich finde das unglaublich."
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "shy",
+     "Entschuldige."
+    ],
+    [
+     "shy",
+     "Ich dachte, das ist bekannt."
+    ]
+   ]
+  },
+  "15": {
+   "segs": [
+    [
+     "worried",
+     "Okay, wie lösen wir das jetzt?"
+    ],
+    [
+     "worried",
+     "Ich will nicht mit dir streiten."
+    ]
+   ]
+  },
+  "16": {
+   "segs": [
+    [
+     "amused",
+     "Ganz einfach: Wer verliert, zahlt die Brezeln."
+    ]
+   ]
+  }
+ }
+}

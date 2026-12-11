@@ -1,0 +1,84 @@
+{
+ "ep": "l1_n28",
+ "cast": {
+  "B": "mia"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "flustered",
+     "Mia, ich sitze in deinem Café. Ohne Geld!"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "teasing",
+     "Schläfst du noch?"
+    ],
+    [
+     "teasing",
+     "Fast wie damals im Kino!"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "shy",
+     "Ich weiß. Kannst du bitte für mich zahlen?"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "cheerful",
+     "Schon gemacht."
+    ],
+    [
+     "cheerful",
+     "Mein Kollege weiß Bescheid."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "cheerful",
+     "Danke! Ich geb's dir bald zurück."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "teasing",
+     "Nee, das machen wir anders."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "surprised",
+     "Wie denn?"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "shy",
+     "Der nächste Kaffee geht auf dich."
+    ],
+    [
+     "shy",
+     "Mit mir zusammen!"
+    ]
+   ]
+  }
+ }
+}

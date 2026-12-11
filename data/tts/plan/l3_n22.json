@@ -1,0 +1,168 @@
+{
+ "ep": "l3_n22",
+ "cast": {
+  "B": "jonas"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "cheerful",
+     "So, da wären wir."
+    ],
+    [
+     "cheerful",
+     "Der Platz ist doch schön, oder?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "excited",
+     "Wahnsinn, und so sauber!"
+    ],
+    [
+     "excited",
+     "Aber nach der langen Fahrt bin ich echt müde."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "neutral",
+     "Erst das Zelt, dann das Essen."
+    ],
+    [
+     "neutral",
+     "Gib mir mal die Anleitung."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "neutral",
+     "Hier. Hast du so ein Zelt schon mal aufgebaut?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "stiff",
+     "Nee. Aber ich hab mich vorbereitet."
+    ],
+    [
+     "stiff",
+     "Ich hab ein Video geguckt."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "teasing",
+     "Na dann. Wohin kommt diese lange Stange?"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "flustered",
+     "Oben quer drüber."
+    ],
+    [
+     "flustered",
+     "Glaub ich jedenfalls."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "amused",
+     "Jonas, das sieht nicht aus wie ein Zelt."
+    ],
+    [
+     "amused",
+     "Das sieht aus wie ein Kleid."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "annoyed",
+     "Verdammt. Irgendwas stimmt hier nicht."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "surprised",
+     "Lass mich mal schauen."
+    ],
+    [
+     "surprised",
+     "Moment, du hältst die Anleitung ja falsch herum!"
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "shy",
+     "Oh. Deshalb war der Eingang auf dem Bild oben."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "tsukkomi",
+     "Unglaublich!"
+    ],
+    [
+     "tsukkomi",
+     "Und ich hab dir die ganze Zeit geglaubt."
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "worried",
+     "Bist du jetzt sauer?"
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "gentle",
+     "Quatsch. Wir drehen das Blatt um und fangen noch mal von vorne an."
+    ]
+   ]
+  },
+  "15": {
+   "segs": [
+    [
+     "cheerful",
+     "Jawohl. Und danach gibt's Brezeln, die hab ich im Dorf gekauft."
+    ]
+   ]
+  },
+  "16": {
+   "segs": [
+    [
+     "teasing",
+     "Na, zumindest das Essen klappt bei dir immer."
+    ]
+   ]
+  }
+ }
+}

@@ -1,0 +1,140 @@
+{
+ "ep": "l3_n06",
+ "cast": {
+  "B": "woman_m"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "cheerful",
+     "Moin! Was kann ich für Sie tun?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "sad",
+     "Moin. Ich bin seit gestern erkältet und hätte gern das stärkste Mittel."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "worried",
+     "Oh je. Haben Sie Fieber oder nur Husten und Schnupfen?"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "neutral",
+     "Kein Fieber."
+    ],
+    [
+     "neutral",
+     "Aber die Nase läuft, und der Hals tut weh."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "gentle",
+     "Dann ist es vermutlich nur eine normale Erkältung."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "worried",
+     "Und was nehme ich da am besten?"
+    ],
+    [
+     "worried",
+     "Ich muss morgen fit sein."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "gentle",
+     "Ehrlich gesagt: Tee mit Honig und heute früh ins Bett."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "surprised",
+     "Keine Tabletten?"
+    ],
+    [
+     "surprised",
+     "Das ist ja eine Überraschung."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "gentle",
+     "Die brauchen Sie nicht."
+    ],
+    [
+     "gentle",
+     "Ihr Körper schafft das allein, wenn Sie sich ausruhen."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "amused",
+     "Und ich dachte, Sie wollen mir etwas verkaufen."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "amused",
+     "Kein schlechter Gedanke, aber Schlaf ist die beste Medizin."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "teasing",
+     "Na gut. Darf ich wenigstens einen Film schauen?"
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "gentle",
+     "Einen ruhigen, ja."
+    ],
+    [
+     "gentle",
+     "Und kommen Sie wieder hierher, falls es schlimmer wird."
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "cheerful",
+     "Mache ich. Vielen Dank für den ehrlichen Rat!"
+    ]
+   ]
+  }
+ }
+}

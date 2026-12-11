@@ -1,0 +1,88 @@
+{
+ "ep": "l1_n29",
+ "cast": {
+  "B": "jonas"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "worried",
+     "Jonas, ich ziehe am Samstag um."
+    ],
+    [
+     "worried",
+     "Ich brauche Hilfe."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "neutral",
+     "Klar. Wie viel ist es?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "stiff",
+     "Ich schreibe dir gleich eine Liste."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "neutral",
+     "Okay. Passt alles in mein Auto?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "shy",
+     "Ich denke schon."
+    ],
+    [
+     "shy",
+     "Zwei Kartons und eine Katze."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "amused",
+     "Das ist alles?"
+    ],
+    [
+     "amused",
+     "Wie spannend."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "tsukkomi",
+     "Lach nicht! Sie ist noch jung und hat Angst."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "gentle",
+     "Ein Mädchen also."
+    ],
+    [
+     "gentle",
+     "Ich trage sie ganz vorsichtig."
+    ]
+   ]
+  }
+ }
+}

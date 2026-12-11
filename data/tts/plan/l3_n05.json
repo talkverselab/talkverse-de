@@ -1,0 +1,152 @@
+{
+ "ep": "l3_n05",
+ "cast": {
+  "B": "man_m"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "polite",
+     "Guten Morgen, {name}!"
+    ],
+    [
+     "polite",
+     "Sind Sie bereit für den ersten Arbeitstag?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "cheerful",
+     "Guten Morgen, Herr Wagner."
+    ],
+    [
+     "cheerful",
+     "Ja, ich freue mich, ich habe richtig Lust."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "stiff",
+     "Gut. Erstmal die Kasse: Die Schublade darf während des Kassierens nie offen stehen."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "polite",
+     "Verstanden."
+    ],
+    [
+     "polite",
+     "Und wo soll ich die alten Kassenzettel hinwerfen?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "neutral",
+     "Da in den schwarzen Eimer."
+    ],
+    [
+     "neutral",
+     "Den Kaffee für die Kollegen machen Sie bitte auch."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "polite",
+     "Mach ich. Könnten Sie mir noch die Kaffeemaschine zeigen?"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "amused",
+     "Gerne. Nur hier drücken und abwarten, die Maschine braucht leider ewig."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "polite",
+     "Kein Thema. Und wann hören wir heute auf?"
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "stiff",
+     "Um sechs Uhr."
+    ],
+    [
+     "stiff",
+     "Ach, eine Sache ist mir noch wichtig."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "worried",
+     "Oh. Habe ich bereits einen Fehler gemacht?"
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "cheerful",
+     "Ganz im Gegenteil!"
+    ],
+    [
+     "cheerful",
+     "Wir duzen uns hier alle miteinander, ich bin Thomas."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "shy",
+     "Oh, gerne! Dann ..."
+    ],
+    [
+     "shy",
+     "hättest du vielleicht auch einen Kaffee für mich, Thomas?"
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "gentle",
+     "Klar doch. Den ersten schenke ich dir sogar."
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "amused",
+     "Danke, Thomas!"
+    ],
+    [
+     "amused",
+     "Das ist noch etwas ungewohnt, aber schön."
+    ]
+   ]
+  }
+ }
+}

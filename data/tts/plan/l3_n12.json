@@ -1,0 +1,144 @@
+{
+ "ep": "l3_n12",
+ "cast": {
+  "B": "woman_m"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "stiff",
+     "Der Nächste, bitte!"
+    ],
+    [
+     "stiff",
+     "Was kann ich für Sie tun?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "polite",
+     "Guten Tag. Ich möchte mich anmelden, ich bin neu in der Stadt."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "stiff",
+     "Ausweis, Formular und die Bestätigung vom Vermieter, bitte."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "worried",
+     "Hier sind Ausweis und Formular."
+    ],
+    [
+     "worried",
+     "Welche Bestätigung meinen Sie?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "stiff",
+     "Die vom Vermieter."
+    ],
+    [
+     "stiff",
+     "Ohne die kann ich Sie tatsächlich nicht anmelden."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "sad",
+     "Oh nein. Ich habe bereits drei Wochen auf diesen Termin gewartet."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "gentle",
+     "Das ist eine blöde Situation, ich weiß."
+    ],
+    [
+     "gentle",
+     "Sie sind nicht schuld."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "worried",
+     "Mein Vermieter könnte sie mir sofort per Mail schicken."
+    ],
+    [
+     "worried",
+     "Geht das auch?"
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "stiff",
+     "Eigentlich mache ich jetzt Mittagspause."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "sad",
+     "Verstehe. Dann will ich Ihnen keinen Ärger machen."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "gentle",
+     "Ach was. Rufen Sie ihn an, ich warte so lange."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "surprised",
+     "Wirklich? Und Ihr Mittagessen?"
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "amused",
+     "Der Fisch in der Kantine läuft mir nicht weg."
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "cheerful",
+     "Vielen Dank!"
+    ],
+    [
+     "cheerful",
+     "Ich würde Ihnen am liebsten ein Mittagessen bestellen."
+    ]
+   ]
+  }
+ }
+}

@@ -1,0 +1,80 @@
+{
+ "ep": "l1_n09",
+ "cast": {
+  "B": "mia"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "excited",
+     "Wir spielen heute Abend! Kommst du?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "worried",
+     "Eigentlich muss ich lernen."
+    ],
+    [
+     "worried",
+     "Sind viele Menschen da?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "cheerful",
+     "Ja, total voll."
+    ],
+    [
+     "cheerful",
+     "Du kommst kaum durch die Tür."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "sad",
+     "Oh Gott. Dann sehe ich dich ja gar nicht."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "teasing",
+     "Doch. Jemand hat dir einen Platz reserviert."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "surprised",
+     "Wer denn?"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "cheerful",
+     "Ich! Erste Reihe, direkt vor dem Schlagzeug."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "shy",
+     "Mensch, Mia! Lach nicht, aber ich freu mich riesig."
+    ]
+   ]
+  }
+ }
+}

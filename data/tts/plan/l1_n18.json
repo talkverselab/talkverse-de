@@ -1,0 +1,80 @@
+{
+ "ep": "l1_n18",
+ "cast": {
+  "B": "felix"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "neutral",
+     "Wichtige Frage: Wer kocht heute Abend?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "amused",
+     "Ich nicht. Ich habe Angst vor unserem Herd."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "flustered",
+     "Ich auch! Ich lebe eigentlich nur von Brot."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "surprised",
+     "Was? Du kannst auch nicht kochen?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "shy",
+     "Nein. Meine Mutter sagt: Mein Sohn verbrennt sogar Wasser."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "cheerful",
+     "Dann kochen wir zusammen."
+    ],
+    [
+     "cheerful",
+     "Zu zweit schaffen wir das!"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "worried",
+     "Gut. Aber wir lassen die Tür offen."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "amused",
+     "Und das Fenster auch."
+    ],
+    [
+     "amused",
+     "Sicher ist sicher!"
+    ]
+   ]
+  }
+ }
+}

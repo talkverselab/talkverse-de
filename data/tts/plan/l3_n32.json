@@ -1,0 +1,160 @@
+{
+ "ep": "l3_n32",
+ "cast": {
+  "B": "lena"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "annoyed",
+     "Da bist du ja endlich!"
+    ],
+    [
+     "annoyed",
+     "Die Liste hängt seit zehn Minuten an der Wand."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "worried",
+     "Entschuldige, ich konnte nicht schneller."
+    ],
+    [
+     "worried",
+     "Mir schlägt das Herz bis zum Hals."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "cheerful",
+     "Komm, wir schauen zusammen."
+    ],
+    [
+     "cheerful",
+     "Ich stehe auf dem blauen Blatt, bestanden."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "excited",
+     "Glückwunsch!"
+    ],
+    [
+     "excited",
+     "Und ich? Siehst du meinen Namen irgendwo?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "stiff",
+     "Moment. Nein."
+    ],
+    [
+     "stiff",
+     "Hier steht er nicht."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "worried",
+     "Was? Lies bitte noch mal."
+    ],
+    [
+     "worried",
+     "Ganz langsam."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "sad",
+     "Hab ich. Du stehst nicht drauf, {name}."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "sad",
+     "Ausgerechnet heute."
+    ],
+    [
+     "sad",
+     "Ich hab doch den ganzen Monat gelernt."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "surprised",
+     "Warte mal. Da hängt noch ein zweites Blatt dahinter."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "excited",
+     "Ein zweites Blatt?"
+    ],
+    [
+     "excited",
+     "Sag schon, was steht da?"
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "surprised",
+     "Da bist du! Bestanden, und sogar mit einer besseren Note als ich."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "excited",
+     "Echt? Ich dachte schon, ich überlebe diesen Nachmittag nicht."
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "shy",
+     "Tschuldigung für den Schreck."
+    ],
+    [
+     "shy",
+     "Ich hätte gleich umblättern sollen."
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "cheerful",
+     "Entschuldigung angenommen."
+    ],
+    [
+     "cheerful",
+     "Komm, das feiern wir, ich lade dich ein."
+    ]
+   ]
+  }
+ }
+}

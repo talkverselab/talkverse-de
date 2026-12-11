@@ -1,0 +1,164 @@
+{
+ "ep": "l3_n09",
+ "cast": {
+  "B": "jonas"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "excited",
+     "Jonas, schau mal, die alte Lampe da!"
+    ],
+    [
+     "excited",
+     "Die wäre perfekt für mein neues Zimmer."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "amused",
+     "Du bist ja richtig interessiert."
+    ],
+    [
+     "amused",
+     "Was kostet sie denn?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "worried",
+     "Zwanzig Euro steht da."
+    ],
+    [
+     "worried",
+     "Das ist allerdings ein bisschen viel."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "gentle",
+     "Dann geh ran und handel."
+    ],
+    [
+     "gentle",
+     "Das gehört hier dazu."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "shy",
+     "Ich trau mich nicht."
+    ],
+    [
+     "shy",
+     "Der Verkäufer sieht so streng aus."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "amused",
+     "Der ist ganz lieb."
+    ],
+    [
+     "amused",
+     "Sag einfach zwölf."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "worried",
+     "Zwölf? Und wenn er böse wird?"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "neutral",
+     "Wird er nicht."
+    ],
+    [
+     "neutral",
+     "Wir müssten nur kurz warten, bis er Zeit hat."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "surprised",
+     "Woher weißt du das alles?"
+    ],
+    [
+     "surprised",
+     "Bist du so oft hier?"
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "amused",
+     "Jeden Monat."
+    ],
+    [
+     "amused",
+     "Das ist mein Onkel Karl."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "tsukkomi",
+     "Dein Onkel? Das hättest du längst sagen können!"
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "teasing",
+     "Wollte ich ja."
+    ],
+    [
+     "teasing",
+     "Aber dein Gesicht war einfach zu schön."
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "teasing",
+     "Na warte. Dann bekomme ich die Lampe für zehn, und du zahlst das Essen."
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "cheerful",
+     "Einverstanden."
+    ],
+    [
+     "cheerful",
+     "Der Rest reicht dann noch für Brezeln."
+    ]
+   ]
+  }
+ }
+}

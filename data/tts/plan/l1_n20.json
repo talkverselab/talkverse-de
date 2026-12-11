@@ -1,0 +1,92 @@
+{
+ "ep": "l1_n20",
+ "cast": {
+  "B": "mia"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "worried",
+     "Na, wie geht's dir?"
+    ],
+    [
+     "worried",
+     "Immer noch krank?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "sad",
+     "Ja. Ich liege im Bett."
+    ],
+    [
+     "sad",
+     "Niemand ist da."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "teasing",
+     "Dann geh mal sofort zur Tür."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "surprised",
+     "Wieso? Hat es geklingelt?"
+    ],
+    [
+     "surprised",
+     "Ich hab nichts gehört."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "amused",
+     "Ich war nicht laut."
+    ],
+    [
+     "amused",
+     "Schau einfach nach!"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "surprised",
+     "Da steht Tee!"
+    ],
+    [
+     "surprised",
+     "Und ein Zettel mit meinem Namen."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "gentle",
+     "Trink ihn warm und bleib ruhig im Bett."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "shy",
+     "Danke, Mia. Nächstes Mal koche ich für dich."
+    ]
+   ]
+  }
+ }
+}

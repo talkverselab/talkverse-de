@@ -1,0 +1,156 @@
+{
+ "ep": "l3_n20",
+ "cast": {
+  "B": "mia"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "annoyed",
+     "Mia, die Tasche ist so schwer."
+    ],
+    [
+     "annoyed",
+     "Wie viele Flaschen hast du gesammelt?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "cheerful",
+     "Alle seit Weihnachten."
+    ],
+    [
+     "cheerful",
+     "Komm, ich zeig dir, wie der Automat funktioniert."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "annoyed",
+     "Ich hasse dieses Ding."
+    ],
+    [
+     "annoyed",
+     "Bei mir kommt die Flasche immer wieder raus."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "gentle",
+     "Kein Stress."
+    ],
+    [
+     "gentle",
+     "Du musst sie vorsichtig reinlegen, mit dem Boden zuerst."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "surprised",
+     "So? Oh, er nimmt sie!"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "teasing",
+     "Siehst du, ein voller Erfolg."
+    ],
+    [
+     "teasing",
+     "Jetzt die nächsten vierzig."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "worried",
+     "Vierzig? Hinter uns warten schon Leute."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "amused",
+     "Die haben Zeit."
+    ],
+    [
+     "amused",
+     "Mach einfach weiter!"
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "cheerful",
+     "Fertig! Jetzt drücke ich den grünen Knopf, oder?"
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "excited",
+     "Genau. Schau mal: zehn Euro fünfundzwanzig!"
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "excited",
+     "Wow, nicht schlecht."
+    ],
+    [
+     "excited",
+     "Was besorgen wir davon?"
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "teasing",
+     "Ich hätte da eine Möglichkeit: zwei Eis, mitten im Winter."
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "shy",
+     "Eis im Winter?"
+    ],
+    [
+     "shy",
+     "Das ist verrückt, aber irgendwie auch romantisch."
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "teasing",
+     "Sag ich doch."
+    ],
+    [
+     "teasing",
+     "Und vom Rest kaufen wir neue Flaschen."
+    ]
+   ]
+  }
+ }
+}

@@ -1,0 +1,168 @@
+{
+ "ep": "l3_n39",
+ "cast": {
+  "B": "lena"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "shout",
+     "Also, auf drei heben wir an."
+    ],
+    [
+     "shout",
+     "Eins, zwei, drei!"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "annoyed",
+     "Uff! Das Ding ist unheimlich schwer."
+    ],
+    [
+     "annoyed",
+     "Wir hätten die Jungs fragen sollen."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "stiff",
+     "Nicht stöhnen, tragen."
+    ],
+    [
+     "stiff",
+     "Es sind nur noch zwei Stockwerke."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "tsukkomi",
+     "Nur noch zwei?"
+    ],
+    [
+     "tsukkomi",
+     "Die Strecke kommt mir vor wie ein Marathon."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "cheerful",
+     "Du machst das prima."
+    ],
+    [
+     "cheerful",
+     "Vorsicht, gleich kommt die Kurve."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "flustered",
+     "Warte, ich stecke fest."
+    ],
+    [
+     "flustered",
+     "Gibst du mir mal ein bisschen Platz?"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "neutral",
+     "Geht nicht, hinter mir ist die Wand."
+    ],
+    [
+     "neutral",
+     "Dreh mal dein Ende nach oben."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "excited",
+     "So? Okay, es bewegt sich."
+    ],
+    [
+     "excited",
+     "Wir sind oben!"
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "cheerful",
+     "Geschafft. Jetzt nur noch durch die Tür, dann sind wir fertig."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "worried",
+     "Lena. Halt mal kurz an."
+    ],
+    [
+     "worried",
+     "Schau dir die Tür an."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "surprised",
+     "Was ist mit der Tür? Oh."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "sad",
+     "Das Sofa passt weder gerade noch schräg durch."
+    ],
+    [
+     "sad",
+     "Es ist einfach zu breit."
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "flustered",
+     "Ich hab alles gemessen, das Zimmer, die Treppe."
+    ],
+    [
+     "flustered",
+     "Nur die Tür nicht."
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "teasing",
+     "Dann wohnst du eben im Flur."
+    ],
+    [
+     "teasing",
+     "Der ist doch auch ganz gemütlich."
+    ]
+   ]
+  }
+ }
+}

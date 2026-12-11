@@ -1,0 +1,108 @@
+{
+ "ep": "l2_n11",
+ "cast": {
+  "B": "jonas"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "annoyed",
+     "So ein blödes Wetter!"
+    ],
+    [
+     "annoyed",
+     "Und ich hab keinen Schirm dabei."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "gentle",
+     "Komm auf meine Seite."
+    ],
+    [
+     "gentle",
+     "Hier wirst du nicht nass."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "worried",
+     "Danke. Bei solchem Regen kommt der Bus bestimmt zu spät."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "gentle",
+     "Möglich. Deine Hände sind kalt."
+    ],
+    [
+     "gentle",
+     "Steck sie in meine Jackentasche."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "shy",
+     "Oh. Okay. Die ist ja richtig warm."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "amused",
+     "Da war vorhin eine Brezel drin."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "amused",
+     "Typisch! Schau, da kommt unser Bus."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "shy",
+     "Tja. Ich hab mir gewünscht, dass er später kommt."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "teasing",
+     "Ich auch. Merkst du was?"
+    ],
+    [
+     "teasing",
+     "Wir stehen beide noch hier."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "gentle",
+     "Jetzt ist er weg."
+    ],
+    [
+     "gentle",
+     "Der nächste kommt in zwanzig Minuten. Gut so."
+    ]
+   ]
+  }
+ }
+}

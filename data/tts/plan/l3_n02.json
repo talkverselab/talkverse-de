@@ -1,0 +1,153 @@
+{
+ "ep": "l3_n02",
+ "cast": {
+  "B": "felix"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "cheerful",
+     "{name}, hast du kurz Zeit?"
+    ],
+    [
+     "cheerful",
+     "Ich erklär dir mal, wie das mit dem Müll in der Küche läuft."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "teasing",
+     "Klar. Man hat mir gesagt, dass du da sehr hart bist."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "stiff",
+     "Nicht hart, nur gründlich."
+    ],
+    [
+     "stiff",
+     "Zum Beispiel: Plastik kommt in Gelb, Papier in Blau."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "neutral",
+     "Und das Glas hier?"
+    ],
+    [
+     "neutral",
+     "Kommt der Deckel mit rein oder nicht?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "stiff",
+     "Ohne! Den Deckel drehst du ab und wirfst ihn in den gelben Sack."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "neutral",
+     "Alles klar. Und wo kommt der Biomüll hin?"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "stiff",
+     "Der gehört in den braunen Eimer."
+    ],
+    [
+     "stiff",
+     "Aber bitte keine Plastiktüten, das ist echt wichtig."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "surprised",
+     "Moment mal. Warum liegt denn ein Joghurtbecher im Papiermüll?"
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "surprised",
+     "Zeig her! Das war sicher … oh je.",
+     "Zeig her! Das war sicher, oh je."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "teasing",
+     "Erdbeerjoghurt."
+    ],
+    [
+     "teasing",
+     "Den mag hier doch nur einer, richtig?"
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "flustered",
+     "Na gut, das war ich."
+    ],
+    [
+     "flustered",
+     "Wie dumm, ich war gestern einfach total müde."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "gentle",
+     "Kein Problem, ich bin dir nicht böse."
+    ],
+    [
+     "gentle",
+     "Niemand ist perfekt."
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "shy",
+     "Das passiert mir jedenfalls nie wieder."
+    ],
+    [
+     "shy",
+     "Interessiert dich der Rest überhaupt noch?"
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "amused",
+     "Klar. Jetzt hör ich dir erst recht zu, Herr Müllprofi."
+    ]
+   ]
+  }
+ }
+}

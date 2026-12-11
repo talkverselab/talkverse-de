@@ -1,0 +1,116 @@
+{
+ "ep": "l2_n25",
+ "cast": {
+  "B": "mia"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "shy",
+     "Mia, hilfst du mir kurz?"
+    ],
+    [
+     "shy",
+     "Ich übe einen schwierigen Satz."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "cheerful",
+     "Klar, ich hab sowieso gerade Pause. Leg los!"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "stiff",
+     "Okay. Ich mag dich sehr."
+    ],
+    [
+     "stiff",
+     "War das richtig?"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "teasing",
+     "Fast. Der erste Teil war zu leise."
+    ],
+    [
+     "teasing",
+     "Gleich noch einmal!"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "shy",
+     "Ich mag dich sehr."
+    ],
+    [
+     "shy",
+     "Ich denke überall an dich."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "teasing",
+     "Sehr gut! Wem willst du das denn sagen?"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "shy",
+     "Jemandem mit Pause."
+    ],
+    [
+     "shy",
+     "Irgendwo ganz in der Nähe."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "surprised",
+     "Moment. Du bist ganz weiß im Gesicht."
+    ],
+    [
+     "surprised",
+     "Das war keine Übung?"
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "flustered",
+     "Nein. Ich weiß nur nicht, wie ich es anders sagen soll."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "shy",
+     "Dann nimm mich heute Abend mit zum Essen."
+    ],
+    [
+     "shy",
+     "Wir üben dort weiter."
+    ]
+   ]
+  }
+ }
+}

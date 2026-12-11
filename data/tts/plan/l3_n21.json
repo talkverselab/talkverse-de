@@ -1,0 +1,152 @@
+{
+ "ep": "l3_n21",
+ "cast": {
+  "B": "man_m"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "polite",
+     "Herr Wagner, hätten Sie kurz Zeit?"
+    ],
+    [
+     "polite",
+     "Ich muss mit Ihnen reden."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "gentle",
+     "Natürlich, kommen Sie rein."
+    ],
+    [
+     "gentle",
+     "Worum geht es denn?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "worried",
+     "Ich habe heute Morgen einen Fehler gemacht, und zwar einen ziemlich großen."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "neutral",
+     "Na, jetzt machen Sie es nicht so spannend."
+    ],
+    [
+     "neutral",
+     "Was ist passiert?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "stiff",
+     "Ich wollte dem Kunden das Angebot schicken, das wir für Mai geplant haben."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "neutral",
+     "Ja, und? Das war doch richtig so."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "flustered",
+     "Na ja, im Anhang war kein Angebot, sondern Fotos von meiner neuen Kamera."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "surprised",
+     "Fotos? Was für Fotos denn?"
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "shy",
+     "Meine Katze, die Zeitung liest."
+    ],
+    [
+     "shy",
+     "Na ja, eigentlich sitzt sie nur drauf."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "amused",
+     "Ich will nicht behaupten, dass das gut ist."
+    ],
+    [
+     "amused",
+     "Aber wissen Sie was?"
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "worried",
+     "Nein, was denn?"
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "teasing",
+     "An meinem ersten Tag hab ich dem Chef meine Einkaufsliste geschickt."
+    ],
+    [
+     "teasing",
+     "So ein Zufall, oder?"
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "cheerful",
+     "Echt? Dann bin ich ja nicht allein damit."
+    ],
+    [
+     "cheerful",
+     "Ich schreibe dem Kunden sofort noch mal."
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "amused",
+     "Machen Sie das."
+    ],
+    [
+     "amused",
+     "Und eins noch: Die Katze würde ich gern auch mal sehen."
+    ]
+   ]
+  }
+ }
+}

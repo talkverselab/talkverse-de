@@ -1,0 +1,80 @@
+{
+ "ep": "l1_n34",
+ "cast": {
+  "B": "felix"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "surprised",
+     "Felix, die Badtür geht wieder!"
+    ],
+    [
+     "surprised",
+     "Hast du das gemacht?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "amused",
+     "Nein. Ich mache so was lieber nicht selber."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "worried",
+     "Komisch. Kommt manchmal jemand in unsere Wohnung?"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "neutral",
+     "Nur Jonas. Er war gestern kurz oben bei uns."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "surprised",
+     "Jonas? Er hat aber kein Wort gesagt."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "gentle",
+     "Typisch. Er sieht was Kaputtes und repariert es einfach."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "amused",
+     "Und ich dachte, du warst es."
+    ],
+    [
+     "amused",
+     "Falsch gedacht!"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "cheerful",
+     "Wir schulden ihm eine große Tüte Brezeln."
+    ]
+   ]
+  }
+ }
+}

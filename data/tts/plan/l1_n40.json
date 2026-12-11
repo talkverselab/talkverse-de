@@ -1,0 +1,84 @@
+{
+ "ep": "l1_n40",
+ "cast": {
+  "B": "mia"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "excited",
+     "Noch zehn Minuten!"
+    ],
+    [
+     "excited",
+     "Wo feierst du?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "cheerful",
+     "Auf dem Balkon, mit Felix. Und du?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "amused",
+     "Im Proberaum."
+    ],
+    [
+     "amused",
+     "Die Band macht gleich Krach."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "neutral",
+     "Ich tippe gerade schon eine Nachricht für Mitternacht."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "surprised",
+     "Ich auch! An wen schreibst du denn?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "shy",
+     "An dich. Du sollst die Erste sein."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "shy",
+     "Lustig. Meine ist auch für dich."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "excited",
+     "Dann schicken wir beide um Punkt zwölf."
+    ],
+    [
+     "excited",
+     "Guten Rutsch!"
+    ]
+   ]
+  }
+ }
+}

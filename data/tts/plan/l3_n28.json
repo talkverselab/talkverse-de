@@ -1,0 +1,164 @@
+{
+ "ep": "l3_n28",
+ "cast": {
+  "B": "mia"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "cheerful",
+     "So, ich hab Pause."
+    ],
+    [
+     "cheerful",
+     "Zeig mal, was hast du für unser langes Wochenende gefunden?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "excited",
+     "Einige Sachen."
+    ],
+    [
+     "excited",
+     "Am besten gefällt mir eine kleine Hütte in den Bergen."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "surprised",
+     "Berge? Ich dachte, wir fahren ans Meer!"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "tsukkomi",
+     "Ans Meer? Da liegt man doch nur herum."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "amused",
+     "Genau das will ich ja."
+    ],
+    [
+     "amused",
+     "Liegen, schwimmen, nichts tun."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "gentle",
+     "Und ich will wandern."
+    ],
+    [
+     "gentle",
+     "Beim Wandern bin ich endlich mal nicht so angespannt."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "worried",
+     "Hm. Jetzt haben wir ein Problem."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "neutral",
+     "Na ja. Vielleicht gibt's ja eine Lösung, mit der wir beide leben können."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "excited",
+     "Warte mal. Meine Oma stammt aus ner kleinen Stadt an einem See."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "neutral",
+     "Ein See? Und was hat das mit den Bergen zu tun?"
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "cheerful",
+     "Der See liegt mitten in den Bergen."
+    ],
+    [
+     "cheerful",
+     "Du wanderst, ich schwimme."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "tsukkomi",
+     "Das überrascht mich aber."
+    ],
+    [
+     "tsukkomi",
+     "Warum sagst du das erst jetzt?"
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "teasing",
+     "Ist mir gerade erst eingefallen."
+    ],
+    [
+     "teasing",
+     "Und das Frühstück bei Oma ist legendär."
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "amused",
+     "Seltsam, plötzlich finde ich Seen total gut."
+    ]
+   ]
+  },
+  "15": {
+   "segs": [
+    [
+     "cheerful",
+     "Dann ruf ich sie nachher an. Abgemacht?"
+    ]
+   ]
+  },
+  "16": {
+   "segs": [
+    [
+     "teasing",
+     "Abgemacht. Aber einen Tag kommst du mit auf den Berg."
+    ]
+   ]
+  }
+ }
+}

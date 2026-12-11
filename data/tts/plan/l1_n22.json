@@ -1,0 +1,88 @@
+{
+ "ep": "l1_n22",
+ "cast": {
+  "B": "felix"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "polite",
+     "Darf heute jemand zu uns kommen?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "cheerful",
+     "Klar. Wer denn?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "flustered",
+     "Sie ist schon auf dem Weg."
+    ],
+    [
+     "flustered",
+     "Mit dem Auto."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "teasing",
+     "Sie? Kommt sie von weit her?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "shy",
+     "Aus Hamburg."
+    ],
+    [
+     "shy",
+     "Es ist meine Mutter."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "shout",
+     "Mist! Das wusste ich nicht."
+    ],
+    [
+     "shout",
+     "Die Küche ist ein Chaos!"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "gentle",
+     "Keine Panik."
+    ],
+    [
+     "gentle",
+     "Sie hat immer Kuchen in der Hand."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "flustered",
+     "Gut. Ich trenne schnell noch den Müll!"
+    ]
+   ]
+  }
+ }
+}

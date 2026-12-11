@@ -1,0 +1,152 @@
+{
+ "ep": "l3_n08",
+ "cast": {
+  "B": "woman_o"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "gentle",
+     "Guten Morgen, {name}!"
+    ],
+    [
+     "gentle",
+     "Vorsicht, die Stufe links ist noch nass."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "polite",
+     "Danke, Frau Becker!"
+    ],
+    [
+     "polite",
+     "Sie sehen aber müde aus."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "worried",
+     "Ich habe kaum geschlafen."
+    ],
+    [
+     "worried",
+     "Haben Sie den Lärm gestern Nacht auch gehört?"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "annoyed",
+     "Ja, bis Mitternacht!"
+    ],
+    [
+     "annoyed",
+     "Ich dachte, das kommt von oben."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "flustered",
+     "Es tut mir so leid."
+    ],
+    [
+     "flustered",
+     "Der Lärm kam aus meiner Wohnung."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "surprised",
+     "Von Ihnen? Das kann ich mir gar nicht vorstellen."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "shy",
+     "Mein Enkel ist zu Besuch und hat bis spät Gitarre geübt."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "amused",
+     "Ach so! Und ich wollte mich schon beschweren."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "tsukkomi",
+     "Das sollten Sie auch!"
+    ],
+    [
+     "tsukkomi",
+     "Mit fünfzehn ist er gerade etwas schwierig."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "amused",
+     "Na ja, er spielt gar nicht schlecht."
+    ],
+    [
+     "amused",
+     "Das Lied habe ich im Kopf behalten."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "cheerful",
+     "Wirklich? Das sage ich ihm, wenn seine Mutter ihn heute abholt."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "teasing",
+     "Aber vielleicht übt er das nächste Mal vor zehn Uhr?"
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "gentle",
+     "Versprochen."
+    ],
+    [
+     "gentle",
+     "Darf ich Sie dafür morgen zum Kaffee einladen?"
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "cheerful",
+     "Sehr gern. Und Ihr Enkel kann ruhig auch kommen."
+    ]
+   ]
+  }
+ }
+}

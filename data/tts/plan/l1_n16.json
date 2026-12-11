@@ -1,0 +1,76 @@
+{
+ "ep": "l1_n16",
+ "cast": {
+  "B": "mia"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "surprised",
+     "Wow, hast du das Bild im Kaffee gemacht?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "neutral",
+     "Mhm. Ich übe das früh am Morgen."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "excited",
+     "Davon will ich mehr sehen!"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "cheerful",
+     "Gern. Ich stelle gleich ein paar Fotos rein."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "surprised",
+     "Moment. Da steht doch ein Name im Schaum."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "flustered",
+     "Ach, hast du es gesehen?"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "excited",
+     "Da steht {name}!"
+    ],
+    [
+     "excited",
+     "Das bin ja ich!"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "shy",
+     "Ups. Der Kaffee wartet hier auf dich."
+    ]
+   ]
+  }
+ }
+}

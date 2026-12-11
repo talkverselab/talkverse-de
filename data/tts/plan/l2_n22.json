@@ -1,0 +1,124 @@
+{
+ "ep": "l2_n22",
+ "cast": {
+  "B": "jonas"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "stiff",
+     "Hallo. Danke, dass du rangehst."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "shy",
+     "Ich wollte dich auch gerade anrufen. Ehrlich."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "gentle",
+     "Ich mach den ersten Schritt."
+    ],
+    [
+     "gentle",
+     "Es war mein Fehler."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "sad",
+     "Nein, es war genauso mein Fehler."
+    ],
+    [
+     "sad",
+     "Ich war zu laut."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "stiff",
+     "Ich hab den ganzen Abend überlegt."
+    ],
+    [
+     "stiff",
+     "Ich hatte sogar einen Plan."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "amused",
+     "Einen Plan? Jetzt meinst du es aber ernst."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "flustered",
+     "Ja. Aber eine Sache weiß ich nicht mehr."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "surprised",
+     "Welche Sache?"
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "flustered",
+     "Warum wir gestritten haben."
+    ],
+    [
+     "flustered",
+     "Ging es um den Schlüssel oder das Spiel?"
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "amused",
+     "Warte. Ich weiß es auch nicht mehr!"
+    ],
+    [
+     "amused",
+     "Wirklich nicht."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "amused",
+     "Dann war es wohl nicht so wichtig."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "cheerful",
+     "Stimmt. Komm vorbei, ich öffne dir schon mal die Tür."
+    ]
+   ]
+  }
+ }
+}

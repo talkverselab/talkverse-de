@@ -1,0 +1,88 @@
+{
+ "ep": "l1_n07",
+ "cast": {
+  "B": "lena"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "worried",
+     "Lena, sorry! Ich komme fünf Minuten später."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "flustered",
+     "Kein Ding. Ich hab auch ein kleines Problem."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "surprised",
+     "Du? Du bist doch nie zu spät!"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "annoyed",
+     "Mein Rad hat einen Platten."
+    ],
+    [
+     "annoyed",
+     "Zum ersten Mal im Leben!"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "neutral",
+     "Verstehe. Wie lange brauchst du denn?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "shy",
+     "Zwanzig Minuten."
+    ],
+    [
+     "shy",
+     "Ich weiß nicht, ob du warten willst."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "teasing",
+     "Klar warte ich."
+    ],
+    [
+     "teasing",
+     "Das muss ich sehen!"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "tsukkomi",
+     "Sehr witzig."
+    ],
+    [
+     "tsukkomi",
+     "Ich bring dir einen Kaffee mit."
+    ]
+   ]
+  }
+ }
+}

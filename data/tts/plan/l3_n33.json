@@ -1,0 +1,128 @@
+{
+ "ep": "l3_n33",
+ "cast": {
+  "B": "felix"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "worried",
+     "Felix, die Waschmaschine macht schon wieder so ein komisches Geräusch."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "amused",
+     "Ich hör's. Sie pfeift, und sobald sie schleudert, springt sie fast durchs Bad."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "annoyed",
+     "Ich hab schon dreimal versucht, sie neu zu starten."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "neutral",
+     "Und das Ergebnis?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "sad",
+     "Nichts. Nach zwei Minuten bleibt sie einfach stehen."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "stiff",
+     "Okay, letzter Versuch."
+    ],
+    [
+     "stiff",
+     "Ich mach mal unten die kleine Klappe auf."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "gentle",
+     "Pass auf deinen Rücken auf."
+    ],
+    [
+     "gentle",
+     "Und, siehst du was?"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "surprised",
+     "Oh ja. Hier klemmt was."
+    ],
+    [
+     "surprised",
+     "Moment, das ist ja Geld!"
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "excited",
+     "Geld? Zähl mal."
+    ],
+    [
+     "excited",
+     "Wie viel ist es denn?"
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "teasing",
+     "Vier Euro zwanzig."
+    ],
+    [
+     "teasing",
+     "Und ich bin überzeugt, die sind aus deiner Jeans."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "shy",
+     "Ups. Stimmt, ich hab die Taschen nicht kontrolliert."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "cheerful",
+     "Neue Regel: Taschen leeren vor dem Waschen."
+    ],
+    [
+     "cheerful",
+     "Von dem Geld kaufen wir Eis."
+    ]
+   ]
+  }
+ }
+}

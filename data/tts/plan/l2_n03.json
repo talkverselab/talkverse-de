@@ -1,0 +1,136 @@
+{
+ "ep": "l2_n03",
+ "cast": {
+  "B": "mia"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "cheerful",
+     "Also, wohin gehen wir am Samstag?"
+    ],
+    [
+     "cheerful",
+     "Du darfst wählen."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "shy",
+     "Hm, ich kenne da einen Ort."
+    ],
+    [
+     "shy",
+     "Aber der ist ein bisschen komisch."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "teasing",
+     "Komisch ist gut."
+    ],
+    [
+     "teasing",
+     "Ich hab auch eine Idee, aber sag du zuerst."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "amused",
+     "Nein, du zuerst!"
+    ],
+    [
+     "amused",
+     "Schick mir einfach ein Foto."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "teasing",
+     "Kein Foto. Nur ein Wort: Dort kann man laut singen."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "surprised",
+     "Moment. Ist das neben der alten Schule am Fluss?"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "surprised",
+     "Was? Ja! Die kleine Bar in dem alten Wagen."
+    ],
+    [
+     "surprised",
+     "Woher weißt du das?"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "excited",
+     "Das war mein Ort!"
+    ],
+    [
+     "excited",
+     "Ich wollte ihn dir zeigen."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "amused",
+     "Das gibt's nicht!"
+    ],
+    [
+     "amused",
+     "Ich dachte, den kennt keiner."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "cheerful",
+     "Ich lerne dort manchmal Deutsch."
+    ],
+    [
+     "cheerful",
+     "Die Lieder helfen total."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "teasing",
+     "Dann stell dir vor: wir zwei, ein Lied, Samstag um acht."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "amused",
+     "Abgemacht. Aber du singst zuerst!"
+    ]
+   ]
+  }
+ }
+}

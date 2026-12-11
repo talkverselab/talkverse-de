@@ -1,0 +1,84 @@
+{
+ "ep": "l1_n08",
+ "cast": {
+  "B": "jonas"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "worried",
+     "Es regnet. Hast du einen Schirm?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "neutral",
+     "Nein. Ich sitze noch in der Bibliothek."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "gentle",
+     "Lern ruhig weiter."
+    ],
+    [
+     "gentle",
+     "Ich komme schnell vorbei."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "surprised",
+     "Wegen mir? Im Regen?"
+    ],
+    [
+     "surprised",
+     "Wieso das denn?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "neutral",
+     "Mein Schirm ist alt, aber groß."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "amused",
+     "Jonas, hör mal."
+    ],
+    [
+     "amused",
+     "Es regnet gar nicht mehr."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "shy",
+     "Ich weiß. Ich wollte dich einfach sehen."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "cheerful",
+     "Dann komm trotzdem. Mit Schirm!"
+    ]
+   ]
+  }
+ }
+}

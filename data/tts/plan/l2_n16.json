@@ -1,0 +1,132 @@
+{
+ "ep": "l2_n16",
+ "cast": {
+  "B": "mia"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "teasing",
+     "Warum hast du vorhin im Café so böse geguckt?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "flustered",
+     "Ich? Böse? Ich hab nur aus dem Fenster geschaut."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "amused",
+     "Zehn Minuten lang?"
+    ],
+    [
+     "amused",
+     "Genau in meine Richtung?"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "stiff",
+     "Okay. Mit wem hast du da so lange geredet?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "amused",
+     "Ach so, darum geht es!"
+    ],
+    [
+     "amused",
+     "Wen meinst du, den Großen?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "sad",
+     "Ja. Ihr habt so viel gelacht."
+    ],
+    [
+     "sad",
+     "Ich war für dich wie Luft."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "amused",
+     "Das ist mein Cousin!"
+    ],
+    [
+     "amused",
+     "Und er hat nur nach dir gefragt."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "tsukkomi",
+     "Dein Cousin?"
+    ],
+    [
+     "tsukkomi",
+     "Alter, warum sagst du das nicht vorher?"
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "teasing",
+     "Ich hab nicht erwartet, dass du so eifersüchtig bist."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "shy",
+     "Bin ich gar nicht."
+    ],
+    [
+     "shy",
+     "Na ja. Vielleicht ein bisschen."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "amused",
+     "Ich finde es süß."
+    ],
+    [
+     "amused",
+     "Ich muss gerade so lachen!"
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "amused",
+     "Ich auch. Sagt man das auf Deutsch so: Ich war ein Idiot?"
+    ]
+   ]
+  }
+ }
+}

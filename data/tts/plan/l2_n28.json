@@ -1,0 +1,144 @@
+{
+ "ep": "l2_n28",
+ "cast": {
+  "B": "mia"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "worried",
+     "Mia, ich muss dir was sagen."
+    ],
+    [
+     "worried",
+     "Bitte nicht weinen."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "worried",
+     "Oh je. Das klingt nicht gut."
+    ],
+    [
+     "worried",
+     "Was ist passiert?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "sad",
+     "Gestern waren wir hundert Tage zusammen."
+    ],
+    [
+     "sad",
+     "Ich hab es vergessen."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "surprised",
+     "Gestern? Warte mal."
+    ],
+    [
+     "surprised",
+     "Wirklich gestern?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "sad",
+     "Ja. Mein Professor hat mich bis abends im Seminar festgehalten."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "flustered",
+     "Und ich hatte Probe bis zehn."
+    ],
+    [
+     "flustered",
+     "Ich hab es auch vergessen!"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "surprised",
+     "Nicht dein Ernst!"
+    ],
+    [
+     "surprised",
+     "Du auch? Ich hab mich so schlecht gefühlt!"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "amused",
+     "Wir sind beide furchtbar."
+    ],
+    [
+     "amused",
+     "Aber wenigstens passen wir zusammen."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "cheerful",
+     "Dann feiern wir heute."
+    ],
+    [
+     "cheerful",
+     "Ich koche, du bringst frisches Brot mit."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "gentle",
+     "Und vorher gehen wir im Wald hinter deiner Straße spazieren."
+    ],
+    [
+     "gentle",
+     "Nur wir zwei."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "gentle",
+     "Gern. Ich danke dir, dass du nicht sauer bist."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "teasing",
+     "Sauer? Ich bin froh!"
+    ],
+    [
+     "teasing",
+     "Tag hunderteins klingt eh viel besser."
+    ]
+   ]
+  }
+ }
+}

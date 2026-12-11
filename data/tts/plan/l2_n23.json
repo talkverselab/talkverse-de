@@ -1,0 +1,108 @@
+{
+ "ep": "l2_n23",
+ "cast": {
+  "B": "mia"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "worried",
+     "Mia, ich brauch deine Hilfe."
+    ],
+    [
+     "worried",
+     "Was soll ich morgen sagen?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "gentle",
+     "Ganz ruhig. Erst mal tief durchatmen."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "flustered",
+     "Ich hab einige Sätze geübt."
+    ],
+    [
+     "flustered",
+     "Aber all meine Wörter sind weg!"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "gentle",
+     "Du brauchst keine perfekten Sätze."
+    ],
+    [
+     "gentle",
+     "Sei einfach du."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "worried",
+     "Und wenn deine Eltern mich nicht mögen?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "amused",
+     "Warte, ich zeig dir was."
+    ],
+    [
+     "amused",
+     "Eine Nachricht von meiner Mutter."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "worried",
+     "Was schreibt sie?"
+    ],
+    [
+     "worried",
+     "Ist es etwas Schlimmes?"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "amused",
+     "Sie fragt, ob ihr Englisch gut genug für dich ist."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "surprised",
+     "Im Ernst? Deine Eltern sind auch nervös?"
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "gentle",
+     "Und wie! Glaub mir, sie haben dich schon ins Herz geschlossen."
+    ]
+   ]
+  }
+ }
+}

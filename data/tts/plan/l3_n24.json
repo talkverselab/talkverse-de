@@ -1,0 +1,140 @@
+{
+ "ep": "l3_n24",
+ "cast": {
+  "B": "lena"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "cheerful",
+     "{name}, warte mal!"
+    ],
+    [
+     "cheerful",
+     "Hast du die Aufgabe für Freitag schon gelesen?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "neutral",
+     "Nur kurz. Wir sollen zu zweit etwas vor der Klasse vorstellen, oder?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "teasing",
+     "Genau. Und Achtung, jetzt kommt's: Das Thema ist der Partner."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "surprised",
+     "Moment. Heißt das, ich halte einen Vortrag über dich?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "amused",
+     "Und ich über dich."
+    ],
+    [
+     "amused",
+     "Wir hatten leider keine Wahl."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "flustered",
+     "Na super. Was soll ich denn über dich erzählen?"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "stiff",
+     "Die Wahrheit."
+    ],
+    [
+     "stiff",
+     "Ich komme nie zu spät und fahre bei jedem Wetter Rad."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "teasing",
+     "Und dass du mal mit dem Rad bis ans Meer gefahren bist."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "amused",
+     "Stimmt. Nachdem ich angekommen war, hab ich zwei Tage nur geschlafen."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "worried",
+     "Das kommt rein."
+    ],
+    [
+     "worried",
+     "Und was erzählst du über mich?"
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "teasing",
+     "Dass du auf jeder Party zuerst das Essen suchst."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "shout",
+     "Lena! Das kannst du doch nicht sagen!"
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "gentle",
+     "Keine Sorge."
+    ],
+    [
+     "gentle",
+     "Ich sag auch, dass du der netteste Mensch im Kurs bist."
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "shy",
+     "Okay, jetzt hab ich fast Angst vor Freitag. Aber danke."
+    ]
+   ]
+  }
+ }
+}

@@ -1,0 +1,92 @@
+{
+ "ep": "l1_n30",
+ "cast": {
+  "B": "felix"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "polite",
+     "Morgen fahre ich weg."
+    ],
+    [
+     "polite",
+     "Kümmerst du dich um meine Pflanzen?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "neutral",
+     "Klar. Wie viel Wasser brauchen die Dinger?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "tsukkomi",
+     "Dinger? Bitte!"
+    ],
+    [
+     "tsukkomi",
+     "Die haben alle einen Namen."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "amused",
+     "Du machst Witze."
+    ],
+    [
+     "amused",
+     "Wie heißen sie denn?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "stiff",
+     "Der große Junge am Fenster heißt Bruno."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "teasing",
+     "Und was trinkt Bruno so?"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "gentle",
+     "Ein Glas am Montag."
+    ],
+    [
+     "gentle",
+     "Und sprich mit ihm!"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "teasing",
+     "Mit viel Liebe."
+    ],
+    [
+     "teasing",
+     "Schönen Urlaub, Papa Felix!"
+    ]
+   ]
+  }
+ }
+}

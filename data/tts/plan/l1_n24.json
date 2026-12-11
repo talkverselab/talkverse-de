@@ -1,0 +1,80 @@
+{
+ "ep": "l1_n24",
+ "cast": {
+  "B": "mia"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "cheerful",
+     "Endlich Feierabend!"
+    ],
+    [
+     "cheerful",
+     "Kannst du mich abholen?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "teasing",
+     "Wann denn? In einer Stunde?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "annoyed",
+     "Nein, jetzt! Meine Tasche ist so schwer heute."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "teasing",
+     "Ist das denn so wichtig?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "annoyed",
+     "Ja! Vergiss es, ich nehme den Bus."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "amused",
+     "Warte. Schau mal aus dem Fenster."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "surprised",
+     "Du stehst ja schon da! Seit wann?"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "gentle",
+     "Ich trage die Tasche."
+    ],
+    [
+     "gentle",
+     "Und dazu gibt's ein Eis."
+    ]
+   ]
+  }
+ }
+}

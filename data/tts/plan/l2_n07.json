@@ -1,0 +1,140 @@
+{
+ "ep": "l2_n07",
+ "cast": {
+  "B": "mia"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "worried",
+     "Hey Mia, alles okay?"
+    ],
+    [
+     "worried",
+     "Du hast einen ganzen Tag nicht geantwortet."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "flustered",
+     "Ähm, ja. Tut mir leid."
+    ],
+    [
+     "flustered",
+     "Ich war viel draußen."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "teasing",
+     "Draußen? Ohne Handy?"
+    ],
+    [
+     "teasing",
+     "Du bist doch sonst immer so schnell."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "shy",
+     "Okay, das Handy war nicht kaputt."
+    ],
+    [
+     "shy",
+     "Ich kann es erklären."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "worried",
+     "Bist du sauer?"
+    ],
+    [
+     "worried",
+     "Hat dir der Abend mit mir keinen Spaß gemacht?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "flustered",
+     "Doch! Das ist ja das Problem."
+    ],
+    [
+     "flustered",
+     "Er war zu schön."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "surprised",
+     "Das verstehe ich nicht."
+    ],
+    [
+     "surprised",
+     "Warum ist das ein Problem?"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "sad",
+     "Weil ich danach ein bisschen traurig war."
+    ],
+    [
+     "sad",
+     "Du warst ja weg."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "gentle",
+     "Mia. Ich bin doch nur nach Hause gefahren."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "shy",
+     "Ich weiß. Mein einziger Gedanke war aber unser Wiedersehen."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "cheerful",
+     "Dann lass uns nicht warten."
+    ],
+    [
+     "cheerful",
+     "Morgen nach deiner Schicht?"
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "amused",
+     "Ja! Und diesmal antworte ich in einer Sekunde."
+    ]
+   ]
+  }
+ }
+}

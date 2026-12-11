@@ -1,0 +1,140 @@
+{
+ "ep": "l3_n25",
+ "cast": {
+  "B": "man_m"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "polite",
+     "Guten Tag! Was kann ich für Sie tun?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "polite",
+     "Guten Tag. Ich würde gern ein Konto eröffnen."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "neutral",
+     "Sehr gern. Haben Sie Ihren Ausweis und die Anmeldung dabei?"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "cheerful",
+     "Ja, eine Sekunde."
+    ],
+    [
+     "cheerful",
+     "Ich habe mir extra eine Liste gemacht."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "amused",
+     "Großartig, das ist ja alles komplett."
+    ],
+    [
+     "amused",
+     "Das würde ich gern öfter sehen."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "shy",
+     "Ich wollte einfach nicht zweimal kommen müssen."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "polite",
+     "Verständlich."
+    ],
+    [
+     "polite",
+     "Dann bitte hier unten noch unterschreiben."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "cheerful",
+     "So, fertig. Ich habe ganz langsam und ordentlich geschrieben."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "surprised",
+     "Oh. Das ist wunderschön, aber Sie haben Ihren Namen in Druckbuchstaben geschrieben."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "flustered",
+     "Ist das falsch?"
+    ],
+    [
+     "flustered",
+     "Oben stand doch: Bitte in Druckbuchstaben."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "gentle",
+     "Oben ja. Hier unten brauche ich aber statt Druckbuchstaben Ihre richtige Unterschrift."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "flustered",
+     "Ach so! Wie peinlich."
+    ],
+    [
+     "flustered",
+     "Kann ich ein neues Formular bekommen?"
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "teasing",
+     "Natürlich. Und geben Sie nicht auf, beim zweiten Mal klappt es immer."
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "amused",
+     "Danke. Diesmal schreibe ich so schnell, dass es niemand lesen kann."
+    ]
+   ]
+  }
+ }
+}

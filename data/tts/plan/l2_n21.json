@@ -1,0 +1,108 @@
+{
+ "ep": "l2_n21",
+ "cast": {
+  "B": "lena"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "excited",
+     "Und? Wie war es?"
+    ],
+    [
+     "excited",
+     "Ich warte seit zwei Stunden!"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "neutral",
+     "Ganz nett. Wir waren auf einem Schiff essen, mitten auf dem Fluss."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "tsukkomi",
+     "Nur nett? Du wolltest doch unbedingt jemanden kennenlernen!"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "shy",
+     "Na ja. Die Stimme war schön."
+    ],
+    [
+     "shy",
+     "Und wir haben viel gelacht."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "excited",
+     "Und weiter? Was habt ihr geredet?"
+    ],
+    [
+     "excited",
+     "Seht ihr euch wieder?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "amused",
+     "Lena, du fragst mehr als meine Mutter."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "tsukkomi",
+     "Quatsch! Ich hab euch vorgestellt, ich hab wenigstens ein paar Infos verdient."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "shy",
+     "Okay, okay. Wir sehen uns am Freitag wieder."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "excited",
+     "Ja! An deiner Stelle würde ich jetzt gleich schreiben."
+    ],
+    [
+     "excited",
+     "Nimm das Handy!"
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "amused",
+     "Warum bist du aufgeregter als ich?"
+    ],
+    [
+     "amused",
+     "Das ist mein Date!"
+    ]
+   ]
+  }
+ }
+}

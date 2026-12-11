@@ -1,0 +1,84 @@
+{
+ "ep": "l1_n11",
+ "cast": {
+  "B": "lena"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "cheerful",
+     "Dein Wort für heute, {name}?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "cheerful",
+     "Mein Wort ist rausgehen."
+    ],
+    [
+     "cheerful",
+     "Morgen gehe ich raus!"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "neutral",
+     "Gut! Meins ist schwerer: zusammengehören."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "polite",
+     "Darf ich fragen, was das heißt?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "shy",
+     "Zwei Dinge gehören zusammen."
+    ],
+    [
+     "shy",
+     "Wie wir zwei wohl."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "flustered",
+     "Moment. Meinst du das ernst?"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "tsukkomi",
+     "Frag nicht so viel."
+    ],
+    [
+     "tsukkomi",
+     "Schreib einfach zurück!"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "shy",
+     "Okay. Mein neues Lieblingswort: zusammengehören."
+    ]
+   ]
+  }
+ }
+}

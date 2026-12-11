@@ -1,0 +1,84 @@
+{
+ "ep": "l1_n02",
+ "cast": {
+  "B": "mia"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "neutral",
+     "Hey Mia, wann macht ihr heute auf?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "neutral",
+     "Heute gar nicht."
+    ],
+    [
+     "neutral",
+     "Montags haben wir zu."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "sad",
+     "Schade. Ich muss etwas lernen und brauche Kaffee."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "teasing",
+     "Weißt du was?"
+    ],
+    [
+     "teasing",
+     "Ich lass dich rein."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "excited",
+     "Echt jetzt? Ich freu mich wie ein Kind!"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "amused",
+     "Ich bin eh hier und putze die Maschine."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "cheerful",
+     "Super, ich bin in zehn Minuten bei euch."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "cheerful",
+     "Ich freu mich über Besuch."
+    ],
+    [
+     "cheerful",
+     "Klopf zweimal!"
+    ]
+   ]
+  }
+ }
+}

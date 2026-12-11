@@ -1,0 +1,148 @@
+{
+ "ep": "l3_n01",
+ "cast": {
+  "B": "woman_m"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "cheerful",
+     "Guten Morgen!"
+    ],
+    [
+     "cheerful",
+     "Heute ist es aber wirklich kalt, nicht wahr?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "cheerful",
+     "Morgen! Ja, und ich muss dringend etwas frühstücken."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "polite",
+     "Da sind Sie genau richtig."
+    ],
+    [
+     "polite",
+     "Was darf es sein?"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "polite",
+     "Welche Art Brötchen gibt es denn heute?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "gentle",
+     "Schauen Sie: Wir haben Mohn, Sesam und Körner."
+    ],
+    [
+     "gentle",
+     "Die Körnerbrötchen sind besonders gesund."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "polite",
+     "Ich hätte gern zwei Königsbrötchen."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "amused",
+     "Königsbrötchen?"
+    ],
+    [
+     "amused",
+     "Oh, Sie meinen bestimmt die Kaiserbrötchen hier!"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "flustered",
+     "Genau, die sehen gut aus."
+    ],
+    [
+     "flustered",
+     "Was kosten die Brötchen?"
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "cheerful",
+     "Fünfzig Cent pro Stück, also ein Euro."
+    ],
+    [
+     "cheerful",
+     "Probieren Sie doch direkt eines!"
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "surprised",
+     "Mmh, lecker! Ich wollte eigentlich lieber Körnerbrötchen."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "amused",
+     "Echt? Weil Sie König sagten, habe ich an Kaiser gedacht."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "amused",
+     "Mein Fehler!"
+    ],
+    [
+     "amused",
+     "Aber die gebe ich jetzt nicht für eine Million wieder her."
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "teasing",
+     "Vertrauen Sie mir: Die esse ich persönlich auch jeden Morgen."
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "cheerful",
+     "Dann komme ich morgen wieder für zwei Königsbrötchen!"
+    ]
+   ]
+  }
+ }
+}

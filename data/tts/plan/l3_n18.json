@@ -1,0 +1,152 @@
+{
+ "ep": "l3_n18",
+ "cast": {
+  "B": "lena"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "annoyed",
+     "Beeil dich, {name}!"
+    ],
+    [
+     "annoyed",
+     "Die Schlange wird jede Minute länger."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "amused",
+     "Beruhig dich, wir stehen doch schon."
+    ],
+    [
+     "amused",
+     "Was gibt es heute?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "neutral",
+     "Da drüben hängt der Plan: Nudeln, Gemüsecurry oder Schnitzel."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "excited",
+     "Ah, Schnitzel!"
+    ],
+    [
+     "excited",
+     "Das kann ich mir heute leisten, oder?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "neutral",
+     "Mit Studentenausweis drei Euro fünfzig."
+    ],
+    [
+     "neutral",
+     "Der Preis gilt aber nur für uns."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "cheerful",
+     "Perfekt. Bisher hab ich hier immer nur Nudeln gegessen."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "teasing",
+     "Mutig. Ich nehme das Curry, das gibt es immer."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "tsukkomi",
+     "Was soll das heißen?"
+    ],
+    [
+     "tsukkomi",
+     "Mach mir keinen Druck!"
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "amused",
+     "Nichts. Schau einfach mal auf das Schild da vorne."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "sad",
+     "Schnitzel ist aus?"
+    ],
+    [
+     "sad",
+     "Ich hab mich doch so gefreut!"
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "teasing",
+     "Tja. Um halb zwei kämpfen hier alle um den Rest."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "annoyed",
+     "Du wirkst gar nicht überrascht."
+    ],
+    [
+     "annoyed",
+     "Wusstest du das?"
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "gentle",
+     "Ich hab es geahnt."
+    ],
+    [
+     "gentle",
+     "Nimm das Curry, das ist wirklich gut."
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "cheerful",
+     "Na gut. Aber morgen stehen wir um zwölf hier, ganz vorne!"
+    ]
+   ]
+  }
+ }
+}

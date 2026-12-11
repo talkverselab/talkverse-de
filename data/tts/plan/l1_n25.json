@@ -1,0 +1,84 @@
+{
+ "ep": "l1_n25",
+ "cast": {
+  "B": "jonas"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "excited",
+     "Bist du das links?"
+    ],
+    [
+     "excited",
+     "Ich sterbe, so süß!"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "shy",
+     "Ja. Ich war fünf."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "neutral",
+     "Und wer ist das Kind neben dir?"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "teasing",
+     "Rate. Du triffst sie jede Woche."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "surprised",
+     "Nein! Ist das etwa Mia?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "amused",
+     "Ja. Sie hat schon damals getrommelt. Auf Töpfen."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "amused",
+     "Die Welt ist klein!"
+    ],
+    [
+     "amused",
+     "Nun verstehe ich euch endlich."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "teasing",
+     "Fertig mit Lachen?"
+    ],
+    [
+     "teasing",
+     "Jetzt will ich dein Kinderfoto."
+    ]
+   ]
+  }
+ }
+}

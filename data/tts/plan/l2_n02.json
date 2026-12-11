@@ -1,0 +1,108 @@
+{
+ "ep": "l2_n02",
+ "cast": {
+  "B": "jonas"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "cheerful",
+     "Hey Jonas, bist du gut nach Hause gekommen?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "neutral",
+     "Ja. Bin schon drin. Und du?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "worried",
+     "Ich auch. Du warst heute so still, deswegen frag ich."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "gentle",
+     "Mein Chef hat mich genervt."
+    ],
+    [
+     "gentle",
+     "Aber der Abend war nett."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "cheerful",
+     "Fand ich auch."
+    ],
+    [
+     "cheerful",
+     "Kommst du oft zu dem Treffen?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "neutral",
+     "Nicht oft. Ich mag eigentlich keine Gruppen, sondern lieber ruhige Abende."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "worried",
+     "Ach so. Dann war das heute zu viel für dich?"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "shy",
+     "Nein. Hast du Samstag Zeit?"
+    ],
+    [
+     "shy",
+     "Ich kauf uns Brezeln."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "surprised",
+     "Echt jetzt? Klar!"
+    ],
+    [
+     "surprised",
+     "Brezeln reichen mir völlig."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "gentle",
+     "Gut. Um drei am Markt."
+    ],
+    [
+     "gentle",
+     "Ich melde mich morgen noch mal."
+    ]
+   ]
+  }
+ }
+}

@@ -1,0 +1,168 @@
+{
+ "ep": "l3_n34",
+ "cast": {
+  "B": "man_y"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "polite",
+     "Guten Abend."
+    ],
+    [
+     "polite",
+     "Ist das Museum noch geöffnet?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "polite",
+     "Guten Abend."
+    ],
+    [
+     "polite",
+     "Ja, aber nur noch zehn Minuten."
+    ],
+    [
+     "polite",
+     "Wir schließen um sechs."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "worried",
+     "Oh nein. Mein Bus hatte Verspätung."
+    ],
+    [
+     "worried",
+     "Lohnt sich das überhaupt noch?"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "neutral",
+     "Einen Augenblick."
+    ],
+    [
+     "neutral",
+     "Für die ganze Ausstellung reicht es nicht, das stimmt."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "sad",
+     "Schade. Ich war so gespannt auf die alten Landkarten."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "cheerful",
+     "Die Landkarten?"
+    ],
+    [
+     "cheerful",
+     "Die hängen in einem kleinen Raum gleich hier vorne."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "cheerful",
+     "Dann hätte ich gern ein Ticket."
+    ],
+    [
+     "cheerful",
+     "Zehn Minuten sind besser als nichts."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "gentle",
+     "Passen Sie auf: Für zehn Minuten nehme ich kein Geld."
+    ],
+    [
+     "gentle",
+     "Gehen Sie einfach rein."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "surprised",
+     "Wirklich? Das ist aber sehr nett von Ihnen."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "amused",
+     "Außer Ihnen ist sowieso niemand mehr da."
+    ],
+    [
+     "amused",
+     "Sie haben alles für sich allein."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "excited",
+     "Ein ganzes Museum nur für mich."
+    ],
+    [
+     "excited",
+     "Das muss ich nutzen."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "teasing",
+     "Aber bitte nichts anfassen."
+    ],
+    [
+     "teasing",
+     "Sonst taucht hier sofort mein Kollege auf."
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "amused",
+     "Versprochen."
+    ],
+    [
+     "amused",
+     "Ich schaue nur, ganz leise."
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "cheerful",
+     "Viel Spaß. Und kommen Sie an irgendeinem ruhigen Tag wieder, dann zeige ich Ihnen den Rest."
+    ]
+   ]
+  }
+ }
+}

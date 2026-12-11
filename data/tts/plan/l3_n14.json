@@ -1,0 +1,144 @@
+{
+ "ep": "l3_n14",
+ "cast": {
+  "B": "woman_m"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "polite",
+     "Guten Tag. Was führt Sie zu mir?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "worried",
+     "Guten Tag, Frau Doktor."
+    ],
+    [
+     "worried",
+     "Ich habe seit gestern Schmerzen, hier."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "gentle",
+     "Am Arm? Zeigen Sie bitte mit dem Finger genau auf den Punkt."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "flustered",
+     "Nicht direkt am Arm."
+    ],
+    [
+     "flustered",
+     "Hier, wo man ihn beugt, ich kenne das Wort nicht."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "neutral",
+     "Meinen Sie das Handgelenk?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "flustered",
+     "Nein, höher. Das Ding in der Mitte, das beim Tennis wehtut."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "amused",
+     "Ach, der Ellbogen!"
+    ],
+    [
+     "amused",
+     "Das haben Sie wunderbar erklärt."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "cheerful",
+     "Ellbogen, genau!"
+    ],
+    [
+     "cheerful",
+     "Das Wort vergesse ich jetzt nie mehr."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "neutral",
+     "Ich überprüfe das kurz."
+    ],
+    [
+     "neutral",
+     "Die Farbe ist normal, aber er ist etwas dick."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "sad",
+     "Ich bin gestern bei dem starken Wind vom Fahrrad gefallen."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "gentle",
+     "Offenbar genau auf den Ellbogen."
+    ],
+    [
+     "gentle",
+     "Tut es weh, wenn ich hier drücke?"
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "worried",
+     "Au, ja! Müssen Sie etwa operieren?"
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "gentle",
+     "Aber nein. Auf den ersten Blick ist nichts gebrochen, Sie brauchen nur Ruhe."
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "amused",
+     "Zum Glück! Dann bin ich jetzt stolz auf mein neues Wort und meinen Ellbogen."
+    ]
+   ]
+  }
+ }
+}

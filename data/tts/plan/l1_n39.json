@@ -1,0 +1,80 @@
+{
+ "ep": "l1_n39",
+ "cast": {
+  "B": "lena"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "sad",
+     "Lena, es tut mir leid wegen gestern."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "sad",
+     "{name}, es tut mir leid wegen gestern."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "surprised",
+     "Moment. Hast du das gerade auch geschrieben?"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "amused",
+     "In derselben Sekunde."
+    ],
+    [
+     "amused",
+     "Das gibt's doch nicht!"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "shy",
+     "Ich war gestern zu laut."
+    ],
+    [
+     "shy",
+     "Das war nicht fair."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "shy",
+     "Und ich war zu direkt. Wie immer."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "gentle",
+     "Wieder gut?"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "cheerful",
+     "Wieder gut. Kaffee um vier, und ich bin pünktlich."
+    ]
+   ]
+  }
+ }
+}

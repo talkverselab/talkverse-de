@@ -1,0 +1,80 @@
+{
+ "ep": "l1_n27",
+ "cast": {
+  "B": "lena"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "excited",
+     "Lena! Ich habe heute Nacht auf Deutsch geträumt!"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "surprised",
+     "Wirklich? Was hast du denn gesagt?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "amused",
+     "Fast nix. Jemand hat mir viele Fragen gestellt."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "neutral",
+     "Wer? Dein Lehrer?"
+    ],
+    [
+     "neutral",
+     "Dein Bruder?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "shy",
+     "Nein. Sie hat sich neben mich gesetzt."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "teasing",
+     "Sie? Wer war das überhaupt?"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "shy",
+     "Du. Mit deinem Fahrrad, mitten im Kurs."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "amused",
+     "Typisch ich."
+    ],
+    [
+     "amused",
+     "Versuch heute Nacht, mir zu antworten!"
+    ]
+   ]
+  }
+ }
+}

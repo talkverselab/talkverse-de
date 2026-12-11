@@ -1,0 +1,148 @@
+{
+ "ep": "l3_n15",
+ "cast": {
+  "B": "felix"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "cheerful",
+     "{name}, setz dich."
+    ],
+    [
+     "cheerful",
+     "Ich hab Tee gemacht und einen Putzplan für uns."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "surprised",
+     "Oh, der hat ja Farben."
+    ],
+    [
+     "surprised",
+     "Was bedeutet das Rot hier?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "stiff",
+     "Rot ist das Bad."
+    ],
+    [
+     "stiff",
+     "Jeden Tag nach dem Baden kurz wischen."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "surprised",
+     "Jeden Tag? Und was ist das Grüne um sechs Uhr morgens?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "stiff",
+     "Da stellt man die Schuhe ordentlich hin."
+    ],
+    [
+     "stiff",
+     "Das dauert nur zwei Minuten."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "worried",
+     "Ähm, Felix, ganz ehrlich: Schaffen wir das wirklich?"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "cheerful",
+     "Na sicher. Ich hab den Plan letzte Woche schon allein getestet."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "teasing",
+     "Und, hast du alles geschafft?"
+    ],
+    [
+     "teasing",
+     "Nicht lügen!"
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "shy",
+     "Na ja. Am Mittwoch hatte ich keine Kraft mehr."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "amused",
+     "Siehst du! Der Plan ist zu perfekt, den packt kein Mensch."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "flustered",
+     "Okay, okay. Was ist deine Meinung, was soll raus?"
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "neutral",
+     "Alles vor acht Uhr."
+    ],
+    [
+     "neutral",
+     "Und wer die Küche benutzt, macht sie danach sauber."
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "gentle",
+     "Einmal pro Woche das Bad, und sonntags kochen wir zusammen?"
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "cheerful",
+     "Geil, so machen wir das."
+    ],
+    [
+     "cheerful",
+     "Diesen Plan unterschreibe ich sofort."
+    ]
+   ]
+  }
+ }
+}

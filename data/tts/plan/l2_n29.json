@@ -1,0 +1,116 @@
+{
+ "ep": "l2_n29",
+ "cast": {
+  "B": "jonas"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "stiff",
+     "Servus. Darf ich dich was Wichtiges fragen?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "worried",
+     "Oh, das klingt ernst. Frag ruhig."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "neutral",
+     "Die Wohnung über dem Geschäft wird frei."
+    ],
+    [
+     "neutral",
+     "Groß, hell, zwei Zimmer."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "cheerful",
+     "Schön! Deine jetzige ist ja ziemlich düster."
+    ],
+    [
+     "cheerful",
+     "Ziehst du um?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "stiff",
+     "Vielleicht."
+    ],
+    [
+     "stiff",
+     "Aber vorher: Magst du Katzen?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "surprised",
+     "Katzen? Ja, klar."
+    ],
+    [
+     "surprised",
+     "Warum fragst du das jetzt?"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "worried",
+     "Weil meine Katze am Anfang schwierig ist."
+    ],
+    [
+     "worried",
+     "Mit neuen Leuten."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "surprised",
+     "Moment. Wollt ihr zwei etwa, dass ich einziehe?"
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "shy",
+     "Ja. Zwei Zimmer sind zu viel für mich allein."
+    ],
+    [
+     "shy",
+     "Zieh bei uns ein."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "excited",
+     "Verdammt, ja!"
+    ],
+    [
+     "excited",
+     "In deine Katze hab ich mich eh schon verliebt."
+    ]
+   ]
+  }
+ }
+}

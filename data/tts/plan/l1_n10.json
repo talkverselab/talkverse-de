@@ -1,0 +1,96 @@
+{
+ "ep": "l1_n10",
+ "cast": {
+  "B": "felix"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "worried",
+     "Felix, bist du zu Hause?"
+    ],
+    [
+     "worried",
+     "Ich hab keinen Schlüssel."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "tsukkomi",
+     "Schon wieder?"
+    ],
+    [
+     "tsukkomi",
+     "Das war doch erst letzte Woche!"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "sad",
+     "Ich weiß. Ich stehe seit zehn Minuten vor der Tür."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "amused",
+     "Ich gerade auch."
+    ],
+    [
+     "amused",
+     "Schau mal nach links."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "surprised",
+     "Was machst du denn hier draußen?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "flustered",
+     "Mein Schlüssel liegt auch drinnen."
+    ],
+    [
+     "flustered",
+     "Zu viele Sachen im Kopf."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "annoyed",
+     "Super. Und jetzt?"
+    ],
+    [
+     "annoyed",
+     "Sonst hat niemand einen."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "gentle",
+     "Doch, meine Mama."
+    ],
+    [
+     "gentle",
+     "Ich rufe sie an."
+    ]
+   ]
+  }
+ }
+}

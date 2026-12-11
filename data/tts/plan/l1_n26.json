@@ -1,0 +1,88 @@
+{
+ "ep": "l1_n26",
+ "cast": {
+  "B": "felix"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "stiff",
+     "{name}, es ist elf."
+    ],
+    [
+     "stiff",
+     "Deine Musik ist sehr laut."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "flustered",
+     "Oh, sorry! Ich mach sofort leiser."
+    ],
+    [
+     "flustered",
+     "Bitte nicht böse sein!"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "neutral",
+     "Bin ich nicht."
+    ],
+    [
+     "neutral",
+     "Welches Lied war das eben?"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "neutral",
+     "Das hat mir meine Schwester gezeigt."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "shy",
+     "Es ist richtig gut."
+    ],
+    [
+     "shy",
+     "Ich sitze hier und höre mit."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "surprised",
+     "Echt? Ich dachte, du bist sauer."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "gentle",
+     "Nein. Mach die Tür auf, wir hören zusammen."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "amused",
+     "Komm rein! Dann verlieren wir eben beide etwas Schlaf."
+    ]
+   ]
+  }
+ }
+}

@@ -1,0 +1,84 @@
+{
+ "ep": "l1_n03",
+ "cast": {
+  "B": "jonas"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "cheerful",
+     "Ich stehe gerade beim Bäcker."
+    ],
+    [
+     "cheerful",
+     "Brauchst du was?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "neutral",
+     "Brezel."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "amused",
+     "Nur eine? Sonst gar nichts?"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "neutral",
+     "Zwei."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "neutral",
+     "Okay. Die Schlange ist lang, alle wollen Brot."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "neutral",
+     "Bester Bäcker seit Jahren."
+    ],
+    [
+     "neutral",
+     "Sagt mein Vater."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "teasing",
+     "Wow, zwei ganze Sätze von dir!"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "gentle",
+     "Die zweite ist für dich."
+    ],
+    [
+     "gentle",
+     "Schön, dass es dich gibt."
+    ]
+   ]
+  }
+ }
+}

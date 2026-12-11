@@ -1,0 +1,124 @@
+{
+ "ep": "l3_n19",
+ "cast": {
+  "B": "woman_m"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "polite",
+     "Guten Tag. Ich möchte dieses Paket verschicken."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "polite",
+     "Gern. Ist etwas drin, das kaputtgehen kann?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "neutral",
+     "Ja, eine Flasche Saft."
+    ],
+    [
+     "neutral",
+     "Deshalb habe ich viel Papier drübergelegt."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "polite",
+     "Sehr gut. Darf ich die Adresse mal ansehen?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "cheerful",
+     "Natürlich. Das geht an eine Freundin, die gerade umgezogen ist."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "surprised",
+     "Gartenstraße vier?"
+    ],
+    [
+     "surprised",
+     "Stopp, das schicken wir lieber nicht ab."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "worried",
+     "Wieso? Habe ich etwas vergessen?"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "amused",
+     "Nein. Aber die Gartenstraße vier ist zufällig das gelbe Haus direkt nebenan."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "flustered",
+     "Wirklich? So ein Unsinn, und ich wollte dafür fünf Euro bezahlen!"
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "teasing",
+     "Zu Fuß sind Sie schneller als wir."
+    ],
+    [
+     "teasing",
+     "Und Sie sparen das Porto."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "excited",
+     "Dann bringe ich es diesmal selbst vorbei."
+    ],
+    [
+     "excited",
+     "Das wird ein Spaß!"
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "cheerful",
+     "Viel Spaß dabei!"
+    ],
+    [
+     "cheerful",
+     "Und grüßen Sie Ihre Freundin von der Post."
+    ]
+   ]
+  }
+ }
+}

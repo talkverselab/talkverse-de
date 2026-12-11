@@ -1,0 +1,112 @@
+{
+ "ep": "l2_n15",
+ "cast": {
+  "B": "lena"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "worried",
+     "Lena, soll ich es sagen oder nicht?"
+    ],
+    [
+     "worried",
+     "Ich werde noch krank davon."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "neutral",
+     "Sag es. Sei ehrlich, das ist immer besser."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "flustered",
+     "Aber mein Herz klopft schon, wenn ich nur das Handy sehe."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "teasing",
+     "Du bist stark genug."
+    ],
+    [
+     "teasing",
+     "Oder gib mir einfach die Nummer."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "surprised",
+     "Wozu brauchst du die Nummer?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "cheerful",
+     "Ich schreib für dich."
+    ],
+    [
+     "cheerful",
+     "Ich hab den Text schon fertig."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "shout",
+     "Bist du völlig verrückt?"
+    ],
+    [
+     "shout",
+     "Lösch das sofort!"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "amused",
+     "Ruhig. Ich hab noch nichts geschickt."
+    ],
+    [
+     "amused",
+     "Ich wollte dich nur retten."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "stiff",
+     "Okay, okay. Ich mach es selbst."
+    ],
+    [
+     "stiff",
+     "Heute Abend, ganz sicher."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "teasing",
+     "Gut. Und wenn es klappt, bezahlst du mir ein Eis."
+    ]
+   ]
+  }
+ }
+}

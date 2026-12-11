@@ -1,0 +1,176 @@
+{
+ "ep": "l3_n35",
+ "cast": {
+  "B": "mia"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "cheerful",
+     "Okay, die Suppe kocht."
+    ],
+    [
+     "cheerful",
+     "Und der Salat?"
+    ],
+    [
+     "cheerful",
+     "Wie sieht's bei dir aus?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "worried",
+     "Fast fertig."
+    ],
+    [
+     "worried",
+     "Aber die Zeit wird knapp, oder?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "gentle",
+     "Keine Panik, wir haben noch eine ganze Stunde."
+    ],
+    [
+     "gentle",
+     "Probier mal."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "excited",
+     "Mmh, lecker! Wo hast du so gut kochen gelernt?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "teasing",
+     "Durch Erfahrung."
+    ],
+    [
+     "teasing",
+     "Ich hab schon viele Suppen verbrannt."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "amused",
+     "Das beruhigt mich."
+    ],
+    [
+     "amused",
+     "Gefällt dir der Tisch so?"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "tsukkomi",
+     "Sehr. Nur die Küche sieht aus, als wäre hier ein Wolf durchgerannt."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "neutral",
+     "Das räumen wir gleich auf."
+    ],
+    [
+     "neutral",
+     "Wir haben ja Zeit."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "surprised",
+     "Moment. Hat es gerade geklingelt?"
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "worried",
+     "Das kann nicht sein."
+    ],
+    [
+     "worried",
+     "Es ist doch erst sechs!"
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "flustered",
+     "Doch. Jonas steht unten, mit Blumen und einer Tüte Brezeln."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "shout",
+     "Eine Stunde zu früh!"
+    ],
+    [
+     "shout",
+     "Und ich steh hier noch in der Jogginghose herum."
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "amused",
+     "Typisch deutsche Pünktlichkeit, nur ein bisschen übertrieben."
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "flustered",
+     "Was machen wir jetzt?"
+    ],
+    [
+     "flustered",
+     "Ich renne schnell ins Bad!"
+    ]
+   ]
+  },
+  "15": {
+   "segs": [
+    [
+     "cheerful",
+     "Mach das. Ich geb ihm ein Messer, dann schneidet er das Brot."
+    ]
+   ]
+  },
+  "16": {
+   "segs": [
+    [
+     "teasing",
+     "Gute Idee. Wer zu früh kommt, muss eben mithelfen."
+    ]
+   ]
+  }
+ }
+}

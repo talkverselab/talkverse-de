@@ -1,0 +1,100 @@
+{
+ "ep": "l1_n01",
+ "cast": {
+  "B": "lena"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "cheerful",
+     "Hallo {name}! Ich bin Lena."
+    ],
+    [
+     "cheerful",
+     "Warum lernst du Deutsch?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "excited",
+     "Weil ich jetzt hier wohne. Seit heute!"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "neutral",
+     "Echt? Wo denn?"
+    ],
+    [
+     "neutral",
+     "Ich wohne in der Gartenstraße."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "surprised",
+     "Warte mal. Gartenstraße zwölf?"
+    ],
+    [
+     "surprised",
+     "Da wohne ich auch!"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "surprised",
+     "Nein! Ich glaub's nicht."
+    ],
+    [
+     "surprised",
+     "Das ist unser Haus!"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "amused",
+     "Ich denke, wir sind Nachbarn."
+    ],
+    [
+     "amused",
+     "Wie finde ich dich?"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "cheerful",
+     "Dritter Stock."
+    ],
+    [
+     "cheerful",
+     "Nicht die linke, die andere Tür!"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "excited",
+     "Okay, bis gleich!"
+    ],
+    [
+     "excited",
+     "Ich bringe Kekse mit."
+    ]
+   ]
+  }
+ }
+}

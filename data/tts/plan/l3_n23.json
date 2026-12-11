@@ -1,0 +1,156 @@
+{
+ "ep": "l3_n23",
+ "cast": {
+  "B": "woman_m"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "polite",
+     "Entschuldigung, ich würde gern diesen Pullover umtauschen."
+    ],
+    [
+     "polite",
+     "Er ist mir zu klein."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "polite",
+     "Kein Problem."
+    ],
+    [
+     "polite",
+     "Haben Sie den Kassenzettel noch?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "flustered",
+     "Ja, hier. Das Papier ist leider etwas zerknittert."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "neutral",
+     "Das macht nichts."
+    ],
+    [
+     "neutral",
+     "Eine Nummer größer haben wir, aber nur noch in Gelb."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "worried",
+     "Gelb? Oh nein."
+    ],
+    [
+     "worried",
+     "In Gelb sehe ich schrecklich aus, das sagt meine ganze Familie."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "cheerful",
+     "Wenn Sie erlauben: Probieren Sie ihn doch einfach mal an."
+    ],
+    [
+     "cheerful",
+     "Die Kabinen sind hinten rechts."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "neutral",
+     "Na gut, anprobieren kostet ja nichts."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "cheerful",
+     "Und? Passt er?"
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "stiff",
+     "Ja, die Größe passt genau."
+    ],
+    [
+     "stiff",
+     "Aber Moment mal."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "teasing",
+     "Na, was sagt der Spiegel?"
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "surprised",
+     "Das gibt's doch nicht."
+    ],
+    [
+     "surprised",
+     "Die Farbe steht mir ja richtig gut!"
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "amused",
+     "Sehen Sie? Ich hatte da gleich so einen Verdacht."
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "polite",
+     "Dann nehme ich ihn."
+    ],
+    [
+     "polite",
+     "Bleibt der Preis gleich?"
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "cheerful",
+     "Ja, der Preis bleibt gleich."
+    ],
+    [
+     "cheerful",
+     "Viel Freude damit, und tragen Sie ihn ruhig oft!"
+    ]
+   ]
+  }
+ }
+}

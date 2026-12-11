@@ -1,0 +1,84 @@
+{
+ "ep": "l1_n31",
+ "cast": {
+  "B": "lena"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "neutral",
+     "Wann müssen wir morgen los?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "stiff",
+     "Der Zug fährt um sieben."
+    ],
+    [
+     "stiff",
+     "Steh um halb sechs auf!"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "shout",
+     "Halb sechs? Das ist voll früh!"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "tsukkomi",
+     "Tja. Der Zug wartet halt nicht."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "worried",
+     "Mein Wecker ist viel zu leise für mich."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "gentle",
+     "Dann rufe ich dich an."
+    ],
+    [
+     "gentle",
+     "Punkt halb sechs."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "teasing",
+     "Und wenn ich die Decke über den Kopf ziehe?"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "amused",
+     "Dann rufe ich noch mal an."
+    ],
+    [
+     "amused",
+     "Und noch mal."
+    ]
+   ]
+  }
+ }
+}

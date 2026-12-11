@@ -1,0 +1,92 @@
+{
+ "ep": "l1_n38",
+ "cast": {
+  "B": "felix"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "annoyed",
+     "Felix, frierst du auch?"
+    ],
+    [
+     "annoyed",
+     "Mein Zimmer ist ein Kühlschrank!"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "neutral",
+     "Die Heizung ist kaputt."
+    ],
+    [
+     "neutral",
+     "Der Techniker kommt erst morgen."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "shout",
+     "Morgen? Ich trage schon zwei Pullover!"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "gentle",
+     "Mach dir einen Tee."
+    ],
+    [
+     "gentle",
+     "Das hilft ein bisschen."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "sad",
+     "Hab ich schon."
+    ],
+    [
+     "sad",
+     "Meine Füße sind trotzdem eiskalt."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "teasing",
+     "Schau mal vor deine Tür."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "surprised",
+     "Deine dicke Decke?"
+    ],
+    [
+     "surprised",
+     "Und was nimmst du?"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "gentle",
+     "Ich hab noch den Schlafsack. Schlaf gut!"
+    ]
+   ]
+  }
+ }
+}

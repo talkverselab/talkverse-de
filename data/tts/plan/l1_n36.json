@@ -1,0 +1,76 @@
+{
+ "ep": "l1_n36",
+ "cast": {
+  "B": "mia"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "shy",
+     "Ich denk an dich."
+    ],
+    [
+     "shy",
+     "Könntest du heute kommen?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "surprised",
+     "Mia? Ist die Nachricht wirklich für mich?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "flustered",
+     "Ups. Die war für meinen Hund."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "teasing",
+     "Dein Hund hat ein Handy? Cool."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "annoyed",
+     "Na gut. Ich langweile mich hier zu Tode."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "amused",
+     "Also war sie doch für mich?"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "shy",
+     "Ja. Dein Name stand schon richtig drauf."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "cheerful",
+     "Ich komme. Räum schon mal dein Zimmer auf!"
+    ]
+   ]
+  }
+ }
+}

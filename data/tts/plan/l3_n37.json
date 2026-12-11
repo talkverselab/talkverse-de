@@ -1,0 +1,136 @@
+{
+ "ep": "l3_n37",
+ "cast": {
+  "B": "jonas"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "gentle",
+     "Was schaust du dir da an, Jonas?"
+    ],
+    [
+     "gentle",
+     "Ist das ein altes Foto?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "gentle",
+     "Ja. Das Haus, in dem ich aufgewachsen bin."
+    ],
+    [
+     "gentle",
+     "Mitten im Dorf."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "surprised",
+     "Das ist ja riesig!"
+    ],
+    [
+     "surprised",
+     "Und der Garten sieht richtig wild aus."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "amused",
+     "War er auch. Wir Kinder haben da jeden Tag irgendeinen Blödsinn gemacht."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "teasing",
+     "Zum Beispiel?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "shy",
+     "Einmal bin ich vom Apfelbaum gefallen und im Hühnerstall gelandet."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "amused",
+     "Witzig! Und was haben die Hühner gesagt?"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "cheerful",
+     "Nichts. Aber meine Oma hat sehr laut gelacht."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "neutral",
+     "Wohnt deine Familie noch in der Gegend?"
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "sad",
+     "Nein. Das Haus wurde verkauft, seitdem war ich nie wieder dort."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "gentle",
+     "Schade. Komisch, ich war nie da, aber irgendwie vermisse ich es jetzt auch."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "gentle",
+     "Glaub mir, es hätte dir gefallen."
+    ],
+    [
+     "gentle",
+     "Im Hof hat es immer nach Brot gerochen."
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "cheerful",
+     "Dann fahren wir im Sommer hin und schauen es uns von außen an."
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "shy",
+     "Okay. Und ich zeig dir den Apfelbaum, falls er noch steht."
+    ]
+   ]
+  }
+ }
+}

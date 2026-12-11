@@ -1,0 +1,84 @@
+{
+ "ep": "l1_n32",
+ "cast": {
+  "B": "mia"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "cheerful",
+     "Hast du Geschwister, {name}?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "neutral",
+     "Eine Schwester."
+    ],
+    [
+     "neutral",
+     "Sie wohnt aber weit weg. Und du?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "neutral",
+     "Einen Bruder."
+    ],
+    [
+     "neutral",
+     "Er ist Lehrer und kommt oft vorbei."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "neutral",
+     "Lehrer? Was unterrichtet er denn?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "teasing",
+     "Deutsch. Hör mal, er kennt dich sogar."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "surprised",
+     "Mich? Moment."
+    ],
+    [
+     "surprised",
+     "Ist dein Bruder etwa Herr Brandt?"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "amused",
+     "Genau! Deshalb weiß ich, dass du fleißig bist."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "flustered",
+     "Oh nein. Danke, aber sag ihm bitte nichts!"
+    ]
+   ]
+  }
+ }
+}

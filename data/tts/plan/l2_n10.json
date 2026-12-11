@@ -1,0 +1,108 @@
+{
+ "ep": "l2_n10",
+ "cast": {
+  "B": "mia"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "cheerful",
+     "Guten Morgen, Geburtstagskind!"
+    ],
+    [
+     "cheerful",
+     "Bist du schon wach?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "neutral",
+     "Kaum. Ich muss heute zwar nicht in die Firma, aber ich bin müde."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "sad",
+     "Tut mir so leid, dass ich nicht bei dir sein kann."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "gentle",
+     "Schon gut. Du musst ja arbeiten."
+    ],
+    [
+     "gentle",
+     "Ich bin trotzdem glücklich."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "excited",
+     "Ich hab dir ein Bild geschickt. Schau mal!"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "surprised",
+     "Das ist eine Tür."
+    ],
+    [
+     "surprised",
+     "Moment, das ist ja meine Tür!"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "teasing",
+     "Ziemlich gut erkannt."
+    ],
+    [
+     "teasing",
+     "Und wer steht wohl hinter der Tür?"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "flustered",
+     "Nein! Du bist hier?"
+    ],
+    [
+     "flustered",
+     "Ich bin noch im Schlafanzug!"
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "teasing",
+     "Egal. Eine Dame mit Kuchen lässt man nicht warten."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "excited",
+     "Ich komme! Das ist der beste Morgen seit Langem."
+    ]
+   ]
+  }
+ }
+}

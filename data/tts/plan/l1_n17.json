@@ -1,0 +1,92 @@
+{
+ "ep": "l1_n17",
+ "cast": {
+  "B": "jonas"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "worried",
+     "Jonas, Hilfe!"
+    ],
+    [
+     "worried",
+     "Ich finde den Markt nicht. Wo bist du?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "neutral",
+     "Am Markt. Was sagt dein Handy?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "worried",
+     "Der Akku ist fast leer."
+    ],
+    [
+     "worried",
+     "Ich bin ganz allein hier."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "gentle",
+     "Was siehst du?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "annoyed",
+     "Eine Apotheke."
+    ],
+    [
+     "annoyed",
+     "Auf jeden Fall keinen Markt!"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "amused",
+     "Dreh dich mal um."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "flustered",
+     "Da bist du ja!"
+    ],
+    [
+     "flustered",
+     "Das passiert mir jede Woche."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "gentle",
+     "Ich hole dich gerne ab."
+    ],
+    [
+     "gentle",
+     "Selbst im Regen."
+    ]
+   ]
+  }
+ }
+}

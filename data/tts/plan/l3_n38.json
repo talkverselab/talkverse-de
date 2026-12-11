@@ -1,0 +1,160 @@
+{
+ "ep": "l3_n38",
+ "cast": {
+  "B": "man_m"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "polite",
+     "Herr Wagner, darf ich kurz stören?"
+    ],
+    [
+     "polite",
+     "Es geht um eine Bitte."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "gentle",
+     "Kommen Sie rein."
+    ],
+    [
+     "gentle",
+     "Haben Sie eigentlich heute schon etwas gegessen?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "flustered",
+     "Ehrlich gesagt, nein."
+    ],
+    [
+     "flustered",
+     "Ich wollte erst die Zahlen fertig machen."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "worried",
+     "Das dachte ich mir."
+    ],
+    [
+     "worried",
+     "Und gestern war bei Ihnen noch Licht, als es draußen dunkel war."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "stiff",
+     "Ja, es war viel zu tun."
+    ],
+    [
+     "stiff",
+     "Deshalb wollte ich Sie etwas fragen."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "gentle",
+     "Moment, zuerst ich."
+    ],
+    [
+     "gentle",
+     "Sie sehen müde aus."
+    ],
+    [
+     "gentle",
+     "Nehmen Sie sich bitte eine Woche frei."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "surprised",
+     "Wie bitte? Genau darum wollte ich Sie gerade bitten!"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "amused",
+     "Na also. Dann sind wir uns ja einig."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "shy",
+     "Ich war so aufgeregt."
+    ],
+    [
+     "shy",
+     "Ich dachte, Sie sagen sicher Nein."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "gentle",
+     "Warum denn? Ihre Arbeit ist Gold wert, aber nur, wenn Sie gesund bleiben."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "cheerful",
+     "Danke. Meine Schwester heiratet nächste Woche, das möchte ich nicht verpassen."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "cheerful",
+     "Eine Hochzeit!"
+    ],
+    [
+     "cheerful",
+     "Dann kriegen Sie die Woche erst recht."
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "polite",
+     "Vielen Dank."
+    ],
+    [
+     "polite",
+     "Die Kollegen wissen schon Bescheid, es ist alles vorbereitet."
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "teasing",
+     "Sehr gut. Dann essen Sie jetzt etwas, und ab Montag will ich Sie hier nicht sehen."
+    ]
+   ]
+  }
+ }
+}

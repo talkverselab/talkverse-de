@@ -1,0 +1,128 @@
+{
+ "ep": "l2_n05",
+ "cast": {
+  "B": "jonas"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "teasing",
+     "Ist der Platz hier noch frei?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "gentle",
+     "Für dich immer. Setz dich."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "cheerful",
+     "Danke. Wie war dein erster Tag im neuen Job?"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "neutral",
+     "Gut. Ich musste erst mal atmen, bevor ich reingegangen bin."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "shy",
+     "So fühl ich mich gerade auch."
+    ],
+    [
+     "shy",
+     "Ähm, ich hab was für dich."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "shy",
+     "Komisch. Ich hab auch was dabei. Für dich."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "excited",
+     "Echt? Okay, wir machen beide gleichzeitig auf."
+    ],
+    [
+     "excited",
+     "Eins, zwei, drei!"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "surprised",
+     "Ein Schlüsselanhänger mit Brezel."
+    ],
+    [
+     "surprised",
+     "Den hab ich dir auch gekauft!"
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "amused",
+     "Nein! Den verkaufen sie doch nur am Stand die Straße runter!"
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "amused",
+     "Da war ich heute Mittag."
+    ],
+    [
+     "amused",
+     "Wir haben uns knapp verpasst."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "amused",
+     "Lena bringt mich um, wenn sie das hört."
+    ],
+    [
+     "amused",
+     "Sie hat ihn ausgesucht."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "gentle",
+     "Ich rede mit ihr."
+    ],
+    [
+     "gentle",
+     "Mit einer Brezel hab ich vielleicht eine Chance."
+    ]
+   ]
+  }
+ }
+}

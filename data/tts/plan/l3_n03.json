@@ -1,0 +1,148 @@
+{
+ "ep": "l3_n03",
+ "cast": {
+  "B": "woman_m"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "worried",
+     "Verzeihung, auf der Tafel steht alles in Rot."
+    ],
+    [
+     "worried",
+     "Fährt mein Zug nach Leipzig nicht mehr?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "polite",
+     "Leider nein."
+    ],
+    [
+     "polite",
+     "Der Zug fällt heute aus."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "worried",
+     "Mist! Ich muss heute unbedingt nach Leipzig, ich bin dort zu Besuch."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "polite",
+     "Dagegen kann ich leider nichts machen."
+    ],
+    [
+     "polite",
+     "Aber in einer Stunde gibt es den nächsten."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "worried",
+     "Ist mein Ticket dann auch gültig, obwohl es ein anderer Zug ist?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "gentle",
+     "Ja, das klappt."
+    ],
+    [
+     "gentle",
+     "Sie können einfach einsteigen."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "cheerful",
+     "Da bin ich aber froh."
+    ],
+    [
+     "cheerful",
+     "Welches Gleis ist das denn?"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "neutral",
+     "Gleis sieben, ganz nah, direkt hier vorne."
+    ],
+    [
+     "neutral",
+     "Er wird aber bestimmt voll sein."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "cheerful",
+     "Kein Problem, ich kann auch stehen."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "amused",
+     "Ach übrigens, die Dame da hat mich gerade genau dasselbe gefragt."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "surprised",
+     "Wer? Das ist ja meine Freundin Lena!"
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "amused",
+     "Das ist ja lustig."
+    ],
+    [
+     "amused",
+     "Dann haben Sie ja unterwegs ein gutes Gespräch."
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "cheerful",
+     "Stimmt. Dann ist das Warten jetzt nicht mehr so schlimm."
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "cheerful",
+     "Na dann, gute Fahrt Ihnen beiden!"
+    ]
+   ]
+  }
+ }
+}

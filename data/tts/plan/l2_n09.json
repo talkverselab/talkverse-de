@@ -1,0 +1,132 @@
+{
+ "ep": "l2_n09",
+ "cast": {
+  "B": "lena"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "teasing",
+     "{name}, wer war das gestern in der Stadt neben dir?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "surprised",
+     "Gestern? Ach so, du hast uns gesehen."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "excited",
+     "Natürlich. Ihr habt fünf Minuten lang gelacht. Erzähl!"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "amused",
+     "Das ist eine lange Geschichte."
+    ],
+    [
+     "amused",
+     "Aber nicht so, wie du denkst."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "teasing",
+     "Ich hab da so ein Gefühl."
+    ],
+    [
+     "teasing",
+     "Du bist verliebt, gib es zu!"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "amused",
+     "Falsch. Das war Felix, mein Mitbewohner."
+    ],
+    [
+     "amused",
+     "Er führt gerade Touristen durch die Stadt."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "surprised",
+     "Dein Mitbewohner?"
+    ],
+    [
+     "surprised",
+     "Der mit dem Müll und den Regeln?"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "amused",
+     "Genau der. Wir haben nur Brot gekauft."
+    ],
+    [
+     "amused",
+     "Das hat ewig gedauert."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "excited",
+     "Moment. Dann ist er also noch frei?"
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "teasing",
+     "Lena! Schlägt dein Herz gerade schneller?"
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "shy",
+     "Vielleicht."
+    ],
+    [
+     "shy",
+     "Stell ihn mir vor."
+    ],
+    [
+     "shy",
+     "Das ist doch leicht für dich."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "amused",
+     "Okay. Aber wenn du den Müll falsch trennst, gibt's Mord und Totschlag."
+    ]
+   ]
+  }
+ }
+}

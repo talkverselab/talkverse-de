@@ -1,0 +1,96 @@
+{
+ "ep": "l1_n14",
+ "cast": {
+  "B": "felix"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "neutral",
+     "Felix, wir haben ein Paket bekommen."
+    ],
+    [
+     "neutral",
+     "Für wen ist das?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "excited",
+     "Endlich! Wann war der Bote denn da?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "surprised",
+     "Gerade eben."
+    ],
+    [
+     "surprised",
+     "Die Sache ist echt schwer."
+    ],
+    [
+     "surprised",
+     "Was ist drin?"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "teasing",
+     "Das erzähle ich dir nicht. Mach es auf!"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "polite",
+     "Darf ich? Es steht doch dein Name drauf."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "gentle",
+     "Es ist für uns beide."
+    ],
+    [
+     "gentle",
+     "Schau doch einmal rein!"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "excited",
+     "Eine Kaffeemaschine!"
+    ],
+    [
+     "excited",
+     "Wo stellen wir die hin?"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "stiff",
+     "In die Küche."
+    ],
+    [
+     "stiff",
+     "Und der Kaffeesatz kommt in den Biomüll!"
+    ]
+   ]
+  }
+ }
+}

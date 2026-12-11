@@ -1,0 +1,104 @@
+{
+ "ep": "l2_n17",
+ "cast": {
+  "B": "jonas"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "surprised",
+     "Jonas? Was machst du denn plötzlich hier?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "worried",
+     "Lena hat mir Bescheid gesagt."
+    ],
+    [
+     "worried",
+     "Du bist krank."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "gentle",
+     "Es ist bloß eine Erkältung."
+    ],
+    [
+     "gentle",
+     "Nicht so dramatisch."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "worried",
+     "Du klingst aber komisch."
+    ],
+    [
+     "worried",
+     "Ich hab Suppe dabei."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "surprised",
+     "Du hast Suppe gekocht? Selbst?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "amused",
+     "Ja. Die Küche sieht jetzt aus wie nach einem Krieg."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "amused",
+     "Oh nein. Und wer räumt das alles wieder auf?"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "gentle",
+     "Das übernehme ich."
+    ],
+    [
+     "gentle",
+     "Dein einziger Auftrag heute: essen und schlafen."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "shy",
+     "Danke. Warum bist du eigentlich so lieb zu mir?"
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "shy",
+     "Weil es mir nicht gut geht, wenn es dir schlecht geht."
+    ]
+   ]
+  }
+ }
+}

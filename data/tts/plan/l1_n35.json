@@ -1,0 +1,84 @@
+{
+ "ep": "l1_n35",
+ "cast": {
+  "B": "lena"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "excited",
+     "Wow, das Meer!"
+    ],
+    [
+     "excited",
+     "Mit wem warst du dort?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "neutral",
+     "Mit meinen Eltern."
+    ],
+    [
+     "neutral",
+     "Meine Freundin hatte nicht frei."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "gentle",
+     "Schade. War es trotzdem schön?"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "amused",
+     "Sehr. Nur mein Vater hat ständig Fotos gemacht."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "shy",
+     "Ich hoffe, ich sehe das Meer auch mal."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "cheerful",
+     "Dann komm nächstes Mal einfach mit!"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "flustered",
+     "Mit dir und deinen Eltern? Ernsthaft?"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "teasing",
+     "Ohne Eltern."
+    ],
+    [
+     "teasing",
+     "Nur wir und zwei Fahrräder."
+    ]
+   ]
+  }
+ }
+}

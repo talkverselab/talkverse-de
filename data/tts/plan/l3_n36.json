@@ -1,0 +1,152 @@
+{
+ "ep": "l3_n36",
+ "cast": {
+  "B": "woman_m"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "polite",
+     "Entschuldigung, ich habe gerade eine Geldbörse gefunden."
+    ],
+    [
+     "polite",
+     "Kann ich die bei Ihnen abgeben?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "polite",
+     "Natürlich. Erzählen Sie mal, wo lag sie denn genau?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "neutral",
+     "Da vorne an der Ampel, mitten auf dem Gehweg."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "neutral",
+     "Haben Sie schon reingeschaut?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "stiff",
+     "Nur kurz. Es sind mehrere Karten drin und ziemlich viel Bargeld."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "teasing",
+     "Sie wirken ein bisschen nervös."
+    ],
+    [
+     "teasing",
+     "Keine Angst, ich verhafte Sie nicht."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "shy",
+     "Na ja, ich rede sonst nie mit der Polizei."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "gentle",
+     "Das glaube ich Ihnen."
+    ],
+    [
+     "gentle",
+     "Ich schreibe nur kurz Ihren Namen auf."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "surprised",
+     "Moment mal. Der Mann hinter Ihnen sucht etwas auf dem Boden."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "surprised",
+     "Der da, mit dem roten Schal?"
+    ],
+    [
+     "surprised",
+     "Der sieht wirklich verzweifelt aus."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "excited",
+     "Und er sieht aus wie der Mann auf dem Ausweis hier!"
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "amused",
+     "Tatsächlich."
+    ],
+    [
+     "amused",
+     "Na, so schnell war ich noch nie mit einem Fall fertig."
+    ],
+    [
+     "amused",
+     "Kommen Sie mit."
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "cheerful",
+     "Damit habe ich nicht gerechnet."
+    ],
+    [
+     "cheerful",
+     "Der wird sich freuen."
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "gentle",
+     "Ganz sicher."
+    ],
+    [
+     "gentle",
+     "Reich werden Sie davon nicht, aber ehrliche Leute wie Sie findet man selten."
+    ]
+   ]
+  }
+ }
+}

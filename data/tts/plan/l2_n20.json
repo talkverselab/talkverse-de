@@ -1,0 +1,136 @@
+{
+ "ep": "l2_n20",
+ "cast": {
+  "B": "mia"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "sad",
+     "Morgen fliegst du also wirklich."
+    ],
+    [
+     "sad",
+     "Ich kann es kaum glauben."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "neutral",
+     "Ja, um sechs bin ich schon unterwegs zum Flughafen."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "sad",
+     "Ich wollte dich hinbringen, aber ich hab morgen früh einen Termin."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "gentle",
+     "Kein Problem."
+    ],
+    [
+     "gentle",
+     "Wir sagen einfach jetzt Tschüs."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "sad",
+     "Das klingt so traurig."
+    ],
+    [
+     "sad",
+     "Ohne dich ist die Stadt leer."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "surprised",
+     "Moment. Wie lange bin ich denn weg, was denkst du?"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "worried",
+     "Na ja, etwa ein Jahr?"
+    ],
+    [
+     "worried",
+     "Du hast gesagt: weit weg."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "amused",
+     "Ein Jahr? Ich bin eine Woche bei meiner Oma!"
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "flustered",
+     "Was? Nur eine Woche?"
+    ],
+    [
+     "flustered",
+     "Ich hab fast geweint!"
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "gentle",
+     "Sie kommt aus dem Krankenhaus."
+    ],
+    [
+     "gentle",
+     "Und jemand muss ihr Pferd füttern."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "amused",
+     "Okay, das ist süß."
+    ],
+    [
+     "amused",
+     "Sieben Tage sind viel weniger schlimm."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "shy",
+     "Trotzdem schön, dass du mich so vermisst."
+    ],
+    [
+     "shy",
+     "Ich schick dir Fotos."
+    ]
+   ]
+  }
+ }
+}

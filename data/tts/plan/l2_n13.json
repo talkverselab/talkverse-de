@@ -1,0 +1,120 @@
+{
+ "ep": "l2_n13",
+ "cast": {
+  "B": "mia"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "cheerful",
+     "Wir haben kein einziges Foto zusammen."
+    ],
+    [
+     "cheerful",
+     "Das müssen wir ändern!"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "amused",
+     "Ich weiß nicht."
+    ],
+    [
+     "amused",
+     "Auf Fotos sehe ich aus wie nach einem Unfall."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "teasing",
+     "Quatsch. Das wäre dann meine Schuld, ich mache ja das Foto."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "shy",
+     "Na gut. Was soll ich tragen?"
+    ],
+    [
+     "shy",
+     "Das blaue Hemd?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "cheerful",
+     "Trag, was du willst."
+    ],
+    [
+     "cheerful",
+     "Samstag am Fluss, vor dem alten Hotel?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "worried",
+     "Klingt gut. Aber du stellst es nicht online, oder?"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "flustered",
+     "Die Wahrheit?"
+    ],
+    [
+     "flustered",
+     "Ich hab gestern schon ein Foto von dir gepostet."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "surprised",
+     "Was? Welches?"
+    ],
+    [
+     "surprised",
+     "Und was steht darunter?"
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "shy",
+     "Da steht nur: Mein Lieblingsmensch."
+    ],
+    [
+     "shy",
+     "Mit einem Herz."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "amused",
+     "Okay. Dann bin ich gern dein Opfer."
+    ],
+    [
+     "amused",
+     "Samstag um drei!"
+    ]
+   ]
+  }
+ }
+}
