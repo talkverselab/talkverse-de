@@ -1,0 +1,4 @@
+/* 외부 리뷰 12-13 — 권한 창·앱 이름을 기기 언어로(기본 Info.plist 는 영어) */
+"CFBundleDisplayName" = "អាល្លឺម៉ង់ យូនីវើស";
+"NSMicrophoneUsageDescription" = "ថតការបញ្ចេញសំឡេងរបស់អ្នកក្នុងលំហាត់និយាយ ដើម្បីពិនិត្យ។";
+"NSSpeechRecognitionUsageDescription" = "ស្គាល់ភាសាអាល្លឺម៉ង់ដែលអ្នកនិយាយ ហើយបង្ហាញពាក្យដែលអ្នកខកខាន។";

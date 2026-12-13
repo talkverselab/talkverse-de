@@ -1,0 +1,4 @@
+/* 외부 리뷰 12-13 — 권한 창·앱 이름을 기기 언어로(기본 Info.plist 는 영어) */
+"CFBundleDisplayName" = "ເຢຍລະມັນ ຢູນິເວີສ";
+"NSMicrophoneUsageDescription" = "ບັນທຶກສຽງອອກສຽງຂອງທ່ານໃນການຝຶກເວົ້າ ເພື່ອກວດສອບ.";
+"NSSpeechRecognitionUsageDescription" = "ຮັບຮູ້ພາສາເຢຍລະມັນທີ່ທ່ານເວົ້າ ແລະ ສະແດງຄຳທີ່ທ່ານຂາດໄປ.";

@@ -1,0 +1,4 @@
+/* 외부 리뷰 12-13 — 권한 창·앱 이름을 기기 언어로(기본 Info.plist 는 영어) */
+"CFBundleDisplayName" = "Неміс тілі әлемі";
+"NSMicrophoneUsageDescription" = "Сөйлеу жаттығуында айтылымыңызды жазып алып, тексереді.";
+"NSSpeechRecognitionUsageDescription" = "Сіз айтқан неміс тілін тани отырып, жіберіп алған сөздерді көрсетеді.";

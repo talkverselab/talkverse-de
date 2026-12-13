@@ -16,7 +16,19 @@ class LearnerPrefs {
     final p = await Prefs.getInstance();
     name.value = p.getString(_kName) ?? '';
     gender.value = p.getString(_kGender) ?? 'male';
+    // 처음 연 날 — 프로필 「N일차」(늘 1로 나오던 것, 외부 리뷰 12-13)
+    final now = DateTime.now();
+    final today = DateTime(now.year, now.month, now.day).millisecondsSinceEpoch;
+    var first = p.getInt('learner_first_day');
+    if (first == null) {
+      first = today;
+      await p.setInt('learner_first_day', first);
+    }
+    dayCount = ((today - first) / 86400000).round() + 1;
   }
+
+  /// 처음 연 날부터 며칠째인가(첫날 = 1).
+  static int dayCount = 1;
 
   static Future<void> setName(String v) async {
     name.value = v.trim();

@@ -14,6 +14,8 @@ import '../data/entitlement.dart';
 import '../services/learner_prefs.dart';
 import '../widgets/spanish_decor.dart';
 import 'dialogue_screen.dart';
+import 'login_screen.dart';
+import '../data/account.dart';
 
 /// 「맞춤 회화 만들기」 — 2026-11-02. 도메인(주제) · 상황 · 레벨을 고르면 그 사람만의 편 1개를 서버가 만든다(비동기, 몇 분~).
 /// 위: 「내 맞춤 회화」 서랍(만드는 중·완성·실패) / 아래: 입력 3단계 + 만들기. 첫 1편 무료.
@@ -80,7 +82,9 @@ class _CustomScriptScreenState extends State<CustomScriptScreen> {
     switch (r.error) {
       case 'paid_required':
         if (Entitlement.premium) {
-          _snack(tr('이용권은 있지만 서버가 확인하지 못했어요. 로그인 상태를 확인해 주세요'), AppColors.gualdaDeep);
+          // 이용권은 로그인한 계정으로만 서버가 확인한다 — 로그인 화면을 바로 연다(외부 리뷰 12-13)
+          _snack(tr('맞춤 회화는 로그인해야 열립니다. 로그인해 주세요'), AppColors.gualdaDeep);
+          if (Account.user.value == null) LoginScreen.open(context);
         } else {
           _snack(tr('첫 1편은 무료예요. 다음 편부터는 이용권이 필요해요'), AppColors.gualdaDeep);
           Entitlement.showPaywall(context);
@@ -168,7 +172,7 @@ class _Form extends StatelessWidget {
           const Text('✨', style: TextStyle(fontSize: 22)),
           const SizedBox(width: 10),
           Expanded(
-            child: Text(tr('주제·상황·레벨을 고르면 나만의 회화 1편을 만들어 드려요. 완성까지 몇 분 걸리고, 첫 1편은 무료예요.'),
+            child: Text('${tr('주제·상황·레벨을 고르면 나만의 회화 1편을 만들어 드려요. 완성까지 몇 분 걸리고, 첫 1편은 무료예요.')}\n${_privacyLine()}',
                 style: const TextStyle(fontSize: 12.5, color: AppColors.sumi, height: 1.45)),
           ),
         ]),
@@ -322,7 +326,9 @@ class _Row extends StatelessWidget {
     final d = item.dialogue;
     final emoji = d?.emoji ?? DialogueService.topicEmoji[item.domain] ?? '💬';
     final title = d?.title ?? item.situation;
-    final (label, color) = switch (item.status) {
+    // 30분이 지나도 만들어지지 않으면 기다림을 끝낸다(작성기가 꺼져 있을 때 끝없이 돌지 않게, 외부 리뷰 12-13)
+    final stale = item.isWorking && (DateTime.tryParse(item.createdAt)?.isBefore(DateTime.now().toUtc().subtract(const Duration(minutes: 30))) ?? false);
+    final (label, color) = stale ? (tr('지연'), AppColors.beni) : switch (item.status) {
       'ready' => (tr('완성'), AppColors.matcha),
       'failed' => (tr('실패'), AppColors.beni),
       'writing' => (tr('쓰는 중'), AppColors.ai),
@@ -332,7 +338,7 @@ class _Row extends StatelessWidget {
       margin: const EdgeInsets.only(bottom: 8),
       decoration: BoxDecoration(color: Colors.white, borderRadius: BorderRadius.circular(14), border: Border.all(color: AppColors.line), boxShadow: kCardShadow),
       child: ListTile(
-        onTap: item.isReady ? () => openFull(context, (_) => DialogueScreen(dialogue: d!)) : null,
+        onTap: item.isReady ? () => openFull(context, (_) => DialogueScreen(dialogue: d!, aiGenerated: true)) : null,
         leading: Text(emoji, style: const TextStyle(fontSize: 24)),
         title: Text(title, maxLines: 1, overflow: TextOverflow.ellipsis, style: const TextStyle(fontSize: 14, fontWeight: FontWeight.w800, color: AppColors.sumi)),
         subtitle: Padding(
@@ -344,7 +350,8 @@ class _Row extends StatelessWidget {
               child: Text(
                 '${tr(DialogueService.levelKo[item.level] ?? item.level)} · ${tr(DialogueService.topicKo[item.domain] ?? item.domain)}'
                 '${d != null ? ' · ${trf('{0}턴', [d.turns.length])}' : ''}'
-                '${item.status == 'failed' && item.error != null ? ' · ${item.error}' : ''}',
+                '${item.status == 'failed' && item.error != null ? ' · ${item.error}' : ''}'
+                '${stale ? ' · ${_staleLine()}' : ''}',
                 maxLines: 1,
                 overflow: TextOverflow.ellipsis,
                 style: const TextStyle(fontSize: 11, color: AppColors.muted),
@@ -354,7 +361,7 @@ class _Row extends StatelessWidget {
         ),
         trailing: item.isReady
             ? const Icon(Icons.chevron_right, color: AppColors.muted)
-            : item.isWorking
+            : item.isWorking && !stale
                 ? const SizedBox(width: 18, height: 18, child: CircularProgressIndicator(strokeWidth: 2, color: AppColors.ai))
                 : IconButton(tooltip: tr('닫기'), icon: const Icon(Icons.close, size: 18, color: AppColors.muted), onPressed: onRemove),
       ),
@@ -407,3 +414,7 @@ class CustomScriptDivider extends StatelessWidget {
   @override
   Widget build(BuildContext context) => const Padding(padding: EdgeInsets.symmetric(vertical: 10), child: BrushDivider(height: 2));
 }
+
+/// 서버 전송·로그인 안내(외부 리뷰 12-13) — 문자열 식 밖에 두어 번역 원본에 뽑히게 한다.
+String _privacyLine() => tr('입력한 상황과 이름은 회화를 만들려고 서버(talkverse.uk)로 보냅니다. 두 번째 편부터는 이용권과 로그인이 필요해요.');
+String _staleLine() => tr('지금은 만들 수 없어요. 지우고 나중에 다시 만들어 주세요');

@@ -3,7 +3,7 @@ import 'package:flutter_test/flutter_test.dart';
 import 'package:german_universe/screens/l0_course_screen.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
-/// L0 「자주 쓰는 문장」 — 자료 모양, 하루 20문장·누적 복습 범위, 칭찬(꾸짖는 말 없음), 복습 화면에서 달성률까지.
+/// L0 「자주 쓰는 문장」 — 자료 모양, 상황 묶음·누적 복습 범위, 칭찬(꾸짖는 말 없음), 복습 화면에서 달성률까지.
 void main() {
   TestWidgetsFlutterBinding.ensureInitialized();
   setUp(() => SharedPreferences.setMockInitialValues({}));
@@ -13,11 +13,16 @@ void main() {
     expect(all.length, greaterThanOrEqualTo(200));
     expect(all.map((x) => x.id).toSet().length, all.length);
     expect(all.where((x) => x.de.isEmpty || x.rd.isEmpty || x.ko.isEmpty), isEmpty);
-    expect(L0Data.dayCount(all), (all.length / 20).ceil());
-    expect(L0Data.newOf(all, 1).length, 20);
+    // 상황 묶음(12-13): 묶음마다 10~14문장, 모든 문장이 정확히 한 번, 장소가 있음, 누적 복습 = 앞 묶음 전부
+    final b = L0Data.bundles;
+    expect(L0Data.dayCount(all), b.length);
+    expect(b.every((x) => x.ids.length >= 10 && x.ids.length <= 14 && x.place.isNotEmpty), isTrue);
+    final ids = [for (final x in b) ...x.ids];
+    expect(ids.toSet(), all.map((x) => x.id).toSet());
+    expect(ids.length, all.length);
     expect(L0Data.reviewOf(all, 1), isEmpty);
-    expect(L0Data.reviewOf(all, 3).length, 40);
-    expect(L0Data.newOf(all, L0Data.dayCount(all)).length, all.length - (L0Data.dayCount(all) - 1) * 20);
+    expect(L0Data.reviewOf(all, 3).length, b[0].ids.length + b[1].ids.length);
+    expect(l0BundleTitles(), [for (final x in b) x.title]);
   });
 
   test('달성률·칭찬 — 고지를 넘을 때만 달성 칭찬, 며칠 만에 와도 칭찬', () async {

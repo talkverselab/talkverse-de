@@ -105,6 +105,7 @@ flutter:
     - assets/data/i18n/
     - assets/data/vocab/
     - assets/images/ipa/
+    - assets/images/map/
 
 flutter_launcher_icons:
   android: true

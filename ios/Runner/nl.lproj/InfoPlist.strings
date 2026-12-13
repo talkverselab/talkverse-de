@@ -1,0 +1,4 @@
+/* 외부 리뷰 12-13 — 권한 창·앱 이름을 기기 언어로(기본 Info.plist 는 영어) */
+"CFBundleDisplayName" = "Duits Universum";
+"NSMicrophoneUsageDescription" = "Neemt je uitspraak op tijdens spreekoefeningen om die te controleren.";
+"NSSpeechRecognitionUsageDescription" = "Herkent het Duits dat je spreekt en toont de woorden die je hebt gemist.";

@@ -1,0 +1,4 @@
+/* 외부 리뷰 12-13 — 권한 창·앱 이름을 기기 언어로(기본 Info.plist 는 영어) */
+"CFBundleDisplayName" = "Universo Alemán";
+"NSMicrophoneUsageDescription" = "Graba tu pronunciación en la práctica oral para evaluarla.";
+"NSSpeechRecognitionUsageDescription" = "Reconoce el alemán que hablas y muestra las palabras que omitiste.";

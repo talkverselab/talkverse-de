@@ -16,6 +16,7 @@ import '../widgets/spanish_decor.dart';
 import 'episode_screen.dart';
 import '../core/platform.dart';
 import '../core/l10n.dart';
+import 'package:url_launcher/url_launcher.dart';
 
 /// 단계별 제한 시간(초).
 const _stageSeconds = {1: 10, 2: 5, 3: 2};
@@ -198,7 +199,7 @@ class _Result {
   const _Result(this.turn, this.pass, this.heard);
 }
 
-enum _Phase { ready, listening, judged, batchResult, done, error }
+enum _Phase { intro, ready, listening, judged, batchResult, done, error }
 
 class SpeakingTestScreen extends StatefulWidget {
   final EpisodeMeta meta;
@@ -215,7 +216,7 @@ class _SpeakingTestScreenState extends State<SpeakingTestScreen> {
 
   List<TurnRow> _turns = [];
   int _i = 0;
-  _Phase _phase = _Phase.ready;
+  _Phase _phase = _Phase.intro;
   String _heard = '';
   bool _pass = false;
   bool _showHint = false;
@@ -254,16 +255,51 @@ class _SpeakingTestScreenState extends State<SpeakingTestScreen> {
     if (!mounted) return;
     setState(() {});
     if (_turns.isEmpty) return;
+    // 권한 창을 바로 띄우지 않는다 — 먼저 한 줄 설명, 「시작」을 눌렀을 때 마이크 권한을 묻는다(외부 리뷰 12-13)
+    setState(() => _phase = _Phase.intro);
+  }
+
+  Future<void> _begin() async {
     final ok = await SpeechService.instance.init();
+    if (!mounted) return;
     if (!ok) {
       setState(() {
         _phase = _Phase.error;
-        _error = tr('음성 인식을 쓸 수 없습니다. 마이크 권한과 Google 음성 인식 설치를 확인해 주세요.');
+        _error = isIOS
+            ? tr('음성 인식을 쓸 수 없습니다. 설정에서 이 앱의 마이크와 음성 인식을 허용해 주세요.')
+            : tr('음성 인식을 쓸 수 없습니다. 설정에서 이 앱의 마이크를 허용하고, Google 음성 인식이 설치돼 있는지 확인해 주세요.');
       });
       return;
     }
     _startTurn();
   }
+
+  Widget _introView() => Center(
+        child: Padding(
+          padding: const EdgeInsets.all(32),
+          child: Column(mainAxisSize: MainAxisSize.min, children: [
+            const Icon(Icons.mic_none, size: 48, color: AppColors.tintaLight),
+            const SizedBox(height: 12),
+            Text(tr('문장을 소리 내어 읽으면 기기의 음성 인식으로 맞았는지 봅니다. 시작하면 마이크 사용 허락을 묻습니다.'), textAlign: TextAlign.center, style: const TextStyle(height: 1.6)),
+            const SizedBox(height: 16),
+            FilledButton.icon(onPressed: _begin, icon: const Icon(Icons.mic), label: Text(tr('시작'))),
+          ]),
+        ),
+      );
+
+  Widget _errorView(String text) => Center(
+        child: Padding(
+          padding: const EdgeInsets.all(32),
+          child: Column(mainAxisSize: MainAxisSize.min, children: [
+            Text(text, textAlign: TextAlign.center, style: const TextStyle(height: 1.6)),
+            const SizedBox(height: 16),
+            Wrap(spacing: 8, alignment: WrapAlignment.center, children: [
+              OutlinedButton(onPressed: _begin, child: Text(tr('다시 시도'))),
+              if (isIOS) FilledButton(onPressed: () => launchUrl(Uri.parse('app-settings:')), child: Text(tr('설정 열기'))),
+            ]),
+          ]),
+        ),
+      );
 
   void _startTurn() {
     if (_disposed) return;
@@ -408,7 +444,8 @@ class _SpeakingTestScreenState extends State<SpeakingTestScreen> {
       body: _turns.isEmpty
           ? const Center(child: CircularProgressIndicator())
           : switch (_phase) {
-              _Phase.error => _message(_error ?? tr('오류')),
+              _Phase.intro => _introView(),
+              _Phase.error => _errorView(_error ?? tr('오류')),
               _Phase.batchResult => _resultView(
                   _results.sublist(_results.length - _batch.clamp(0, _results.length)),
                   button: tr('계속'),
@@ -420,12 +457,6 @@ class _SpeakingTestScreenState extends State<SpeakingTestScreen> {
     );
   }
 
-  Widget _message(String text) => Center(
-        child: Padding(
-          padding: const EdgeInsets.all(32),
-          child: Text(text, textAlign: TextAlign.center, style: const TextStyle(height: 1.6)),
-        ),
-      );
 
   Widget _testView() {
     final t = _turns[_i];

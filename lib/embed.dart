@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 
 import 'services/usage.dart';
+import 'core/display_feature_inset.dart';
 import 'core/embed_env.dart';
 import 'core/l10n.dart';
 import 'core/theme.dart';
@@ -38,14 +39,22 @@ Future<void> embedInit({bool standalone = false}) async {
   embedded = !standalone;
   WidgetsFlutterBinding.ensureInitialized();
   appDb = AppDatabase();
-  await SeedLoader(appDb).seedIfNeeded();
-  await KoReadingPrefs.load();
-  await LearnerPrefs.load();
-  await AchievementService.instance.load();
+  // 준비 단계 하나가 실패해도 시작 화면에서 멈추지 않게 넘긴다(외부 리뷰 12-13)
+  Future<void> step(Future<void> Function() f) async {
+    try {
+      await f();
+    } catch (e) {
+      debugPrint('embedInit: $e');
+    }
+  }
+  await step(() => SeedLoader(appDb).seedIfNeeded());
+  await step(KoReadingPrefs.load);
+  await step(LearnerPrefs.load);
+  await step(AchievementService.instance.load);
   // Talkverse ID(로그인 선택) + 평생 이용권 — 2026-11-02, 한자 앱과 같은 공용 클라이언트
   Account.load(); // 저장된 로그인 표시 + 뒤에서 토큰 갱신(기다리지 않음)
   Usage.init().ignore(); // 화면 열람 기록(환불 규정의 열람률) — 실패해도 앱에는 영향 없음
-  await Entitlement.load();
+  await step(Entitlement.load);
   // 통합 앱이면 결제 스트림은 공용 결제가 넘겨준다(Purchase.onPurchaseUpdates).
   Purchase.ownStream = standalone;
   // 가격표 = ~/talkverse/PRICING.md(사용자 확정 2026-11-09) — 앱 할인가(30%)·앱 정가.
@@ -62,11 +71,15 @@ Future<void> embedInit({bool standalone = false}) async {
   try {
     await ScriptSync.instance.refresh().timeout(ScriptSync.startupWait);
   } catch (_) {}
-  await UiLang.init(); // 화면 언어(설명 언어) — 번역 묶음은 서버 원고로도 받으므로 원고 확인 뒤에 읽는다
+  await step(UiLang.init); // 화면 언어(설명 언어) — 번역 묶음은 서버 원고로도 받으므로 원고 확인 뒤에 읽는다
   // 그림(장면 컷·단어 그림) 기기 내려받기: 버전이 다르면 로딩 화면에서 받고 시작(사용자 지시 2026-11-04)
   final v = WidgetsBinding.instance.platformDispatcher.views.first;
   final wide = v.physicalSize.shortestSide / v.devicePixelRatio >= 600;
-  _syncFirst = await ContentSync.instance.init(large: wide);
+  try {
+    _syncFirst = await ContentSync.instance.init(large: wide).timeout(const Duration(seconds: 8)); // 목록을 못 받으면 내려받기 화면 없이 연다
+  } catch (_) {
+    _syncFirst = false;
+  }
 }
 
 /// runApp 에 넘기는 위젯(통합 앱은 이 언어 화면으로). [onSwitchLanguage] 가 있으면 프로필 · 설정에 「다른 언어 배우기」.
@@ -99,7 +112,8 @@ class GermanUniverseApp extends StatelessWidget {
           if (onOrientation != null) WidgetsBinding.instance.addPostFrameCallback((_) => onOrientation!(mq.size.shortestSide));
           return MediaQuery(
             data: mq.copyWith(textScaler: mq.textScaler.clamp(maxScaleFactor: 1.2)),
-            child: child ?? const SizedBox.shrink(),
+            // 두 화면 기기(듀오) 좌우 시스템 여백·가림 — 모든 화면 공통(외부 리뷰 12-13, vi 본보기)
+            child: DisplayFeatureInset(child: child ?? const SizedBox.shrink()),
           );
         },
         // 첫 실행 = 내려받기 → 화면 언어 고르기 → 홈(전 언어 통일, 2026-12-08). 두 번째부터는 바로 홈

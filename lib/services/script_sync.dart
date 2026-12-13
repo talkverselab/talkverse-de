@@ -32,7 +32,7 @@ class ScriptSync {
 
   static const root = 'https://auth.talkverse.uk/art/script/de';
   static const _kBaseline = 'assets/data/script_rev.json';
-  static const startupWait = Duration(seconds: 15);
+  static const startupWait = Duration(seconds: 6); // 외부 리뷰 12-13 — 느린 망에서 시작 화면이 오래 멈추지 않게(묶인 원고로 먼저 열고 뒤에서 받음)
 
   Directory? _testDir;
   Map<String, dynamic>? _testBaseline;

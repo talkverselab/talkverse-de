@@ -1,0 +1,4 @@
+/* 외부 리뷰 12-13 — 권한 창·앱 이름을 기기 언어로(기본 Info.plist 는 영어) */
+"CFBundleDisplayName" = "German Universe";
+"NSMicrophoneUsageDescription" = "Nire-record ang bigkas mo sa pagsasanay sa pagsasalita para masuri ito.";
+"NSSpeechRecognitionUsageDescription" = "Kinikilala ang Aleman na sinasabi mo at ipinapakita ang mga salitang nalaktawan mo.";

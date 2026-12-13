@@ -1,0 +1,4 @@
+/* 외부 리뷰 12-13 — 권한 창·앱 이름을 기기 언어로(기본 Info.plist 는 영어) */
+"CFBundleDisplayName" = "德語宇宙";
+"NSMicrophoneUsageDescription" = "在口說練習中錄下您的發音並進行評判。";
+"NSSpeechRecognitionUsageDescription" = "辨識您說的德語，並告訴您漏掉的單字。";

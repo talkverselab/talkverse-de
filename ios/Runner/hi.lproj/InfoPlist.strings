@@ -1,0 +1,4 @@
+/* 외부 리뷰 12-13 — 권한 창·앱 이름을 기기 언어로(기본 Info.plist 는 영어) */
+"CFBundleDisplayName" = "जर्मन यूनिवर्स";
+"NSMicrophoneUsageDescription" = "बोलने के अभ्यास में आपका उच्चारण रिकॉर्ड करता है, ताकि उसे जाँचा जा सके।";
+"NSSpeechRecognitionUsageDescription" = "आपके बोले गए जर्मन को पहचानता है और छूटे हुए शब्द दिखाता है।";

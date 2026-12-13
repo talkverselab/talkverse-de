@@ -1,0 +1,4 @@
+/* 외부 리뷰 12-13 — 권한 창·앱 이름을 기기 언어로(기본 Info.plist 는 영어) */
+"CFBundleDisplayName" = "Nemischa Universe";
+"NSMicrophoneUsageDescription" = "Gapirish mashqida talaffuzingizni yozib oladi va tekshiradi.";
+"NSSpeechRecognitionUsageDescription" = "Siz aytgan nemis tilini taniydi va tushib qolgan so‘zlarni ko‘rsatadi.";

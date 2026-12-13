@@ -1,0 +1,4 @@
+/* 외부 리뷰 12-13 — 권한 창·앱 이름을 기기 언어로(기본 Info.plist 는 영어) */
+"CFBundleDisplayName" = "독일어유니버스";
+"NSMicrophoneUsageDescription" = "문장 말하기 연습에서 발음을 녹음해 판정합니다.";
+"NSSpeechRecognitionUsageDescription" = "말한 독일어를 인식해 빠진 단어를 알려 줍니다.";

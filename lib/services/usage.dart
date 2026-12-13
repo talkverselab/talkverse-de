@@ -3,6 +3,9 @@ import 'dart:convert';
 import 'package:flutter/widgets.dart';
 import 'package:http/http.dart' as http;
 import 'package:package_info_plus/package_info_plus.dart';
+import 'audio_service.dart';
+import 'speech_service.dart';
+import 'tts_service.dart';
 
 import '../core/l10n.dart';
 import '../data/account.dart';
@@ -19,10 +22,11 @@ class Usage {
   /// 환불 규정의 열람률 기준(%) — 서버가 rule 을 주면 그 값을 쓴다.
   static const refundCutPct = 30;
   static const refundUrl = 'https://talkverse.uk/refund/';
-  static String refundLine([int? pct]) => trf('유료 화면의 {0}% 이상을 열람하면 환불되지 않습니다', ['${pct ?? refundCutPct}']);
+  // 앱이 환불 조건을 못 박지 않는다 — 스토어 정책을 따른다(외부 리뷰 12-13)
+  static String refundLine([int? pct]) => tr('환불은 구입한 스토어의 정책에 따릅니다.');
 
   /// 이용권 사는 화면(앱 안 결제)에 쓰는 한 줄 — 30% 문구는 쓰지 않는다(앱 안 결제 환불은 스토어가 정함, 사용자 확정 2026-11-28).
-  static String get storeRefundLine => tr('환불 심사 때 이용 기록이 스토어에 제공될 수 있습니다.');
+  static String get storeRefundLine => tr('환불은 구입한 스토어의 정책에 따릅니다.');
 
   static bool _on = false;
 
@@ -72,6 +76,12 @@ class Usage {
 class _Flush with WidgetsBindingObserver {
   @override
   void didChangeAppLifecycleState(AppLifecycleState state) {
-    if (state == AppLifecycleState.paused) UsageLog.flush();
+    if (state == AppLifecycleState.paused) {
+      UsageLog.flush();
+      // 뒤로 가면 소리·음성 합성·마이크를 멈춘다(외부 리뷰 12-13)
+      AudioService.instance.stop().catchError((_) {});
+      TtsService.instance.stop().catchError((_) {});
+      SpeechService.instance.stop().catchError((_) {});
+    }
   }
 }

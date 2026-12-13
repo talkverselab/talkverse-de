@@ -1,0 +1,4 @@
+/* 외부 리뷰 12-13 — 권한 창·앱 이름을 기기 언어로(기본 Info.plist 는 영어) */
+"CFBundleDisplayName" = "Bahasa Jerman Universe";
+"NSMicrophoneUsageDescription" = "Merakam sebutan anda dalam latihan bertutur untuk disemak.";
+"NSSpeechRecognitionUsageDescription" = "Mengenali bahasa Jerman yang anda tuturkan dan menunjukkan perkataan yang tertinggal.";
