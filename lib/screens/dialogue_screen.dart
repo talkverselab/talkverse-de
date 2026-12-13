@@ -56,6 +56,15 @@ class _DialogueHomeScreenState extends State<DialogueHomeScreen> {
               children: [
                 const _TodayCut(),
                 const SizedBox(height: 10),
+                // 맨 위 줄 = 토크버스 필수 회화(서버 원고의 series 로 정함, 12-14 uk) — 주제 줄에서는 빼지 않고 함께 둔다
+                if (svc.essentials.isNotEmpty) ...[
+                  Padding(
+                    padding: const EdgeInsets.fromLTRB(4, 6, 4, 6),
+                    child: Text(_essentialHead(), key: const ValueKey('essential-head'), style: const TextStyle(fontSize: 16, fontWeight: FontWeight.w900, color: AppColors.sumi)),
+                  ),
+                  for (final d in svc.essentials) DialogueRow(d: d),
+                  const SizedBox(height: 10),
+                ],
                 for (final lv in svc.regions)
                   if (svc.count(lv) > 0) ...[
                     _LevelHeader(lv: lv, count: svc.count(lv)),
@@ -174,30 +183,48 @@ class DialogueListScreen extends StatelessWidget {
         padding: EdgeInsets.fromLTRB(16, 8, 16, 24 + bottomInset(context)),
         itemCount: list.length,
         separatorBuilder: (_, _) => const SizedBox(height: 8),
-        itemBuilder: (context, i) {
-          final d = list[i];
-          return Container(
-            decoration: BoxDecoration(color: AppColors.washi, border: Border.all(color: AppColors.line), borderRadius: BorderRadius.circular(14), boxShadow: kCardShadow),
-            child: Material(
-              color: Colors.transparent,
-              child: ListTile(
-                onTap: () => openDialogue(context, d),
-                leading: Text(d.emoji, style: const TextStyle(fontSize: 24)),
-                title: Text(d.title, style: const TextStyle(fontSize: 15, fontWeight: FontWeight.w800, color: AppColors.sumi)),
-                subtitle: Text(sceneText(d.scene), maxLines: 2, overflow: TextOverflow.ellipsis, style: const TextStyle(fontSize: 11, color: AppColors.muted, height: 1.3)),
-                // IntrinsicWidth — 말투 배지(가운데 맞춤 Container)가 줄 너비를 다 차지해 목록이 빈 화면으로 나오던 것(12-08 화면 찍기에서 발견)
-                trailing: IntrinsicWidth(child: Column(mainAxisAlignment: MainAxisAlignment.center, crossAxisAlignment: CrossAxisAlignment.end, children: [
-                  if (!CurriculumService.instance.dialogueFree(d) && !Entitlement.premium) const Icon(Icons.lock_outline, size: 16, color: AppColors.muted),
-                  if (d.register != null) RegisterBadge(register: d.register!), // 말투 배지(UX 시안 01 칸 2)
-                  Text(trf('{0}턴', [d.turns.length]), style: const TextStyle(fontSize: 11, color: AppColors.muted)),
-                ])),
-              ),
-            ),
-          );
-        },
+        itemBuilder: (context, i) => DialogueRow(d: list[i]),
       ),
     );
   }
+}
+
+/// 편 한 줄(주제 목록·맨 위 필수 줄). 필수 편은 「★ 필수」 뱃지.
+class DialogueRow extends StatelessWidget {
+  final Dialogue d;
+  const DialogueRow({super.key, required this.d});
+  @override
+  Widget build(BuildContext context) => Container(
+        margin: d.essential ? const EdgeInsets.only(bottom: 8) : EdgeInsets.zero,
+        decoration: BoxDecoration(color: AppColors.washi, border: Border.all(color: d.essential ? const Color(0xFFC44536) : AppColors.line), borderRadius: BorderRadius.circular(14), boxShadow: kCardShadow),
+        child: Material(
+          color: Colors.transparent,
+          child: ListTile(
+            key: ValueKey('dlg-${d.id}'),
+            onTap: () => openDialogue(context, d),
+            leading: Text(d.emoji, style: const TextStyle(fontSize: 24)),
+            title: Row(children: [
+              if (d.essential) ...[
+                Container(
+                  key: ValueKey('essential-${d.id}'),
+                  padding: const EdgeInsets.symmetric(horizontal: 7, vertical: 2),
+                  decoration: BoxDecoration(color: const Color(0xFFC44536), borderRadius: BorderRadius.circular(9)),
+                  child: Text(_essentialBadge(), style: const TextStyle(color: Colors.white, fontSize: 11, fontWeight: FontWeight.w800)),
+                ),
+                const SizedBox(width: 6),
+              ],
+              Expanded(child: Text(tr(d.title), style: const TextStyle(fontSize: 15, fontWeight: FontWeight.w800, color: AppColors.sumi))),
+            ]),
+            subtitle: Text(sceneText(d.scene), maxLines: 2, overflow: TextOverflow.ellipsis, style: const TextStyle(fontSize: 11, color: AppColors.muted, height: 1.3)),
+            // IntrinsicWidth — 말투 배지(가운데 맞춤 Container)가 줄 너비를 다 차지해 목록이 빈 화면으로 나오던 것(12-08 화면 찍기에서 발견)
+            trailing: IntrinsicWidth(child: Column(mainAxisAlignment: MainAxisAlignment.center, crossAxisAlignment: CrossAxisAlignment.end, children: [
+              if (!CurriculumService.instance.dialogueFree(d) && !Entitlement.premium) const Icon(Icons.lock_outline, size: 16, color: AppColors.muted),
+              if (d.register != null) RegisterBadge(register: d.register!), // 말투 배지(UX 시안 01 칸 2)
+              Text(trf('{0}턴', [d.turns.length]), style: const TextStyle(fontSize: 11, color: AppColors.muted)),
+            ])),
+          ),
+        ),
+      );
 }
 
 /// 편 화면 — 시안 02 만화책 읽기형. 아이패드: 왼쪽 대화 스크립트 + 오른쪽 큰 장면 컷(같은 패널, ▶ 로 순차 재생).
@@ -392,3 +419,9 @@ Future<void> openDialogue(BuildContext context, Dialogue d) async {
   if (!await Entitlement.gate(context, free: !CurriculumService.instance.dialogueLocked(d))) return;
   if (context.mounted) await openPane(context, (_) => DialogueScreen(dialogue: d));
 }
+
+/// 필수 줄 머리·뱃지 — 문자열 식 밖에 두어 번역 원본에 뽑히게(vi 묶음의 번역을 씀, 12-14).
+String _essentialHead() => '⭐  ${_essentialName()}';
+String _essentialName() => tr('토크버스 필수 회화');
+String _essentialBadge() => '★ ${_essentialMust()}';
+String _essentialMust() => tr('필수');

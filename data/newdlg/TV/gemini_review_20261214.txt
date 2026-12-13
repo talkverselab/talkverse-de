@@ -1,0 +1,116 @@
+<!-- Gemini 모델: 모드 선택 도구 열기, 현재 자동 모드 모드 사용 중 Gemini
+자동 모드 -->
+초급 학습자가 웃으면서 핵심 표현을 익히게 하려는 기획이 아주 좋습니다. 전체적으로 흐름과 반전이 명확하지만, 독일어 구어체 자연스러움과 독일 현지 현실, 그리고 A1~A2 어휘 난이도 측면에서 손볼 곳이 꽤 있습니다.
+1. 자연스러운 구어체 수정 및 이유
+1편
+10. Lena: Ja. Viele Deutsche sagen die Zahlen paarweise. — 두 자리씩 읽는 관행을 말할 때 lesen보다 sagen이나 sprechen이 더 자연스럽고, 정관사 die Zahlen을 넣는 편이 매끄럽습니다.
+13. Ich: Es klingelt! … Hallo? Wer ist da? — 전화 통화 시작 시 독일인은 보통 자기 이름이나 "Ja, hallo?"로 받으며, 상대가 누군지 모를 때 "Wer ist denn da?"처럼 denn을 넣거나 "Wer spricht da?"를 자주 씁니다.
+2편
+3. Ich: Halb acht, also acht Uhr dreißig. Super, ich habe Zeit. — "ich habe Zeit"만 쓰면 '나 여가 시간 있어'로 들리므로, 특정 약속 시간에 갈 수 있다는 뜻이라면 "Super, da habe ich Zeit." 또는 "Super, da kann ich."가 자연스럽습니다.
+9. Ich: Viertel nach, Viertel vor, halb … Mein Kopf! — "Mein Kopf!"는 보통 '두통이 온다'는 뜻으로 쓰이므로, 머릿속이 복잡하다는 뉘앙스라면 "Mir schwirrt der Kopf!"나 초급 수준에선 "Ich bin ganz verwirrt!"가 낫습니다.
+13. Ich: Also sieben Uhr dreißig. Wir sind zu spät! — 직전 대사에서 이미 halb acht를 확인했으므로 "Also halb acht."로 이어가는 것이 자연스럽고, '늦었다'는 표현은 "Wir sind spät dran!" 또는 "Wir sind zu spät!" 중 구어에서는 "Wir sind spät dran!"이 자주 쓰입니다.
+3편
+10. Mia: Am Samstag schlafe ich. Den ganzen Tag. — 구어에서는 "Am Samstag schlafe ich den ganzen Tag."처럼 한 문장으로 이어 말하거나 "Den ganzen Tag lang."으로 받는 편이 자연스럽습니다.
+14. Mia: Doch! Endlich Sonntag. Ich warte schon seit Montag. — Sonntag 앞에 der를 붙이면 다소 문어적·강조적이며, '월요일부터 계속 기다렸다'는 뜻에는 schon을 넣는 것이 자연스럽습니다.
+4편
+4. Felix: Fünfundzwanzig Cent für die Flasche. Die bekommst du zurück. — 앞선 die Flasche를 가리킬 때 sie보다 지시대명사 die가 구어체에서 훨씬 자연스럽습니다.
+5. Ich: Also zahle ich einen Euro fünfundsiebzig? — 1유로 단위를 말할 때 구어에서는 "ein Euro fünfundsiebzig"처럼 ein을 쓰는 경우가 매우 흔합니다(문법적으로 einen도 가능하지만 구어 자연스러움 면에서 ein이 더 흔합니다).
+8. Felix: Kein Problem. Du bekommst acht Euro fünfundzwanzig raus. — 거스름돈을 돌려준다는 구어 표현으로는 "bekommst du ... raus"가 매우 자연스럽습니다.
+5편
+5. Herr Becker: Warm, mit Heizung und Nebenkosten: zwölfhundert Euro. — 독일 임대차에서 '관리비·공과금 포함'은 보통 Nebenkosten으로 부르며, 1,200유로는 구어에서 zwölfhundert로 읽는 경우가 많습니다.
+10. Ich: Und was kostet die Wohnung, wenn ich sie kaufe? — "zum Kaufen"도 쓰이지만, 초급 회화에서는 "wenn ich sie kaufe"가 더 자연스럽고 구조가 직관적입니다.
+12. Ich: Fast eine halbe Million! Dann miete ich sie. Wo unterschreibe ich? — 목적어 sie(집)를 넣어 주는 것이 자연스럽습니다.
+2. 독일 현실과의 정합성 검토
+1편 휴대폰 번호 두 자리 읽기: 독일에서 전화번호를 두 자리씩(dreiunddreißig, zweiundzwanzig) 읽는 것은 매우 자연스럽고 흔한 관행입니다. 다만 0176 같은 앞자리 지역번호/통신사 번호는 한 자리씩(null eins sieben sechs) 읽는 경우가 많아 4~5번과 11번 흐름은 현실과 잘 맞습니다. (반면 einundachtzig처럼 한 자리씩 끊지 않고 81로 읽는 점은 숫자 학습용으로 좋습니다.)
+2편 halb acht / Viertel nach·vor 및 끝줄 「광고 20분」: 독일에서 halb acht가 07:30을 뜻하는 것은 100% 맞고 초급 학습자가 가장 자주 헷갈리는 포인트입니다. Viertel nach sieben(07:15)과 Viertel vor acht(07:45) 역시 표준 독일어 설명으로 정확합니다. 끝줄 「광고 20분」은 독일 영화관 현실과 꽤 잘 맞습니다. 독일 영화관은 본편 시작 전 예고편과 광고가 길기로 유명해서, 상영 시작 시각에 맞춰 가도 광고가 한참 나오는 상황이 실제로 흔합니다.
+3편 「Am Sonntag hat in Deutschland fast alles zu」 및 끝줄: 독일의 일요일 영업 제한(Ladenschlussgesetz) 때문에 슈퍼마켓·일반 상점 대부분이 문을 닫는다는 설정은 독일 현실에 아주 잘 맞습니다. (역·공항·일부 베이커리/카페/레스토랑만 예외적으로 여는 수준입니다.) 다만 반전으로 '일요일에 시간이 있다'고 연결되는 부분은 앞선 "일요일엔 거의 다 닫는다"와 논리적 연결이 살짝 약해, '일요일엔 할 일이 없으니 시간이 난다'는 뉘앙스가 보이면 더 매끄럽습니다.
+4편 Späti 콜라 1,50 € + Pfand 25 Cent · 빈 병 기계 · 끝줄: 일반 일회용 페트병·캔 Einwegpfand가 25 Cent인 것은 독일 현실과 정확히 맞습니다(유리병 Mehrweg은 보통 8 Cent 또는 15 Cent입니다). 슈퍼마켓 반품 기계(Leergutautomat)에서 영수증(Pfandbon)을 받아 계산대에서 현금화/차감하는 것도 정확합니다. 다만 1,50 €는 지역·매장에 따라 가능하지만, 14번 "방에 빈 병 100개 → 그래서 우리 집에서 그 냄새가 났구나"는 콜라병만 있다면 냄새가 심하지 않을 수 있어, 맥주병이나 다 마신 음료병이라는 힌트가 있으면 현실감이 더 살아납니다.
+5편 60㎡ 두 방 · Kaltmiete 950 € · Warmmiete 1.200 € · Kaution 세 달 치 · 매매가 45만 € · 대기 명단 47번: 독일 대도시(베를린·뮌헨·함부르크·프랑크푸르트 등)의 주택난과 가격대 감각을 잘 반영했습니다. 보통 법정 상한이 Kaltmiete의 최대 3개월 치이므로 drei Kaltmieten 설정도 현실적입니다. 매매가 450,000 €와 인기 매물의 경쟁률(Nummer 47) 역시 대도시 기준에서 그럴듯합니다.
+3. 초급(A1~A2) 어휘 난이도 및 쉬운 대안
+1편 Tanzpartner (14번): A1~A2에는 다소 길고 생소한 합성어입니다. 쉬운 대안: jemanden zum Tanzen (예: Sie sucht jemanden zum Tanzen.)
+2편 Werbung (14번): 실생활 빈도는 높지만 A1~A2에는 조금 낯설 수 있습니다. 쉬운 대안: Reklame 또는 die Werbung 그대로 쓰되 한국어 뜻과 함께 익히게 해도 좋습니다.
+3편 besuche (8번): A1~A2에서 쓸 수 있는 단어이지만, 더 쉬운 회화 표현으로는 fahre zu meinen Eltern (부모님 댁에 가)도 좋습니다.
+4편 Leergutautomat / Bon (10번): 독일 생활 필수어이긴 하나 초급 초반에는 길게 느껴집니다. der Automat + der Bon (또는 der Zettel)로 풀어도 됩니다.
+5편 Kaution (7번) / unterschreibe (12번): Kaution은 독일 거주 시 필수 어휘라 살려 두는 것이 좋고, unterschreibe는 A2 수준에 맞습니다.
+4. 반전(끝줄) 유머 평가
+1편: 할머니가 춤 상대를 찾는다는 반전은 직관적이고 무해한 유머라 독일인에게도 가볍게 웃기기 좋습니다.
+2편: 늦었다고 호들갑 떨다가 "광고 20분"이라며 태평하게 구는 반전은 독일 영화관 문화를 아는 사람에게 꽤 공감되고 웃깁니다.
+3편: 일요일에 거의 다 닫는다고 해놓고 "그래서 드디어 시간이 생겼다"고 뒤집는 구조는 아이디어는 좋지만 한 박자 설명이 부족해 웃음 강도는 보통입니다. ("일요일엔 할 게 없거든!" 같은 뉘앙스가 들어가면 더 찰집니다.)
+4편: 100병 × 0.25 € = 25 € 계산 반전과 집 냄새 연결은 초급 숫자·돈 학습용으로 직관적이고 재미있습니다.
+5편: 비싼 월세 대신 사겠다고 나섰다가 47번째 대기자라는 현실 반전은 독일 집 구하기(Wohnungssuche)의 고통을 아는 사람들에게 꽤 씁쓸하고 웃깁니다.
+수정된 5편 전체 (독일어만, 줄 번호 유지)
+1편 숫자 · 번호 좀 알려 줘
+Ich: Lena, gibst du mir deine Handynummer?
+Lena: Klar. Hast du dein Handy da?
+Ich: Ja, ich tippe sie gleich ein. Los!
+Lena: Null, eins, sieben, sechs …
+Ich: Langsam! Null, eins, sieben, sechs.
+Lena: Dreiunddreißig, zweiundzwanzig, einundachtzig, neun.
+Ich: Moment. Einundachtzig? Zuerst die Eins, dann die Acht?
+Lena: Genau. Auf Deutsch kommt die Eins zuerst.
+Ich: Also zwei, zwei ist zweiundzwanzig?
+Lena: Ja. Viele Deutsche sagen die Zahlen paarweise.
+Ich: Null eins sieben sechs, dreiunddreißig, zweiundzwanzig, einundachtzig, neun.
+Lena: Super. Ruf mal an!
+Ich: Es klingelt! … Hallo? Wer ist denn da?
+Lena: Das ist meine Oma. Sie sucht jemanden zum Tanzen.
+2편 시간 · 반 여덟 시
+Ich: Felix, wann beginnt der Film?
+Felix: Um halb acht.
+Ich: Halb acht, also acht Uhr dreißig. Super, da habe ich Zeit.
+Felix: Nein! Halb acht ist sieben Uhr dreißig.
+Ich: Was? Halb acht ist vor acht?
+Felix: Genau. Eine halbe Stunde bis acht.
+Ich: Und Viertel nach sieben?
+Felix: Sieben Uhr fünfzehn. Viertel vor acht ist sieben Uhr fünfundvierzig.
+Ich: Viertel nach, Viertel vor, halb … Ich bin ganz verwirrt!
+Felix: Keine Sorge. Wie spät ist es jetzt?
+Ich: Es ist … halb acht.
+Felix: Halb acht? Der Film beginnt jetzt!
+Ich: Also halb acht. Wir sind spät dran!
+Felix: Ach was. Die Werbung dauert immer zwanzig Minuten.
+3편 요일 · 이번 주에 시간 있어?
+Ich: Mia, hast du diese Woche Zeit?
+Mia: Hmm. Am Montag habe ich Yoga.
+Ich: Und am Dienstag?
+Mia: Am Dienstag lerne ich Spanisch.
+Ich: Mittwoch?
+Mia: Mittwoch gehe ich mit Lena ins Kino.
+Ich: Donnerstag? Freitag?
+Mia: Donnerstag arbeite ich lange. Freitag besuche ich meine Eltern.
+Ich: Und am Samstag?
+Mia: Am Samstag schlafe ich den ganzen Tag.
+Ich: Und Sonntag? Bitte sag Sonntag.
+Mia: Am Sonntag hat in Deutschland fast alles zu.
+Ich: Oh. Also hast du auch keine Zeit?
+Mia: Doch! Endlich Sonntag. Ich warte schon seit Montag.
+4편 돈 · 콜라 한 병에 판트
+Ich: Felix, was kostet die Cola hier?
+Felix: Ein Euro fünfzig. Plus Pfand.
+Ich: Pfand? Was ist das?
+Felix: Fünfundzwanzig Cent für die Flasche. Die bekommst du zurück.
+Ich: Also zahle ich ein Euro fünfundsiebzig?
+Felix: Genau. Hast du Kleingeld?
+Ich: Nein, ich habe nur einen Zehn-Euro-Schein.
+Felix: Kein Problem. Du bekommst acht Euro fünfundzwanzig raus.
+Ich: Und die leere Flasche? Wo gebe ich sie ab?
+Felix: Im Supermarkt, am Automaten. Dann bekommst du einen Bon.
+Ich: Fünfundzwanzig Cent pro Flasche … Wirklich?
+Felix: Ja. Warum lachst du so?
+Ich: In meinem Zimmer stehen hundert leere Flaschen.
+Felix: Fünfundzwanzig Euro! Darum riecht unsere Wohnung so.
+5편 큰 숫자 · 월세는 얼마예요?
+Herr Becker: Guten Tag. Das ist die Wohnung. Zwei Zimmer, sechzig Quadratmeter.
+Ich: Schön! Wie hoch ist die Miete?
+Herr Becker: Kalt neunhundertfünfzig Euro.
+Ich: Kalt? Gibt es auch warm?
+Herr Becker: Warm, mit Heizung und Nebenkosten: zwölfhundert Euro.
+Ich: Zwölfhundert? Jeden Monat?
+Herr Becker: Ja. Und die Kaution ist drei Kaltmieten.
+Ich: Drei mal neunhundertfünfzig … zweitausendachthundertfünfzig Euro!
+Herr Becker: Richtig. Sie rechnen aber schnell.
+Ich: Und was kostet die Wohnung, wenn ich sie kaufe?
+Herr Becker: Vierhundertfünfzigtausend Euro.
+Ich: Fast eine halbe Million! Dann miete ich sie. Wo unterschreibe ich?
+Herr Becker: Langsam. Sie sind Nummer siebenundvierzig auf der Liste.
+앱에서 학습자가 직접 말하거나 탭해서 답을 맞히는 퀴즈·미션 요소도 함께 넣으실 계획인가요?

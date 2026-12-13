@@ -1,0 +1,160 @@
+{
+ "id": "tv_02",
+ "level": "L1",
+ "form": "짧은 채팅",
+ "title": "시간 · 반 여덟 시",
+ "scene": "Felix 와 영화관에 가기로 했다. 독일어 halb acht 는 여덟 시 반이 아니라 일곱 시 반이다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Felix"
+ },
+ "register": "casual",
+ "twist": 14,
+ "series": "토크버스 필수 회화",
+ "goal": "Must-know time dialogue: halb acht = 7:30, Viertel nach / Viertel vor",
+ "dictation": [
+  2,
+  10
+ ],
+ "expressions": [
+  {
+   "de": "Um halb acht",
+   "easy": "Um sieben Uhr dreißig",
+   "ko": "일곱 시 반에"
+  },
+  {
+   "de": "Viertel nach",
+   "easy": "Fünfzehn Minuten nach",
+   "ko": "~시 15분"
+  },
+  {
+   "de": "Viertel vor",
+   "easy": "Fünfzehn Minuten vor",
+   "ko": "~시 15분 전"
+  },
+  {
+   "de": "Wie spät ist es?",
+   "easy": "Wie viel Uhr ist es?",
+   "ko": "지금 몇 시야?"
+  },
+  {
+   "de": "Keine Sorge",
+   "easy": "Kein Problem",
+   "ko": "걱정 마"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "es": "Felix, wann beginnt der Film?",
+   "ko": "펠릭스, 영화 몇 시에 시작해?",
+   "emotion": "neutral",
+   "src": "base"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "es": "Um halb acht.",
+   "ko": "일곱 시 반에.",
+   "emotion": "neutral",
+   "src": "base"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "es": "Halb acht, also acht Uhr dreißig. Super, da kann ich.",
+   "ko": "halb acht 니까 여덟 시 반이네. 좋아, 그때 갈 수 있어.",
+   "emotion": "cheerful",
+   "src": "base"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "es": "Nein! Halb acht ist sieben Uhr dreißig.",
+   "ko": "아니! halb acht 는 일곱 시 반이야.",
+   "emotion": "surprised",
+   "src": "base"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "es": "Was? Halb acht ist vor acht?",
+   "ko": "뭐? halb acht 가 여덟 시 전이라고?",
+   "emotion": "surprised",
+   "src": "base"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "es": "Genau. Eine halbe Stunde bis acht.",
+   "ko": "맞아. 여덟 시까지 반 시간 남은 거야.",
+   "emotion": "gentle",
+   "src": "base"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "es": "Und Viertel nach sieben?",
+   "ko": "그럼 Viertel nach sieben 은?",
+   "emotion": "neutral",
+   "src": "base"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "es": "Sieben Uhr fünfzehn. Viertel vor acht ist sieben Uhr fünfundvierzig.",
+   "ko": "일곱 시 십오 분. Viertel vor acht 는 일곱 시 사십오 분.",
+   "emotion": "neutral",
+   "src": "base"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "es": "Viertel nach, Viertel vor, halb … Ich bin ganz verwirrt!",
+   "ko": "15분 후, 15분 전, 반… 완전 헷갈려!",
+   "emotion": "flustered",
+   "src": "base"
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "es": "Keine Sorge. Wie spät ist es jetzt?",
+   "ko": "걱정 마. 지금 몇 시야?",
+   "emotion": "amused",
+   "src": "base"
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "es": "Es ist … halb acht.",
+   "ko": "지금… halb acht 야.",
+   "emotion": "neutral",
+   "src": "base"
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "es": "Halb acht? Der Film beginnt jetzt!",
+   "ko": "halb acht? 영화 지금 시작하잖아!",
+   "emotion": "shout",
+   "src": "base"
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "es": "Also halb acht. Wir sind spät dran!",
+   "ko": "그러니까 halb acht. 우리 늦었어!",
+   "emotion": "worried",
+   "src": "base"
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "es": "Ach was. Die Werbung dauert immer zwanzig Minuten.",
+   "ko": "에이. 광고가 늘 이십 분이야.",
+   "emotion": "amused",
+   "src": "base"
+  }
+ ]
+}

@@ -109,3 +109,8 @@ l3_n37	friends	🏡	emotion	long		Jonas	male
 l3_n38	work	🏖️	reveal	long		Herr Wagner	male
 l3_n39	life	🛋️	chaos	long		Lena	female
 l3_n40	love	🎇	emotion	long	romance	Mia	female
+tv_01	friends	📱	reveal	chat		Lena	female
+tv_02	life	🕢	reveal	chat		Felix	male
+tv_03	love	📅	emotion	chat	romance	Mia	female
+tv_04	life	🥤	reveal	chat		Felix	male
+tv_05	survival	🏠	reveal	chat		Herr Becker	male

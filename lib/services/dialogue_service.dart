@@ -105,6 +105,11 @@ class Dialogue {
 
   /// 이용권 없이 열리는 편(편 파일의 `free`, tools/free_episodes_de.py). R0 전부 · R1 절반 · R2~R5 다섯 편씩 — 서버 원고로 바꿀 수 있다.
   final bool free;
+
+  /// 묶음 이름(편 파일의 `series`, 서버 원고로 온다) — 「토크버스 필수 회화」 편은 회화 목록 맨 위 줄에 「★ 필수」 뱃지와 함께(12-14 uk).
+  /// 편 id 는 코드에 두지 않는다 — 서버 원고에서 series 를 넣거나 빼면 빌드 없이 올라가고 내려간다.
+  final String series;
+  bool get essential => series.isNotEmpty;
   const Dialogue({
     required this.id,
     required this.region,
@@ -119,6 +124,7 @@ class Dialogue {
     this.art,
     this.register,
     this.free = false,
+    this.series = '',
   });
 
   /// i 번째 턴(0부터)에서의 말투 — 편 처음 값에서 시작해 턴의 register 가 바꾼다.
@@ -234,6 +240,7 @@ class DialogueService {
             art: m['art'] as String?,
             register: _registerOf(m['register'] as String?),
             free: m['free'] == true,
+            series: m['series'] as String? ?? '',
           ));
         } catch (_) {}
       }
@@ -290,6 +297,7 @@ class DialogueService {
         art: m['art'] as String?,
         register: _registerOf(m['register'] as String?),
         free: m['free'] == true,
+        series: m['series'] as String? ?? '',
       );
 
   Dialogue? byId(String id) => _all.where((d) => d.id == id).firstOrNull;
@@ -304,10 +312,13 @@ class DialogueService {
     return topics.where(has.contains).toList();
   }
 
+  /// 「토크버스 필수 회화」 편 — 단계·편 id 순.
+  List<Dialogue> get essentials => _all.where((d) => d.essential).toList()..sort((a, b) => '${a.region}${a.id}'.compareTo('${b.region}${b.id}'));
+
   int count(String region) => _all.where((d) => d.region == region).length;
 }
 
-const _sceneNames = {'Lena': '레나', 'Mia': '미아', 'Jonas': '요나스', 'Felix': '펠릭스', 'Frau Becker': '베커 씨', 'Herr Wagner': '바그너 씨'};
+const _sceneNames = {'Lena': '레나', 'Mia': '미아', 'Jonas': '요나스', 'Felix': '펠릭스', 'Frau Becker': '베커 씨', 'Herr Becker': '베커 씨', 'Herr Wagner': '바그너 씨'};
 final _sceneNameRe = RegExp('(${_sceneNames.keys.join('|')}) (?=(?:에게|한테|하고|랑|와|과|가|이|는|은|를|을|의|에|도|께)(?![가-힣]))');
 
 /// 장면 설명을 화면에 낼 때 — 화면 언어로 옮긴다. 원고가 「나」로 쓰여 있다(12-08 화면 리뷰: 「학습자」→「나」, 번역은 2인칭).
