@@ -41,17 +41,25 @@ void main() {
     expect(UiLang.tr('7개 남음'), '7 left');
   });
 
-  test('목록 = 한국어 + 번역 20개, 가르치는 말(독일어)은 없고 베트남어가 있다', () {
+  test('목록 = 한국어 + 번역 28개(12-13 8개 더함), 가르치는 말(독일어)은 없고 베트남어가 있다, 아랍어·페르시아어만 RTL', () {
     final codes = [for (final l in UiLang.langs) l.$1];
-    expect(codes.length, 21);
-    expect(codes.toSet().length, 21);
+    expect(codes.length, 29);
+    expect(codes.toSet().length, 29);
     expect(codes.first, 'ko');
     expect(codes.contains('de'), isFalse);
     expect(codes, containsAll(['en', 'ja', 'zh-Hant', 'th', 'id', 'ms', 'fil', 'my', 'km', 'lo', 'hi', 'uz', 'kk', 'mn', 'es', 'pt', 'fr', 'it', 'nl', 'vi']));
+    expect(codes.sublist(21), ['zh-Hans', 'ru', 'tr', 'pl', 'hu', 'el', 'ar', 'fa']);
+    expect(codes.where(UiLang.isRtl).toList(), ['ar', 'fa']);
+    UiLang.debugSet('ar');
+    expect(UiLang.rtl, isTrue);
+    expect(UiLang.arrowFwd, '←');
+    UiLang.debugSet('en');
+    expect(UiLang.rtl, isFalse);
+    expect(UiLang.arrowFwd, '→');
   });
 
-  test('옛 표시 언어를 이어받는다 — en·ja 그대로, 中文 → 繁體中文, 고른 적 없으면 처음에 묻는다. 옛 키는 그대로 둔다', () async {
-    for (final (old, now) in const [('en', 'en'), ('ja', 'ja'), ('zh', 'zh-Hant'), ('ko', 'ko')]) {
+  test('옛 표시 언어를 이어받는다 — en·ja 그대로, 中文(간체) → 简体中文, 고른 적 없으면 처음에 묻는다. 옛 키는 그대로 둔다', () async {
+    for (final (old, now) in const [('en', 'en'), ('ja', 'ja'), ('zh', 'zh-Hans'), ('ko', 'ko')]) {
       SharedPreferences.setMockInitialValues({'de_migrated_v1': true, 'de_app_lang': old});
       await UiLang.init();
       expect(UiLang.code, now, reason: old);
