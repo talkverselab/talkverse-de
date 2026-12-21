@@ -6,6 +6,7 @@ import '../services/script_sync.dart';
 import 'prefs.dart';
 
 /// 화면 언어(설명 언어) — 출시 43개국에서 쓰는 말 가운데 고른다(사용자 지시 2026-12-03, 기준 = 베트남어앱).
+/// 사용자 12-13 추가 8개(간체 중국어·러시아어·튀르키예어·폴란드어·헝가리어·그리스어·아랍어·페르시아어) — 아랍어·페르시아어는 화면 전체를 오른쪽에서 왼쪽으로([rtl]).
 /// 처음 켤 때 고르고 프로필에서 바꾼다. 원문은 한국어이고, 번역 묶음 `i18n/<코드>.json` 이
 /// 「한국어 문장 → 그 언어 문장」 표다. 묶음은 서버 원고(ScriptSync)로도 받아 빌드 없이 고칠 수 있다.
 /// 묶음에 없는 문장은 한국어 그대로 나온다. 이 앱이 가르치는 독일어는 목록에 없다(대신 베트남어).
@@ -39,6 +40,14 @@ class UiLang {
     ('fr', 'Français', '프랑스어'),
     ('it', 'Italiano', '이탈리아어'),
     ('nl', 'Nederlands', '네덜란드어'),
+    ('zh-Hans', '简体中文', '중국어 간체'),
+    ('ru', 'Русский', '러시아어'),
+    ('tr', 'Türkçe', '튀르키예어'),
+    ('pl', 'Polski', '폴란드어'),
+    ('hu', 'Magyar', '헝가리어'),
+    ('el', 'Ελληνικά', '그리스어'),
+    ('ar', 'العربية', '아랍어'),
+    ('fa', 'فارسی', '페르시아어'),
   ];
 
   static String code = 'ko';
@@ -51,8 +60,9 @@ class UiLang {
   static const _key = 'ui_lang';
 
   /// 옛 표시 언어 키(한국어/English/日本語/中文 돌려 고르기, 2026-09-12) — 읽기만 하고 지우지 않는다.
+  /// 옛 中文 은 간체 사전이었으므로 간체(zh-Hans)로 이어 간다(12-13 간체가 다시 생김).
   static const _oldKey = 'app_lang';
-  static const _oldMap = {'ko': 'ko', 'en': 'en', 'ja': 'ja', 'zh': 'zh-Hant'};
+  static const _oldMap = {'ko': 'ko', 'en': 'en', 'ja': 'ja', 'zh': 'zh-Hans'};
 
   static Map<String, String> _s = const {};
   static List<(RegExp, String)> _t = const [];
@@ -64,13 +74,20 @@ class UiLang {
   /// 한글 독음(독일어 발음을 한글로 적은 것)을 보일 화면 언어인가 — 한국어 화면에서만. 한글을 못 읽는 사람에게는 뜻 없는 글자다.
   static bool get showsKoReading => code == 'ko';
 
+  /// 오른쪽에서 왼쪽으로 쓰는 말(아랍어·페르시아어) — 앱 틀(embed.dart)이 화면 전체를 RTL 로 그린다(12-13).
+  static bool isRtl(String c) => c == 'ar' || c == 'fa';
+  static bool get rtl => isRtl(code);
+
+  /// 「A → B」 화살표 — RTL 화면에서는 차례가 거꾸로 그려지므로 ←(12-13).
+  static String get arrowFwd => rtl ? '←' : '→';
+
   static String nameOf(String c) => langs.firstWhere((l) => l.$1 == c, orElse: () => langs.first).$2;
 
   static Future<void> init() async {
     final p = await Prefs.getInstance();
     var c = p.getString(_key);
     if (c == null) {
-      // 옛 설정을 고른 적이 있으면 같은 말로 이어 간다(옛 中文 = 간체 화면 → 번체 繁體中文)
+      // 옛 설정을 고른 적이 있으면 같은 말로 이어 간다(옛 中文 = 간체 화면 → 简体中文)
       final old = _oldMap[p.getString(_oldKey)];
       if (old != null) {
         c = old;
@@ -87,7 +104,8 @@ class UiLang {
   /// 기기 언어에서 짐작한 첫 제안.
   static String guess() {
     final l = PlatformDispatcher.instance.locale;
-    if (l.languageCode == 'zh') return 'zh-Hant';
+    // 중국어: 간체(글자 표시 Hans, 또는 표시가 없고 본토·싱가포르·말레이시아) / 그 밖은 번체(대만·홍콩·마카오)
+    if (l.languageCode == 'zh') return (l.scriptCode == 'Hans' || (l.scriptCode == null && const {'CN', 'SG', 'MY'}.contains(l.countryCode))) ? 'zh-Hans' : 'zh-Hant';
     if (l.languageCode == 'tl') return 'fil';
     return langs.any((x) => x.$1 == l.languageCode) ? l.languageCode : 'en';
   }
