@@ -2,61 +2,94 @@
  "id": "tv_04",
  "level": "L1",
  "form": "짧은 채팅",
- "title": "돈 · 콜라 한 병에 판트",
- "scene": "Felix 와 동네 가게(Späti)에서 콜라를 산다. 독일에는 병값(Pfand) 25센트가 붙는다",
+ "title": "돈 · 병값은 돌려받아",
+ "scene": "Felix 와 동네 가게(Späti)에서 레모네이드와 브레첼을 산다. 값표보다 25센트가 더 나오는데, 독일에서는 병값(Pfand)을 따로 내고 빈 병을 돌려주면 돌려받는다",
  "speakers": {
   "A": "{name}",
   "B": "Felix"
  },
  "register": "casual",
- "twist": 14,
+ "twist": 15,
  "series": "토크버스 필수 회화",
- "goal": "Must-know money dialogue: Euro and Cent, Pfand 25 Cent",
+ "goal": "Must-know money dialogue: Was kostet …?, Euro and Cent (eins fünfzig = ein Euro fünfzig), Pfand 25 Cent, change",
+ "topic_reason": "값을 묻고 유로·센트를 알아듣는 것은 도착한 날부터 쓴다. 독일은 값표에 없는 병값(Pfand)이 계산대에서 붙고, 입말로는 Euro 를 빼고 「eins fünfzig」 라고 해서 처음엔 값을 못 알아듣는다.",
  "dictation": [
   2,
-  8
+  12
  ],
  "expressions": [
   {
-   "de": "Was kostet …?",
-   "easy": "Wie viel kostet …?",
-   "ko": "…은 얼마야?"
+   "de": "Was kostet die?",
+   "easy": "Wie viel kostet sie?",
+   "ko": "그건 얼마야?"
   },
   {
-   "de": "Pfand",
-   "easy": "Geld für die Flasche",
-   "ko": "병 보증금"
+   "de": "Eins fünfzig",
+   "easy": "Ein Euro und fünfzig Cent",
+   "ko": "1유로 50센트"
   },
   {
-   "de": "Kleingeld",
-   "easy": "Münzen",
-   "ko": "잔돈"
+   "de": "Mit Pfand",
+   "easy": "Mit dem Geld für die Flasche",
+   "ko": "병값까지 넣어서"
   },
   {
-   "de": "bekommst du zurück",
-   "easy": "Das Geld kommt zurück",
-   "ko": "돌려받아"
+   "de": "Du bekommst das Geld zurück",
+   "easy": "Das Geld kommt wieder zu dir",
+   "ko": "돈을 돌려받아"
   }
  ],
  "turns": [
   {
    "num": 1,
    "speaker": "A",
-   "es": "Felix, was kostet die Cola hier?",
-   "ko": "펠릭스, 여기 콜라 얼마야?",
+   "es": "Felix, was kostet die Limo?",
+   "ko": "펠릭스, 레모네이드 얼마야?",
    "emotion": "neutral",
    "src": "base"
   },
   {
    "num": 2,
    "speaker": "B",
-   "es": "Ein Euro fünfzig. Plus Pfand.",
-   "ko": "1유로 50센트. 판트는 따로.",
+   "es": "Eins fünfzig. Also ein Euro fünfzig.",
+   "ko": "일 오십. 그러니까 1유로 50센트.",
    "emotion": "neutral",
    "src": "base"
   },
   {
    "num": 3,
+   "speaker": "A",
+   "es": "Und die Brezel? Was kostet die?",
+   "ko": "그럼 브레첼은? 그건 얼마야?",
+   "emotion": "neutral",
+   "src": "base"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "es": "Ein Euro zwanzig. Jonas kauft immer drei.",
+   "ko": "1유로 20센트. 요나스는 늘 세 개씩 사.",
+   "emotion": "amused",
+   "src": "base"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "es": "Limo und Brezel: zwei Euro siebzig. Richtig?",
+   "ko": "레모네이드랑 브레첼, 2유로 70센트. 맞지?",
+   "emotion": "cheerful",
+   "src": "base"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "es": "Fast. Zwei Euro fünfundneunzig. Mit Pfand.",
+   "ko": "거의. 2유로 95센트야. 병값까지 넣어서.",
+   "emotion": "gentle",
+   "src": "base"
+  },
+  {
+   "num": 7,
    "speaker": "A",
    "es": "Pfand? Was ist das?",
    "ko": "판트? 그게 뭐야?",
@@ -64,90 +97,74 @@
    "src": "base"
   },
   {
-   "num": 4,
-   "speaker": "B",
-   "es": "Fünfundzwanzig Cent für die Flasche. Die bekommst du zurück.",
-   "ko": "병값 25센트야. 그건 나중에 돌려받아.",
-   "emotion": "gentle",
-   "src": "base"
-  },
-  {
-   "num": 5,
-   "speaker": "A",
-   "es": "Also zahle ich einen Euro fünfundsiebzig?",
-   "ko": "그럼 1유로 75센트 내는 거야?",
-   "emotion": "neutral",
-   "src": "base"
-  },
-  {
-   "num": 6,
-   "speaker": "B",
-   "es": "Genau. Hast du Kleingeld?",
-   "ko": "맞아. 잔돈 있어?",
-   "emotion": "neutral",
-   "src": "base"
-  },
-  {
-   "num": 7,
-   "speaker": "A",
-   "es": "Nein, ich habe nur einen Zehn-Euro-Schein.",
-   "ko": "아니, 10유로짜리 지폐밖에 없어.",
-   "emotion": "flustered",
-   "src": "base"
-  },
-  {
    "num": 8,
    "speaker": "B",
-   "es": "Kein Problem. Du bekommst acht Euro fünfundzwanzig raus.",
-   "ko": "괜찮아. 8유로 25센트 거슬러 받아.",
+   "es": "Fünfundzwanzig Cent für die Flasche.",
+   "ko": "병값 25센트야.",
    "emotion": "neutral",
    "src": "base"
   },
   {
    "num": 9,
    "speaker": "A",
-   "es": "Und die leere Flasche? Wo gebe ich sie ab?",
-   "ko": "빈 병은? 어디에 내?",
-   "emotion": "neutral",
+   "es": "Fünfundzwanzig Cent nur für die Flasche? Teuer!",
+   "ko": "병에만 25센트라고? 비싸다!",
+   "emotion": "annoyed",
    "src": "base"
   },
   {
    "num": 10,
    "speaker": "B",
-   "es": "Im Supermarkt, am Automaten. Dann bekommst du einen Bon.",
-   "ko": "슈퍼마켓 기계에. 그러면 영수증이 나와.",
-   "emotion": "neutral",
+   "es": "Bring die Flasche zurück. Du bekommst das Geld zurück.",
+   "ko": "병을 도로 가져와. 그러면 돈을 돌려받아.",
+   "emotion": "gentle",
    "src": "base"
   },
   {
    "num": 11,
    "speaker": "A",
-   "es": "Fünfundzwanzig Cent pro Flasche … Wirklich?",
-   "ko": "병 하나에 25센트… 정말?",
-   "emotion": "surprised",
+   "es": "Ach so. Hier sind fünf Euro.",
+   "ko": "아, 그렇구나. 여기 5유로.",
+   "emotion": "neutral",
    "src": "base"
   },
   {
    "num": 12,
    "speaker": "B",
-   "es": "Ja. Warum lachst du so?",
-   "ko": "응. 왜 그렇게 웃어?",
-   "emotion": "teasing",
+   "es": "Und du bekommst zwei Euro fünf zurück.",
+   "ko": "그럼 2유로 5센트 거슬러 받아.",
+   "emotion": "neutral",
    "src": "base"
   },
   {
    "num": 13,
    "speaker": "A",
-   "es": "In meinem Zimmer stehen hundert leere Flaschen.",
-   "ko": "내 방에 빈 병이 백 개 있어.",
+   "es": "Moment. Ich trinke die Limo jetzt gleich.",
+   "ko": "잠깐. 이 레모네이드 지금 바로 마실게.",
    "emotion": "excited",
    "src": "base"
   },
   {
    "num": 14,
    "speaker": "B",
-   "es": "Fünfundzwanzig Euro! Darum riecht unsere Wohnung so.",
-   "ko": "25유로네! 그래서 우리 집에서 그 냄새가 났구나.",
+   "es": "Hier im Laden? Warum denn?",
+   "ko": "여기 가게 안에서? 왜?",
+   "emotion": "surprised",
+   "src": "base"
+  },
+  {
+   "num": 15,
+   "speaker": "A",
+   "es": "So, leer! Fünfundzwanzig Cent zurück, bitte.",
+   "ko": "자, 다 비웠어! 25센트 돌려주세요.",
+   "emotion": "cheerful",
+   "src": "base"
+  },
+  {
+   "num": 16,
+   "speaker": "B",
+   "es": "Die Brezel hat kein Pfand. Iss bitte langsam!",
+   "ko": "브레첼엔 병값 없어. 제발 천천히 먹어!",
    "emotion": "tsukkomi",
    "src": "base"
   }

@@ -2,19 +2,20 @@
  "id": "tv_05",
  "level": "L1",
  "form": "짧은 채팅",
- "title": "큰 숫자 · 월세는 얼마예요?",
- "scene": "{name} 이 집을 보러 간다. 집주인 Herr Becker 가 월세(Kaltmiete·Warmmiete)와 보증금을 알려 준다",
+ "title": "큰 숫자 · 천이백한 번째",
+ "scene": "{name} 이 베를린에서 집을 보러 간다. 집주인 Herr Becker 가 월세(kalt·warm)와 보증금, 집값을 알려 준다. 독일어는 큰 숫자도 한 낱말로 붙여 쓴다",
  "speakers": {
   "A": "{name}",
   "B": "Herr Becker"
  },
  "register": "polite",
- "twist": 13,
+ "twist": 16,
  "series": "토크버스 필수 회화",
- "goal": "Must-know big numbers dialogue: rent, Kaution, tausend, halbe Million",
+ "goal": "Must-know big numbers dialogue: hundert, tausend, zehntausend, hunderttausend, eine Million; rent kalt/warm, Kaution; long numbers are written as one word",
+ "topic_reason": "집세·보증금·월급처럼 사는 데 꼭 필요한 돈은 다 큰 숫자다. 독일어는 큰 숫자를 한 낱말로 붙여 말해(zweitausendfünfhundertfünfzig) 어디서 끊어 들을지가 어렵고, 한국어의 만 단위와 달리 천 단위로 센다.",
  "dictation": [
-  2,
-  6
+  6,
+  12
  ],
  "expressions": [
   {
@@ -23,123 +24,147 @@
    "ko": "월세가 얼마예요?"
   },
   {
-   "de": "Kalt",
-   "easy": "Ohne Heizung und Wasser",
-   "ko": "관리비 빼고"
+   "de": "Und warm?",
+   "easy": "Und mit Heizung und Wasser?",
+   "ko": "난방·물값을 넣으면요?"
   },
   {
-   "de": "Die Kaution",
-   "easy": "Das Geld am Anfang als Sicherheit",
+   "de": "die Kaution",
+   "easy": "das Geld am Anfang als Sicherheit",
    "ko": "보증금"
   },
   {
-   "de": "Wo unterschreibe ich?",
-   "easy": "Wo muss ich meinen Namen schreiben?",
-   "ko": "어디에 서명해요?"
+   "de": "Ich miete lieber",
+   "easy": "Ich möchte lieber mieten, nicht kaufen",
+   "ko": "차라리 빌릴게요"
   }
  ],
  "turns": [
   {
    "num": 1,
-   "speaker": "B",
-   "es": "Guten Tag. Das ist die Wohnung. Zwei Zimmer, sechzig Quadratmeter.",
-   "ko": "안녕하세요. 이 집이에요. 방 두 개, 60제곱미터예요.",
+   "speaker": "A",
+   "es": "Guten Tag, Herr Becker. Wie hoch ist die Miete?",
+   "ko": "안녕하세요, 베커 씨. 월세가 얼마예요?",
    "emotion": "polite",
    "src": "base"
   },
   {
    "num": 2,
-   "speaker": "A",
-   "es": "Schön! Wie hoch ist die Miete?",
-   "ko": "좋네요! 월세가 얼마예요?",
-   "emotion": "cheerful",
+   "speaker": "B",
+   "es": "Achthundertfünfzig Euro kalt.",
+   "ko": "칼트(kalt)로 850유로예요.",
+   "emotion": "polite",
    "src": "base"
   },
   {
    "num": 3,
-   "speaker": "B",
-   "es": "Kalt neunhundertfünfzig Euro.",
-   "ko": "관리비 빼고 950유로예요.",
-   "emotion": "polite",
+   "speaker": "A",
+   "es": "Kalt? Ist die Wohnung kalt?",
+   "ko": "kalt 요? 집이 추워요?",
+   "emotion": "worried",
    "src": "base"
   },
   {
    "num": 4,
-   "speaker": "A",
-   "es": "Kalt? Gibt es auch warm?",
-   "ko": "관리비 빼고요? 넣은 것도 있어요?",
-   "emotion": "surprised",
-   "src": "base"
-  },
-  {
-   "num": 5,
    "speaker": "B",
-   "es": "Warm, mit Heizung und Nebenkosten: tausendzweihundert Euro.",
-   "ko": "난방비·관리비까지 넣으면 1,200유로예요.",
-   "emotion": "polite",
-   "src": "base"
-  },
-  {
-   "num": 6,
-   "speaker": "A",
-   "es": "Zwölfhundert? Jeden Monat?",
-   "ko": "천이백(zwölfhundert) 유로요? 매달요?",
-   "emotion": "surprised",
-   "src": "base"
-  },
-  {
-   "num": 7,
-   "speaker": "B",
-   "es": "Ja. Und die Kaution ist drei Kaltmieten.",
-   "ko": "네. 그리고 보증금은 월세 석 달 치예요.",
-   "emotion": "neutral",
-   "src": "base"
-  },
-  {
-   "num": 8,
-   "speaker": "A",
-   "es": "Drei mal neunhundertfünfzig … zweitausendachthundertfünfzig Euro!",
-   "ko": "950 곱하기 3… 2,850유로네요!",
-   "emotion": "flustered",
-   "src": "base"
-  },
-  {
-   "num": 9,
-   "speaker": "B",
-   "es": "Richtig. Sie rechnen aber schnell.",
-   "ko": "맞아요. 계산이 빠르시네요.",
+   "es": "Nein. Kalt heißt: ohne Heizung und Wasser.",
+   "ko": "아니요. kalt 는 난방비·물값을 뺀 값이에요.",
    "emotion": "amused",
    "src": "base"
   },
   {
-   "num": 10,
+   "num": 5,
    "speaker": "A",
-   "es": "Und was kostet die Wohnung, wenn ich sie kaufe?",
-   "ko": "그럼 이 집을 사면 얼마예요?",
+   "es": "Ach so. Und warm?",
+   "ko": "아, 그렇군요. 그럼 warm 은요?",
    "emotion": "neutral",
    "src": "base"
   },
   {
-   "num": 11,
+   "num": 6,
    "speaker": "B",
-   "es": "Vierhundertfünfzigtausend Euro.",
-   "ko": "45만 유로예요.",
+   "es": "Warm sind es tausendeinhundert Euro im Monat.",
+   "ko": "다 넣으면(warm) 한 달에 1,100유로예요.",
    "emotion": "polite",
    "src": "base"
   },
   {
-   "num": 12,
+   "num": 7,
    "speaker": "A",
-   "es": "Fast eine halbe Million! Dann miete ich. Wo unterschreibe ich?",
-   "ko": "거의 50만이네요! 그럼 빌릴게요. 어디에 서명해요?",
+   "es": "Tausendeinhundert! Und die Kaution?",
+   "ko": "천백 유로! 그럼 보증금은요?",
+   "emotion": "surprised",
+   "src": "base"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "es": "Drei Kaltmieten. Also zweitausendfünfhundertfünfzig Euro.",
+   "ko": "칼트 월세 석 달 치요. 그러니까 2,550유로예요.",
+   "emotion": "polite",
+   "src": "base"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "es": "Zweitausendfünfhundertfünfzig? Ist das wirklich ein Wort?",
+   "ko": "zweitausendfünfhundertfünfzig? 그게 정말 한 낱말이에요?",
    "emotion": "flustered",
    "src": "base"
   },
   {
-   "num": 13,
+   "num": 10,
    "speaker": "B",
-   "es": "Langsam. Sie sind Nummer siebenundvierzig auf der Liste.",
-   "ko": "천천히요. 대기 명단 47번이세요.",
+   "es": "Ja. Zahlen schreiben wir zusammen.",
+   "ko": "네. 숫자는 붙여서 써요.",
+   "emotion": "amused",
+   "src": "base"
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "es": "Und kaufen? Was kostet die Wohnung dann?",
+   "ko": "그럼 사면요? 그때는 이 집이 얼마예요?",
+   "emotion": "neutral",
+   "src": "base"
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "es": "Dreihunderttausend Euro.",
+   "ko": "30만 유로예요.",
+   "emotion": "polite",
+   "src": "base"
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "es": "Hundert, tausend, zehntausend, hunderttausend, eine Million … Ich miete lieber!",
+   "ko": "백, 천, 만, 십만, 백만… 차라리 빌릴게요!",
+   "emotion": "flustered",
+   "src": "base"
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "es": "Gut. Aber Sie sind nicht allein.",
+   "ko": "좋아요. 그런데 혼자가 아니세요.",
+   "emotion": "stiff",
+   "src": "base"
+  },
+  {
+   "num": 15,
+   "speaker": "A",
+   "es": "Wie viele Leute wollen die Wohnung denn?",
+   "ko": "이 집을 원하는 사람이 몇 명인데요?",
+   "emotion": "worried",
+   "src": "base"
+  },
+  {
+   "num": 16,
+   "speaker": "B",
+   "es": "Bis heute tausendzweihundert. Sie sind Nummer tausendzweihunderteins.",
+   "ko": "오늘까지 1,200명요. 손님은 1,201번이세요.",
    "emotion": "polite",
    "src": "base"
   }

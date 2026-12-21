@@ -2,153 +2,170 @@
  "id": "tv_01",
  "level": "L1",
  "form": "짧은 채팅",
- "title": "숫자 · 번호 좀 알려 줘",
- "scene": "카페에서 {name} 이 Lena 에게 휴대폰 번호를 묻는다. 독일 사람은 번호를 두 자리씩 읽는다",
+ "title": "숫자 · 이십구가 아니라 구십이",
+ "scene": "빵집 앞에서 {name} 이 Jonas 의 휴대폰 번호를 받아 적는다. Jonas 는 독일식으로 두 자리씩 부르고, {name} 은 들리는 차례대로 적는다. 독일어 92 는 zwei-und-neunzig, 2 를 먼저 말한다 (번호는 지어낸 가상 번호)",
  "speakers": {
   "A": "{name}",
-  "B": "Lena"
+  "B": "Jonas"
  },
  "register": "casual",
- "twist": 14,
+ "twist": 9,
  "series": "토크버스 필수 회화",
- "goal": "Must-know numbers dialogue: phone numbers in pairs, einundachtzig = 81",
+ "goal": "Must-know numbers dialogue: digits null to zehn, phone numbers read in pairs, zweiundneunzig = 92 (the small number comes first)",
+ "topic_reason": "숫자는 어느 언어든 첫 주에 쓰고, 번호 주고받기는 숫자를 가장 자주 말하는 자리다. 독일어는 21부터 일의 자리를 먼저 말해(zweiundneunzig = 92) 한국어 화자가 받아 적다 반드시 뒤집는다.",
  "dictation": [
-  5,
-  10
+  2,
+  13
  ],
  "expressions": [
   {
-   "de": "Langsam",
-   "easy": "Nicht so schnell",
-   "ko": "천천히"
+   "de": "Fertig",
+   "easy": "Ich bin fertig",
+   "ko": "다 됐어"
   },
   {
-   "de": "Moment",
-   "easy": "Warte kurz",
-   "ko": "잠깐"
+   "de": "falsche Nummer",
+   "easy": "nicht die richtige Nummer",
+   "ko": "잘못 건 번호"
   },
   {
-   "de": "Genau",
-   "easy": "Ja, richtig",
-   "ko": "맞아"
+   "de": "Zeig mal",
+   "easy": "Lass mich mal sehen",
+   "ko": "좀 보여 줘"
   },
   {
-   "de": "Ruf mal an",
-   "easy": "Telefonier mal",
-   "ko": "전화해 봐"
+   "de": "Ruf noch mal an",
+   "easy": "Telefonier noch einmal",
+   "ko": "다시 전화해 봐"
   }
  ],
  "turns": [
   {
    "num": 1,
    "speaker": "A",
-   "es": "Lena, gibst du mir deine Handynummer?",
-   "ko": "레나, 휴대폰 번호 좀 알려 줄래?",
-   "emotion": "shy",
+   "es": "Jonas, wie ist deine Handynummer?",
+   "ko": "요나스, 휴대폰 번호가 뭐야?",
+   "emotion": "cheerful",
    "src": "base"
   },
   {
    "num": 2,
    "speaker": "B",
-   "es": "Klar. Hast du dein Handy da?",
-   "ko": "물론이지. 휴대폰 있어?",
-   "emotion": "cheerful",
+   "es": "Null, eins, vier, null.",
+   "ko": "영, 일, 사, 영.",
+   "emotion": "neutral",
    "src": "base"
   },
   {
    "num": 3,
    "speaker": "A",
-   "es": "Ja, ich tippe sie gleich ein. Los!",
-   "ko": "응, 바로 입력할게. 불러 줘!",
-   "emotion": "excited",
+   "es": "Null, eins, vier, null. Weiter!",
+   "ko": "영, 일, 사, 영. 계속!",
+   "emotion": "neutral",
    "src": "base"
   },
   {
    "num": 4,
    "speaker": "B",
-   "es": "Null, eins, sieben, sechs …",
-   "ko": "영, 일, 칠, 육…",
+   "es": "Zweiundneunzig, sechsunddreißig.",
+   "ko": "구십이, 삼십육.",
    "emotion": "neutral",
    "src": "base"
   },
   {
    "num": 5,
    "speaker": "A",
-   "es": "Langsam! Null, eins, sieben, sechs.",
-   "ko": "천천히! 영, 일, 칠, 육.",
-   "emotion": "flustered",
+   "es": "Zwei … neun … sechs … drei. Okay!",
+   "ko": "이… 구… 육… 삼. 됐어!",
+   "emotion": "cheerful",
    "src": "base"
   },
   {
    "num": 6,
    "speaker": "B",
-   "es": "Dreiunddreißig, zweiundzwanzig, einundachtzig, neun.",
-   "ko": "삼십삼, 이십이, 팔십일, 구.",
+   "es": "Achtundfünfzig. Und am Ende die Sieben.",
+   "ko": "오십팔. 그리고 끝에 칠.",
    "emotion": "neutral",
    "src": "base"
   },
   {
    "num": 7,
    "speaker": "A",
-   "es": "Moment. Einundachtzig? Zuerst die Eins, dann die Acht?",
-   "ko": "잠깐. 팔십일? 먼저 일, 그다음 팔?",
-   "emotion": "surprised",
+   "es": "Acht, fünf, sieben. Fertig! Ich rufe dich an.",
+   "ko": "팔, 오, 칠. 다 됐어! 전화 걸어 볼게.",
+   "emotion": "excited",
    "src": "base"
   },
   {
    "num": 8,
    "speaker": "B",
-   "es": "Genau. Auf Deutsch kommt die Eins zuerst.",
-   "ko": "맞아. 독일어에서는 일이 먼저 와.",
-   "emotion": "amused",
+   "es": "Komisch. Mein Handy klingelt nicht.",
+   "ko": "이상하네. 내 휴대폰은 안 울리는데.",
+   "emotion": "surprised",
    "src": "base"
   },
   {
    "num": 9,
    "speaker": "A",
-   "es": "Also zwei, zwei ist zweiundzwanzig?",
-   "ko": "그럼 이, 이는 이십이야?",
-   "emotion": "neutral",
+   "es": "Hallo, Jonas? … Oh! Entschuldigung, falsche Nummer!",
+   "ko": "여보세요, 요나스? …앗! 죄송합니다, 잘못 걸었어요!",
+   "emotion": "flustered",
    "src": "base"
   },
   {
    "num": 10,
    "speaker": "B",
-   "es": "Ja. Viele Deutsche sagen die Zahlen paarweise.",
-   "ko": "응. 독일 사람은 숫자를 두 자리씩 많이 말해.",
-   "emotion": "gentle",
+   "es": "Zeig mal. Zwei, neun? Nein: neun, zwei!",
+   "ko": "좀 보여 줘. 이, 구? 아니야, 구, 이야!",
+   "emotion": "amused",
    "src": "base"
   },
   {
    "num": 11,
    "speaker": "A",
-   "es": "Null eins sieben sechs, dreiunddreißig, zweiundzwanzig, einundachtzig, neun.",
-   "ko": "영일칠육, 삼십삼, 이십이, 팔십일, 구.",
-   "emotion": "cheerful",
+   "es": "Aber du sagst doch: zwei und neunzig!",
+   "ko": "그치만 네가 「이, 그리고 구십」이라고 했잖아!",
+   "emotion": "annoyed",
    "src": "base"
   },
   {
    "num": 12,
    "speaker": "B",
-   "es": "Super. Ruf mal an!",
-   "ko": "좋아. 전화해 봐!",
-   "emotion": "teasing",
+   "es": "Ja. Auf Deutsch kommt die kleine Zahl zuerst.",
+   "ko": "응. 독일어에서는 작은 수가 먼저 와.",
+   "emotion": "gentle",
    "src": "base"
   },
   {
    "num": 13,
    "speaker": "A",
-   "es": "Es klingelt! … Hallo? Wer ist denn da?",
-   "ko": "울린다! …여보세요? 누구세요?",
-   "emotion": "excited",
+   "es": "Also neun, zwei, drei, sechs, fünf, acht, sieben?",
+   "ko": "그럼 구, 이, 삼, 육, 오, 팔, 칠?",
+   "emotion": "neutral",
    "src": "base"
   },
   {
    "num": 14,
    "speaker": "B",
-   "es": "Das ist meine Oma. Sie sucht jemanden zum Tanzen.",
-   "ko": "우리 할머니야. 같이 춤출 사람을 찾고 계셔.",
+   "es": "Richtig. Jetzt klingelt es.",
+   "ko": "맞아. 이제 울린다.",
+   "emotion": "cheerful",
+   "src": "base"
+  },
+  {
+   "num": 15,
+   "speaker": "A",
+   "es": "Die falsche Nummer war übrigens eine Bäckerei.",
+   "ko": "참, 아까 잘못 건 번호는 빵집이었어.",
    "emotion": "amused",
+   "src": "base"
+  },
+  {
+   "num": 16,
+   "speaker": "B",
+   "es": "Nicht löschen! Ruf noch mal an. Zehn Brezeln, bitte.",
+   "ko": "지우지 마! 다시 전화해 봐. 브레첼 열 개 부탁해.",
+   "emotion": "excited",
    "src": "base"
   }
  ]

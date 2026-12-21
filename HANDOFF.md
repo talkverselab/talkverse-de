@@ -4,7 +4,9 @@
 - 새 편 원고만 씀: `data/drafts/dialogue/final/tv_06~10.json` + `app_map_de.tsv` 5줄. 06 명사의 성(Mia) · 07 du/Sie(Herr Becker) · 08 격 wohin/wo(Felix) · 09 현재완료 haben/sein(Jonas) · 10 분리동사(Lena, 러브).
 - **아직 안 한 것(사용자가 말할 때까지)**: dialogue_to_app 변환·assets·서버 올림·태그·빌드·번역·음성·그림 요청. 제미나이 검수 못 함(이 세션 크롬 없음).
 - 변환할 때 볼 것: 새 편 twist 는 실제 반전 줄 번호(기존 5편은 끝줄 번호) — 변환기가 끝줄을 기대하면 고침. tv_09 2·8줄은 일부러 틀린 문장(음성·받아쓰기에 써도 되는지 정해야 함). tv_07 에서 Herr Becker 이름 Klaus·개 설정 새로 정함.
-- 기존 tv_01~05 고칠 곳: `data/newdlg/TV/notes_tv01_05_20261221.md`(다시 쓰지 않음). Opus 판 5편의 Fable 재작성은 아직 안 함.
+- **tv_01~05 도 Fable 에이전트로 다시 씀(12-21 밤, 초안만)**: 01 숫자(Jonas) · 02 시간(Lena) · 03 요일(Mia, 러브) · 04 돈(Felix) · 05 큰 숫자(Herr Becker). 10편 전부 Fable 작성. `notes_tv01_05_20261221.md` 는 옛 Opus 판 기준 메모.
+- ⚠ **초안과 앱·서버가 다르다**: `assets/data/dialogues/R1/**/tv_01~05.json` 과 서버 원고는 아직 옛 Opus 판(변환·올림은 사용자가 말할 때). 인물이 바뀐 tv_01(Lena→Jonas)·tv_02(Felix→Lena)는 올릴 때 음성 배정·`READY/de_tv_scene_request_20261214.md`(옛 판 기준, 안 보냄)를 새로 써야 함. 변환 뒤 `tools/tv_rd_fix.py` 의 고정 치환도 새 대사에 맞는지 확인.
+- 전화번호 0140 92 36 58 7 은 지어낸 번호(014x 는 휴대폰에 안 쓰는 대역으로 알고 고름 — 외부 확인은 못 함). TTS 가 긴 합성 숫자·「zwei und neunzig」를 어떻게 읽는지 미확인.
 - 아티팩트 「독일어 필수 회화」 https://claude.ai/artifact/QyL7bR8sCWGgWZkP6qhuoS (10편, 생성 스크립트는 남기지 않음 — 원고에서 다시 만들면 됨).
 - 회화 장면 그림 계획 87편: `~/talkverse/grammar-anim/anim/conv_new/plans_1221/de.json`(skip 0, cast 는 기존 de-art 그림 기준). 하위 에이전트는 12-21 부터 전부 Fable.
 
