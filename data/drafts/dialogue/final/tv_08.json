@@ -1,0 +1,164 @@
+{
+ "id": "tv_08",
+ "level": "L2",
+ "form": "짧은 채팅",
+ "title": "격 · 어디로? 어디에?",
+ "scene": "셰어하우스 부엌에서 Felix 와 장 본 것을 정리한다. 어디로(wohin) 넣느냐와 어디에(wo) 있느냐에 따라 관사가 den/dem, die/der 로 바뀐다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Felix"
+ },
+ "register": "casual",
+ "twist": 14,
+ "series": "토크버스 필수 회화",
+ "goal": "Must-know case dialogue: two-way prepositions — wohin + Akkusativ (in den, auf den, in die), wo + Dativ (im, auf dem, in der)",
+ "topic_reason": "한국어의 '에'는 '어디로'와 '어디에'를 가리지 않는데 독일어는 격을 바꾼다(in den/im). 한국어 08(나이 — 같은 것을 세는 방법이 여럿) 자리에, 같은 전치사가 두 격을 갖는 주제를 두었다.",
+ "dictation": [
+  3,
+  7
+ ],
+ "expressions": [
+  {
+   "de": "Fertig",
+   "easy": "Ich bin fertig",
+   "ko": "다 했어"
+  },
+  {
+   "de": "Perfekt",
+   "easy": "Sehr gut",
+   "ko": "완벽해"
+  },
+  {
+   "de": "Wo ist mein Handy?",
+   "easy": "Ich finde mein Handy nicht",
+   "ko": "내 휴대폰 어디 있지?"
+  },
+  {
+   "de": "Ich rufe dich an",
+   "easy": "Ich telefoniere mit dir",
+   "ko": "너한테 전화할게"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "es": "Felix, wohin kommt die Milch?",
+   "ko": "펠릭스, 우유는 어디에 넣어?",
+   "emotion": "neutral",
+   "src": "base"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "es": "In den Kühlschrank.",
+   "ko": "냉장고 안으로.",
+   "emotion": "neutral",
+   "src": "base"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "es": "Okay. Die Milch ist jetzt in dem Kühlschrank.",
+   "ko": "알았어. 우유는 이제 냉장고 안에 있어.",
+   "emotion": "cheerful",
+   "src": "base"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "es": "Richtig! Kurz sagen wir: im Kühlschrank.",
+   "ko": "맞아! 줄여서 im Kühlschrank 라고 해.",
+   "emotion": "gentle",
+   "src": "base"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "es": "Und wohin kommt das Brot?",
+   "ko": "그럼 빵은 어디에 둬?",
+   "emotion": "neutral",
+   "src": "base"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "es": "Auf den Tisch.",
+   "ko": "식탁 위로.",
+   "emotion": "neutral",
+   "src": "base"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "es": "Gut. Das Brot liegt jetzt auf dem Tisch.",
+   "ko": "좋아. 빵은 이제 식탁 위에 있어.",
+   "emotion": "cheerful",
+   "src": "base"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "es": "Super! Wohin: den. Wo: dem.",
+   "ko": "잘했어! 어디로: den. 어디에: dem.",
+   "emotion": "cheerful",
+   "src": "base"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "es": "Und die leeren Flaschen? Wohin kommen sie?",
+   "ko": "그럼 빈 병은? 어디에 넣어?",
+   "emotion": "neutral",
+   "src": "base"
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "es": "In die Kiste. Bitte nicht in den Müll!",
+   "ko": "상자 안으로. 제발 쓰레기통에는 넣지 마!",
+   "emotion": "worried",
+   "src": "base"
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "es": "Fertig. Die Flaschen sind in der Kiste.",
+   "ko": "다 했어. 병은 상자 안에 있어.",
+   "emotion": "cheerful",
+   "src": "base"
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "es": "Perfekt! Wohin: die. Wo: der.",
+   "ko": "완벽해! 어디로: die. 어디에: der.",
+   "emotion": "excited",
+   "src": "base"
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "es": "Moment. Wo ist mein Handy?",
+   "ko": "잠깐. 내 휴대폰 어디 있지?",
+   "emotion": "worried",
+   "src": "base"
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "es": "Ich rufe dich an. … Es klingelt im Kühlschrank.",
+   "ko": "내가 전화해 볼게. …냉장고 안에서 울리는데.",
+   "emotion": "tsukkomi",
+   "src": "base"
+  },
+  {
+   "num": 15,
+   "speaker": "A",
+   "es": "Oh. Dann ist es jetzt schön kalt.",
+   "ko": "아. 그럼 지금 시원하겠네.",
+   "emotion": "flustered",
+   "src": "base"
+  }
+ ]
+}

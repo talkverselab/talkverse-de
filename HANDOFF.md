@@ -1,5 +1,13 @@
 # HANDOFF — talkverse-de (독일어유니버스)
 
+## 12-21 필수 회화 tv_06~10 원고(Fable) · 그림 계획 87편
+- 새 편 원고만 씀: `data/drafts/dialogue/final/tv_06~10.json` + `app_map_de.tsv` 5줄. 06 명사의 성(Mia) · 07 du/Sie(Herr Becker) · 08 격 wohin/wo(Felix) · 09 현재완료 haben/sein(Jonas) · 10 분리동사(Lena, 러브).
+- **아직 안 한 것(사용자가 말할 때까지)**: dialogue_to_app 변환·assets·서버 올림·태그·빌드·번역·음성·그림 요청. 제미나이 검수 못 함(이 세션 크롬 없음).
+- 변환할 때 볼 것: 새 편 twist 는 실제 반전 줄 번호(기존 5편은 끝줄 번호) — 변환기가 끝줄을 기대하면 고침. tv_09 2·8줄은 일부러 틀린 문장(음성·받아쓰기에 써도 되는지 정해야 함). tv_07 에서 Herr Becker 이름 Klaus·개 설정 새로 정함.
+- 기존 tv_01~05 고칠 곳: `data/newdlg/TV/notes_tv01_05_20261221.md`(다시 쓰지 않음). Opus 판 5편의 Fable 재작성은 아직 안 함.
+- 아티팩트 「독일어 필수 회화」 https://claude.ai/artifact/QyL7bR8sCWGgWZkP6qhuoS (10편, 생성 스크립트는 남기지 않음 — 원고에서 다시 만들면 됨).
+- 회화 장면 그림 계획 87편: `~/talkverse/grammar-anim/anim/conv_new/plans_1221/de.json`(skip 0, cast 는 기존 de-art 그림 기준). 하위 에이전트는 12-21 부터 전부 Fable.
+
 ## 2026-12-14 — 토크버스 필수 회화 5편 + 태그를 읽는 빌드 (uk READY/TV_ESSENTIAL_ROLLOUT_20261214.md, 사용자 지시)
 - **빌드 54**(619e0a7) https://apps.talkverse.uk/8itFp/1453 · PC 백업 · BUILD_DONE. 원고 **rev 26**. iOS 안 올림.
 - 앱: 편 파일의 `series` 를 읽어(서버 원고) 회화 목록 맨 위 「⭐ 토크버스 필수 회화」 줄 + 줄마다 「★ 필수」(DialogueRow). 편 id 는 코드에 없음 — 서버 원고에서 series 를 빼면 내려감(test/essential_test.dart). 필수 편은 무료(free), 절반 규칙은 나머지 편으로(paywall_lock_test).

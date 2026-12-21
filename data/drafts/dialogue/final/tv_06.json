@@ -1,0 +1,164 @@
+{
+ "id": "tv_06",
+ "level": "L1",
+ "form": "짧은 채팅",
+ "title": "명사의 성 · 숟가락은 남자야?",
+ "scene": "Mia 의 카페에서 {name} 이 식탁 차리는 것을 돕는다. 숟가락은 der, 포크는 die, 칼은 das — 규칙이 거의 없다는 말에 {name} 이 꾀를 낸다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Mia"
+ },
+ "register": "casual",
+ "twist": 12,
+ "series": "토크버스 필수 회화",
+ "goal": "Must-know noun gender dialogue: der Löffel, die Gabel, das Messer; everything ending in -chen is das",
+ "topic_reason": "한국어에는 명사의 성이 없어서 독일어 첫 주에 바로 걸린다. 한국어 06(이름과 가족 — 그 언어에서 '이름'이 움직이는 방식) 자리에 낱말마다 붙는 der/die/das 를 두었다.",
+ "dictation": [
+  3,
+  11
+ ],
+ "expressions": [
+  {
+   "de": "Hilfst du mir?",
+   "easy": "Kannst du mir helfen?",
+   "ko": "나 좀 도와줄래?"
+  },
+  {
+   "de": "Gibt es eine Regel?",
+   "easy": "Gibt es ein System?",
+   "ko": "규칙이 있어?"
+  },
+  {
+   "de": "Richtig",
+   "easy": "Ja, das stimmt",
+   "ko": "맞아"
+  },
+  {
+   "de": "Einfach nein",
+   "easy": "Nein, auf keinen Fall",
+   "ko": "그냥 안 돼"
+  }
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "es": "Hilfst du mir? Der Löffel, die Gabel, das Messer.",
+   "ko": "나 좀 도와줄래? 숟가락(der), 포크(die), 칼(das).",
+   "emotion": "cheerful",
+   "src": "base"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "es": "Moment. Warum ist der Löffel ein Mann?",
+   "ko": "잠깐. 숟가락이 왜 남자야?",
+   "emotion": "surprised",
+   "src": "base"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "es": "Kein Mann. Das ist nur Grammatik. Der Löffel.",
+   "ko": "남자가 아니야. 그냥 문법이야. der Löffel.",
+   "emotion": "amused",
+   "src": "base"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "es": "Und die Gabel ist eine Frau?",
+   "ko": "그럼 포크는 여자야?",
+   "emotion": "surprised",
+   "src": "base"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "es": "Auch nicht. Die Gabel, das Messer. Einfach so.",
+   "ko": "그것도 아니야. die Gabel, das Messer. 그냥 그래.",
+   "emotion": "gentle",
+   "src": "base"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "es": "Gibt es eine Regel?",
+   "ko": "규칙이 있어?",
+   "emotion": "worried",
+   "src": "base"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "es": "Leider kaum. Du lernst jedes Wort mit Artikel.",
+   "ko": "아쉽지만 거의 없어. 낱말마다 관사랑 같이 외워.",
+   "emotion": "gentle",
+   "src": "base"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "es": "Okay. Der Kaffee, die Milch, das Wasser?",
+   "ko": "알았어. der Kaffee, die Milch, das Wasser?",
+   "emotion": "neutral",
+   "src": "base"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "es": "Richtig! Und der Tee, die Tasse, das Glas.",
+   "ko": "맞아! 그리고 der Tee, die Tasse, das Glas.",
+   "emotion": "cheerful",
+   "src": "base"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "es": "Und ein Mädchen? Die Mädchen, oder?",
+   "ko": "그럼 여자아이는? die Mädchen 이지?",
+   "emotion": "neutral",
+   "src": "base"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "es": "Nein, das Mädchen. Alles mit „chen“ am Ende ist das.",
+   "ko": "아니, das Mädchen. 끝이 chen 이면 전부 das 야.",
+   "emotion": "amused",
+   "src": "base"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "es": "Immer das? Super! Das Löffelchen, das Gäbelchen, das Messerchen!",
+   "ko": "늘 das 라고? 좋았어! das Löffelchen, das Gäbelchen, das Messerchen!",
+   "emotion": "excited",
+   "src": "base"
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "es": "Sehr schlau. Und der Kaffee?",
+   "ko": "꽤 똑똑한데. 그럼 커피는?",
+   "emotion": "teasing",
+   "src": "base"
+  },
+  {
+   "num": 14,
+   "speaker": "A",
+   "es": "Das Käffchen. Und du bist das Miachen.",
+   "ko": "das Käffchen. 그리고 넌 das Miachen 이야.",
+   "emotion": "teasing",
+   "src": "base"
+  },
+  {
+   "num": 15,
+   "speaker": "B",
+   "es": "Nein. Einfach nein.",
+   "ko": "아니. 그냥 안 돼.",
+   "emotion": "tsukkomi",
+   "src": "base"
+  }
+ ]
+}
