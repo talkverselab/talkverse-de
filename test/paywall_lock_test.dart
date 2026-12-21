@@ -61,7 +61,8 @@ void main() {
       svc.fetchOverride = (_) async => null;
       await svc.ensureLoaded();
       // 회화 목록이 보여 주는 차례: 주제 차례 → 파일 이름 순(DialogueListScreen)
-      List<Dialogue> shown(String region) => [for (final topic in ds.topicsOf(region)) ...ds.list(region: region, topic: topic)];
+      // 토크버스 필수 회화(series, 12-14)는 따로 맨 위 줄 · 전부 무료 — 절반 규칙은 나머지 편으로 본다
+      List<Dialogue> shown(String region) => [for (final topic in ds.topicsOf(region)) ...ds.list(region: region, topic: topic).where((d) => !d.essential)];
       List<bool> free(String region) => [for (final d in shown(region)) svc.dialogueFree(d)];
       List<bool> firstN(String region, int n) => [for (var i = 0; i < shown(region).length; i++) i < n];
 
@@ -69,6 +70,8 @@ void main() {
       expect(free('R0').every((x) => x), isTrue);
       expect(free('R1'), firstN('R1', shown('R1').length ~/ 2));
       expect(free('R1').where((x) => x).length, 29); // 58편의 절반(새 회화 40편이 들어온 뒤, 2026-12-03)
+      expect(ds.essentials.length, 5);
+      expect(ds.essentials.every(svc.dialogueFree), isTrue);
       for (final r in ['R4', 'R5']) {
         expect(free(r), firstN(r, 5), reason: r);
       }
@@ -78,10 +81,10 @@ void main() {
       expect(freeIds('R3'), {'r3_survival_b1', 'r3_survival_b2', 'r3_survival_b3', 'r3_friends_b1', 'r3_love_b1'});
       expect(free('R2').where((x) => !x).length, 39); // 44편
       expect(free('R3').where((x) => !x).length, 45); // 50편
-      expect(ds.all.where(svc.dialogueFree).length - ds.list(region: 'L1').length, 61); // 174편 중 61편
+      expect(ds.all.where(svc.dialogueFree).length - ds.list(region: 'L1').length, 66); // 179편 중 66편(필수 5편 포함)
 
       // 새 회화 110편(tools/dialogue_to_app.py)도 옛 편과 같은 꼴로 읽힌다 — L1→R1 40 · L2→R2 30 · L3→R3 40
-      expect([for (final r in ['R1', 'R2', 'R3']) ds.count(r)], [58, 44, 50]);
+      expect([for (final r in ['R1', 'R2', 'R3']) ds.count(r)], [63, 44, 50]); // R1 = 58 + 필수 5
       final fresh = ds.all.where((d) => RegExp(r'^l[123]_n\d+$').hasMatch(d.id)).toList();
       expect(fresh.length, 110);
       for (final d in fresh) {

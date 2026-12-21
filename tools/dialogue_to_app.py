@@ -112,6 +112,8 @@ def convert(src, row):
         'speakers': {'A': '{name}', 'B': row['speaker_b']}, 'genders': {'B': row['gender_b']},
         'register': d['register'], 'twist': int(d['twist']), 'twist_type': row['twist_type'],
     })
+    if d.get('series'):   # 서버 태그 — 앱이 회화 목록 맨 위 「필수」 줄로(12-14 uk, 편 id 는 코드에 두지 않음)
+        ep['series'] = d['series']
     if 'duzen' in flags:
         ep['duzen'] = True
     ep.update({

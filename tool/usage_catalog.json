@@ -156,6 +156,11 @@
    "title": "공은 어디로"
   },
   {
+   "page": "tv_01",
+   "tier": "free",
+   "title": "숫자 · 번호 좀 알려 줘"
+  },
+  {
    "page": "l1_n04",
    "tier": "pro",
    "title": "우유 도둑"
@@ -219,6 +224,16 @@
    "page": "r1_life_a3",
    "tier": "pro",
    "title": "열쇠 어디 있어?"
+  },
+  {
+   "page": "tv_02",
+   "tier": "free",
+   "title": "시간 · 반 여덟 시"
+  },
+  {
+   "page": "tv_04",
+   "tier": "free",
+   "title": "돈 · 콜라 한 병에 판트"
   },
   {
    "page": "l1_n02",
@@ -296,6 +311,11 @@
    "title": "나 찍어 줄래?"
   },
   {
+   "page": "tv_03",
+   "tier": "free",
+   "title": "요일 · 이번 주에 시간 있어?"
+  },
+  {
    "page": "l1_n06",
    "tier": "pro",
    "title": "몰래 배우는 중"
@@ -329,6 +349,11 @@
    "page": "r1_survival_s1",
    "tier": "free",
    "title": "네, 네, 네"
+  },
+  {
+   "page": "tv_05",
+   "tier": "free",
+   "title": "큰 숫자 · 월세는 얼마예요?"
   },
   {
    "page": "l1_n17",

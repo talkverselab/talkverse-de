@@ -739,7 +739,7 @@ class _CurriculumHomeCardState extends State<CurriculumHomeCard> {
       onTap: () => openPane(context, (_) => const CurriculumScreen()),
       child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
         Row(children: [
-          const TileBadge(text: 'TC', size: 40, color: AppColors.beni),
+          const TileBadge(text: '🗺', size: 40, color: AppColors.beni),
           const SizedBox(width: 12),
           Expanded(
             child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [

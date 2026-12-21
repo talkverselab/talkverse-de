@@ -96,6 +96,8 @@ def main():
             msg.append('파일 이름과 id 다름')
         new = 'dictation' in ep   # 새 회화 규칙으로 보는 편
         lo, hi = (NEW_TURNS if new else TURNS).get(lv, (1, 99))
+        if ep.get('series'):   # 토크버스 필수 회화(12-14 uk) — 기초 하나를 장면 하나로, 14줄 안팎
+            lo, hi = 12, 16
         turns = ep['turns']
         if not lo <= len(turns) <= hi:
             msg.append(f'턴 수 {len(turns)}(기준 {lo}~{hi})')

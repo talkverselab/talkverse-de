@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:german_universe/screens/l0_course_screen.dart';
+import 'package:german_universe/widgets/l0_map.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 /// L0 「자주 쓰는 문장」 — 자료 모양, 상황 묶음·누적 복습 범위, 칭찬(꾸짖는 말 없음), 복습 화면에서 달성률까지.
@@ -23,6 +24,10 @@ void main() {
     expect(L0Data.reviewOf(all, 1), isEmpty);
     expect(L0Data.reviewOf(all, 3).length, b[0].ids.length + b[1].ids.length);
     expect(l0BundleTitles(), [for (final x in b) x.title]);
+    // 지도: 장소 표가 앱에 묶여 있고(pubspec), 모든 묶음의 장소가 표에 있다
+    final places = await L0Place.load();
+    expect(places.length, 10);
+    expect(b.every((x) => places.any((p) => p.id == x.place)), isTrue);
   });
 
   test('달성률·칭찬 — 고지를 넘을 때만 달성 칭찬, 며칠 만에 와도 칭찬', () async {

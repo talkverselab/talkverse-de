@@ -1850,6 +1850,99 @@
 "de": "Keine Sorge. Ich kaufe Kaffee."
 },
 {
+"ko": "숫자 · 번호 좀 알려 줘"
+},
+{
+"ko": "카페에서 학습자가 Lena 에게 휴대폰 번호를 묻는다. 독일 사람은 번호를 두 자리씩 읽는다"
+},
+{
+"ko": "토크버스 필수 회화"
+},
+{
+"ko": "잠깐",
+"de": "Moment"
+},
+{
+"ko": "맞아",
+"de": "Genau"
+},
+{
+"ko": "전화해 봐",
+"de": "Ruf mal an"
+},
+{
+"ko": "레나, 휴대폰 번호 좀 알려 줄래?",
+"de": "Lena, gibst du mir deine Handynummer?"
+},
+{
+"ko": "물론이지. 휴대폰 있어?",
+"de": "Klar. Hast du dein Handy da?"
+},
+{
+"ko": "응, 바로 입력할게. 불러 줘!",
+"de": "Ja, ich tippe sie gleich ein. Los!"
+},
+{
+"ko": "영, 일, 칠, 육…",
+"de": "Null, eins, sieben, sechs …"
+},
+{
+"ko": "천천히! 영, 일, 칠, 육.",
+"de": "Langsam! Null, eins, sieben, sechs."
+},
+{
+"ko": "Langsam = 천천히",
+"de": "Langsam! Null, eins, sieben, sechs."
+},
+{
+"ko": "삼십삼, 이십이, 팔십일, 구.",
+"de": "Dreiunddreißig, zweiundzwanzig, einundachtzig, neun."
+},
+{
+"ko": "잠깐. 팔십일? 먼저 일, 그다음 팔?",
+"de": "Moment. Einundachtzig? Zuerst die Eins, dann die Acht?"
+},
+{
+"ko": "Moment = 잠깐",
+"de": "Moment. Einundachtzig? Zuerst die Eins, dann die Acht?"
+},
+{
+"ko": "맞아. 독일어에서는 일이 먼저 와.",
+"de": "Genau. Auf Deutsch kommt die Eins zuerst."
+},
+{
+"ko": "Genau = 맞아",
+"de": "Genau. Auf Deutsch kommt die Eins zuerst."
+},
+{
+"ko": "그럼 이, 이는 이십이야?",
+"de": "Also zwei, zwei ist zweiundzwanzig?"
+},
+{
+"ko": "응. 독일 사람은 숫자를 두 자리씩 많이 말해.",
+"de": "Ja. Viele Deutsche sagen die Zahlen paarweise."
+},
+{
+"ko": "영일칠육, 삼십삼, 이십이, 팔십일, 구.",
+"de": "Null eins sieben sechs, dreiunddreißig, zweiundzwanzig, einundachtzig, neun."
+},
+{
+"ko": "좋아. 전화해 봐!",
+"de": "Super. Ruf mal an!"
+},
+{
+"ko": "Ruf mal an = 전화해 봐",
+"de": "Super. Ruf mal an!"
+},
+{
+"ko": "울린다! …여보세요? 누구세요?",
+"de": "Es klingelt! … Hallo? Wer ist denn da?"
+},
+{
+"ko": "우리 할머니야. 같이 춤출 사람을 찾고 계셔.",
+"de": "Das ist meine Oma. Sie sucht jemanden zum Tanzen."
+},
+{
 "ko": "우유 도둑"
 },
 {
@@ -2754,6 +2847,202 @@
 {
 "ko": "열쇠 안 갖고 왔다고 웃음",
 "de": "Du hast ihn die ganze Zeit!"
+},
+{
+"ko": "시간 · 반 여덟 시"
+},
+{
+"ko": "Felix 와 영화관에 가기로 했다. 독일어 halb acht 는 여덟 시 반이 아니라 일곱 시 반이다"
+},
+{
+"ko": "일곱 시 반에",
+"de": "Um halb acht"
+},
+{
+"ko": "~시 15분",
+"de": "Viertel nach"
+},
+{
+"ko": "~시 15분 전",
+"de": "Viertel vor"
+},
+{
+"ko": "지금 몇 시야?",
+"de": "Wie spät ist es?"
+},
+{
+"ko": "걱정 마",
+"de": "Keine Sorge"
+},
+{
+"ko": "펠릭스, 영화 몇 시에 시작해?",
+"de": "Felix, wann beginnt der Film?"
+},
+{
+"ko": "일곱 시 반에.",
+"de": "Um halb acht."
+},
+{
+"ko": "Um halb acht = 일곱 시 반에",
+"de": "Um halb acht."
+},
+{
+"ko": "halb acht 니까 여덟 시 반이네. 좋아, 그때 갈 수 있어.",
+"de": "Halb acht, also acht Uhr dreißig. Super, da kann ich."
+},
+{
+"ko": "아니! halb acht 는 일곱 시 반이야.",
+"de": "Nein! Halb acht ist sieben Uhr dreißig."
+},
+{
+"ko": "뭐? halb acht 가 여덟 시 전이라고?",
+"de": "Was? Halb acht ist vor acht?"
+},
+{
+"ko": "맞아. 여덟 시까지 반 시간 남은 거야.",
+"de": "Genau. Eine halbe Stunde bis acht."
+},
+{
+"ko": "그럼 Viertel nach sieben 은?",
+"de": "Und Viertel nach sieben?"
+},
+{
+"ko": "Viertel nach = ~시 15분",
+"de": "Und Viertel nach sieben?"
+},
+{
+"ko": "일곱 시 십오 분. Viertel vor acht 는 일곱 시 사십오 분.",
+"de": "Sieben Uhr fünfzehn. Viertel vor acht ist sieben Uhr fünfundvierzig."
+},
+{
+"ko": "Viertel vor = ~시 15분 전",
+"de": "Sieben Uhr fünfzehn. Viertel vor acht ist sieben Uhr fünfundvierzig."
+},
+{
+"ko": "15분 후, 15분 전, 반… 완전 헷갈려!",
+"de": "Viertel nach, Viertel vor, halb … Ich bin ganz verwirrt!"
+},
+{
+"ko": "Viertel nach = ~시 15분 · Viertel vor = ~시 15분 전",
+"de": "Viertel nach, Viertel vor, halb … Ich bin ganz verwirrt!"
+},
+{
+"ko": "걱정 마. 지금 몇 시야?",
+"de": "Keine Sorge. Wie spät ist es jetzt?"
+},
+{
+"ko": "Wie spät ist es? = 지금 몇 시야? · Keine Sorge = 걱정 마",
+"de": "Keine Sorge. Wie spät ist es jetzt?"
+},
+{
+"ko": "지금… halb acht 야.",
+"de": "Es ist … halb acht."
+},
+{
+"ko": "halb acht? 영화 지금 시작하잖아!",
+"de": "Halb acht? Der Film beginnt jetzt!"
+},
+{
+"ko": "그러니까 halb acht. 우리 늦었어!",
+"de": "Also halb acht. Wir sind spät dran!"
+},
+{
+"ko": "에이. 광고가 늘 이십 분이야.",
+"de": "Ach was. Die Werbung dauert immer zwanzig Minuten."
+},
+{
+"ko": "돈 · 콜라 한 병에 판트"
+},
+{
+"ko": "Felix 와 동네 가게(Späti)에서 콜라를 산다. 독일에는 병값(Pfand) 25센트가 붙는다"
+},
+{
+"ko": "…은 얼마야?",
+"de": "Was kostet …?"
+},
+{
+"ko": "병 보증금",
+"de": "Pfand"
+},
+{
+"ko": "잔돈",
+"de": "Kleingeld"
+},
+{
+"ko": "돌려받아",
+"de": "bekommst du zurück"
+},
+{
+"ko": "펠릭스, 여기 콜라 얼마야?",
+"de": "Felix, was kostet die Cola hier?"
+},
+{
+"ko": "Was kostet …? = …은 얼마야?",
+"de": "Felix, was kostet die Cola hier?"
+},
+{
+"ko": "1유로 50센트. 판트는 따로.",
+"de": "Ein Euro fünfzig. Plus Pfand."
+},
+{
+"ko": "Pfand = 병 보증금",
+"de": "Ein Euro fünfzig. Plus Pfand."
+},
+{
+"ko": "판트? 그게 뭐야?",
+"de": "Pfand? Was ist das?"
+},
+{
+"ko": "병값 25센트야. 그건 나중에 돌려받아.",
+"de": "Fünfundzwanzig Cent für die Flasche. Die bekommst du zurück."
+},
+{
+"ko": "bekommst du zurück = 돌려받아",
+"de": "Fünfundzwanzig Cent für die Flasche. Die bekommst du zurück."
+},
+{
+"ko": "그럼 1유로 75센트 내는 거야?",
+"de": "Also zahle ich einen Euro fünfundsiebzig?"
+},
+{
+"ko": "맞아. 잔돈 있어?",
+"de": "Genau. Hast du Kleingeld?"
+},
+{
+"ko": "Kleingeld = 잔돈",
+"de": "Genau. Hast du Kleingeld?"
+},
+{
+"ko": "아니, 10유로짜리 지폐밖에 없어.",
+"de": "Nein, ich habe nur einen Zehn-Euro-Schein."
+},
+{
+"ko": "괜찮아. 8유로 25센트 거슬러 받아.",
+"de": "Kein Problem. Du bekommst acht Euro fünfundzwanzig raus."
+},
+{
+"ko": "빈 병은? 어디에 내?",
+"de": "Und die leere Flasche? Wo gebe ich sie ab?"
+},
+{
+"ko": "슈퍼마켓 기계에. 그러면 영수증이 나와.",
+"de": "Im Supermarkt, am Automaten. Dann bekommst du einen Bon."
+},
+{
+"ko": "병 하나에 25센트… 정말?",
+"de": "Fünfundzwanzig Cent pro Flasche … Wirklich?"
+},
+{
+"ko": "응. 왜 그렇게 웃어?",
+"de": "Ja. Warum lachst du so?"
+},
+{
+"ko": "내 방에 빈 병이 백 개 있어.",
+"de": "In meinem Zimmer stehen hundert leere Flaschen."
+},
+{
+"ko": "25유로네! 그래서 우리 집에서 그 냄새가 났구나.",
+"de": "Fünfundzwanzig Euro! Darum riecht unsere Wohnung so."
 },
 {
 "ko": "쉬는 날의 카페"
@@ -3746,6 +4035,100 @@
 "de": "Diesmal lächeln. Du auch, okay?"
 },
 {
+"ko": "요일 · 이번 주에 시간 있어?"
+},
+{
+"ko": "학습자가 Mia 에게 이번 주에 만나자고 한다. Mia 는 요일마다 할 일이 있다"
+},
+{
+"ko": "이번 주",
+"de": "diese Woche"
+},
+{
+"ko": "월요일에",
+"de": "Am Montag"
+},
+{
+"ko": "거의 다 문을 닫아",
+"de": "fast alles zu"
+},
+{
+"ko": "할 게 없어",
+"de": "nichts zu tun"
+},
+{
+"ko": "미아, 이번 주에 시간 있어?",
+"de": "Mia, hast du diese Woche Zeit?"
+},
+{
+"ko": "diese Woche = 이번 주",
+"de": "Mia, hast du diese Woche Zeit?"
+},
+{
+"ko": "음. 월요일엔 요가가 있어.",
+"de": "Hmm. Am Montag habe ich Yoga."
+},
+{
+"ko": "Am Montag = 월요일에",
+"de": "Hmm. Am Montag habe ich Yoga."
+},
+{
+"ko": "그럼 화요일은?",
+"de": "Und am Dienstag?"
+},
+{
+"ko": "화요일엔 스페인어 공부해.",
+"de": "Am Dienstag lerne ich Spanisch."
+},
+{
+"ko": "수요일은?",
+"de": "Mittwoch?"
+},
+{
+"ko": "수요일엔 레나랑 영화 보러 가.",
+"de": "Mittwoch gehe ich mit Lena ins Kino."
+},
+{
+"ko": "목요일? 금요일?",
+"de": "Donnerstag? Freitag?"
+},
+{
+"ko": "목요일엔 늦게까지 일해. 금요일엔 부모님 댁에 가.",
+"de": "Donnerstag arbeite ich lange. Freitag besuche ich meine Eltern."
+},
+{
+"ko": "그럼 토요일은?",
+"de": "Und am Samstag?"
+},
+{
+"ko": "토요일엔 하루 종일 자.",
+"de": "Am Samstag schlafe ich den ganzen Tag."
+},
+{
+"ko": "일요일은? 제발 일요일이라고 해 줘.",
+"de": "Und Sonntag? Bitte sag Sonntag."
+},
+{
+"ko": "독일은 일요일에 거의 다 문을 닫아.",
+"de": "Am Sonntag hat in Deutschland fast alles zu."
+},
+{
+"ko": "fast alles zu = 거의 다 문을 닫아",
+"de": "Am Sonntag hat in Deutschland fast alles zu."
+},
+{
+"ko": "아. 그럼 할 게 아무것도 없는 거야?",
+"de": "Oh. Also gibt es nichts zu tun?"
+},
+{
+"ko": "nichts zu tun = 할 게 없어",
+"de": "Oh. Also gibt es nichts zu tun?"
+},
+{
+"ko": "그러니까 시간 있지! 월요일부터 기다렸어.",
+"de": "Genau. Also habe ich Zeit! Ich warte schon seit Montag."
+},
+{
 "ko": "몰래 배우는 중"
 },
 {
@@ -3890,10 +4273,6 @@
 {
 "ko": "그 사람도 여기 사람이 아니야?",
 "de": "Ist er auch nicht von hier?"
-},
-{
-"ko": "걱정 마",
-"de": "Keine Sorge"
 },
 {
 "ko": "매번",
@@ -4242,6 +4621,96 @@
 {
 "ko": "놀라 되묻고 결국 수락, 웃음",
 "de": "Zwölf Euro? Stimmt so."
+},
+{
+"ko": "큰 숫자 · 월세는 얼마예요?"
+},
+{
+"ko": "학습자가 집을 보러 간다. 집주인 Herr Becker 가 월세(Kaltmiete·Warmmiete)와 보증금을 알려 준다"
+},
+{
+"ko": "월세가 얼마예요?",
+"de": "Wie hoch ist die Miete?"
+},
+{
+"ko": "관리비 빼고",
+"de": "Kalt"
+},
+{
+"ko": "보증금",
+"de": "Die Kaution"
+},
+{
+"ko": "어디에 서명해요?",
+"de": "Wo unterschreibe ich?"
+},
+{
+"ko": "안녕하세요. 이 집이에요. 방 두 개, 60제곱미터예요.",
+"de": "Guten Tag. Das ist die Wohnung. Zwei Zimmer, sechzig Quadratmeter."
+},
+{
+"ko": "좋네요! 월세가 얼마예요?",
+"de": "Schön! Wie hoch ist die Miete?"
+},
+{
+"ko": "Wie hoch ist die Miete? = 월세가 얼마예요?",
+"de": "Schön! Wie hoch ist die Miete?"
+},
+{
+"ko": "관리비 빼고 950유로예요.",
+"de": "Kalt neunhundertfünfzig Euro."
+},
+{
+"ko": "Kalt = 관리비 빼고",
+"de": "Kalt neunhundertfünfzig Euro."
+},
+{
+"ko": "관리비 빼고요? 넣은 것도 있어요?",
+"de": "Kalt? Gibt es auch warm?"
+},
+{
+"ko": "난방비·관리비까지 넣으면 1,200유로예요.",
+"de": "Warm, mit Heizung und Nebenkosten: tausendzweihundert Euro."
+},
+{
+"ko": "천이백(zwölfhundert) 유로요? 매달요?",
+"de": "Zwölfhundert? Jeden Monat?"
+},
+{
+"ko": "네. 그리고 보증금은 월세 석 달 치예요.",
+"de": "Ja. Und die Kaution ist drei Kaltmieten."
+},
+{
+"ko": "Kalt = 관리비 빼고 · Die Kaution = 보증금",
+"de": "Ja. Und die Kaution ist drei Kaltmieten."
+},
+{
+"ko": "950 곱하기 3… 2,850유로네요!",
+"de": "Drei mal neunhundertfünfzig … zweitausendachthundertfünfzig Euro!"
+},
+{
+"ko": "맞아요. 계산이 빠르시네요.",
+"de": "Richtig. Sie rechnen aber schnell."
+},
+{
+"ko": "그럼 이 집을 사면 얼마예요?",
+"de": "Und was kostet die Wohnung, wenn ich sie kaufe?"
+},
+{
+"ko": "45만 유로예요.",
+"de": "Vierhundertfünfzigtausend Euro."
+},
+{
+"ko": "거의 50만이네요! 그럼 빌릴게요. 어디에 서명해요?",
+"de": "Fast eine halbe Million! Dann miete ich. Wo unterschreibe ich?"
+},
+{
+"ko": "Wo unterschreibe ich? = 어디에 서명해요?",
+"de": "Fast eine halbe Million! Dann miete ich. Wo unterschreibe ich?"
+},
+{
+"ko": "천천히요. 대기 명단 47번이세요.",
+"de": "Langsam. Sie sind Nummer siebenundvierzig auf der Liste."
 },
 {
 "ko": "뒤를 돌아봐"

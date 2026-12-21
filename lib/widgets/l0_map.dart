@@ -55,7 +55,26 @@ class L0PlaceMap extends StatelessWidget {
         final map = SizedBox(width: w, height: w / 1.5, child: _map(w, w / 1.5));
         return ClipRRect(
           borderRadius: BorderRadius.circular(18),
-          child: c.maxWidth < _minW ? SingleChildScrollView(scrollDirection: Axis.horizontal, child: map) : map,
+          child: c.maxWidth < _minW
+              ? Stack(children: [
+                  SingleChildScrollView(scrollDirection: Axis.horizontal, child: map),
+                  // 옆으로 밀면 나머지 장소가 보인다는 표시(글자 없이)
+                  Positioned(
+                    right: 6,
+                    top: 0,
+                    bottom: 0,
+                    child: IgnorePointer(
+                      child: Center(
+                        child: Container(
+                          padding: const EdgeInsets.all(2),
+                          decoration: BoxDecoration(color: Colors.white.withValues(alpha: 0.85), shape: BoxShape.circle),
+                          child: const Icon(Icons.chevron_right_rounded, color: AppColors.tinta, size: 22),
+                        ),
+                      ),
+                    ),
+                  ),
+                ])
+              : map,
         );
       });
 

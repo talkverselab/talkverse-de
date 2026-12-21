@@ -1,5 +1,22 @@
 # HANDOFF — talkverse-de (독일어유니버스)
 
+## 2026-12-14 — 토크버스 필수 회화 5편 + 태그를 읽는 빌드 (uk READY/TV_ESSENTIAL_ROLLOUT_20261214.md, 사용자 지시)
+- **빌드 54**(619e0a7) https://apps.talkverse.uk/8itFp/1453 · PC 백업 · BUILD_DONE. 원고 **rev 26**. iOS 안 올림.
+- 앱: 편 파일의 `series` 를 읽어(서버 원고) 회화 목록 맨 위 「⭐ 토크버스 필수 회화」 줄 + 줄마다 「★ 필수」(DialogueRow). 편 id 는 코드에 없음 — 서버 원고에서 series 를 빼면 내려감(test/essential_test.dart). 필수 편은 무료(free), 절반 규칙은 나머지 편으로(paywall_lock_test).
+- 5편 `tv_01~05`(R1: 번호·halb acht·요일·Pfand·월세) — **Opus 로 쓴 판**, 제미나이 검수 1회 반영(`data/newdlg/TV/gemini_review_20261214.txt`). 초안 `data/drafts/dialogue/final/tv_0*.json` → `tools/dialogue_to_app.py tv_01 …` → **독음 고침 `python3 tools/tv_rd_fix.py`**(도구가 다시 만들면 Handy·Yoga·Cola·Felix 독음이 틀림) → check_dialogues.
+- **사용자 지시 12-14 11:00: 필수 회화 원고는 Fable 하위 에이전트가 다시 쓴다** — 12-14 Fable 한도(12-19 13:00 풀림)로 실패, uk 에 알림. Opus 로 대신 쓰지 않음. 풀리면 같은 지시로 다시(편 구성은 새로 써도 됨 — 그림 요청서는 아직 안 보냄).
+- 번역: 20개 언어 번역 정지(사용자 12-14) — 5편 뜻풀이 번역 안 함. 뱃지 「토크버스 필수 회화」는 vi 묶음 번역을 가져옴(vi 화면은 번역 남음). 「필수」는 원래 있음.
+- 그림 요청서 `READY/de_tv_scene_request_20261214.md` = Opus 판 기준(보내지 않음, Fable 판이 나오면 고쳐 씀). 확인 컷 `READY/shots/de/essential1214/01_essential_ko_ko.png`.
+- 제미나이 검수는 앞으로 Opus 하위 에이전트로(사용자 12-14).
+
+## 2026-12-13 — 외부 앱 리뷰(26개 언어) 수정 + L0 상황 지도 (uk RELAY_from_uk_20261213.md, 사용자 지시)
+- **빌드 53**(c63c41d) https://apps.talkverse.uk/8itFp/1389 · PC 백업 · BUILD_DONE. 원고 **rev 25**. iOS 는 올리지 않음(통합 앱 = uk). 커밋 326a1c5(수정 전부)·c63c41d(지도 핀 표 pubspec 누락 고침).
+- 고침(high·mid): 결제 try/catch·복원 30초·기한 지난 구독은 「복원됨」 아님·영수증 400 만 버림 · 로그아웃/탈퇴 때 이용 기록 비움(공용 usage_log) · 계정 요청 15초 · 탈퇴 창 구독 해지 안내 · 이용권 화면 닫기 단추·실제 범위 문구(내부 코드 없앰)·환불 문구 · 말하기 연습 시작 전 안내→권한, 거절 뒤 다시 시도/설정 열기(실패 기억 안 함) · 안드로이드 자체 업데이트·설치 권한 뺌, Gradle 9.3.1·AGP 9.1.1·Kotlin 2.4.0 · 그림 내려받기 크기 보여 주고 「지금 받기/나중에」(나중에 = 멈춤), 못 받은 수·다시 받기, 본문 90초 제한 · 시작 원고 대기 15→6초, 준비 단계 실패해도 진행, 그림 목록 8초 · 홈 메뉴 내부 코드(L0~L4·TC·Gf·F 등) → 이름·그림 배지, 「절벽 단어」→「자주 쓰는 단어」 · 프로필 N일차 실제 날 수 · 맞춤 회화 서버 전송·로그인 안내, AI 표시·신고(메일), 30분 넘으면 「지연」 · iOS 권한 문구·앱 이름 21개 언어(InfoPlist.strings, 기본 영어) · 듀오 화면 여백(DisplayFeatureInset) · 스토어 초안(review_notes·data_safety) 지금 앱에 맞춤.
+- 해당 없음 1: 발음 설명 570개 — 서버 뜻풀이 묶음으로 번역돼 나옴(12-10 영어 컷 확인).
+- 남김 3: ① 로그인 버튼 네 개 다 보이는 것(구글·네이버·카카오 버튼은 건드리지 말라는 사용자 지시 11-02) ② 구독 만료를 거래일로 계산·안드로이드 구독 바꾸기 인자(서버 작업, ko·vi 도 안 함) ③ 스토어 콘솔 반영·PrivacyInfo.xcprivacy(콘솔 작업).
+- **L0 상황 지도**: 233문장을 상황 묶음 20개(`assets/data/sentences/de_l0_bundles.json`, 10~12문장)로, 장소 10개(ko 와 같은 id·ix·iy, `assets/data/map_places.json`), 서버 독일 그림(초록 십자 판) `assets/images/map/l0_town.jpg`. 핀 44pt 이상, 폰에서는 지도를 520pt 로 두고 옆으로 밀기(오른쪽 화살표). 옛 「하루 20문장」 기록은 묶음 기록으로 한 번 옮김(l0_migrated_v2). 장소 이름·묶음 제목은 코드에 tr 글자로 있어 추출됨(l0_map.dart placeName, l0BundleTitles() — 묶음 표를 바꾸면 여기도). 확인 컷 `READY/shots/de/review1213/`(영어 홈·지도).
+- 찍기: `tools/pane_shots.py` 를 flutter test 로 바꿈(NOTICES 12-13). 시뮬레이터 TV-iPhone 사용 뒤 끔.
+
 ## 2026-12-10 오후 2 — 영어 화면 네 곳 확인(uk READY/EN_SCREEN_CHECK.md, 사용자 지시)
 - 컷 `READY/shots/de/en_check/`(12장 + en_check.jpg), 찍기 `python3 tools/shots_round.py --en`(integration_test/en_check_shots_test.dart).
 - 고침: 문법 목록 「패턴 10 · 예문 30」(보간 안이라 안 뽑히던 것) · 글자 창 머리 한글 독음과 모음 그림의 한국어 점·범례는 한국어 화면에서만(제목 「📍 모음 위치」) · trf 가 수 1이면 뒤 낱말 단수(en·es·pt·fr·it·nl) · 언어감각 「Lesson 1」과 제목 사이 띄움.
