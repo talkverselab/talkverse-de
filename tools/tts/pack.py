@@ -4,6 +4,7 @@
 조각마다 앞뒤 무음을 자르고 0.45초 넘는 쉼을 줄인 뒤 0.18초 간격으로 잇고 소리 크기를 맞춘다(-18 LUFS).
   python3 tools/tts/pack.py <wav폴더> <편id>... [--upload] [--no-db]   --no-db = R2 에만 올린다(시험 비교판은 사용자가 고른 판만 D1 에 넣는다)
 목록 = data/tts/audio_de.json(리뷰 페이지용). 주소에는 ?v=<sha1 앞 8자리>(서버 캐시가 1년)."""
+import atexit, shutil
 import datetime, hashlib, json, os, subprocess, sys, tempfile
 from concurrent.futures import ThreadPoolExecutor
 import ttslib as L
@@ -77,7 +78,8 @@ def put(r):
 
 def main():
     UP = '--upload' in sys.argv; DB = '--no-db' not in sys.argv; a = [x for x in sys.argv[1:] if x not in ('--upload', '--no-db')]; wav, eps = a[0], a[1:]
-    tmp = tempfile.mkdtemp(); q = lambda s: "'" + s.replace("'", "''") + "'"
+    tmp = tempfile.mkdtemp(); atexit.register(shutil.rmtree, tmp, True)   # 임시 폴더를 남기지 않는다(12-13 hi 2,183개 — pl·el 과 같게, 12-21)
+    q = lambda s: "'" + s.replace("'", "''") + "'"
     mf = f'{R}/data/tts/audio_de.json'
     for ep in eps:
         rows = []

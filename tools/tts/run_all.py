@@ -67,7 +67,7 @@ def refs():
     log('참고 음성 끝')
 
 
-sh(sys.executable, f'{HERE}/make_plan.py')   # 회화 파일의 emotion·segs → 감정 계획
+sh(sys.executable, f'{HERE}/make_plan.py', *(open(os.environ['TTS_EPS']).read().split() if os.environ.get('TTS_EPS') else []))   # 회화 파일의 emotion·segs → 감정 계획(TTS_EPS 면 그 편만 — 다른 편 오류로 멈추지 않게, 12-21)
 refs()
 done = set(open(f'{work}/done.txt').read().split()) if os.path.exists(f'{work}/done.txt') else set()
 import importlib; importlib.reload(L)

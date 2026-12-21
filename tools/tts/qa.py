@@ -7,6 +7,7 @@ import hashlib
 import array, difflib, glob, json, math, os, re, shutil, subprocess, sys
 import mlx_whisper
 import ttslib as L
+import numread
 M = 'mlx-community/whisper-large-v3-turbo'
 NUM = {'14': 'vierzehn', '12': 'zwölf', '4': 'vier', '3': 'drei', '2': 'zwei', '1': 'eins'}
 PASS = 0.90     # 2026-11-07 품질 점검: 0.72 는 앞말 누락이 통과했다
@@ -50,6 +51,10 @@ def peak(f):
     return float(m.group(1)) if m else -99.0
 
 
+def _near(x, y):
+    return x == y or difflib.SequenceMatcher(None, x, y).ratio() >= 0.6
+
+
 def score(f, text):
     w = norm(text); d = dur(f)
     if d <= 0 or peak(f) < -30:            # 거의 무음으로 나온 조각(생성 실패)
@@ -59,10 +64,13 @@ def score(f, text):
     if len(w) <= 4:                       # 아주 짧은 말은 받아쓰기를 믿을 수 없다 — 길이만 본다
         return (1.0 if d <= 2.0 else 0.0), d
     raw = mlx_whisper.transcribe(f, path_or_hf_repo=M, language='de', condition_on_previous_text=False)['text']
-    a, b = words(text), words(raw)
-    if not b or a[0] != b[0] or a[-1] != b[-1]:   # 앞뒤 낱말이 빠지면 유사도가 높아도 불합격
-        return 0.0, d
-    return difflib.SequenceMatcher(None, w, norm(raw)).ratio(), d
+    a = words(text); best = 0.0
+    for g in numread.variants(raw):   # 받아쓰기의 숫자(1,20·7:30)를 읽기 후보로 바꿔 가장 가까운 것(12-21, id cefa0c9 와 같은 방식)
+        b = words(g)
+        if not b or not (_near(a[0], b[0]) and _near(a[-1], b[-1])):   # 앞뒤 낱말이 빠지면 유사도가 높아도 불합격(표기 차이 फेवरेट↔फेवरिट 는 비슷하면 통과, 12-21)
+            continue
+        best = max(best, difflib.SequenceMatcher(None, w, norm(g)).ratio())
+    return best, d
 
 
 def main():
