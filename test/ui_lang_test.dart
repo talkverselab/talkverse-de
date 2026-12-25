@@ -321,4 +321,12 @@ void main() {
       }
     });
   });
+
+  test('낱말 뜻 번역 — 한국어 뜻이 같은 낱말을 가르고, 관사가 붙은 말도 찾는다', () {
+    addTearDown(() => UiLang.debugSet('ko'));
+    UiLang.debugSet('en', content: '{"s": {"차": "car"}, "t": [], "c": {"Tee\\t차": "tea"}}');
+    expect(UiLang.trWord('차', 'Wagen'), 'car');
+    expect(UiLang.trWord('차', 'Tee'), 'tea');
+    expect(UiLang.trWord('차', 'der Tee'), 'tea');
+  });
 }

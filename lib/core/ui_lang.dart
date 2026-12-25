@@ -208,9 +208,12 @@ class UiLang {
     if (bundle != null || content != null || fallback != null) useBundle(bundle ?? '{}', content: content, fallback: fallback);
   }
 
+  static final _article = RegExp(r'^(der|die|das) ');
+
   /// 낱말 뜻(학습 자료)을 고른 화면 언어로 — 같은 한국어가 화면 문구에도 있으면(「나」·「금」) 학습 자료 쪽 번역을 쓴다.
   /// [word] = 배우는 말 낱말 — 한국어 뜻이 같은 다른 낱말(차 = Wagen·Tee)을 가려 찾는다(묶음 c 의 「낱말<탭>뜻」).
-  static String trWord(String ko, [String? word]) => code == 'ko' ? ko : ((word == null ? null : _c['$word\t${ko.trim()}']) ?? _c[ko] ?? _c[ko.trim()] ?? tr(ko));
+  /// 여행 단어처럼 관사가 붙은 말(der Tee)은 관사를 떼고 찾는다.
+  static String trWord(String ko, [String? word]) => code == 'ko' ? ko : ((word == null ? null : _c['${word.replaceFirst(_article, '')}\t${ko.trim()}']) ?? _c[ko] ?? _c[ko.trim()] ?? tr(ko));
 
   /// 한국어 문장을 고른 화면 언어로. 표에 없으면 그대로.
   static String tr(String ko) {

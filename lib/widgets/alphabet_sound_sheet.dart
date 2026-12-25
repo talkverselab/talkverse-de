@@ -184,7 +184,7 @@ class _AlphabetSoundSheetState extends State<AlphabetSoundSheet> {
                 children: [
                   Text(e.word, style: const TextStyle(fontSize: 16, fontWeight: FontWeight.w800, color: AppColors.sumi)),
                   m.Text(e.reading, style: TextStyle(fontSize: 13, color: color, fontWeight: FontWeight.w700)),
-                  Text(e.ko, style: const TextStyle(fontSize: 13, color: AppColors.sumiLight)),
+                  m.Text(UiLang.trWord(e.ko, e.word), style: const TextStyle(fontSize: 13, color: AppColors.sumiLight)),
                 ],
               ),
             ),
