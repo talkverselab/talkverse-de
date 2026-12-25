@@ -13,7 +13,8 @@ import '../core/prefs.dart';
 /// - 시작 때 매니페스트 둘(단어 그림 `/art/de/manifest`, 장면 컷 `/art/de/scene/manifest`)을 받아
 ///   기기에 맞는 크기(폰 584·512, 태블릿 1168·512)의 파일 목록을 만들고, 그 목록의 `?v=` 해시로 **그림 버전**을 계산한다.
 /// - 저장된 버전과 다르면(처음 설치 포함) 로딩 화면(`SyncScreen`)에서 바뀐 파일만 내려받는다(같은 `?v=` 는 건너뜀).
-///   「나중에」를 누르면 앱을 먼저 열고 뒤에서 계속 받는다 — 아직 없는 그림은 네트워크로 바로 보인다.
+///   먼저 개수·크기를 보이고 묻는다. 「나중에」면 받지 않고 다음에 켤 때도 묻지 않는다(프로필 · 설정에서 이어 받기, 12-25)
+///   — 아직 없는 그림은 네트워크로 바로 보인다.
 /// - 파일은 앱 지원 폴더 `art/<키>` 에 두고, 색인 `art/index.json`(키 → v) 으로 관리한다.
 /// - 그림을 그리는 쪽은 `artProvider(url)` 로 — 기기에 있으면 파일, 없으면 네트워크.
 /// - 회화·단어 DB 버전은 번들 `assets/data/version.json` 의 `db` 번호(SeedLoader 가 비교).
@@ -33,6 +34,7 @@ class ContentSync {
   static const sceneManifestUrl = 'https://auth.talkverse.uk/art/de/scene/manifest';
   static const _prefVersion = 'art_version_v1';
   static const _prefScene = 'art_scene_manifest_v1';
+  static const _prefLater = 'art_later_v1'; // 「나중에」를 고름 — 다 받으면 지운다
   static const _concurrency = 6;
 
   final ValueNotifier<SyncProgress> progress = ValueNotifier(const SyncProgress('idle', 0, 0, false));
@@ -47,8 +49,10 @@ class ContentSync {
   String get base => _base;
 
   /// 켤 때 그림 목록을 기다리는 시간 — 처음 설치는 내려받기 화면을 띄워야 하니 8초, 받아 본 기기는 3초(늦으면 다음에 켤 때).
-  Future<Duration> startupWait() async =>
-      Duration(seconds: (await Prefs.getInstance()).getString(_prefVersion) == null ? 8 : 3);
+  Future<Duration> startupWait() async {
+    final p = await Prefs.getInstance();
+    return Duration(seconds: p.getString(_prefVersion) == null && !(p.getBool(_prefLater) ?? false) ? 8 : 3);
+  }
 
   /// 시작 때 한 번. 색인을 읽고 매니페스트를 받아 "받을 게 있는지"를 돌려준다(오프라인이면 false).
   Future<bool> init({bool large = false}) async {
@@ -76,7 +80,24 @@ class ContentSync {
     final need = missing > 0 && stored != _wantedVersion;
     progress.value = SyncProgress(need ? 'download' : 'done', _wanted.length - missing, _wanted.length, false);
     if (!need && stored != _wantedVersion) await prefs.setString(_prefVersion, _wantedVersion!);
-    return need;
+    return need && !(prefs.getBool(_prefLater) ?? false);
+  }
+
+  /// 서버의 그림 목록을 받아 두었는가 — 아니면 남은 개수를 모른다(오프라인으로 켬).
+  bool get known => _wantedVersion != null;
+
+  /// 설정에서 열 때 — 목록을 아직 못 받았으면 지금 받는다. 끝내 못 받으면 false.
+  Future<bool> check() async {
+    if (known) return true;
+    final ok = await _fetchManifests(await Prefs.getInstance());
+    if (ok) progress.value = SyncProgress('download', _wanted.length - estimate.$1, _wanted.length, false);
+    return ok;
+  }
+
+  /// 「나중에」·「그만 받기」 — 받기를 멈추고, 다음에 켤 때 묻지 않는다.
+  Future<void> later() async {
+    cancel();
+    await (await Prefs.getInstance()).setBool(_prefLater, true);
   }
 
   Future<bool> _fetchManifests(Prefs prefs) async {
@@ -130,7 +151,16 @@ class ContentSync {
 
   /// 모자란 파일을 내려받는다(여러 번 불러도 한 번만 돈다). 끝나면 버전을 저장.
   Future<void>? _running;
-  Future<void> download() => _running ??= _download().whenComplete(() => _running = null);
+  int _turn = 0;
+  Future<void> download() async {
+    final turn = ++_turn;
+    // 멈추는 중(받던 파일을 마저 끝내는 중)이면 그것이 끝난 뒤 새로 시작한다. 그사이 또 멈췄으면 시작하지 않는다.
+    while (_running != null && _cancel) {
+      await _running;
+      if (turn != _turn) return;
+    }
+    await (_running ??= _download().whenComplete(() => _running = null));
+  }
 
   Future<void> _download() async {
     _cancel = false;
@@ -158,12 +188,17 @@ class ContentSync {
     await _saveIndex();
     final left = _wanted.entries.where((e) => _index[e.key] != e.value).length;
     if (left == 0 && _wantedVersion != null) {
-      (await Prefs.getInstance()).setString(_prefVersion, _wantedVersion!);
+      final prefs = await Prefs.getInstance();
+      await prefs.setString(_prefVersion, _wantedVersion!);
+      await prefs.remove(_prefLater);
     }
     progress.value = SyncProgress(left == 0 ? 'done' : 'download', _wanted.length - left, _wanted.length, false);
   }
 
-  void cancel() => _cancel = true;
+  void cancel() {
+    _cancel = true;
+    _turn++;
+  }
 
   Future<bool> _fetchFile(String key, String v) async {
     try {
@@ -227,12 +262,15 @@ class ContentSync {
     }
   }
 
-  /// 이번 버전 그림 수·대략 크기(MB) — 로딩 화면 안내용.
+  /// 아직 받지 않은 그림 수·대략 크기(MB) — 묻는 화면·설정 안내용. 다 받았거나 목록을 모르면 (0, 0).
+  /// 장당 크기는 서버 파일을 재서 정함(12-25: 단어 그림 512 = 17.6KB(160장 표본), 장면 컷 584 = 54KB·1168 = 190KB(전부)).
   (int, int) get estimate {
-    final n = _wanted.length;
-    final cuts = _wanted.keys.where((k) => k.startsWith('scene/')).length;
-    final mb = (cuts * (_large ? 120 : 44) + (n - cuts) * 27) ~/ 1024;
-    return (n, mb);
+    if (!known) return (0, 0);
+    final keys = [for (final e in _wanted.entries) if (_index[e.key] != e.value) e.key];
+    if (keys.isEmpty) return (0, 0);
+    final cuts = keys.where((k) => k.startsWith('scene/')).length;
+    final kb = cuts * (_large ? 190 : 54) + (keys.length - cuts) * 17.6;
+    return (keys.length, (kb / 1024).ceil());
   }
 }
 

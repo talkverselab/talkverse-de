@@ -4,6 +4,7 @@ import '../core/tr_text.dart';
 import '../widgets/usage_rate_tile.dart';
 import 'about_screen.dart';
 import 'login_screen.dart';
+import 'sync_screen.dart';
 import 'ui_lang_select_screen.dart';
 
 import '../core/theme.dart';
@@ -14,6 +15,7 @@ import '../core/pane.dart';
 import '../data/account.dart';
 import '../data/entitlement.dart';
 import '../data/purchase.dart';
+import '../services/content_sync.dart';
 import '../services/ko_reading.dart';
 import '../services/learner_prefs.dart';
 
@@ -83,9 +85,9 @@ class ProfileScreen extends StatelessWidget {
           const SizedBox(height: 16),
           _SectionTitle(tr('설정')),
           const SizedBox(height: 8),
-          ValueListenableBuilder<bool>(
-            valueListenable: KoReadingPrefs.show,
-            builder: (context, on, _) => _SettingsGroup(items: [
+          ListenableBuilder(
+            listenable: Listenable.merge([KoReadingPrefs.show, ContentSync.instance.progress]),
+            builder: (context, _) => _SettingsGroup(items: [
               if (switchLanguage != null)
                 _SettingItem(icon: Icons.swap_horiz, title: tr('다른 언어 배우기'), subtitle: tr('Talkverse 의 다른 언어로 이동'), onTap: switchLanguage!),
               _SettingItem(
@@ -97,8 +99,17 @@ class ProfileScreen extends StatelessWidget {
                 _SettingItem(
                   icon: Icons.subtitles_outlined,
                   title: tr('한글 독음'),
-                  subtitle: on ? tr('표시 — 탭하면 숨김') : tr('숨김 — 탭하면 표시'),
+                  subtitle: KoReadingPrefs.show.value ? tr('표시 — 탭하면 숨김') : tr('숨김 — 탭하면 표시'),
                   onTap: () => KoReadingPrefs.toggleWithHint(context)),
+              // 「나중에」로 남은 그림 이어 받기(12-25). 켤 때 목록을 못 받았으면 개수 없이 — 누르면 그때 받아 본다
+              _SettingItem(
+                  icon: Icons.download_outlined,
+                  title: tr('그림 내려받기'),
+                  subtitle: switch (ContentSync.instance.estimate) {
+                    (final n, final mb) when n > 0 => trf('그림 {0}장 · 약 {1}MB', [n, mb]),
+                    _ => ContentSync.instance.known ? tr('그림을 모두 받았어요.') : '',
+                  },
+                  onTap: () => Navigator.of(context, rootNavigator: true).push(MaterialPageRoute<void>(builder: (_) => const SyncScreen()))),
             ]),
           ),
           const SizedBox(height: 16),

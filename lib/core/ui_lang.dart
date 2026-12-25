@@ -79,11 +79,10 @@ class UiLang {
       }
     }
     chosen = c != null;
-    code = 'ko';
     // 아직 안 골랐으면 기기 언어로 짐작해 둔다 — 첫 실행의 내려받기 화면이 언어 고르기보다 먼저 나온다(12-25, vi 와 같음).
     // chosen 은 false 그대로라 고르기 화면은 나온다.
     final use = c ?? guess();
-    if (langs.any((l) => l.$1 == use)) code = use;
+    _want = langs.any((l) => l.$1 == use) ? use : 'ko';
     await _load();
     notifier.value = code;
   }
@@ -97,12 +96,12 @@ class UiLang {
   }
 
   static Future<void> set(String c) async {
-    code = c;
+    _want = c;
     chosen = true;
     final p = await Prefs.getInstance();
     await p.setString(_key, c);
     await _load();
-    notifier.value = c;
+    notifier.value = code;
   }
 
   /// 서버 원고를 새로 받은 뒤 번역 묶음을 다시 읽고, 떠 있는 화면을 다시 그린다.
@@ -111,16 +110,19 @@ class UiLang {
     contentRev.value++;
   }
 
-  /// [fetch] false = 같은 언어로 다시 읽기 — 읽는 동안 쓰던 표를 그대로 둔다(화면에 한국어가 비치지 않게).
+  /// 고른 언어 — [code] 는 그 언어의 표를 다 읽은 뒤에 표와 함께 바뀐다(읽는 동안 화면에 한국어가 비치지 않게, 12-25).
+  static String _want = 'ko';
+
   static Future<void> _load({bool fetch = true}) async {
-    if (fetch) {
+    final c = _want;
+    if (c == 'ko') {
+      code = c;
       _memo.clear();
       _s = const {};
       _t = const [];
       _c = const {};
+      return;
     }
-    final c = code;
-    if (c == 'ko') return;
     // 화면 문구 묶음(앱 안 + 서버 원고) → 그 위에 학습 자료 뜻풀이 묶음(기기에 받아 둔 것, 고른 언어 것 → 없는 문장은 영어 것)
     String? ui, content, en;
     try {
@@ -128,7 +130,8 @@ class UiLang {
     } catch (_) {/* 묶음이 없으면 한국어 그대로 */}
     content = await ScriptSync.instance.loadContent(c);
     if (c != 'en') en = await ScriptSync.instance.loadContent('en');
-    if (c != code) return; // 읽는 사이에 언어를 바꿨다
+    if (c != _want) return; // 읽는 사이에 언어를 바꿨다
+    code = c;
     useBundle(ui ?? '{}', content: content, fallback: en);
     if (fetch) _fetchContent(c).ignore();
   }
@@ -144,7 +147,7 @@ class UiLang {
         if (await ScriptSync.instance.refreshContent(x)) fresh = true;
       } catch (_) {/* 없거나 끊기면 다음에 */}
     }
-    if (fresh && c == code) {
+    if (fresh && c == _want) {
       await _load(fetch: false);
       contentRev.value++; // 떠 있는 화면(홈 카드 제목 등)을 새 뜻풀이로 다시 그리게(12-09)
     }
@@ -197,7 +200,7 @@ class UiLang {
   /// 시험용 — 저장·묶음 없이 언어만 바꾼다.
   @visibleForTesting
   static void debugSet(String c, {String? bundle, String? content, String? fallback}) {
-    code = c;
+    code = _want = c;
     _memo.clear();
     _s = const {};
     _t = const [];
