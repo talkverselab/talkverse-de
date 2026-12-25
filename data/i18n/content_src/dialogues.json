@@ -1853,7 +1853,7 @@
 "ko": "숫자 · 이십구가 아니라 구십이"
 },
 {
-"ko": "빵집 앞에서 학습자가 Jonas 의 휴대폰 번호를 받아 적는다. Jonas 는 독일식으로 두 자리씩 부르고, 학습자는 들리는 차례대로 적는다. 독일어 92 는 zwei-und-neunzig, 2 를 먼저 말한다 (번호는 지어낸 가상 번호)"
+"ko": "빵집 앞에서 학습자가 Jonas 의 휴대폰 번호를 받아 적는다. Jonas 는 독일식으로 두 자리씩 부르고, 학습자는 들리는 차례대로 적는다. 학습자가 느리자 Jonas 가 휴대폰을 가져가 나머지 숫자는 앞자리를 보지도 않고 직접 눌러 준다. 독일어 92 는 zwei-und-neunzig, 2 를 먼저 말한다 (번호는 지어낸 가상 번호이고, 끝자리는 소리 내어 말하지 않는다)"
 },
 {
 "ko": "토크버스 필수 회화"
@@ -1895,16 +1895,16 @@
 "de": "Zwei … neun … sechs … drei. Okay!"
 },
 {
-"ko": "오십팔. 그리고 끝에 칠.",
-"de": "Achtundfünfzig. Und am Ende die Sieben."
+"ko": "너무 느려! 이리 줘 봐. 나머지는 내가 누를게.",
+"de": "Zu langsam! Gib mal her. Den Rest tippe ich."
 },
 {
-"ko": "팔, 오, 칠. 다 됐어! 전화 걸어 볼게.",
-"de": "Acht, fünf, sieben. Fertig! Ich rufe dich an."
+"ko": "고마워! 다 됐어! 전화 걸어 볼게.",
+"de": "Danke! Fertig! Ich rufe dich an."
 },
 {
 "ko": "Fertig = 다 됐어",
-"de": "Acht, fünf, sieben. Fertig! Ich rufe dich an."
+"de": "Danke! Fertig! Ich rufe dich an."
 },
 {
 "ko": "이상하네. 내 휴대폰은 안 울리는데.",
@@ -1935,8 +1935,8 @@
 "de": "Ja. Auf Deutsch kommt die kleine Zahl zuerst."
 },
 {
-"ko": "그럼 구, 이, 삼, 육, 오, 팔, 칠?",
-"de": "Also neun, zwei, drei, sechs, fünf, acht, sieben?"
+"ko": "그럼 구, 이, 삼, 육. 나머지는 맞는 거지?",
+"de": "Also neun, zwei, drei, sechs. Und der Rest stimmt?"
 },
 {
 "ko": "맞아. 이제 울린다.",

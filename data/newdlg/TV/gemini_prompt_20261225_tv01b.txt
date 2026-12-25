@@ -1,0 +1,22 @@
+독일어 학습 앱의 초급(A1) 회화 한 편을 검수해 주세요. A = 학습자, B = Jonas, 둘은 친구(du).
+이번에 바뀐 것은 6·7·13번 줄과 장면 설명뿐입니다. 실제 번호가 되지 않도록 전화번호를 0140 92 36 까지만 말하고 나머지는 Jonas 가 직접 누르게 했습니다. 그러니 번호를 끝까지 말하게 하자는 제안은 받지 않습니다.
+볼 것: ① 6·7·13번이 독일 젊은이가 실제로 하는 자연스러운 말인가 ② A1 에 너무 어렵지 않은가 ③ 한국어 뜻이 맞고 자연스러운가 ④ 앞뒤 이야기가 맞는가(뒤집어 적은 숫자 → 잘못 건 전화 → 고침).
+답은 고쳐야 할 줄만 「번호 | 문제 | 고친 독일어 | 고친 한국어」 로, 없으면 「고칠 것 없음」 이라고만 써 주세요.
+
+장면: 빵집 앞에서 A 이 Jonas 의 휴대폰 번호를 받아 적는다. Jonas 는 독일식으로 두 자리씩 부르고, A 은 들리는 차례대로 적는다. A 이 느리자 Jonas 가 휴대폰을 가져가 나머지 숫자는 앞자리를 보지도 않고 직접 눌러 준다. 독일어 92 는 zwei-und-neunzig, 2 를 먼저 말한다 (번호는 지어낸 가상 번호이고, 끝자리는 소리 내어 말하지 않는다)
+1 A: Jonas, wie ist deine Handynummer? | 요나스, 휴대폰 번호가 뭐야?
+2 B: Null, eins, vier, null. | 영, 일, 사, 영.
+3 A: Null, eins, vier, null. Weiter! | 영, 일, 사, 영. 계속!
+4 B: Zweiundneunzig, sechsunddreißig. | 구십이, 삼십육.
+5 A: Zwei … neun … sechs … drei. Okay! | 이… 구… 육… 삼. 됐어!
+6 B: Zu langsam! Gib mal her. Den Rest tippe ich. | 너무 느려! 이리 줘 봐. 나머지는 내가 누를게.
+7 A: Danke! Fertig! Ich rufe dich an. | 고마워! 다 됐어! 전화 걸어 볼게.
+8 B: Komisch. Mein Handy klingelt nicht. | 이상하네. 내 휴대폰은 안 울리는데.
+9 A: Hallo, Jonas? … Oh! Entschuldigung, falsche Nummer! | 여보세요, 요나스? …앗! 죄송합니다, 잘못 걸었어요!
+10 B: Zeig mal. Zwei, neun? Nein: neun, zwei! | 좀 보여 줘. 이, 구? 아니야, 구, 이야!
+11 A: Aber du sagst doch: zwei und neunzig! | 그치만 네가 「이, 그리고 구십」이라고 했잖아!
+12 B: Ja. Auf Deutsch kommt die kleine Zahl zuerst. | 응. 독일어에서는 작은 수가 먼저 와.
+13 A: Also neun, zwei, drei, sechs. Und der Rest stimmt? | 그럼 구, 이, 삼, 육. 나머지는 맞는 거지?
+14 B: Richtig. Jetzt klingelt es. | 맞아. 이제 울린다.
+15 A: Die falsche Nummer war übrigens eine Bäckerei. | 참, 아까 잘못 건 번호는 빵집이었어.
+16 B: Nicht löschen! Ruf noch mal an. Zehn Brezeln, bitte. | 지우지 마! 다시 전화해 봐. 브레첼 열 개 부탁해.

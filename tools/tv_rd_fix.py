@@ -4,5 +4,5 @@ for p in glob.glob('assets/data/dialogues/R*/*/tv_*.json'):
     d=json.load(open(p))
     for t in d['turns']:
         for a,b in R.items(): t['rd']=t['rd'].replace(a,b)
-        if 'lemmas' in t: t['lemmas']=[['bekommst','bekommen','베코멘'] if l[1]=='bekommsen' else ['Kaltmieten','Kaltmiete','칼트미테'] if l[1]=='Kaltmiet' else l for l in t['lemmas']]
+        if 'lemmas' in t: t['lemmas']=[['bekommst','bekommen','베코멘'] if l[1]=='bekommsen' else ['Kaltmieten','Kaltmiete','칼트미테'] if l[1]=='Kaltmiet' else ['tippe','tippen','티펜'] if l[0]=='tippe' else l for l in t['lemmas']]
     open(p,'w').write(json.dumps(d,ensure_ascii=False,indent=1)+'\n')
