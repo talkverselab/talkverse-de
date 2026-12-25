@@ -54,6 +54,7 @@ def main():
         s, c, empty, han, ph, extra = {}, {}, 0, 0, 0, 0
         for p in sorted(d.glob('*.json')):
             for ko, tr in json.loads(p.read_text(encoding='utf-8')).items():
+                if '\t' in tr: sys.exit(f'{p.relative_to(ROOT)}: 번역에 탭(뒤에 다른 칸이 붙음) — {ko!r}')
                 if p.name == 'line_extra.json':
                     # 대사 번역 줄인데 한글 독음과 글자가 같아 원본 뽑기에서 빠진 것(「브레첼.」「오케이.」) — 독음은 앱이 옮기지 않으므로(m.Text) 문장 표에 싣는다(12-10)
                     if tr and not HAN.search(PH.sub('', tr)): s[ko] = tr
