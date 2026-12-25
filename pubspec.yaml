@@ -38,6 +38,7 @@ dependencies:
   sign_in_with_apple: ^8.2.0
   crypto: ^3.0.8
   in_app_purchase: ^3.3.1
+  in_app_purchase_android: ^0.5.5 # 구독 바꿀 때 기존 구독 넘기기(id 앱과 같음, 12-25 앱 비교)
   url_launcher: ^6.3.3
   in_app_purchase_storekit: ^0.4.16
 

@@ -4,6 +4,7 @@ import 'dart:convert';
 import 'package:flutter/foundation.dart';
 import 'package:http/http.dart' as http;
 import 'package:in_app_purchase/in_app_purchase.dart';
+import 'package:in_app_purchase_android/in_app_purchase_android.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 import '../core/prefs.dart';
 
@@ -56,6 +57,10 @@ class Purchase {
   static bool _restoring = false, _restoredAny = false;
   /// 옛 평생 상품 ID(2026-11-02 첫 판) — 복원·영수증에 오면 `lang_<코드>_life` 로 친다.
   static const _legacy = {'lang_de': 'lang_de_life', 'com.talkverse.germanUniverse.lifetime': 'lang_de_life'};
+
+  /// 안드로이드에서 마지막으로 받은 이 언어 기간 구독 — 다른 기간으로 바꿀 때 넘긴다(두 구독이 겹쳐 결제되지 않게, id 앱과 같음).
+  static GooglePlayPurchaseDetails? _androidSub;
+  static bool _isSub(String id) => id.startsWith('lang_${lang}_') && !id.endsWith('_life');
 
   static Plan? plan(String id) => plans.where((p) => p.id == id).firstOrNull;
 
@@ -120,7 +125,15 @@ class Purchase {
     status.value = 'pending';
     // 자동 갱신 구독도 이 호출로 산다(in_app_purchase 는 구독·비소모성을 같은 경로로 처리).
     try {
-      final ok = await InAppPurchase.instance.buyNonConsumable(purchaseParam: PurchaseParam(productDetails: d));
+      // 안드로이드에서 기한이 남은 다른 기간 구독이 있으면 그 구독을 바꾸는 것으로 산다 — 두 구독이 겹쳐 결제되지 않게
+      final old = _androidSub;
+      final now = DateTime.now().millisecondsSinceEpoch;
+      final change = isAndroid && _isSub(id) && old != null && old.productID != id &&
+          ((owned.value[old.productID] ?? 0) > now);
+      final param = change
+          ? GooglePlayPurchaseParam(productDetails: d, changeSubscriptionParam: ChangeSubscriptionParam(oldPurchaseDetails: old))
+          : PurchaseParam(productDetails: d);
+      final ok = await InAppPurchase.instance.buyNonConsumable(purchaseParam: param);
       if (!ok) status.value = 'error';
       return ok;
     } catch (_) {
@@ -169,6 +182,7 @@ class Purchase {
         case PurchaseStatus.purchased:
         case PurchaseStatus.restored:
           if (id != null) {
+            if (pd is GooglePlayPurchaseDetails && _isSub(id)) _androidSub = pd;
             final exp = await _grant(id, pd);
             final live = exp == 0 || exp > DateTime.now().millisecondsSinceEpoch;
             if (pd.status == PurchaseStatus.purchased) {
