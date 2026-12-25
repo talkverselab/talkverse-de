@@ -62,7 +62,7 @@ void main() {
     }
     SharedPreferences.setMockInitialValues({'de_migrated_v1': true});
     await UiLang.init();
-    expect(UiLang.code, 'ko');
+    expect(UiLang.code, UiLang.guess()); // 고르기 전에는 기기 언어로 짐작(12-25)
     expect(UiLang.chosen, isFalse);
     // 새 키가 있으면 그것이 먼저
     SharedPreferences.setMockInitialValues({'de_migrated_v1': true, 'de_app_lang': 'en', 'de_ui_lang': 'th'});
@@ -98,7 +98,7 @@ void main() {
 
   testWidgets('화면 언어 고르기 — 고르면 저장하고 onDone', (t) async {
     SharedPreferences.setMockInitialValues({'de_migrated_v1': true});
-    await UiLang.init();
+    await t.runAsync(UiLang.init); // 짐작한 언어의 묶음을 실제 파일에서 읽는다
     var done = false;
     await t.pumpWidget(m.MaterialApp(home: UiLangSelectScreen(onDone: () => done = true)));
     expect(find.text('Deutsch'), findsNothing);

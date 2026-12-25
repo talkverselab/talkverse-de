@@ -1,5 +1,11 @@
 # HANDOFF — talkverse-de (독일어유니버스)
 
+## 12-25 첫 실행 언어 고침 · 빌드 55
+- 고른 화면 언어가 없으면 기기 언어로 짐작해(`UiLang.guess`) 내려받기 화면부터 그 말로 나온다. `chosen` 은 false 그대로라 고르기 화면은 나온다. 위젯 시험에서 `UiLang.init` 은 `t.runAsync` 로 감쌀 것 — 이제 번역 파일을 실제로 읽어 가짜 시간 안에서는 끝나지 않고 멈춘다.
+- 빌드 55 는 `~/talkverse/READY/build_turn.sh de …` 로 줄 서서 로컬 빌드(빌드 상태·설치 주소는 아래 줄에 이어 적기). 아이폰은 uk 가 알릴 때 같은 커밋으로.
+- 남은 uk 공지: 화면 목록 `tool/usage_catalog.json` 다시 내고 편 수 알리기 · 녹음 글 견주기 여부를 코드로 확인해 ①/② 판정(NOTICES 「대사를 고친 뒤 서버에 올리는 순서」).
+- 오늘 끝난 것: 필수 회화 10편 rev 27(f5c6e20) · 조연 이름 25편 rev 28(15e57c2) · 문화 점검 `READY/culture/de.md` · 안드로이드 구독(93d31b7, 63add95).
+
 ## 12-25 필수 회화 10편 서버 올림 — rev 27 (사용자 승인, uk 전달)
 - 제미나이 검수(`gemini_turn.py`, 창 9226 — 모델 표시는 「자동 모드」로 나옴, 3.1 Pro 고정 아님): 프롬프트·답 `data/newdlg/TV/gemini_*_20261225_{a,b}.txt`. 프롬프트 만들기·고칠 줄 고르기는 Opus 5.6(`claude -p --model claude-opus-5-6`). 11줄 고침(02·05·06·07·08·09), 지적 40개는 이유를 적어 반영 안 함(가상 번호 0140 유지 포함).
 - 20개 언어 번역 Opus 5.6: `data/i18n/content_tr/<코드>/tv_essential.json`(248문장씩). vi 화면 문구 「토크버스 필수 회화」도 채움.
