@@ -2055,6 +2055,11 @@
 "en": "lady"
 },
 {
+"ko": "~이긴 하지만",
+"de": "zwar",
+"en": "indeed"
+},
+{
 "ko": "꽤",
 "de": "ziemlich",
 "en": "quite"
@@ -3780,6 +3785,11 @@
 "en": "fire"
 },
 {
+"ko": "무엇을 위해",
+"de": "wozu",
+"en": "what for"
+},
+{
 "ko": "움직이다",
 "de": "bewegen",
 "en": "move"
@@ -3803,6 +3813,11 @@
 "ko": "개인적인",
 "de": "privat",
 "en": "private"
+},
+{
+"ko": "고운/섬세한",
+"de": "fein",
+"en": "fine"
 },
 {
 "ko": "살해하다",
@@ -4423,11 +4438,6 @@
 "ko": "주장에 따르면",
 "de": "angeblich",
 "en": "supposedly"
-},
-{
-"ko": "무엇을 위해",
-"de": "wofür",
-"en": "what for"
 },
 {
 "ko": "누르다",
@@ -6338,6 +6348,11 @@
 "ko": "운동",
 "de": "Sport",
 "en": "sport"
+},
+{
+"ko": "조직하다/주선하다",
+"de": "organisieren",
+"en": "organize"
 },
 {
 "ko": "계좌",

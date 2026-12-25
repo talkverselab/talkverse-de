@@ -497,7 +497,7 @@ rank,word,reading,ko,en,pos,level,picturable,ex
 496,glücklich,글뤽리히,행복한,happy,adj,R4,Y,
 497,Schau,샤우,,,,R4,N,활용형
 498,Dame,다메,숙녀,lady,noun-f,R4,Y,
-499,zwar,츠바,사실은,indeed,adv,R4,N,
+499,zwar,츠바,~이긴 하지만,indeed,adv,R4,N,
 500,ziemlich,침리히,꽤,quite,adv,R4,N,
 501,Leid,라이트,유감/고통,sorry,noun-n,R4,N,
 502,hinter,힌터,뒤에,behind,prep,R4,Y,
@@ -961,7 +961,7 @@ rank,word,reading,ko,en,pos,level,picturable,ex
 960,Gericht,게리히트,법원,court,noun-n,R5,Y,
 961,bekannt,베칸트,유명한,known,adj,R5,N,
 962,Feuer,포이어,불,fire,noun-n,R5,Y,
-963,wozu,보추,왜,what for,adv,R5,N,
+963,wozu,보추,무엇을 위해,what for,adv,R5,N,
 964,tu,투,,,,R5,N,감탄음·조각
 965,probieren,프로비렌,시도하다,try,verb,R5,N,
 966,Arschloch,아어슐로흐,,,,R5,N,비속어·수위
@@ -971,7 +971,7 @@ rank,word,reading,ko,en,pos,level,picturable,ex
 970,wert,베어트,가치 있는,worth,adj,R5,N,
 971,Sonne,조네,해,sun,noun-f,R5,Y,
 972,privat,프리바트,개인적인,private,adj,R5,N,
-973,fein,파인,좋은,fine,adj,R5,N,
+973,fein,파인,고운/섬세한,fine,adj,R5,N,
 974,Anruf,안루프,전화,phone call,noun-m,R5,Y,
 975,ermorden,에어모어덴,살해하다,murder,verb,R5,N,
 976,Mund,문트,입,mouth,noun-m,R5,Y,
@@ -1671,7 +1671,7 @@ rank,word,reading,ko,en,pos,level,picturable,ex
 1670,Grad,그라트,도(온도·각도),degree,noun-m,R6,N,
 1671,fort,포어트,떠나서,away,adv,R6,N,
 1672,Sport,슈포어트,운동,sport,noun-m,R6,Y,
-1673,organisieren,오어가니지렌,준비하다,organize,verb,R6,N,
+1673,organisieren,오어가니지렌,조직하다/주선하다,organize,verb,R6,N,
 1674,vorn,포언,앞에,in front,adv,R6,N,
 1675,Konto,콘토,계좌,account,noun-n,R6,N,
 1676,waschen,바셴,씻다,wash,verb,R6,Y,

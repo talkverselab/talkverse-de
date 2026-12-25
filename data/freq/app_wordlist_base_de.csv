@@ -418,7 +418,7 @@ rank,word,reading,ko,en,pos,level,picturable
 419,dauern,다우언,걸리다,last,verb,R4,N
 420,solch,졸히,그런,such,pron,R4,N
 421,traurig,트라우리히,슬픈,sad,adj,R4,Y
-422,zwar,츠바,사실은,indeed,adv,R4,N
+422,zwar,츠바,~이긴 하지만,indeed,adv,R4,N
 423,Dame,다메,숙녀,lady,noun-f,R4,Y
 424,ziemlich,침리히,꽤,quite,adv,R4,N
 425,melden,멜덴,알리다,report,verb,R4,N
@@ -731,7 +731,7 @@ rank,word,reading,ko,en,pos,level,picturable
 734,brennen,브레넨,타다,burn,verb,R4,Y
 735,Geschenk,게셴크,선물,gift,noun-n,R4,Y
 736,nachher,나흐헤어,나중에,later,adv,R4,N
-737,wozu,보추,왜,what for,adv,R4,N
+737,wozu,보추,무엇을 위해,what for,adv,R4,N
 738,Teufel,토이펠,악마,devil,noun-m,R4,Y
 739,hübsch,휩슈,예쁜,pretty,adj,R4,N
 740,gefährlich,게페얼리히,위험한,dangerous,adj,R4,N
@@ -1085,7 +1085,7 @@ rank,word,reading,ko,en,pos,level,picturable
 1089,hassen,하센,미워하다,hate,verb,R5,N
 1090,Sitz,지츠,좌석,seat,noun-m,R5,Y
 1091,Mädel,메델,아가씨,girl,noun-n,R5,Y
-1092,fein,파인,좋은,fine,adj,R5,N
+1092,fein,파인,고운/섬세한,fine,adj,R5,N
 1093,Knast,크나스트,감옥,jail,noun-m,R5,Y
 1094,Bewegung,베베궁,움직임,movement,noun-f,R5,N
 1095,Wand,반트,벽,wall,noun-f,R5,Y
@@ -1242,7 +1242,7 @@ rank,word,reading,ko,en,pos,level,picturable
 1246,gewöhnen,게뵈넨,익숙해지다,get used to,verb,R5,N
 1247,stoppen,슈토펜,멈추다,stop,verb,R5,N
 1248,einfallen,아인팔렌,생각나다,occur to,verb,R5,N
-1249,organisieren,오어가니지렌,준비하다,organize,verb,R5,N
+1249,organisieren,오어가니지렌,조직하다/주선하다,organize,verb,R5,N
 1250,Mut,무트,용기,courage,noun-m,R5,N
 1251,Sprache,슈프라헤,언어,language,noun-f,R5,N
 1252,gründen,그륀덴,설립하다,found,verb,R5,N
