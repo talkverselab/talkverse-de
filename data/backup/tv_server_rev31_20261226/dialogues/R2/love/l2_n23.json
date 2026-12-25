@@ -1,0 +1,384 @@
+{
+ "id": "l2_n23",
+ "region": "R2",
+ "island": "love",
+ "kind": "chat",
+ "title": "더 떨리는 쪽",
+ "emoji": "👪",
+ "scene": "Mia 의 부모님을 만나기 전날, 걱정이 되어 Mia 와 채팅한다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Mia"
+ },
+ "genders": {
+  "B": "female"
+ },
+ "register": "casual",
+ "twist": 8,
+ "twist_type": "reveal",
+ "flags": [
+  "romance"
+ ],
+ "purpose": [
+  "love",
+  "chat"
+ ],
+ "domain": [
+  "love"
+ ],
+ "expressions": [
+  "Ganz ruhig",
+  "Sei einfach du",
+  "Im Ernst?",
+  "ins Herz geschlossen"
+ ],
+ "expression_notes": [
+  {
+   "de": "Ganz ruhig",
+   "easy": "Bleib ruhig, alles ist gut",
+   "ko": "진정해"
+  },
+  {
+   "de": "Sei einfach du",
+   "easy": "Du musst nichts spielen",
+   "ko": "그냥 너답게 해"
+  },
+  {
+   "de": "Im Ernst?",
+   "easy": "Ist das wirklich wahr?",
+   "ko": "진짜?"
+  },
+  {
+   "de": "ins Herz geschlossen",
+   "easy": "sie mögen dich schon sehr",
+   "ko": "마음에 쏙 들어 하다"
+  }
+ ],
+ "dictation": [
+  4,
+  10
+ ],
+ "level": "2 챗 실전",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "es": "Mia, ich brauch deine Hilfe. Was soll ich morgen sagen?",
+   "rd": "미아, 이히 브라우흐 다이네 힐페. 바스 졸 이히 모르겐 자겐?",
+   "ko": "미아, 도와줘. 내일 뭐라고 말해야 해?",
+   "note": "",
+   "tags": [],
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "Mia",
+     "en",
+     "엔"
+    ],
+    [
+     "brauch",
+     "brauch",
+     "브라우흐"
+    ],
+    [
+     "Hilfe",
+     "Hilfe",
+     "힐페"
+    ],
+    [
+     "morgen",
+     "Morgen",
+     "모르겐"
+    ],
+    [
+     "sagen",
+     "sagen",
+     "자겐"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "es": "Ganz ruhig. Erst mal tief durchatmen.",
+   "rd": "간츠 루이히. 에어스트 말 티프 두어히아트멘.",
+   "ko": "진정해. 일단 숨 깊이 쉬어.",
+   "note": "Ganz ruhig = 진정해",
+   "tags": [],
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "Ganz",
+     "ganz",
+     "간츠"
+    ],
+    [
+     "ruhig",
+     "ruhig",
+     "루이히"
+    ],
+    [
+     "Erst",
+     "erst",
+     "에어스트"
+    ],
+    [
+     "mal",
+     "mal",
+     "말"
+    ],
+    [
+     "tief",
+     "tief",
+     "티프"
+    ],
+    [
+     "durchatmen",
+     "durchatmen",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "es": "Ich hab einige Sätze geübt. Aber all meine Wörter sind weg!",
+   "rd": "이히 합 아이니게 제체 게위프트. 아버 알 마이네 뵈어터 진트 베크!",
+   "ko": "문장 몇 개 연습했는데. 단어가 다 날아갔어!",
+   "note": "",
+   "tags": [],
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "Sätze",
+     "Satz",
+     "자츠"
+    ],
+    [
+     "geübt",
+     "üben",
+     "위벤"
+    ],
+    [
+     "Wörter",
+     "Wort",
+     "보어트"
+    ],
+    [
+     "weg",
+     "weg",
+     "베크"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "es": "Du brauchst keine perfekten Sätze. Sei einfach du.",
+   "rd": "두 브라우흐스트 카이네 페어페크텐 제체. 자이 아인파흐 두.",
+   "ko": "완벽한 문장 필요 없어. 그냥 너답게 해.",
+   "note": "Sei einfach du = 그냥 너답게 해",
+   "tags": [],
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "brauchst",
+     "brauchst",
+     "브라우흐스트"
+    ],
+    [
+     "perfekten",
+     "perfekt",
+     "페어펙트"
+    ],
+    [
+     "Sätze",
+     "Satz",
+     "자츠"
+    ],
+    [
+     "einfach",
+     "einfach",
+     "아인파흐"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "es": "Und wenn deine Eltern mich nicht mögen?",
+   "rd": "운트 벤 다이네 엘턴 미히 니히트 뫼겐?",
+   "ko": "너희 부모님이 날 안 좋아하시면?",
+   "note": "",
+   "tags": [],
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "Eltern",
+     "Eltern",
+     "엘턴"
+    ],
+    [
+     "mögen",
+     "mögen",
+     "뫼겐"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "es": "Warte, ich zeig dir was. Eine Nachricht von meiner Mutter.",
+   "rd": "바어테, 이히 차이히 디어 바스. 아이네 나흐리히트 폰 마이너 무터.",
+   "ko": "잠깐, 뭐 보여 줄게. 우리 엄마가 보낸 메시지야.",
+   "note": "",
+   "tags": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "Warte",
+     "Wart",
+     "바어트"
+    ],
+    [
+     "zeig",
+     "zeig",
+     "차이히"
+    ],
+    [
+     "Nachricht",
+     "Nachricht",
+     "나흐리히트"
+    ],
+    [
+     "Mutter",
+     "Mutter",
+     "무터"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "es": "Was schreibt sie? Ist es etwas Schlimmes?",
+   "rd": "바스 슈라이프트 지? 이스트 에스 에트바스 슐리메스?",
+   "ko": "뭐라고 쓰셨어? 안 좋은 거야?",
+   "note": "",
+   "tags": [],
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "schreibt",
+     "schreiben",
+     "슈라이벤"
+    ],
+    [
+     "Schlimmes",
+     "schlimm",
+     "슐림"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "es": "Sie fragt, ob ihr Englisch gut genug für dich ist.",
+   "rd": "지 프라크트, 옵 이어 엥글리슈 구트 게누크 퓌어 디히 이스트.",
+   "ko": "자기 영어가 너랑 얘기하기에 충분한지 물어보셔.",
+   "note": "",
+   "tags": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "fragt",
+     "fragen",
+     "프라겐"
+    ],
+    [
+     "Englisch",
+     "Englisch",
+     "엥글리슈"
+    ],
+    [
+     "gut",
+     "gut",
+     "구트"
+    ],
+    [
+     "genug",
+     "genug",
+     "게누크"
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "es": "Im Ernst? Deine Eltern sind auch nervös?",
+   "rd": "임 에언스트? 다이네 엘턴 진트 아우흐 네어뵈스?",
+   "ko": "진짜? 너희 부모님도 긴장하셔?",
+   "note": "Im Ernst? = 진짜?",
+   "tags": [],
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "Ernst",
+     "Ernst",
+     "에언스트"
+    ],
+    [
+     "Eltern",
+     "Eltern",
+     "엘턴"
+    ],
+    [
+     "auch",
+     "auch",
+     "아우흐"
+    ],
+    [
+     "nervös",
+     "nervös",
+     "네어뵈스"
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "es": "Und wie! Glaub mir, sie haben dich schon ins Herz geschlossen.",
+   "rd": "운트 비! 글라우프 미어, 지 하벤 디히 숀 인스 헤어츠 게슐로센.",
+   "ko": "엄청! 내 말 믿어, 벌써 널 마음에 들어 하셔.",
+   "note": "ins Herz geschlossen = 마음에 쏙 들어 하다",
+   "tags": [],
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "wie",
+     "wie",
+     "비"
+    ],
+    [
+     "Glaub",
+     "glaub",
+     "글라우프"
+    ],
+    [
+     "schon",
+     "schon",
+     "숀"
+    ],
+    [
+     "Herz",
+     "Herz",
+     "헤어츠"
+    ],
+    [
+     "geschlossen",
+     "schließen",
+     "슐리센"
+    ]
+   ]
+  }
+ ]
+}

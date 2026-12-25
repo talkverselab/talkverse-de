@@ -187,7 +187,7 @@
    "num": 4,
    "speaker": "A",
    "es": "Bist du bereit für morgen? Ich hab ständig Panik, dass ich alles vergesse.",
-   "rd": "비스트 두 베라이트 퓌어 모르겐? 이히 합 슈텐디히 파닉, 다스 이히 알레스 페어게세.",
+   "rd": "비스트 두 베라이트 퓌어 모어겐? 이히 합 슈텐디히 파닉, 다스 이히 알레스 페어게세.",
    "ko": "넌 내일 준비 됐어? 난 다 까먹을까 봐 계속 겁나.",
    "note": "",
    "tags": [],
@@ -201,7 +201,7 @@
     [
      "morgen",
      "Morgen",
-     "모르겐"
+     "모어겐"
     ],
     [
      "ständig",
@@ -224,7 +224,7 @@
    "num": 5,
    "speaker": "B",
    "es": "Für morgen? Was ist denn da los?",
-   "rd": "퓌어 모르겐? 바스 이스트 덴 다 로스?",
+   "rd": "퓌어 모어겐? 바스 이스트 덴 다 로스?",
    "ko": "내일? 내일 무슨 일 있는데?",
    "note": "",
    "tags": [],
@@ -233,7 +233,7 @@
     [
      "morgen",
      "Morgen",
-     "모르겐"
+     "모어겐"
     ],
     [
      "denn",

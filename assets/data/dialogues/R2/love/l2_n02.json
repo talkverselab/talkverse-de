@@ -372,7 +372,7 @@
    "num": 10,
    "speaker": "B",
    "es": "Gut. Um drei am Markt. Ich melde mich morgen noch mal.",
-   "rd": "구트. 움 드라이 암 마어크트. 이히 멜데 미히 모르겐 노흐 말.",
+   "rd": "구트. 움 드라이 암 마어크트. 이히 멜데 미히 모어겐 노흐 말.",
    "ko": "좋아. 세 시에 시장에서. 내일 다시 연락할게.",
    "note": "Ich melde mich = 내가 연락할게",
    "tags": [],
@@ -396,7 +396,7 @@
     [
      "morgen",
      "Morgen",
-     "모르겐"
+     "모어겐"
     ],
     [
      "noch",

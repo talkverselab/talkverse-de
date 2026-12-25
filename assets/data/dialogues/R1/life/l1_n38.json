@@ -100,7 +100,7 @@
    "num": 2,
    "speaker": "B",
    "es": "Die Heizung ist kaputt. Der Techniker kommt erst morgen.",
-   "rd": "디 하이충 이스트 카푸트. 데어 테히니커 콤트 에어스트 모르겐.",
+   "rd": "디 하이충 이스트 카푸트. 데어 테히니커 콤트 에어스트 모어겐.",
    "ko": "난방이 고장 났어. 기사님은 내일에야 와.",
    "note": "ist kaputt = 고장 났어",
    "tags": [],
@@ -134,7 +134,7 @@
     [
      "morgen",
      "Morgen",
-     "모르겐"
+     "모어겐"
     ]
    ]
   },
@@ -142,7 +142,7 @@
    "num": 3,
    "speaker": "A",
    "es": "Morgen? Ich trage schon zwei Pullover!",
-   "rd": "모르겐? 이히 트라게 숀 츠바이 풀오버!",
+   "rd": "모어겐? 이히 트라게 숀 츠바이 풀오버!",
    "ko": "내일? 나 벌써 스웨터를 두 개 입었어!",
    "note": "",
    "tags": [],
@@ -151,7 +151,7 @@
     [
      "Morgen",
      "Morgen",
-     "모르겐"
+     "모어겐"
     ],
     [
      "trage",

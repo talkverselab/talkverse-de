@@ -1,0 +1,473 @@
+{
+ "id": "l2_n07",
+ "region": "R2",
+ "island": "love",
+ "kind": "chat",
+ "title": "하루 늦은 답장",
+ "emoji": "📱",
+ "scene": "답장이 하루 늦은 Mia 에게 이유를 묻는 채팅",
+ "speakers": {
+  "A": "{name}",
+  "B": "Mia"
+ },
+ "genders": {
+  "B": "female"
+ },
+ "register": "casual",
+ "twist": 8,
+ "twist_type": "emotion",
+ "flags": [
+  "romance"
+ ],
+ "purpose": [
+  "love",
+  "chat"
+ ],
+ "domain": [
+  "love"
+ ],
+ "expressions": [
+  "alles okay?",
+  "Tut mir leid",
+  "Ich kann es erklären",
+  "Das ist ja das Problem"
+ ],
+ "expression_notes": [
+  {
+   "de": "alles okay?",
+   "easy": "geht es dir gut?",
+   "ko": "괜찮아?"
+  },
+  {
+   "de": "Tut mir leid",
+   "easy": "Ich möchte mich entschuldigen",
+   "ko": "미안해"
+  },
+  {
+   "de": "Ich kann es erklären",
+   "easy": "Ich sage dir, warum es so war",
+   "ko": "내가 설명할게"
+  },
+  {
+   "de": "Das ist ja das Problem",
+   "easy": "Genau das macht es schwer",
+   "ko": "바로 그게 문제야"
+  }
+ ],
+ "dictation": [
+  4,
+  6
+ ],
+ "level": "2 챗 실전",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "es": "Hey Mia, alles okay? Du hast einen ganzen Tag nicht geantwortet.",
+   "rd": "헤이 미아, 알레스 오케이? 두 하스트 아이넨 간첸 탁 니히트 게안트보어테트.",
+   "ko": "미아, 괜찮아? 하루 종일 답이 없었잖아.",
+   "note": "alles okay? = 괜찮아?",
+   "tags": [],
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "okay",
+     "Okay",
+     "오케이"
+    ],
+    [
+     "ganzen",
+     "ganz",
+     "간츠"
+    ],
+    [
+     "Tag",
+     "Tag",
+     "탁"
+    ],
+    [
+     "geantwortet",
+     "antworten",
+     "안트보어텐"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "es": "Ähm, ja. Tut mir leid. Ich war viel draußen.",
+   "rd": "엠, 야. 투트 미어 라이트. 이히 바어 필 드라우센.",
+   "ko": "어, 응. 미안. 밖에 계속 있었어.",
+   "note": "Tut mir leid = 미안해",
+   "tags": [],
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "Ähm",
+     "Ähm",
+     "엠"
+    ],
+    [
+     "Tut",
+     "tut",
+     "투트"
+    ],
+    [
+     "leid",
+     "leid",
+     "라이트"
+    ],
+    [
+     "draußen",
+     "draußen",
+     "드라우센"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "es": "Draußen? Ohne Handy? Du bist doch sonst immer so schnell.",
+   "rd": "드라우센? 오네 헨디? 두 비스트 도흐 존스트 이머 조 슈넬.",
+   "ko": "밖에? 휴대폰도 없이? 너 원래 답 엄청 빠르잖아.",
+   "note": "",
+   "tags": [],
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "Draußen",
+     "draußen",
+     "드라우센"
+    ],
+    [
+     "Handy",
+     "Handy",
+     "헨디"
+    ],
+    [
+     "doch",
+     "doch",
+     "도흐"
+    ],
+    [
+     "sonst",
+     "sonst",
+     "존스트"
+    ],
+    [
+     "immer",
+     "immer",
+     "이머"
+    ],
+    [
+     "so",
+     "so",
+     "조"
+    ],
+    [
+     "schnell",
+     "schnell",
+     "슈넬"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "es": "Okay, das Handy war nicht kaputt. Ich kann es erklären.",
+   "rd": "오케이, 다스 헨디 바어 니히트 카푸트. 이히 칸 에스 에어클레렌.",
+   "ko": "알았어, 휴대폰이 고장 난 건 아니야. 설명할게.",
+   "note": "Ich kann es erklären = 내가 설명할게",
+   "tags": [],
+   "emotion": "shy",
+   "lemmas": [
+    [
+     "Okay",
+     "Okay",
+     "오케이"
+    ],
+    [
+     "Handy",
+     "Handy",
+     "헨디"
+    ],
+    [
+     "kaputt",
+     "kaputt",
+     "카푸트"
+    ],
+    [
+     "erklären",
+     "erklären",
+     "에어클레렌"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "es": "Bist du sauer? Hat dir der Abend mit mir keinen Spaß gemacht?",
+   "rd": "비스트 두 자우어? 하트 디어 데어 아벤트 미트 미어 카이넨 슈파스 게마흐트?",
+   "ko": "화났어? 나랑 보낸 저녁이 재미없었어?",
+   "note": "",
+   "tags": [],
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "sauer",
+     "sauer",
+     "자우어"
+    ],
+    [
+     "Abend",
+     "Abend",
+     "아벤트"
+    ],
+    [
+     "Spaß",
+     "Spaß",
+     "슈파스"
+    ],
+    [
+     "gemacht",
+     "machen",
+     "마헨"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "es": "Doch! Das ist ja das Problem. Er war zu schön.",
+   "rd": "도흐! 다스 이스트 야 다스 프로블렘. 에어 바어 추 쇤.",
+   "ko": "아니, 재밌었어! 그게 문제야. 너무 좋았거든.",
+   "note": "Das ist ja das Problem = 바로 그게 문제야",
+   "tags": [],
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "ja",
+     "ja",
+     "야"
+    ],
+    [
+     "Problem",
+     "Problem",
+     "프로블렘"
+    ],
+    [
+     "schön",
+     "schön",
+     "쇤"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "es": "Das verstehe ich nicht. Warum ist das ein Problem?",
+   "rd": "다스 페어스테 이히 니히트. 바룸 이스트 다스 아인 프로블렘?",
+   "ko": "이해가 안 돼. 그게 왜 문제야?",
+   "note": "",
+   "tags": [],
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "verstehe",
+     "verstehen",
+     "페어슈테엔"
+    ],
+    [
+     "Warum",
+     "warum",
+     "바룸"
+    ],
+    [
+     "Problem",
+     "Problem",
+     "프로블렘"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "es": "Weil ich danach ein bisschen traurig war. Du warst ja weg.",
+   "rd": "바일 이히 다나흐 아인 비스헨 트라우리히 바어. 두 바어스트 야 베크.",
+   "ko": "그러고 나니까 좀 슬펐거든. 네가 가 버렸으니까.",
+   "note": "",
+   "tags": [],
+   "emotion": "sad",
+   "lemmas": [
+    [
+     "danach",
+     "danach",
+     "다나흐"
+    ],
+    [
+     "bisschen",
+     "bisschen",
+     "비스헨"
+    ],
+    [
+     "traurig",
+     "traurig",
+     "트라우리히"
+    ],
+    [
+     "warst",
+     "warst",
+     "바어스트"
+    ],
+    [
+     "ja",
+     "ja",
+     "야"
+    ],
+    [
+     "weg",
+     "weg",
+     "베크"
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "es": "Mia. Ich bin doch nur nach Hause gefahren.",
+   "rd": "미아. 이히 빈 도흐 누어 나흐 하우제 게파렌.",
+   "ko": "미아. 나 그냥 집에 간 거잖아.",
+   "note": "",
+   "tags": [],
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "Mia",
+     "en",
+     "엔"
+    ],
+    [
+     "doch",
+     "doch",
+     "도흐"
+    ],
+    [
+     "nur",
+     "nur",
+     "누어"
+    ],
+    [
+     "Hause",
+     "Haus",
+     "하우스"
+    ],
+    [
+     "gefahren",
+     "fahren",
+     "파렌"
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "es": "Ich weiß. Mein einziger Gedanke war aber unser Wiedersehen.",
+   "rd": "이히 바이스. 마인 아인치거 게당케 바어 아버 운저 비더제엔.",
+   "ko": "알아. 근데 내 머릿속엔 우리 다시 만날 생각뿐이었어.",
+   "note": "",
+   "tags": [],
+   "emotion": "shy",
+   "lemmas": [
+    [
+     "weiß",
+     "wissen",
+     "비센"
+    ],
+    [
+     "einziger",
+     "einzig",
+     "아인치히"
+    ],
+    [
+     "Gedanke",
+     "Gedanke",
+     "게당케"
+    ],
+    [
+     "aber",
+     "aber",
+     "아버"
+    ],
+    [
+     "Wiedersehen",
+     "Wiedersehen",
+     "비더제엔"
+    ]
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "es": "Dann lass uns nicht warten. Morgen nach deiner Schicht?",
+   "rd": "단 라스 운스 니히트 바어텐. 모르겐 나흐 다이너 시히트?",
+   "ko": "그럼 기다리지 말자. 내일 너 일 끝나고?",
+   "note": "",
+   "tags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "Dann",
+     "dann",
+     "단"
+    ],
+    [
+     "lass",
+     "lass",
+     "라스"
+    ],
+    [
+     "warten",
+     "warten",
+     "바어텐"
+    ],
+    [
+     "Morgen",
+     "Morgen",
+     "모르겐"
+    ],
+    [
+     "Schicht",
+     "Schicht",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "es": "Ja! Und diesmal antworte ich in einer Sekunde.",
+   "rd": "야! 운트 디스말 안트보어테 이히 인 아이너 제쿤데.",
+   "ko": "응! 이번엔 일 초 만에 답할게.",
+   "note": "",
+   "tags": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "diesmal",
+     "diesmal",
+     "디스말"
+    ],
+    [
+     "antworte",
+     "antworten",
+     "안트보어텐"
+    ],
+    [
+     "Sekunde",
+     "Sekunde",
+     "제쿤데"
+    ]
+   ]
+  }
+ ]
+}

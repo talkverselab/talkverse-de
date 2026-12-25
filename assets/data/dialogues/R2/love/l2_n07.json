@@ -409,7 +409,7 @@
    "num": 11,
    "speaker": "A",
    "es": "Dann lass uns nicht warten. Morgen nach deiner Schicht?",
-   "rd": "단 라스 운스 니히트 바어텐. 모르겐 나흐 다이너 시히트?",
+   "rd": "단 라스 운스 니히트 바어텐. 모어겐 나흐 다이너 시히트?",
    "ko": "그럼 기다리지 말자. 내일 너 일 끝나고?",
    "note": "",
    "tags": [],
@@ -433,7 +433,7 @@
     [
      "Morgen",
      "Morgen",
-     "모르겐"
+     "모어겐"
     ],
     [
      "Schicht",

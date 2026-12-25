@@ -266,7 +266,7 @@
       {
        "who": "Alex",
        "de": "Am Morgen {gehe|1} ich gerne joggen.",
-       "rd": "암 모르겐 게 이히 게르네 요겐.",
+       "rd": "암 모어겐 게 이히 게르네 요겐.",
        "ko": "아침에 {나는|1} 조깅 좋아해."
       },
       {
@@ -284,7 +284,7 @@
       {
        "who": "Lena",
        "de": "Am Nachmittag {habe|1} ich wirklich frei.",
-       "rd": "암 나흐미타크 하베 이히 비어클리히 프라이.",
+       "rd": "암 나흐미탁 하베 이히 비어클리히 프라이.",
        "ko": "오후에 {나는|1} 정말 자유야."
       },
       {
@@ -1018,7 +1018,7 @@
       {
        "who": "Frau Becker",
        "de": "{Könnten Sie|1} morgen anfangen?",
-       "rd": "쾬텐 지 모르겐 안팡엔?",
+       "rd": "쾬텐 지 모어겐 안팡엔?",
        "ko": "{내일|1} 시작할 수 있을까요?"
       },
       {

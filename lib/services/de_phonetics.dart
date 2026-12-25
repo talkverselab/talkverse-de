@@ -293,7 +293,7 @@ const List<DeSoundUnit> kDeUnits = [
     korSim: 'ㅂ',
     korDiff: "한국어 ㅂ은 첫소리에서 성대가 거의 울리지 않지만 독일어 b 는 목이 울린다(영어 b). 음절 끝에서는 [p] — ab = '압'.",
     place: 'bilabial',
-    ex: [DeExample('bitte', '비테', '제발'), DeExample('bald', '발트', '곧'), DeExample('Bruder', '브루더', '형제')],
+    ex: [DeExample('bitte', '비테', '부탁해요/천만에요'), DeExample('bald', '발트', '곧'), DeExample('Bruder', '브루더', '형제')],
   ),
   DeSoundUnit(
     id: 'c', glyph: 'c', group: 'cons', ko: 'ㅋ', ipa: 'k · ts', name: 'Ce', nameKo: '체', speakName: 'C',

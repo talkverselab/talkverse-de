@@ -67,7 +67,7 @@
    "num": 1,
    "speaker": "B",
    "es": "Morgen. Schön, dass du da bist. Hier ist deine Schürze.",
-   "rd": "모르겐. 쇤, 다스 두 다 비스트. 히어 이스트 다이네 쉬어체.",
+   "rd": "모어겐. 쇤, 다스 두 다 비스트. 히어 이스트 다이네 쉬어체.",
    "ko": "안녕. 와 줘서 좋다. 여기 네 앞치마.",
    "note": "",
    "tags": [],
@@ -76,7 +76,7 @@
     [
      "Morgen",
      "Morgen",
-     "모르겐"
+     "모어겐"
     ],
     [
      "Schön",
@@ -104,7 +104,7 @@
    "num": 2,
    "speaker": "A",
    "es": "Morgen, Jonas. Es ist halb vier. Ich kann es selbst kaum fassen.",
-   "rd": "모르겐, 요나스. 에스 이스트 할프 피어. 이히 칸 에스 젤프스트 카움 파센.",
+   "rd": "모어겐, 요나스. 에스 이스트 할프 피어. 이히 칸 에스 젤프스트 카움 파센.",
    "ko": "안녕, 요나스. 지금 세 시 반이야. 나도 안 믿겨.",
    "note": "kaum fassen = 믿기 어렵다",
    "tags": [],
@@ -113,7 +113,7 @@
     [
      "Morgen",
      "Morgen",
-     "모르겐"
+     "모어겐"
     ],
     [
      "halb",
@@ -496,7 +496,7 @@
    "num": 13,
    "speaker": "B",
    "es": "Applaus für dich. Morgen machst du zehn Stück davon.",
-   "rd": "아플라우스 퓌어 디히. 모르겐 마흐스트 두 첸 슈튁 다폰.",
+   "rd": "아플라우스 퓌어 디히. 모어겐 마흐스트 두 첸 슈튁 다폰.",
    "ko": "박수 쳐 줄게. 내일은 그런 거 열 개 만들어.",
    "note": "",
    "tags": [],
@@ -510,7 +510,7 @@
     [
      "Morgen",
      "Morgen",
-     "모르겐"
+     "모어겐"
     ],
     [
      "machst",
@@ -533,7 +533,7 @@
    "num": 14,
    "speaker": "A",
    "es": "Morgen? Ich dachte, nach heute hab ich für immer Feierabend.",
-   "rd": "모르겐? 이히 다흐테, 나흐 호이테 합 이히 퓌어 이머 파이어아벤트.",
+   "rd": "모어겐? 이히 다흐테, 나흐 호이테 합 이히 퓌어 이머 파이어아벤트.",
    "ko": "내일? 난 오늘로 영원히 퇴근인 줄 알았는데.",
    "note": "",
    "tags": [],
@@ -542,7 +542,7 @@
     [
      "Morgen",
      "Morgen",
-     "모르겐"
+     "모어겐"
     ],
     [
      "dachte",

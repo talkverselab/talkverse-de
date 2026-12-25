@@ -1,0 +1,585 @@
+{
+ "id": "l3_n08",
+ "region": "R3",
+ "island": "life",
+ "kind": "long",
+ "title": "한밤의 기타",
+ "emoji": "🎸",
+ "scene": "아침 계단에서 이웃 Frau Becker 를 만나 어젯밤 소음 이야기를 한다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Frau Becker"
+ },
+ "genders": {
+  "B": "female"
+ },
+ "register": "polite",
+ "twist": 7,
+ "twist_type": "reveal",
+ "flags": [],
+ "purpose": [
+  "life"
+ ],
+ "domain": [
+  "life"
+ ],
+ "expressions": [
+  "Es tut mir so leid",
+  "Das kann ich mir gar nicht vorstellen",
+  "Ach so!",
+  "Versprochen",
+  "Sehr gern"
+ ],
+ "expression_notes": [
+  {
+   "de": "Es tut mir so leid",
+   "easy": "Ich möchte mich sehr entschuldigen",
+   "ko": "정말 미안해요"
+  },
+  {
+   "de": "Das kann ich mir gar nicht vorstellen",
+   "easy": "Das glaube ich kaum",
+   "ko": "전혀 상상이 안 돼요"
+  },
+  {
+   "de": "Ach so!",
+   "easy": "Jetzt verstehe ich es.",
+   "ko": "아, 그랬군요!"
+  },
+  {
+   "de": "Versprochen",
+   "easy": "Ich sage fest zu, dass es so wird",
+   "ko": "약속할게요"
+  },
+  {
+   "de": "Sehr gern",
+   "easy": "Ja, das mache ich mit Freude",
+   "ko": "좋지요"
+  }
+ ],
+ "dictation": [
+  6,
+  13
+ ],
+ "level": "3 그래머2",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "es": "Guten Morgen, {name}! Vorsicht, die Stufe links ist noch nass.",
+   "rd": "구텐 모르겐, {name}! 포어지히트, 디 슈투페 링크스 이스트 노흐 나스.",
+   "ko": "좋은 아침이에요, {name}! 조심해요, 왼쪽 계단이 아직 젖어 있어요.",
+   "note": "",
+   "tags": [],
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "Guten",
+     "gut",
+     "구트"
+    ],
+    [
+     "Morgen",
+     "Morgen",
+     "모르겐"
+    ],
+    [
+     "Vorsicht",
+     "Vorsicht",
+     "포어지히트"
+    ],
+    [
+     "Stufe",
+     "Stufe",
+     ""
+    ],
+    [
+     "links",
+     "links",
+     "링크스"
+    ],
+    [
+     "noch",
+     "noch",
+     "노흐"
+    ],
+    [
+     "nass",
+     "na",
+     "나"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "es": "Danke, Frau Becker! Sie sehen aber müde aus.",
+   "rd": "당케, 프라우 베커! 지 제엔 아버 뮈데 아우스.",
+   "ko": "고맙습니다, 베커 부인! 그런데 피곤해 보이세요.",
+   "note": "",
+   "tags": [],
+   "emotion": "polite",
+   "lemmas": [
+    [
+     "Danke",
+     "danke",
+     "당케"
+    ],
+    [
+     "Frau",
+     "Frau",
+     "프라우"
+    ],
+    [
+     "sehen",
+     "sehen",
+     "제엔"
+    ],
+    [
+     "aber",
+     "aber",
+     "아버"
+    ],
+    [
+     "müde",
+     "müde",
+     "뮈데"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "es": "Ich habe kaum geschlafen. Haben Sie den Lärm gestern Nacht auch gehört?",
+   "rd": "이히 하베 카움 게슐라펜. 하벤 지 덴 레엄 게스턴 나흐트 아우흐 게회어트?",
+   "ko": "거의 못 잤어요. 어젯밤 그 소리, {name} 씨도 들었어요?",
+   "note": "",
+   "tags": [],
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "kaum",
+     "kaum",
+     "카움"
+    ],
+    [
+     "geschlafen",
+     "schlafen",
+     "슐라펜"
+    ],
+    [
+     "Lärm",
+     "Lärm",
+     ""
+    ],
+    [
+     "gestern",
+     "gestern",
+     "게스턴"
+    ],
+    [
+     "Nacht",
+     "Nacht",
+     "나흐트"
+    ],
+    [
+     "auch",
+     "auch",
+     "아우흐"
+    ],
+    [
+     "gehört",
+     "gehören",
+     "게회렌"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "es": "Ja, bis Mitternacht! Ich dachte, das kommt von oben.",
+   "rd": "야, 비스 미터나흐트! 이히 다흐테, 다스 콤트 폰 오벤.",
+   "ko": "네, 자정까지요! 저는 위층에서 나는 줄 알았어요.",
+   "note": "",
+   "tags": [],
+   "emotion": "annoyed",
+   "lemmas": [
+    [
+     "Mitternacht",
+     "Mitternacht",
+     "미터나흐트"
+    ],
+    [
+     "dachte",
+     "denken",
+     "뎅켄"
+    ],
+    [
+     "kommt",
+     "kommen",
+     "코멘"
+    ],
+    [
+     "oben",
+     "oben",
+     "오벤"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "es": "Es tut mir so leid. Der Lärm kam aus meiner Wohnung.",
+   "rd": "에스 투트 미어 조 라이트. 데어 레엄 캄 아우스 마이너 보눙.",
+   "ko": "정말 미안해요. 그 소리는 우리 집에서 난 거예요.",
+   "note": "Es tut mir so leid = 정말 미안해요",
+   "tags": [],
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "tut",
+     "tun",
+     "툰"
+    ],
+    [
+     "so",
+     "so",
+     "조"
+    ],
+    [
+     "leid",
+     "leid",
+     "라이트"
+    ],
+    [
+     "Lärm",
+     "Lärm",
+     ""
+    ],
+    [
+     "kam",
+     "kommen",
+     "코멘"
+    ],
+    [
+     "Wohnung",
+     "Wohnung",
+     "보눙"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "es": "Von Ihnen? Das kann ich mir gar nicht vorstellen.",
+   "rd": "폰 이넨? 다스 칸 이히 미어 가어 니히트 포어슈텔렌.",
+   "ko": "부인 댁에서요? 전혀 상상이 안 되는데요.",
+   "note": "Das kann ich mir gar nicht vorstellen = 전혀 상상이 안 돼요",
+   "tags": [],
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "gar",
+     "gar",
+     "가어"
+    ],
+    [
+     "vorstellen",
+     "vorstellen",
+     "포어슈텔렌"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "es": "Mein Enkel ist zu Besuch und hat bis spät Gitarre geübt.",
+   "rd": "마인 엥켈 이스트 추 베주흐 운트 하트 비스 슈페트 기타레 게위프트.",
+   "ko": "손자가 놀러 와서 늦게까지 기타 연습을 했어요.",
+   "note": "",
+   "tags": [],
+   "emotion": "shy",
+   "lemmas": [
+    [
+     "Enkel",
+     "Enkel",
+     "엥켈"
+    ],
+    [
+     "Besuch",
+     "Besuch",
+     "베주흐"
+    ],
+    [
+     "spät",
+     "spät",
+     "슈페트"
+    ],
+    [
+     "Gitarre",
+     "Gitarre",
+     ""
+    ],
+    [
+     "geübt",
+     "üben",
+     "위벤"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "es": "Ach so! Und ich wollte mich schon beschweren.",
+   "rd": "아흐 조! 운트 이히 볼테 미히 숀 베슈베렌.",
+   "ko": "아, 그랬군요! 저는 항의하려던 참이었어요.",
+   "note": "Ach so! = 아, 그랬군요!",
+   "tags": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "so",
+     "so",
+     "조"
+    ],
+    [
+     "schon",
+     "schon",
+     "숀"
+    ],
+    [
+     "beschweren",
+     "beschweren",
+     "베슈베렌"
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "es": "Das sollten Sie auch! Mit fünfzehn ist er gerade etwas schwierig.",
+   "rd": "다스 졸텐 지 아우흐! 미트 퓐프첸 이스트 에어 게라데 에트바스 슈비리히.",
+   "ko": "항의하셔야죠! 열다섯 살이라 요즘 좀 다루기 힘들어요.",
+   "note": "",
+   "tags": [],
+   "emotion": "tsukkomi",
+   "lemmas": [
+    [
+     "auch",
+     "auch",
+     "아우흐"
+    ],
+    [
+     "gerade",
+     "gerade",
+     "게라데"
+    ],
+    [
+     "etwas",
+     "etwas",
+     "에트바스"
+    ],
+    [
+     "schwierig",
+     "schwierig",
+     "슈비리히"
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "es": "Na ja, er spielt gar nicht schlecht. Das Lied habe ich im Kopf behalten.",
+   "rd": "나 야, 에어 슈필트 가어 니히트 슐레히트. 다스 리트 하베 이히 임 코프 베할텐.",
+   "ko": "뭐, 꽤 잘 치던데요. 그 노래가 머릿속에 남았어요.",
+   "note": "",
+   "tags": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "spielt",
+     "spielen",
+     "슈필렌"
+    ],
+    [
+     "gar",
+     "gar",
+     "가어"
+    ],
+    [
+     "schlecht",
+     "schlecht",
+     "슐레히트"
+    ],
+    [
+     "Lied",
+     "Lied",
+     "리트"
+    ],
+    [
+     "Kopf",
+     "Kopf",
+     "코프"
+    ],
+    [
+     "behalten",
+     "behalten",
+     "베할텐"
+    ]
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "es": "Wirklich? Das sage ich ihm, wenn seine Mutter ihn heute abholt.",
+   "rd": "비어클리히? 다스 자게 이히 임, 벤 자이네 무터 인 호이테 아프홀트.",
+   "ko": "정말요? 오늘 애 엄마가 데리러 오면 그 말 전할게요.",
+   "note": "",
+   "tags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "Wirklich",
+     "wirklich",
+     "비어클리히"
+    ],
+    [
+     "sage",
+     "sagen",
+     "자겐"
+    ],
+    [
+     "Mutter",
+     "Mutter",
+     "무터"
+    ],
+    [
+     "heute",
+     "heute",
+     "호이테"
+    ],
+    [
+     "abholt",
+     "abholen",
+     "압홀렌"
+    ]
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "es": "Aber vielleicht übt er das nächste Mal vor zehn Uhr?",
+   "rd": "아버 필라이히트 위프트 에어 다스 네히스테 말 포어 첸 우어?",
+   "ko": "그래도 다음에는 열 시 전에 연습하면 어떨까요?",
+   "note": "",
+   "tags": [],
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "vielleicht",
+     "vielleicht",
+     "필라이히트"
+    ],
+    [
+     "übt",
+     "üben",
+     "위벤"
+    ],
+    [
+     "nächste",
+     "nächst",
+     "네히스트"
+    ],
+    [
+     "Mal",
+     "mal",
+     "말"
+    ],
+    [
+     "Uhr",
+     "Uhr",
+     "우어"
+    ]
+   ]
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "es": "Versprochen. Darf ich Sie dafür morgen zum Kaffee einladen?",
+   "rd": "페어스프로헨. 다어프 이히 지 다퓌어 모르겐 춤 카페 아인라덴?",
+   "ko": "약속할게요. 대신 내일 커피 마시러 오시겠어요?",
+   "note": "Versprochen = 약속할게요",
+   "tags": [],
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "Versprochen",
+     "versprochen",
+     ""
+    ],
+    [
+     "dafür",
+     "dafür",
+     "다퓌어"
+    ],
+    [
+     "morgen",
+     "Morgen",
+     "모르겐"
+    ],
+    [
+     "Kaffee",
+     "Kaffee",
+     "카페"
+    ],
+    [
+     "einladen",
+     "einladen",
+     "아인라덴"
+    ]
+   ]
+  },
+  {
+   "num": 14,
+   "speaker": "A",
+   "es": "Sehr gern. Und Ihr Enkel kann ruhig auch kommen.",
+   "rd": "제어 게언. 운트 이어 엥켈 칸 루이히 아우흐 코멘.",
+   "ko": "좋지요. 손자분도 같이 와도 돼요.",
+   "note": "Sehr gern = 좋지요",
+   "tags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "Sehr",
+     "sehr",
+     "제어"
+    ],
+    [
+     "gern",
+     "gern",
+     "게언"
+    ],
+    [
+     "Enkel",
+     "Enkel",
+     "엥켈"
+    ],
+    [
+     "ruhig",
+     "ruhig",
+     "루이히"
+    ],
+    [
+     "auch",
+     "auch",
+     "아우흐"
+    ],
+    [
+     "kommen",
+     "kommen",
+     "코멘"
+    ]
+   ]
+  }
+ ]
+}

@@ -86,7 +86,7 @@
    "num": 2,
    "speaker": "A",
    "es": "Mein Wort ist rausgehen. Morgen gehe ich raus!",
-   "rd": "마인 보어트 이스트 라우스게엔. 모르겐 게 이히 라우스!",
+   "rd": "마인 보어트 이스트 라우스게엔. 모어겐 게 이히 라우스!",
    "ko": "내 낱말은 밖에 나가다야. 내일은 밖에 나갈 거야!",
    "note": "",
    "tags": [],
@@ -105,7 +105,7 @@
     [
      "Morgen",
      "Morgen",
-     "모르겐"
+     "모어겐"
     ],
     [
      "gehe",

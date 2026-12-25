@@ -1,0 +1,610 @@
+{
+ "id": "l3_n05",
+ "region": "R3",
+ "island": "work",
+ "kind": "long",
+ "title": "말 놓을까요",
+ "emoji": "☕",
+ "scene": "작은 카페에서 아르바이트 첫날, 사장 Herr Wagner 에게 일을 배운다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Herr Wagner"
+ },
+ "genders": {
+  "B": "male"
+ },
+ "register": "polite",
+ "twist": 11,
+ "twist_type": "reveal",
+ "duzen": true,
+ "flags": [],
+ "purpose": [
+  "work"
+ ],
+ "domain": [
+  "work"
+ ],
+ "expressions": [
+  "ich habe richtig Lust",
+  "Könnten Sie mir noch die Kaffeemaschine zeigen?",
+  "Im Gegenteil!",
+  "Wir duzen uns hier alle"
+ ],
+ "expression_notes": [
+  {
+   "de": "ich habe richtig Lust",
+   "easy": "Ich freue mich und will das gern machen",
+   "ko": "정말 하고 싶어요"
+  },
+  {
+   "de": "Könnten Sie mir noch die Kaffeemaschine zeigen?",
+   "easy": "Bitte zeigen Sie mir auch die Kaffeemaschine.",
+   "ko": "커피 기계도 보여 주실 수 있나요?"
+  },
+  {
+   "de": "Im Gegenteil!",
+   "easy": "Nein, es ist genau anders.",
+   "ko": "정반대예요!"
+  },
+  {
+   "de": "Wir duzen uns hier alle",
+   "easy": "Hier sagen alle du zueinander",
+   "ko": "여기선 다들 말 놓아요"
+  }
+ ],
+ "dictation": [
+  6,
+  11
+ ],
+ "level": "3 그래머2",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "es": "Guten Morgen, {name}! Sind Sie bereit für den ersten Arbeitstag?",
+   "rd": "구텐 모르겐, {name}! 진트 지 베라이트 퓌어 덴 에어스텐 아어바이트스탁?",
+   "ko": "좋은 아침이에요, {name}! 첫 출근 날 준비됐어요?",
+   "note": "",
+   "tags": [],
+   "emotion": "polite",
+   "lemmas": [
+    [
+     "Guten",
+     "gut",
+     "구트"
+    ],
+    [
+     "Morgen",
+     "Morgen",
+     "모르겐"
+    ],
+    [
+     "bereit",
+     "bereit",
+     "베라이트"
+    ],
+    [
+     "ersten",
+     "erste",
+     "에어스테"
+    ],
+    [
+     "Arbeitstag",
+     "Arbeitstag",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "es": "Guten Morgen, Herr Wagner. Ja, ich freue mich, ich habe richtig Lust.",
+   "rd": "구텐 모르겐, 헤어 바크너. 야, 이히 프로이에 미히, 이히 하베 리히티히 루스트.",
+   "ko": "안녕하세요, 바그너 씨. 네, 기대돼요, 정말 의욕이 넘쳐요.",
+   "note": "ich habe richtig Lust = 정말 하고 싶어요",
+   "tags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "Guten",
+     "gut",
+     "구트"
+    ],
+    [
+     "Morgen",
+     "Morgen",
+     "모르겐"
+    ],
+    [
+     "Herr",
+     "Herr",
+     "헤어"
+    ],
+    [
+     "freue",
+     "freuen",
+     "프로이엔"
+    ],
+    [
+     "habe",
+     "haben",
+     "하벤"
+    ],
+    [
+     "richtig",
+     "richtig",
+     "리히티히"
+    ],
+    [
+     "Lust",
+     "Lust",
+     "루스트"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "es": "Gut. Erstmal die Kasse: Die Schublade darf während des Kassierens nie offen stehen.",
+   "rd": "구트. 에어스트말 디 카세: 디 슈블라데 다어프 베렌트 데스 카시렌스 니 오펜 슈테엔.",
+   "ko": "좋아요. 먼저 계산대인데, 계산하는 동안 서랍이 절대 열려 있으면 안 돼요.",
+   "note": "",
+   "tags": [],
+   "emotion": "stiff",
+   "lemmas": [
+    [
+     "Gut",
+     "gut",
+     "구트"
+    ],
+    [
+     "Erstmal",
+     "erst",
+     "에어스트"
+    ],
+    [
+     "Kasse",
+     "Kasse",
+     "카세"
+    ],
+    [
+     "Schublade",
+     "Schublade",
+     ""
+    ],
+    [
+     "Kassierens",
+     "Kassieren",
+     ""
+    ],
+    [
+     "nie",
+     "nie",
+     "니"
+    ],
+    [
+     "offen",
+     "offen",
+     "오펜"
+    ],
+    [
+     "stehen",
+     "stehen",
+     "슈테엔"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "es": "Verstanden. Und wo soll ich die alten Kassenzettel hinwerfen?",
+   "rd": "페어스탄덴. 운트 보 졸 이히 디 알텐 카센체텔 힌베어펜?",
+   "ko": "알겠습니다. 그리고 지난 영수증은 어디에 버리면 되나요?",
+   "note": "",
+   "tags": [],
+   "emotion": "polite",
+   "lemmas": [
+    [
+     "Verstanden",
+     "verstanden",
+     ""
+    ],
+    [
+     "wo",
+     "wo",
+     "보"
+    ],
+    [
+     "alten",
+     "alt",
+     "알트"
+    ],
+    [
+     "Kassenzettel",
+     "Kassenzettel",
+     ""
+    ],
+    [
+     "hinwerfen",
+     "hinwerfen",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "es": "Da in den schwarzen Eimer. Den Kaffee für die Kollegen machen Sie bitte auch.",
+   "rd": "다 인 덴 슈바어첸 아이머. 덴 카페 퓌어 디 콜레겐 마헨 지 비테 아우흐.",
+   "ko": "저기 검은 통에요. 동료들 커피도 만들어 주세요.",
+   "note": "",
+   "tags": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "schwarzen",
+     "schwarz",
+     "슈바어츠"
+    ],
+    [
+     "Eimer",
+     "Ei",
+     "아이"
+    ],
+    [
+     "Kaffee",
+     "Kaffee",
+     "카페"
+    ],
+    [
+     "Kollegen",
+     "Kollege",
+     "콜레게"
+    ],
+    [
+     "machen",
+     "machen",
+     "마헨"
+    ],
+    [
+     "bitte",
+     "bitte",
+     "비테"
+    ],
+    [
+     "auch",
+     "auch",
+     "아우흐"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "es": "Mach ich. Könnten Sie mir noch die Kaffeemaschine zeigen?",
+   "rd": "마흐 이히. 쾬텐 지 미어 노흐 디 카페마시네 차이겐?",
+   "ko": "그럴게요. 커피 기계도 좀 보여 주실 수 있나요?",
+   "note": "Könnten Sie mir noch die Kaffeemaschine zeigen? = 커피 기계도 보여 주실 수 있나요?",
+   "tags": [],
+   "emotion": "polite",
+   "lemmas": [
+    [
+     "noch",
+     "noch",
+     "노흐"
+    ],
+    [
+     "Kaffeemaschine",
+     "Kaffeemaschine",
+     ""
+    ],
+    [
+     "zeigen",
+     "zeigen",
+     "차이겐"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "es": "Gerne. Nur hier drücken und abwarten, die Maschine braucht leider ewig.",
+   "rd": "게어네. 누어 히어 드뤼켄 운트 아프바어텐, 디 마시네 브라우흐트 라이더 에비히.",
+   "ko": "그럼요. 여기만 누르고 기다리면 돼요, 아쉽지만 이 기계가 한참 걸려요.",
+   "note": "",
+   "tags": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "Gerne",
+     "gern",
+     "게언"
+    ],
+    [
+     "Nur",
+     "nur",
+     "누어"
+    ],
+    [
+     "hier",
+     "hier",
+     "히어"
+    ],
+    [
+     "drücken",
+     "drücken",
+     "드뤼켄"
+    ],
+    [
+     "abwarten",
+     "abwarten",
+     "아프바어텐"
+    ],
+    [
+     "Maschine",
+     "Maschine",
+     "마시네"
+    ],
+    [
+     "braucht",
+     "brauchen",
+     "브라우헨"
+    ],
+    [
+     "leider",
+     "leider",
+     "라이더"
+    ],
+    [
+     "ewig",
+     "ewig",
+     "에비히"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "es": "Kein Thema. Und wann hören wir heute auf?",
+   "rd": "카인 테마. 운트 반 회렌 비어 호이테 아우프?",
+   "ko": "문제없어요. 그런데 오늘은 몇 시에 끝나나요?",
+   "note": "",
+   "tags": [],
+   "emotion": "polite",
+   "lemmas": [
+    [
+     "Thema",
+     "Thema",
+     "테마"
+    ],
+    [
+     "wann",
+     "wann",
+     "반"
+    ],
+    [
+     "hören",
+     "hören",
+     "회렌"
+    ],
+    [
+     "heute",
+     "heute",
+     "호이테"
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "es": "Um sechs Uhr. Ach, eine Sache ist mir noch wichtig.",
+   "rd": "움 젝스 우어. 아흐, 아이네 자헤 이스트 미어 노흐 비히티히.",
+   "ko": "여섯 시요. 아, 저한테 중요한 게 하나 더 있어요.",
+   "note": "",
+   "tags": [],
+   "emotion": "stiff",
+   "lemmas": [
+    [
+     "Uhr",
+     "Uhr",
+     "우어"
+    ],
+    [
+     "Sache",
+     "Sache",
+     "자헤"
+    ],
+    [
+     "noch",
+     "noch",
+     "노흐"
+    ],
+    [
+     "wichtig",
+     "wichtig",
+     "비히티히"
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "es": "Oh. Habe ich bereits einen Fehler gemacht?",
+   "rd": "오. 하베 이히 베라이츠 아이넨 페얼러 게마흐트?",
+   "ko": "아. 제가 벌써 실수를 했나요?",
+   "note": "",
+   "tags": [],
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "Habe",
+     "haben",
+     "하벤"
+    ],
+    [
+     "bereits",
+     "bereits",
+     "베라이츠"
+    ],
+    [
+     "Fehler",
+     "Fehler",
+     "페얼러"
+    ],
+    [
+     "gemacht",
+     "machen",
+     "마헨"
+    ]
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "es": "Ganz im Gegenteil! Wir duzen uns hier alle miteinander, ich bin Thomas.",
+   "rd": "간츠 임 게겐타일! 비어 두첸 운스 히어 알레 미트아이난더, 이히 빈 토마스.",
+   "ko": "완전히 정반대예요! 여기선 다들 서로 말 놓아요, 난 토마스야.",
+   "note": "Im Gegenteil! = 정반대예요! · Wir duzen uns hier alle = 여기선 다들 말 놓아요",
+   "tags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "Ganz",
+     "ganz",
+     "간츠"
+    ],
+    [
+     "Gegenteil",
+     "Gegenteil",
+     "게겐타일"
+    ],
+    [
+     "duzen",
+     "du",
+     "두"
+    ],
+    [
+     "hier",
+     "hier",
+     "히어"
+    ],
+    [
+     "miteinander",
+     "miteinander",
+     "미트아이난더"
+    ]
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "es": "Oh, gerne! Dann ... hättest du vielleicht auch einen Kaffee für mich, Thomas?",
+   "rd": "오, 게어네! 단 ... 헤테스트 두 필라이히트 아우흐 아이넨 카페 퓌어 미히, 토마스?",
+   "ko": "아, 좋아요! 그럼… 토마스, 혹시 나도 커피 한 잔 줄 수 있어?",
+   "note": "",
+   "tags": [],
+   "emotion": "shy",
+   "lemmas": [
+    [
+     "gerne",
+     "gern",
+     "게언"
+    ],
+    [
+     "Dann",
+     "dann",
+     "단"
+    ],
+    [
+     "hättest",
+     "hättesen",
+     "헤테젠"
+    ],
+    [
+     "vielleicht",
+     "vielleicht",
+     "필라이히트"
+    ],
+    [
+     "auch",
+     "auch",
+     "아우흐"
+    ],
+    [
+     "Kaffee",
+     "Kaffee",
+     "카페"
+    ]
+   ]
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "es": "Klar doch. Den ersten schenke ich dir sogar.",
+   "rd": "클라어 도흐. 덴 에어스텐 셴케 이히 디어 조가어.",
+   "ko": "당연하지. 첫 잔은 내가 그냥 줄게.",
+   "note": "",
+   "tags": [],
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "Klar",
+     "klar",
+     "클라어"
+    ],
+    [
+     "doch",
+     "doch",
+     "도흐"
+    ],
+    [
+     "ersten",
+     "erste",
+     "에어스테"
+    ],
+    [
+     "schenke",
+     "schenken",
+     "솅켄"
+    ],
+    [
+     "sogar",
+     "sogar",
+     "조가어"
+    ]
+   ]
+  },
+  {
+   "num": 14,
+   "speaker": "A",
+   "es": "Danke, Thomas! Das ist noch etwas ungewohnt, aber schön.",
+   "rd": "당케, 토마스! 다스 이스트 노흐 에트바스 운게본트, 아버 쇤.",
+   "ko": "고마워, 토마스! 아직 좀 낯설지만 좋네.",
+   "note": "",
+   "tags": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "Danke",
+     "danke",
+     "당케"
+    ],
+    [
+     "noch",
+     "noch",
+     "노흐"
+    ],
+    [
+     "ungewohnt",
+     "ungewohnen",
+     ""
+    ],
+    [
+     "schön",
+     "schön",
+     "쇤"
+    ]
+   ]
+  }
+ ]
+}

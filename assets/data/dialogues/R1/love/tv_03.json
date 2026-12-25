@@ -179,7 +179,7 @@
    "num": 5,
    "speaker": "A",
    "es": "Und morgen? Am Dienstag?",
-   "rd": "운트 모르겐? 암 딘스탁?",
+   "rd": "운트 모어겐? 암 딘스탁?",
    "ko": "그럼 내일은? 화요일에?",
    "note": "Und morgen? = 그럼 내일은?",
    "tags": [],
@@ -188,7 +188,7 @@
     [
      "morgen",
      "Morgen",
-     "모르겐"
+     "모어겐"
     ],
     [
      "Dienstag",
@@ -201,7 +201,7 @@
    "num": 6,
    "speaker": "B",
    "es": "Morgen arbeite ich bis zehn im Café.",
-   "rd": "모르겐 아어바이테 이히 비스 첸 임 카페.",
+   "rd": "모어겐 아어바이테 이히 비스 첸 임 카페.",
    "ko": "내일은 열 시까지 카페에서 일해.",
    "note": "",
    "tags": [],
@@ -210,7 +210,7 @@
     [
      "Morgen",
      "Morgen",
-     "모르겐"
+     "모어겐"
     ],
     [
      "arbeite",

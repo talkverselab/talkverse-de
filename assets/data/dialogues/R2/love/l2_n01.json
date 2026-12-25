@@ -402,7 +402,7 @@
    "num": 10,
    "speaker": "A",
    "es": "Dann komm ich morgen wieder. Aber diesmal bleib ich bis zum Schluss.",
-   "rd": "단 콤 이히 모르겐 비더. 아버 디스말 블라이프 이히 비스 춤 슐루스.",
+   "rd": "단 콤 이히 모어겐 비더. 아버 디스말 블라이프 이히 비스 춤 슐루스.",
    "ko": "그럼 내일 또 갈게. 근데 이번엔 마감까지 있을 거야.",
    "note": "",
    "tags": [],
@@ -421,7 +421,7 @@
     [
      "morgen",
      "Morgen",
-     "모르겐"
+     "모어겐"
     ],
     [
      "wieder",

@@ -62,7 +62,7 @@
    "num": 1,
    "speaker": "B",
    "es": "Guten Morgen, {name}! Sind Sie bereit für den ersten Arbeitstag?",
-   "rd": "구텐 모르겐, {name}! 진트 지 베라이트 퓌어 덴 에어스텐 아어바이트스탁?",
+   "rd": "구텐 모어겐, {name}! 진트 지 베라이트 퓌어 덴 에어스텐 아어바이트스탁?",
    "ko": "좋은 아침이에요, {name}! 첫 출근 날 준비됐어요?",
    "note": "",
    "tags": [],
@@ -76,7 +76,7 @@
     [
      "Morgen",
      "Morgen",
-     "모르겐"
+     "모어겐"
     ],
     [
      "bereit",
@@ -99,7 +99,7 @@
    "num": 2,
    "speaker": "A",
    "es": "Guten Morgen, Herr Wagner. Ja, ich freue mich, ich habe richtig Lust.",
-   "rd": "구텐 모르겐, 헤어 바크너. 야, 이히 프로이에 미히, 이히 하베 리히티히 루스트.",
+   "rd": "구텐 모어겐, 헤어 바크너. 야, 이히 프로이에 미히, 이히 하베 리히티히 루스트.",
    "ko": "안녕하세요, 바그너 씨. 네, 기대돼요, 정말 의욕이 넘쳐요.",
    "note": "ich habe richtig Lust = 정말 하고 싶어요",
    "tags": [],
@@ -113,7 +113,7 @@
     [
      "Morgen",
      "Morgen",
-     "모르겐"
+     "모어겐"
     ],
     [
      "Herr",

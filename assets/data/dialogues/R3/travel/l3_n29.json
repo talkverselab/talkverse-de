@@ -67,7 +67,7 @@
    "num": 1,
    "speaker": "A",
    "es": "Guten Morgen. Fährt dieser Bus zum Stadtpark?",
-   "rd": "구텐 모르겐. 페어트 디저 부스 춤 슈타트파어크?",
+   "rd": "구텐 모어겐. 페어트 디저 부스 춤 슈타트파어크?",
    "ko": "안녕하세요. 이 버스 시립공원 가나요?",
    "note": "",
    "tags": [],
@@ -81,7 +81,7 @@
     [
      "Morgen",
      "Morgen",
-     "모르겐"
+     "모어겐"
     ],
     [
      "Fährt",

@@ -64,7 +64,7 @@
    "num": 1,
    "speaker": "B",
    "es": "Guten Morgen, Geburtstagskind! Bist du schon wach?",
-   "rd": "구텐 모르겐, 게부어트스타크스킨트! 비스트 두 숀 바흐?",
+   "rd": "구텐 모어겐, 게부어트스타크스킨트! 비스트 두 숀 바흐?",
    "ko": "좋은 아침, 생일 주인공! 일어났어?",
    "note": "",
    "tags": [],
@@ -78,7 +78,7 @@
     [
      "Morgen",
      "Morgen",
-     "모르겐"
+     "모어겐"
     ],
     [
      "Geburtstagskind",
@@ -387,7 +387,7 @@
    "num": 10,
    "speaker": "A",
    "es": "Ich komme! Das ist der beste Morgen seit Langem.",
-   "rd": "이히 코메! 다스 이스트 데어 베스테 모르겐 자이트 랑엠.",
+   "rd": "이히 코메! 다스 이스트 데어 베스테 모어겐 자이트 랑엠.",
    "ko": "지금 나가! 오랜만에 최고의 아침이야.",
    "note": "Ich komme! = 지금 가! · seit Langem = 오랜만에",
    "tags": [],
@@ -406,7 +406,7 @@
     [
      "Morgen",
      "Morgen",
-     "모르겐"
+     "모어겐"
     ],
     [
      "Langem",

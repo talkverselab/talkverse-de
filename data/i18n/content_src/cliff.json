@@ -12,7 +12,7 @@
 {
 "ko": "그녀/그들",
 "de": "sie",
-"en": "she"
+"en": "she/they"
 },
 {
 "ko": "가지다",
@@ -340,9 +340,9 @@
 "en": "after"
 },
 {
-"ko": "완전히",
+"ko": "완전히/전체의",
 "de": "ganz",
-"en": "whole"
+"en": "completely/whole"
 },
 {
 "ko": "아무것도",
@@ -375,9 +375,9 @@
 "en": "always"
 },
 {
-"ko": "제발",
+"ko": "부탁해요/천만에요",
 "de": "bitte",
-"en": "please"
+"en": "please/you're welcome"
 },
 {
 "ko": "하다",
@@ -552,7 +552,7 @@
 {
 "ko": "곧/같은",
 "de": "gleich",
-"en": "soon"
+"en": "soon/same"
 },
 {
 "ko": "아버지",
@@ -1788,6 +1788,11 @@
 "ko": "보내다",
 "de": "schicken",
 "en": "send"
+},
+{
+"ko": "완전히",
+"de": "total",
+"en": "totally"
 },
 {
 "ko": "사진",
@@ -4415,7 +4420,7 @@
 "en": "right"
 },
 {
-"ko": "소위",
+"ko": "주장에 따르면",
 "de": "angeblich",
 "en": "supposedly"
 },
@@ -4655,9 +4660,9 @@
 "en": "curious"
 },
 {
-"ko": "짭새(경찰)",
+"ko": "경찰(낮춤말)",
 "de": "Bulle",
-"en": "cop"
+"en": "cop (slang)"
 },
 {
 "ko": "나타나다",

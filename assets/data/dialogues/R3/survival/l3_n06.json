@@ -236,7 +236,7 @@
    "num": 6,
    "speaker": "A",
    "es": "Und was nehme ich da am besten? Ich muss morgen fit sein.",
-   "rd": "운트 바스 네메 이히 다 암 베스텐? 이히 무스 모르겐 피트 자인.",
+   "rd": "운트 바스 네메 이히 다 암 베스텐? 이히 무스 모어겐 피트 자인.",
    "ko": "그럼 뭘 먹는 게 제일 좋을까요? 내일은 멀쩡해야 하거든요.",
    "note": "",
    "tags": [],
@@ -265,7 +265,7 @@
     [
      "morgen",
      "Morgen",
-     "모르겐"
+     "모어겐"
     ],
     [
      "fit",

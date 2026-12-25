@@ -209,7 +209,7 @@ EXTRA = {
     'bitte': '비테', 'danke': '당케', 'hallo': '할로', 'tschüss': '취스', 'okay': '오케이', 'ok': '오케이', 'gut': '구트', 'gern': '게른', 'gerne': '게르네',
     'ach': '아흐', 'oh': '오', 'na': '나', 'hm': '흠', 'hmm': '흠', 'äh': '에', 'ähm': '엠', 'haha': '하하', 'hey': '헤이', 'hi': '하이', 'krass': '크라스', 'echt': '에히트',
     'sag': '자크', 'komm': '콤', 'geht': '게트', 'gibt': '깁트', 'weiß': '바이스', 'macht': '마흐트', 'mach': '마흐', 'nichts': '니히츠', 'etwas': '에트바스', 'alles': '알레스',
-    'entschuldigung': '엔트슐디궁', 'kaffee': '카페', 'wasser': '바서', 'heute': '호이테', 'morgen': '모르겐',
+    'entschuldigung': '엔트슐디궁', 'kaffee': '카페', 'wasser': '바서', 'heute': '호이테', 'morgen': '모어겐', 'nachmittag': '나흐미탁',
 }
 TABLE = _load()
 

@@ -67,7 +67,7 @@
    "num": 1,
    "speaker": "B",
    "es": "Guten Morgen! Heute ist es aber wirklich kalt, nicht wahr?",
-   "rd": "구텐 모르겐! 호이테 이스트 에스 아버 비어클리히 칼트, 니히트 바어?",
+   "rd": "구텐 모어겐! 호이테 이스트 에스 아버 비어클리히 칼트, 니히트 바어?",
    "ko": "좋은 아침이에요! 오늘 정말 춥네요, 그렇죠?",
    "note": "",
    "tags": [],
@@ -81,7 +81,7 @@
     [
      "Morgen",
      "Morgen",
-     "모르겐"
+     "모어겐"
     ],
     [
      "Heute",
@@ -114,7 +114,7 @@
    "num": 2,
    "speaker": "A",
    "es": "Morgen! Ja, und ich muss dringend etwas frühstücken.",
-   "rd": "모르겐! 야, 운트 이히 무스 드링엔트 에트바스 프뤼슈튀켄.",
+   "rd": "모어겐! 야, 운트 이히 무스 드링엔트 에트바스 프뤼슈튀켄.",
    "ko": "안녕하세요! 네, 그래서 급하게 아침을 좀 먹어야 해요.",
    "note": "",
    "tags": [],
@@ -123,7 +123,7 @@
     [
      "Morgen",
      "Morgen",
-     "모르겐"
+     "모어겐"
     ],
     [
      "muss",
@@ -506,7 +506,7 @@
    "num": 13,
    "speaker": "B",
    "es": "Vertrauen Sie mir: Die esse ich persönlich auch jeden Morgen.",
-   "rd": "페어트라우엔 지 미어: 디 에세 이히 페어죈리히 아우흐 예덴 모르겐.",
+   "rd": "페어트라우엔 지 미어: 디 에세 이히 페어죈리히 아우흐 예덴 모어겐.",
    "ko": "저를 믿으세요. 저도 개인적으로 매일 아침 이걸 먹어요.",
    "note": "Vertrauen Sie mir = 저를 믿으세요",
    "tags": [],
@@ -535,7 +535,7 @@
     [
      "Morgen",
      "Morgen",
-     "모르겐"
+     "모어겐"
     ]
    ]
   },
@@ -543,7 +543,7 @@
    "num": 14,
    "speaker": "A",
    "es": "Dann komme ich morgen wieder für zwei Königsbrötchen!",
-   "rd": "단 코메 이히 모르겐 비더 퓌어 츠바이 쾨니크스브뢰트헨!",
+   "rd": "단 코메 이히 모어겐 비더 퓌어 츠바이 쾨니크스브뢰트헨!",
    "ko": "그럼 내일 왕빵 두 개 사러 또 올게요!",
    "note": "",
    "tags": [],
@@ -562,7 +562,7 @@
     [
      "morgen",
      "Morgen",
-     "모르겐"
+     "모어겐"
     ],
     [
      "wieder",

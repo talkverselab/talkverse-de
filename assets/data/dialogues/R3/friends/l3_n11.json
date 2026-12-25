@@ -518,7 +518,7 @@
    "num": 14,
    "speaker": "A",
    "es": "Gern geschehen. Dafür bringst du mir morgen einen Kaffee mit.",
-   "rd": "게언 게셰엔. 다퓌어 브링스트 두 미어 모르겐 아이넨 카페 미트.",
+   "rd": "게언 게셰엔. 다퓌어 브링스트 두 미어 모어겐 아이넨 카페 미트.",
    "ko": "천만에. 대신 내일 나한테 커피 한 잔 사 와.",
    "note": "Gern geschehen = 천만에",
    "tags": [],
@@ -547,7 +547,7 @@
     [
      "morgen",
      "Morgen",
-     "모르겐"
+     "모어겐"
     ],
     [
      "Kaffee",

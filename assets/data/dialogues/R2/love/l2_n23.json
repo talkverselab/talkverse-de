@@ -64,7 +64,7 @@
    "num": 1,
    "speaker": "A",
    "es": "Mia, ich brauch deine Hilfe. Was soll ich morgen sagen?",
-   "rd": "미아, 이히 브라우흐 다이네 힐페. 바스 졸 이히 모르겐 자겐?",
+   "rd": "미아, 이히 브라우흐 다이네 힐페. 바스 졸 이히 모어겐 자겐?",
    "ko": "미아, 도와줘. 내일 뭐라고 말해야 해?",
    "note": "",
    "tags": [],
@@ -88,7 +88,7 @@
     [
      "morgen",
      "Morgen",
-     "모르겐"
+     "모어겐"
     ],
     [
      "sagen",

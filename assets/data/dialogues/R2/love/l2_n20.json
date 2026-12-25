@@ -64,7 +64,7 @@
    "num": 1,
    "speaker": "A",
    "es": "Morgen fliegst du also wirklich. Ich kann es kaum glauben.",
-   "rd": "모르겐 플리크스트 두 알조 비어클리히. 이히 칸 에스 카움 글라우벤.",
+   "rd": "모어겐 플리크스트 두 알조 비어클리히. 이히 칸 에스 카움 글라우벤.",
    "ko": "내일 진짜 떠나는구나. 믿기지가 않아.",
    "note": "Ich kann es kaum glauben = 믿기지가 않아",
    "tags": [],
@@ -73,7 +73,7 @@
     [
      "Morgen",
      "Morgen",
-     "모르겐"
+     "모어겐"
     ],
     [
      "fliegst",
@@ -133,7 +133,7 @@
    "num": 3,
    "speaker": "A",
    "es": "Ich wollte dich hinbringen, aber ich hab morgen früh einen Termin.",
-   "rd": "이히 볼테 디히 힌브링엔, 아버 이히 합 모르겐 프뤼 아이넨 테어민.",
+   "rd": "이히 볼테 디히 힌브링엔, 아버 이히 합 모어겐 프뤼 아이넨 테어민.",
    "ko": "데려다주고 싶었는데 내일 아침에 약속이 있어.",
    "note": "",
    "tags": [],
@@ -147,7 +147,7 @@
     [
      "morgen",
      "Morgen",
-     "모르겐"
+     "모어겐"
     ],
     [
      "früh",

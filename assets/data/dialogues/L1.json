@@ -189,7 +189,7 @@
      "num": 6,
      "speaker": "Bf",
      "es": "Dann fahr morgen mit mir! Ab zehn hab ich Zeit.",
-     "rd": "단 파어 모르겐 미트 미어! 압 첸 합 이히 차이트.",
+     "rd": "단 파어 모어겐 미트 미어! 압 첸 합 이히 차이트.",
      "ko": "그럼 내일 나랑 타자! 열 시부터 시간 돼.",
      "note": "Ab zehn hab ich Zeit = 열 시부터 시간 돼",
      "tags": [],
@@ -202,7 +202,7 @@
       [
        "morgen",
        "Morgen",
-       "모르겐"
+       "모어겐"
       ],
       [
        "Zeit",

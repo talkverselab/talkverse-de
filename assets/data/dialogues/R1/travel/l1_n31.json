@@ -62,7 +62,7 @@
    "num": 1,
    "speaker": "A",
    "es": "Wann müssen wir morgen los?",
-   "rd": "반 뮈센 비어 모르겐 로스?",
+   "rd": "반 뮈센 비어 모어겐 로스?",
    "ko": "우리 내일 언제 출발해야 해?",
    "note": "Wann müssen wir morgen los? = 내일 언제 출발해야 해?",
    "tags": [],
@@ -76,7 +76,7 @@
     [
      "morgen",
      "Morgen",
-     "모르겐"
+     "모어겐"
     ],
     [
      "los",

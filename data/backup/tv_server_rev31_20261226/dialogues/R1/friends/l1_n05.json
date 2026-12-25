@@ -1,0 +1,319 @@
+{
+ "id": "l1_n05",
+ "region": "R1",
+ "free": true,
+ "island": "friends",
+ "kind": "chat",
+ "title": "내일 같이 타자",
+ "emoji": "🚲",
+ "scene": "Lena 가 올린 자전거 사진에 댓글을 달았더니 Lena 가 먼저 같이 타자고 한다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Lena"
+ },
+ "genders": {
+  "B": "female"
+ },
+ "register": "casual",
+ "twist": 6,
+ "twist_type": "emotion",
+ "flags": [],
+ "purpose": [
+  "friends",
+  "chat"
+ ],
+ "domain": [
+  "friends"
+ ],
+ "expressions": [
+  "Sieht aber super aus",
+  "Jeden Tag",
+  "Ab zehn hab ich Zeit",
+  "Kein Problem"
+ ],
+ "expression_notes": [
+  {
+   "de": "Sieht aber super aus",
+   "easy": "Es ist trotzdem sehr schön",
+   "ko": "그래도 엄청 멋져 보여"
+  },
+  {
+   "de": "Jeden Tag",
+   "easy": "An allen Tagen der Woche",
+   "ko": "매일"
+  },
+  {
+   "de": "Ab zehn hab ich Zeit",
+   "easy": "Von zehn Uhr an bin ich frei",
+   "ko": "열 시부터 시간 돼"
+  },
+  {
+   "de": "Kein Problem",
+   "easy": "Das ist in Ordnung",
+   "ko": "문제없어"
+  }
+ ],
+ "dictation": [
+  4,
+  6
+ ],
+ "level": "1 관사·격·활용 골격",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "es": "Schönes Rad! Ist das neu?",
+   "rd": "쇠네스 라트! 이스트 다스 노이?",
+   "ko": "자전거 예쁘다! 새 거야?",
+   "note": "",
+   "tags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "Schönes",
+     "schön",
+     "쇤"
+    ],
+    [
+     "Rad",
+     "Rad",
+     "라트"
+    ],
+    [
+     "neu",
+     "neu",
+     "노이"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "es": "Nee, es ist von meiner Mutter. Richtig alt!",
+   "rd": "네, 에스 이스트 폰 마이너 무터. 리히티히 알트!",
+   "ko": "아니, 우리 엄마 거야. 진짜 오래됐어!",
+   "note": "",
+   "tags": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "Nee",
+     "Nee",
+     "네"
+    ],
+    [
+     "Mutter",
+     "Mutter",
+     "무터"
+    ],
+    [
+     "Richtig",
+     "richtig",
+     "리히티히"
+    ],
+    [
+     "alt",
+     "alt",
+     "알트"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "es": "Sieht aber super aus. Fährst du viel?",
+   "rd": "지트 아버 주퍼 아우스. 페어스트 두 필?",
+   "ko": "그래도 엄청 멋져 보여. 많이 타?",
+   "note": "Sieht aber super aus = 그래도 엄청 멋져 보여",
+   "tags": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "Sieht",
+     "sieht",
+     "지트"
+    ],
+    [
+     "aber",
+     "aber",
+     "아버"
+    ],
+    [
+     "super",
+     "super",
+     "주퍼"
+    ],
+    [
+     "Fährst",
+     "fährst",
+     "페어스트"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "es": "Jeden Tag. Ohne Rad komme ich hier nicht weg.",
+   "rd": "예덴 탁. 오네 라트 코메 이히 히어 니히트 베크.",
+   "ko": "매일. 자전거 없으면 여기서 못 나가.",
+   "note": "Jeden Tag = 매일",
+   "tags": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "Tag",
+     "Tag",
+     "탁"
+    ],
+    [
+     "Rad",
+     "Rad",
+     "라트"
+    ],
+    [
+     "komme",
+     "kommen",
+     "코멘"
+    ],
+    [
+     "hier",
+     "hier",
+     "히어"
+    ],
+    [
+     "weg",
+     "weg",
+     "베크"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "es": "Ich habe erst seit gestern ein Rad.",
+   "rd": "이히 하베 에어스트 자이트 게스턴 아인 라트.",
+   "ko": "난 어제서야 자전거가 생겼어.",
+   "note": "",
+   "tags": [],
+   "emotion": "shy",
+   "lemmas": [
+    [
+     "erst",
+     "erst",
+     "에어스트"
+    ],
+    [
+     "gestern",
+     "gestern",
+     "게스턴"
+    ],
+    [
+     "Rad",
+     "Rad",
+     "라트"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "es": "Dann fahr morgen mit mir! Ab zehn hab ich Zeit.",
+   "rd": "단 파어 모르겐 미트 미어! 압 첸 합 이히 차이트.",
+   "ko": "그럼 내일 나랑 타자! 열 시부터 시간 돼.",
+   "note": "Ab zehn hab ich Zeit = 열 시부터 시간 돼",
+   "tags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "Dann",
+     "dann",
+     "단"
+    ],
+    [
+     "morgen",
+     "Morgen",
+     "모르겐"
+    ],
+    [
+     "Zeit",
+     "Zeit",
+     "차이트"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "es": "Gern! Aber sprich bitte langsam, ich fahre auch langsam.",
+   "rd": "게언! 아버 슈프리히 비테 랑잠, 이히 파레 아우흐 랑잠.",
+   "ko": "좋아! 근데 천천히 말해 줘, 나 타는 것도 느려.",
+   "note": "",
+   "tags": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "Gern",
+     "gern",
+     "게언"
+    ],
+    [
+     "sprich",
+     "sprich",
+     "슈프리히"
+    ],
+    [
+     "bitte",
+     "bitte",
+     "비테"
+    ],
+    [
+     "langsam",
+     "langsam",
+     "랑잠"
+    ],
+    [
+     "fahre",
+     "fahren",
+     "파렌"
+    ],
+    [
+     "auch",
+     "auch",
+     "아우흐"
+    ],
+    [
+     "langsam",
+     "langsam",
+     "랑잠"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "es": "Kein Problem. Sei aber pünktlich!",
+   "rd": "카인 프로블렘. 자이 아버 퓡크틀리히!",
+   "ko": "문제없어. 대신 시간은 지켜!",
+   "note": "Kein Problem = 문제없어",
+   "tags": [],
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "Problem",
+     "Problem",
+     "프로블렘"
+    ],
+    [
+     "aber",
+     "aber",
+     "아버"
+    ],
+    [
+     "pünktlich",
+     "pünktlich",
+     "퓡크틀리히"
+    ]
+   ]
+  }
+ ]
+}

@@ -2,7 +2,7 @@ rank,word,reading,ko,en,pos,level,picturable
 1,der,데어,그(관사),the,art,R1,N
 2,ich,이히,나,I,pron,R1,N
 3,sein,자인,~이다,be,verb,R1,N
-4,sie,지,그녀/그들,she,pron,R1,N
+4,sie,지,그녀/그들,she/they,pron,R1,N
 5,du,두,너,you,pron,R1,N
 6,haben,하벤,가지다,have,verb,R1,N
 7,ein,아인,하나의,a,art,R1,N
@@ -66,8 +66,8 @@ rank,word,reading,ko,en,pos,level,picturable
 65,oder,오더,또는,or,conj,R1,N
 66,um,움,~주위에,around,prep,R1,N
 67,Herr,헤어,신사/~씨,gentleman,noun-m,R1,Y
-68,bitte,비테,제발,please,part,R1,N
-69,ganz,간츠,완전히,whole,adj,R1,N
+68,bitte,비테,부탁해요/천만에요,please/you're welcome,part,R1,N
+69,ganz,간츠,완전히/전체의,completely/whole,adj,R1,N
 70,nach,나흐,~후에,after,prep,R1,N
 71,tun,툰,하다,do,verb,R1,N
 72,müssen,뮈센,~해야 한다,must,verb,R1,N
@@ -112,7 +112,7 @@ rank,word,reading,ko,en,pos,level,picturable
 111,einfach,아인파흐,그냥/쉬운,simple,adj,R2,N
 112,Haus,하우스,집,house,noun-n,R3,Y
 113,dürfen,뒤어펜,~해도 된다,may,verb,R3,N
-114,gleich,글라이히,곧/같은,soon,adv,R3,N
+114,gleich,글라이히,곧/같은,soon/same,adv,R3,N
 115,Vater,파터,아버지,father,noun-m,R3,Y
 116,jeder,예더,각각의,every,pron,R3,N
 117,hören,회렌,듣다,hear,verb,R3,Y
@@ -959,7 +959,7 @@ rank,word,reading,ko,en,pos,level,picturable
 963,entspannen,엔트슈파넨,긴장을 풀다,relax,verb,R5,Y
 964,weder,베더,~도 아니다,neither,conj,R5,N
 965,zählen,첼렌,세다,count,verb,R5,N
-966,Nachmittag,나흐미타크,오후,afternoon,noun-m,R5,N
+966,Nachmittag,나흐미탁,오후,afternoon,noun-m,R5,N
 967,aufmachen,아우프마헨,열다,open,verb,R5,Y
 968,Feind,파인트,적,enemy,noun-m,R5,N
 969,heilig,하일리히,신성한,holy,adj,R5,N
@@ -1022,7 +1022,7 @@ rank,word,reading,ko,en,pos,level,picturable
 1026,ungefähr,운게페어,대략,about,adv,R5,N
 1027,Seele,젤레,영혼,soul,noun-f,R5,N
 1028,furchtbar,푸어히트바어,끔찍한,terrible,adj,R5,N
-1029,angeblich,안게플리히,소위,supposedly,adv,R5,N
+1029,angeblich,안게플리히,주장에 따르면,supposedly,adv,R5,N
 1030,heraus,헤라우스,밖으로,out,adv,R5,N
 1031,unterhalten,운터할텐,대화하다,talk,verb,R5,Y
 1032,Kleid,클라이트,원피스,dress,noun-n,R5,Y
@@ -1217,7 +1217,7 @@ rank,word,reading,ko,en,pos,level,picturable
 1221,stoßen,슈토센,밀치다,push,verb,R5,Y
 1222,Fleisch,플라이슈,고기,meat,noun-n,R5,Y
 1223,putzen,푸첸,청소하다,clean,verb,R5,Y
-1224,Bulle,불레,짭새(경찰),cop,noun-m,R5,Y
+1224,Bulle,불레,경찰(낮춤말),cop (slang),noun-m,R5,Y
 1225,Reifen,라이펜,타이어,tire,noun-m,R5,Y
 1226,Bauch,바우흐,배,belly,noun-m,R5,Y
 1227,schneiden,슈나이덴,자르다,cut,verb,R5,Y

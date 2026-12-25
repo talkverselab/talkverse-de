@@ -62,7 +62,7 @@
    "num": 1,
    "speaker": "B",
    "es": "Morgen fahre ich weg. Kümmerst du dich um meine Pflanzen?",
-   "rd": "모르겐 파레 이히 베크. 퀴메어스트 두 디히 움 마이네 플란첸?",
+   "rd": "모어겐 파레 이히 베크. 퀴메어스트 두 디히 움 마이네 플란첸?",
    "ko": "나 내일 떠나. 내 화분 좀 돌봐 줄래?",
    "note": "Kümmerst du dich um = ~ 좀 돌봐 줄래",
    "tags": [],
@@ -71,7 +71,7 @@
     [
      "Morgen",
      "Morgen",
-     "모르겐"
+     "모어겐"
     ],
     [
      "fahre",

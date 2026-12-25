@@ -2,7 +2,7 @@ rank,word,reading,ko,en,pos,level,picturable,ex
 1,der,데어,그(관사),the,art,R1,N,
 2,sein,자인,~이다,be,verb,R1,N,
 3,ich,이히,나,I,pron,R1,N,
-4,sie,지,그녀/그들,she,pron,R1,N,
+4,sie,지,그녀/그들,she/they,pron,R1,N,
 5,haben,하벤,가지다,have,verb,R1,N,
 6,ein,아인,하나의,a,art,R1,N,
 7,nicht,니히트,아니다,not,part,R1,N,
@@ -72,7 +72,7 @@ rank,word,reading,ko,en,pos,level,picturable,ex
 71,uns,운스,우리를/우리에게,us,pron,R3,N,
 72,um,움,~주위에,around,prep,R3,N,
 73,nach,나흐,~후에,after,prep,R3,N,
-74,ganz,간츠,완전히,whole,adj,R3,N,
+74,ganz,간츠,완전히/전체의,completely/whole,adj,R3,N,
 75,nichts,니히츠,아무것도,nothing,pron,R3,N,
 76,mehr,메어,더,more,adv,R3,N,
 77,wieder,비더,다시,again,adv,R3,N,
@@ -80,7 +80,7 @@ rank,word,reading,ko,en,pos,level,picturable,ex
 79,hab,합,,,,R3,N,줄인 말·활용형
 80,wo,보,어디,where,adv,R3,N,
 81,immer,이머,항상,always,adv,R3,N,
-82,bitte,비테,제발,please,part,R3,N,
+82,bitte,비테,부탁해요/천만에요,please/you're welcome,part,R3,N,
 83,tun,툰,하다,do,verb,R3,N,
 84,ihnen,이넨,그들에게/당신에게,to them,pron,R3,N,
 85,vor,포어,~앞에,before,prep,R3,N,
@@ -121,7 +121,7 @@ rank,word,reading,ko,en,pos,level,picturable,ex
 120,brauchen,브라우헨,필요하다,need,verb,R3,N,
 121,oh,오,오,oh,interj,R3,N,
 122,nie,니,결코,never,adv,R3,N,
-123,gleich,글라이히,곧/같은,soon,adv,R3,N,
+123,gleich,글라이히,곧/같은,soon/same,adv,R3,N,
 124,Vater,파터,아버지,father,noun-m,R3,Y,
 125,gar,가어,전혀,at all,adv,R3,N,
 126,all,알,모든,all,pron,R3,N,
@@ -160,7 +160,7 @@ rank,word,reading,ko,en,pos,level,picturable,ex
 159,groß,그로스,큰,big,adj,R3,Y,
 160,bringen,브링엔,가져오다,bring,verb,R3,N,
 161,Leben,레벤,삶/인생,life,noun-n,R3,N,
-162,Morgen,모르겐,아침,morning,noun-m,R3,Y,
+162,Morgen,모어겐,아침,morning,noun-m,R3,Y,
 163,klein,클라인,작은,small,adj,R3,Y,
 164,ob,옵,~인지,whether,conj,R3,N,
 165,ne,네,,,,R3,N,줄인 말·활용형
@@ -1058,7 +1058,7 @@ rank,word,reading,ko,en,pos,level,picturable,ex
 1057,net,네트,,,,R5,N,줄인 말·활용형
 1058,Antwort,안트보어트,대답,answer,noun-f,R5,N,
 1059,verbieten,페어비텐,금지하다,forbid,verb,R5,N,
-1060,ganz,간츠,완전히,whole,adj,R5,N,겹침
+1060,ganz,간츠,완전히/전체의,completely/whole,adj,R5,N,겹침
 1061,rechts,레히츠,오른쪽에,right,adv,R5,Y,
 1062,riechen,리헨,냄새 맡다,smell,verb,R5,Y,
 1063,Preis,프라이스,가격,price,noun-m,R5,Y,
@@ -1139,7 +1139,7 @@ rank,word,reading,ko,en,pos,level,picturable,ex
 1138,aufmachen,아우프마헨,열다,open,verb,R5,Y,
 1139,gell,겔,그렇지?,right,part,R5,N,
 1140,Raum,라움,방,room,noun-m,R5,Y,
-1141,angeblich,안게플리히,소위,supposedly,adv,R5,N,
+1141,angeblich,안게플리히,주장에 따르면,supposedly,adv,R5,N,
 1142,wofür,보퓌어,무엇을 위해,what for,adv,R5,N,
 1143,ruf,루프,,,,R5,N,활용형
 1144,drücken,드뤼켄,누르다,press,verb,R5,Y,
@@ -1182,7 +1182,7 @@ rank,word,reading,ko,en,pos,level,picturable,ex
 1181,annehmen,안네멘,받아들이다,accept,verb,R5,N,
 1182,Wand,반트,벽,wall,noun-f,R5,Y,
 1183,we,베,,,,R5,N,감탄음·조각
-1184,Nachmittag,나흐미타크,오후,afternoon,noun-m,R5,N,
+1184,Nachmittag,나흐미탁,오후,afternoon,noun-m,R5,N,
 1185,besonder,베존더,특별한,special,adj,R5,N,
 1186,mitkommen,미트코멘,같이 가다,come along,verb,R5,N,
 1187,wachsen,박센,자라다,grow,verb,R5,Y,
@@ -1211,7 +1211,7 @@ rank,word,reading,ko,en,pos,level,picturable,ex
 1210,Versuch,페어주흐,시도,attempt,noun-m,R5,N,
 1211,starten,슈타어텐,시작하다,start,verb,R5,N,
 1212,gespannt,게슈판트,기대되는,curious,adj,R5,N,
-1213,Bulle,불레,짭새(경찰),cop,noun-m,R5,Y,
+1213,Bulle,불레,경찰(낮춤말),cop (slang),noun-m,R5,Y,
 1214,auftauchen,아우프타우헨,나타나다,appear,verb,R5,N,
 1215,Bus,부스,버스,bus,noun-m,R5,Y,
 1216,nachts,나흐츠,밤에,at night,adv,R5,N,
