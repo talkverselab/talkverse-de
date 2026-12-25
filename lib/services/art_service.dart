@@ -2,11 +2,12 @@ import 'dart:async';
 import 'dart:convert';
 import 'dart:io';
 
-import 'package:flutter/foundation.dart' show debugPrint;
+import 'package:flutter/foundation.dart' show debugPrint, visibleForTesting;
 import '../core/prefs.dart';
 
 import 'content_sync.dart';
 import 'learner_prefs.dart';
+import 'word_service.dart';
 
 /// 단어 그림(talkverse.uk 공용 그림 저장소) — 2026-11-03.
 ///
@@ -31,29 +32,42 @@ class ArtService {
 
   String _base = '';
   final Map<String, String> _byWord = {}; // word → key_512
-  final Map<int, String> _byRank = {}; // rank → key_512
-  final Map<String, int> _rankByWord = {}; // word → rank
+  /// 같은 말인데 그림 목록과 단어표의 첫 글자만 다른 것. 독일어는 대소문자로 낱말이 갈리므로(weg 떠나서 / Weg 길) 여기 적은 것만 맞춘다.
+  static const _sameWord = {'Okay': 'okay', 'moin': 'Moin'};
   Future<void>? _loading;
   bool get isLoaded => _byWord.isNotEmpty;
 
-  /// 단어(표제어) 또는 빈도 순위로 512px 그림 주소. 없으면 null.
-  Future<String?> urlFor(String word, {int? rank}) async {
+  /// 단어(표제어)로 512px 그림 주소. 낱말이 정확히 맞을 때만 — 없으면 null.
+  /// 순위로는 찾지 않는다: 그림 목록의 순위가 단어표와 달라 남의 그림이 붙는다(uk 12-26).
+  Future<String?> urlFor(String word) async {
     await _ensure();
-    final key = _byWord[word] ?? (rank != null ? _byRank[rank] : null);
-    if (key == null || _base.isEmpty) return null;
-    return _base.endsWith('/') ? '$_base$key' : '$_base/$key';
+    return urlForSync(word);
   }
+
+  static final _sentenceStart = RegExp(r'(^|[.!?…:])[^\p{L}0-9,;]*$', unicode: true);
 
   /// 문장 안에 들어 있는 그림 단어(2자 이상) 중 가장 긴 것의 그림. 새 단어·핵심 표현에 그림이 없을 때의 보조(2026-11-02 — 초보 턴 24%→54% 에 그림).
   Future<MapEntry<String, String>?> urlInText(String text) async {
     await _ensure();
     if (_base.isEmpty || text.isEmpty) return null;
+    await WordService.instance.ensureLoaded();
+    final found = <String>{};
+    // 낱말 단위로, 적힌 대소문자 그대로 견준다(Morgen 아침 ≠ morgen 내일 · Sie 당신 ≠ sie 그녀).
+    // 문장 첫말은 무엇이든 대문자라 소문자로도 찾되, 대소문자로 뜻이 갈리는 말이면 알 수 없으니 그림을 붙이지 않는다.
+    for (final m in RegExp(r"[\p{L}0-9][\p{L}0-9'-]*", unicode: true).allMatches(text)) {
+      final w = m[0]!;
+      final first = w[0] != w[0].toLowerCase() && _sentenceStart.hasMatch(text.substring(0, m.start));
+      if (!first) {
+        found.add(w);
+      } else if (w != 'Sie' && !WordService.instance.differsByCase(w)) {
+        found.add(w);
+        found.add(w[0].toLowerCase() + w.substring(1));
+      }
+    }
+    // 가장 긴 것, 길이가 같으면 그림 목록에서 앞선 것
     String? best;
-    // 라틴 문자 — 낱말 단위로(부분 문자열이면 짧은 단어가 긴 단어 안에 걸린다). 움라우트·ß 포함
-    final words = text.toLowerCase().split(RegExp(r"[^\p{L}0-9'-]+", unicode: true)).toSet();
     for (final w in _byWord.keys) {
-      if (w.length < 2 || !words.contains(w.toLowerCase())) continue;
-      if (best == null || w.length > best.length) best = w;
+      if (w.length >= 2 && found.contains(w) && (best == null || w.length > best.length)) best = w;
     }
     if (best == null) return null;
     final key = _byWord[best]!;
@@ -109,8 +123,8 @@ class ArtService {
   }
 
   /// 로드 없이 즉시 조회(이미 받아 둔 경우만).
-  String? urlForSync(String word, {int? rank}) {
-    final key = _byWord[word] ?? (rank != null ? _byRank[rank] : null);
+  String? urlForSync(String word) {
+    final key = _byWord[word] ?? _byWord[_sameWord[word]];
     if (key == null || _base.isEmpty) return null;
     return _base.endsWith('/') ? '$_base$key' : '$_base/$key';
   }
@@ -143,6 +157,13 @@ class ArtService {
     if (cached != null) _apply(cached); // 오래된 캐시라도 쓴다
   }
 
+  /// 시험용 — 그림 목록을 바로 넣는다.
+  @visibleForTesting
+  void setForTest(String manifest) {
+    _apply(manifest);
+    _loading = Future.value();
+  }
+
   bool _apply(String body) {
     try {
       final j = json.decode(body) as Map<String, dynamic>;
@@ -151,20 +172,12 @@ class ArtService {
       if (base.isEmpty || items.isEmpty) return false;
       _base = base;
       _byWord.clear();
-      _byRank.clear();
-      _rankByWord.clear();
       for (final it in items) {
         final m = it as Map<String, dynamic>;
         final key = m['key_512'] as String? ?? m['key_1024'] as String?;
         if (key == null) continue;
         final w = m['word'] as String?;
         if (w != null && w.isNotEmpty) _byWord[w] = key;
-        final r = m['rank'];
-        final rank = r is int ? r : (r is String ? int.tryParse(r) : null);
-        if (rank != null) {
-          _byRank[rank] = key;
-          if (w != null && w.isNotEmpty) _rankByWord[w] = rank;
-        }
       }
       return _byWord.isNotEmpty;
     } catch (e) {

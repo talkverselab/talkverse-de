@@ -29,6 +29,7 @@ class WordService {
   static final WordService instance = WordService._();
 
   final Map<String, WordEntry> _byKey = {}; // 소문자 기본형 → 항목
+  final Set<String> _caseTwins = {}; // 대소문자만 다른 낱말이 둘 다 있는 것(소문자로)
   final List<WordEntry> _ranked = []; // 절벽 단어(학습범위 안, 순위순) — 대소문자만 다른 낱말(Essen·essen)도 둘 다
   Future<void>? _loading;
   bool get isLoaded => _byKey.isNotEmpty;
@@ -47,7 +48,7 @@ class WordService {
         if (w.isEmpty) continue;
         if (r.length > 8 && '${r[8]}'.trim().isNotEmpty) continue; // 가르치지 않는 낱말
         final e = WordEntry(word: w, reading: '${r[2]}', ko: '${r[3]}', en: '${r[4]}', pos: '${r[5]}', level: '${r[6]}', rank: int.tryParse('${r[0]}') ?? 0);
-        _byKey.putIfAbsent(w.toLowerCase(), () => e);
+        if (_byKey.putIfAbsent(w.toLowerCase(), () => e).word != w) _caseTwins.add(w.toLowerCase());
         if (e.rank > 0 && e.level != kOutOfRange) _ranked.add(e);
       }
       _ranked.sort((a, b) => a.rank.compareTo(b.rank));
@@ -78,6 +79,9 @@ class WordService {
     }
     return out;
   }
+
+  /// 대소문자만 다른 두 낱말이 다 있는 말인가(Weg 길 · weg 떠나서).
+  bool differsByCase(String word) => _caseTwins.contains(word.toLowerCase());
 
   WordEntry? lookup(String word) => _byKey[word.toLowerCase()];
 
