@@ -1,0 +1,303 @@
+{
+ "id": "l1_n26",
+ "region": "R1",
+ "island": "life",
+ "kind": "chat",
+ "title": "같이 듣자",
+ "emoji": "🎧",
+ "scene": "밤 열한 시에 음악 소리가 크다고 Felix 가 문자를 보내는데, 화난 게 아니었다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Felix"
+ },
+ "genders": {
+  "B": "male"
+ },
+ "register": "casual",
+ "twist": 7,
+ "twist_type": "reveal",
+ "flags": [],
+ "purpose": [
+  "life",
+  "chat"
+ ],
+ "domain": [
+  "life"
+ ],
+ "expressions": [
+  "Ich mach sofort leiser",
+  "Bitte nicht böse sein",
+  "Ich dachte, du bist sauer",
+  "Komm rein"
+ ],
+ "expression_notes": [
+  {
+   "de": "Ich mach sofort leiser",
+   "easy": "Ich drehe die Musik gleich runter",
+   "ko": "바로 줄일게"
+  },
+  {
+   "de": "Bitte nicht böse sein",
+   "easy": "Sei bitte nicht wütend auf mich",
+   "ko": "화내지 마"
+  },
+  {
+   "de": "Ich dachte, du bist sauer",
+   "easy": "Ich habe geglaubt, du ärgerst dich",
+   "ko": "네가 화난 줄 알았어"
+  },
+  {
+   "de": "Komm rein",
+   "easy": "Du darfst ins Zimmer kommen",
+   "ko": "들어와"
+  }
+ ],
+ "dictation": [
+  2,
+  6
+ ],
+ "level": "1 관사·격·활용 골격",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "es": "{name}, es ist elf. Deine Musik ist sehr laut.",
+   "rd": "{name}, 에스 이스트 엘프. 다이네 무지크 이스트 제어 라우트.",
+   "ko": "{name}, 열한 시야. 네 음악 소리가 너무 커.",
+   "note": "",
+   "tags": [],
+   "emotion": "stiff",
+   "lemmas": [
+    [
+     "Musik",
+     "Musik",
+     "무지크"
+    ],
+    [
+     "sehr",
+     "sehr",
+     "제어"
+    ],
+    [
+     "laut",
+     "laut",
+     "라우트"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "es": "Oh, sorry! Ich mach sofort leiser. Bitte nicht böse sein!",
+   "rd": "오, 소리! 이히 마흐 조포어트 라이저. 비테 니히트 뵈제 자인!",
+   "ko": "아, 미안! 바로 줄일게. 화내지 마!",
+   "note": "Ich mach sofort leiser = 바로 줄일게 · Bitte nicht böse sein = 화내지 마",
+   "tags": [],
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "mach",
+     "machen",
+     "마헨"
+    ],
+    [
+     "sofort",
+     "sofort",
+     "조포어트"
+    ],
+    [
+     "leiser",
+     "leise",
+     "라이제"
+    ],
+    [
+     "Bitte",
+     "bitte",
+     "비테"
+    ],
+    [
+     "böse",
+     "böse",
+     "뵈제"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "es": "Bin ich nicht. Welches Lied war das eben?",
+   "rd": "빈 이히 니히트. 벨헤스 리트 바어 다스 에벤?",
+   "ko": "화 안 났어. 방금 그 노래 뭐야?",
+   "note": "",
+   "tags": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "Lied",
+     "Lied",
+     "리트"
+    ],
+    [
+     "eben",
+     "eben",
+     "에벤"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "es": "Das hat mir meine Schwester gezeigt.",
+   "rd": "다스 하트 미어 마이네 슈베스터 게차이크트.",
+   "ko": "내 여동생이 알려 준 노래야.",
+   "note": "",
+   "tags": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "Schwester",
+     "Schwester",
+     "슈베스터"
+    ],
+    [
+     "gezeigt",
+     "zeigen",
+     "차이겐"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "es": "Es ist richtig gut. Ich sitze hier und höre mit.",
+   "rd": "에스 이스트 리히티히 구트. 이히 지체 히어 운트 회레 미트.",
+   "ko": "진짜 좋다. 나 여기 앉아서 같이 듣고 있어.",
+   "note": "",
+   "tags": [],
+   "emotion": "shy",
+   "lemmas": [
+    [
+     "richtig",
+     "richtig",
+     "리히티히"
+    ],
+    [
+     "gut",
+     "gut",
+     "구트"
+    ],
+    [
+     "sitze",
+     "sitzen",
+     "지첸"
+    ],
+    [
+     "hier",
+     "hier",
+     "히어"
+    ],
+    [
+     "höre",
+     "hören",
+     "회렌"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "es": "Echt? Ich dachte, du bist sauer.",
+   "rd": "에히트? 이히 다흐테, 두 비스트 자우어.",
+   "ko": "진짜? 난 네가 화난 줄 알았어.",
+   "note": "Ich dachte, du bist sauer = 네가 화난 줄 알았어",
+   "tags": [],
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "Echt",
+     "echt",
+     "에히트"
+    ],
+    [
+     "dachte",
+     "denken",
+     "뎅켄"
+    ],
+    [
+     "sauer",
+     "sauer",
+     "자우어"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "es": "Nein. Mach die Tür auf, wir hören zusammen.",
+   "rd": "나인. 마흐 디 튀어 아우프, 비어 회렌 추자멘.",
+   "ko": "아니야. 문 열어, 같이 듣자.",
+   "note": "",
+   "tags": [],
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "Tür",
+     "Tür",
+     "튀어"
+    ],
+    [
+     "hören",
+     "hören",
+     "회렌"
+    ],
+    [
+     "zusammen",
+     "zusammen",
+     "추자멘"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "es": "Komm rein! Dann verlieren wir eben beide etwas Schlaf.",
+   "rd": "콤 라인! 단 페어리렌 비어 에벤 바이데 에트바스 슐라프.",
+   "ko": "들어와! 그럼 뭐 우리 둘 다 잠을 좀 못 자는 거지.",
+   "note": "Komm rein = 들어와",
+   "tags": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "Komm",
+     "komm",
+     "콤"
+    ],
+    [
+     "rein",
+     "rein",
+     "라인"
+    ],
+    [
+     "Dann",
+     "dann",
+     "단"
+    ],
+    [
+     "verlieren",
+     "verlieren",
+     "페어리렌"
+    ],
+    [
+     "eben",
+     "eben",
+     "에벤"
+    ],
+    [
+     "Schlaf",
+     "Schlaf",
+     "슐라프"
+    ]
+   ]
+  }
+ ]
+}

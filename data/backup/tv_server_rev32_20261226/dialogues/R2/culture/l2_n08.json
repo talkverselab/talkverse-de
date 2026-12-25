@@ -1,0 +1,408 @@
+{
+ "id": "l2_n08",
+ "region": "R2",
+ "island": "culture",
+ "kind": "long",
+ "title": "기억 안 나는 영화",
+ "emoji": "🎬",
+ "scene": "Jonas 와 영화를 보고 극장에서 나오는 길",
+ "speakers": {
+  "A": "{name}",
+  "B": "Jonas"
+ },
+ "genders": {
+  "B": "male"
+ },
+ "register": "casual",
+ "twist": 8,
+ "twist_type": "emotion",
+ "flags": [
+  "romance"
+ ],
+ "purpose": [
+  "culture"
+ ],
+ "domain": [
+  "culture"
+ ],
+ "expressions": [
+  "Glaub ich",
+  "Ich mich auch nicht",
+  "Ich hab mich nicht getraut",
+  "noch mal"
+ ],
+ "expression_notes": [
+  {
+   "de": "Glaub ich",
+   "easy": "Ich bin nicht ganz sicher",
+   "ko": "아마 그럴걸"
+  },
+  {
+   "de": "Ich mich auch nicht",
+   "easy": "Bei mir ist es genauso",
+   "ko": "나도 그래(기억 안 나)"
+  },
+  {
+   "de": "Ich hab mich nicht getraut",
+   "easy": "Ich hatte nicht genug Mut",
+   "ko": "용기가 안 났어"
+  },
+  {
+   "de": "noch mal",
+   "easy": "ein zweites Mal",
+   "ko": "한 번 더"
+  }
+ ],
+ "dictation": [
+  5,
+  8
+ ],
+ "level": "2 챗 실전",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "es": "Und, wie fandest du den Film?",
+   "rd": "운트, 비 판데스트 두 덴 필름?",
+   "ko": "그래서 영화 어땠어?",
+   "note": "",
+   "tags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "fandest",
+     "fandest",
+     ""
+    ],
+    [
+     "Film",
+     "Film",
+     "필름"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "es": "Gut. Glaub ich. Am Ende haben die zwei geheiratet, oder?",
+   "rd": "구트. 글라우프 이히. 암 엔데 하벤 디 츠바이 게하이라테트, 오더?",
+   "ko": "좋았어. 아마도. 마지막에 둘이 결혼했지?",
+   "note": "Glaub ich = 아마 그럴걸",
+   "tags": [],
+   "emotion": "stiff",
+   "lemmas": [
+    [
+     "Gut",
+     "gut",
+     "구트"
+    ],
+    [
+     "Glaub",
+     "glaub",
+     "글라우프"
+    ],
+    [
+     "Ende",
+     "Ende",
+     "엔데"
+    ],
+    [
+     "geheiratet",
+     "heiraten",
+     "하이라텐"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "es": "Geheiratet? Ich dachte, der Mann ist einfach verschwunden.",
+   "rd": "게하이라테트? 이히 다흐테, 데어 만 이스트 아인파흐 페어슈분덴.",
+   "ko": "결혼? 난 남자가 그냥 사라진 줄 알았는데.",
+   "note": "",
+   "tags": [],
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "Geheiratet",
+     "geheiratet",
+     ""
+    ],
+    [
+     "dachte",
+     "denken",
+     "뎅켄"
+    ],
+    [
+     "Mann",
+     "Mann",
+     "만"
+    ],
+    [
+     "einfach",
+     "einfach",
+     "아인파흐"
+    ],
+    [
+     "verschwunden",
+     "verschwinden",
+     "페어슈빈덴"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "es": "Hm. Dann erinnere ich mich wohl nicht richtig.",
+   "rd": "흠. 단 에리네레 이히 미히 볼 니히트 리히티히.",
+   "ko": "음. 그럼 내가 제대로 기억 못 하나 봐.",
+   "note": "",
+   "tags": [],
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "Dann",
+     "dann",
+     "단"
+    ],
+    [
+     "erinnere",
+     "erinneren",
+     ""
+    ],
+    [
+     "wohl",
+     "wohl",
+     "볼"
+    ],
+    [
+     "richtig",
+     "richtig",
+     "리히티히"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "es": "Ich mich auch nicht. Ich hab eh kaum hingeschaut.",
+   "rd": "이히 미히 아우흐 니히트. 이히 합 에 카움 힌게샤우트.",
+   "ko": "나도 기억 안 나. 어차피 거의 안 봤어.",
+   "note": "Ich mich auch nicht = 나도 그래(기억 안 나)",
+   "tags": [],
+   "emotion": "shy",
+   "lemmas": [
+    [
+     "auch",
+     "auch",
+     "아우흐"
+    ],
+    [
+     "eh",
+     "eh",
+     "에"
+    ],
+    [
+     "kaum",
+     "kaum",
+     "카움"
+    ],
+    [
+     "hingeschaut",
+     "hingeschauen",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "es": "Warum nicht? Du hast doch bestimmt, welchen Film wir sehen.",
+   "rd": "바룸 니히트? 두 하스트 도흐 베슈팀트, 벨헨 필름 비어 제엔.",
+   "ko": "왜? 무슨 영화 볼지는 네가 정했잖아.",
+   "note": "",
+   "tags": [],
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "Warum",
+     "warum",
+     "바룸"
+    ],
+    [
+     "doch",
+     "doch",
+     "도흐"
+    ],
+    [
+     "bestimmt",
+     "bestimmen",
+     "베슈티멘"
+    ],
+    [
+     "Film",
+     "Film",
+     "필름"
+    ],
+    [
+     "sehen",
+     "sehen",
+     "제엔"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "es": "Du hast deinen Arm auf die Lehne gelegt. Darum.",
+   "rd": "두 하스트 다이넨 아엄 아우프 디 레네 게레크트. 다룸.",
+   "ko": "네가 팔걸이에 팔을 올려놨잖아. 그래서야.",
+   "note": "",
+   "tags": [],
+   "emotion": "shy",
+   "lemmas": [
+    [
+     "Arm",
+     "Arm",
+     "아엄"
+    ],
+    [
+     "Lehne",
+     "Lehne",
+     ""
+    ],
+    [
+     "gelegt",
+     "legen",
+     "레겐"
+    ],
+    [
+     "Darum",
+     "darum",
+     "다룸"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "es": "Oh. Ich wollte eigentlich deine Hand nehmen. Ich hab mich nicht getraut.",
+   "rd": "오. 이히 볼테 아이겐틀리히 다이네 한트 네멘. 이히 합 미히 니히트 게트라우트.",
+   "ko": "아. 사실 네 손 잡고 싶었는데. 용기가 안 났어.",
+   "note": "Ich hab mich nicht getraut = 용기가 안 났어",
+   "tags": [],
+   "emotion": "shy",
+   "lemmas": [
+    [
+     "eigentlich",
+     "eigentlich",
+     "아이겐틀리히"
+    ],
+    [
+     "Hand",
+     "Hand",
+     "한트"
+    ],
+    [
+     "nehmen",
+     "nehmen",
+     "네멘"
+    ],
+    [
+     "getraut",
+     "trauen",
+     "트라우엔"
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "es": "Dann darfst du jetzt. Du musst nicht mal darum bitten.",
+   "rd": "단 다어프스트 두 예츠트. 두 무스트 니히트 말 다룸 비텐.",
+   "ko": "그럼 지금 잡아. 부탁 안 해도 돼.",
+   "note": "",
+   "tags": [],
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "Dann",
+     "dann",
+     "단"
+    ],
+    [
+     "darfst",
+     "darfst",
+     ""
+    ],
+    [
+     "jetzt",
+     "jetzt",
+     "예츠트"
+    ],
+    [
+     "musst",
+     "musstn",
+     "무스튼"
+    ],
+    [
+     "mal",
+     "mal",
+     "말"
+    ],
+    [
+     "darum",
+     "darum",
+     "다룸"
+    ],
+    [
+     "bitten",
+     "bitten",
+     "비텐"
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "es": "Gut. Und den Film schauen wir bestimmt noch mal.",
+   "rd": "구트. 운트 덴 필름 샤우엔 비어 베슈팀트 노흐 말.",
+   "ko": "좋아. 그리고 그 영화는 꼭 다시 보자.",
+   "note": "noch mal = 한 번 더",
+   "tags": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "Gut",
+     "gut",
+     "구트"
+    ],
+    [
+     "Film",
+     "Film",
+     "필름"
+    ],
+    [
+     "schauen",
+     "schauen",
+     "샤우엔"
+    ],
+    [
+     "bestimmt",
+     "bestimmen",
+     "베슈티멘"
+    ],
+    [
+     "noch",
+     "noch",
+     "노흐"
+    ],
+    [
+     "mal",
+     "mal",
+     "말"
+    ]
+   ]
+  }
+ ]
+}

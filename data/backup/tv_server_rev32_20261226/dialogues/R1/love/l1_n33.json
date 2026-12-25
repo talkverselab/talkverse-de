@@ -1,0 +1,271 @@
+{
+ "id": "l1_n33",
+ "region": "R1",
+ "free": true,
+ "island": "love",
+ "kind": "chat",
+ "title": "같은 대답",
+ "emoji": "💭",
+ "scene": "도서관 열람실에서 떨어져 앉은 채 Jonas 와 문자로 지금 무슨 생각을 하는지 주고받는다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Jonas"
+ },
+ "genders": {
+  "B": "male"
+ },
+ "register": "casual",
+ "twist": 6,
+ "twist_type": "emotion",
+ "flags": [
+  "romance"
+ ],
+ "purpose": [
+  "love",
+  "chat"
+ ],
+ "domain": [
+  "love"
+ ],
+ "expressions": [
+  "Was denkst du gerade?",
+  "Los, sag schon",
+  "Du zuerst",
+  "An dich",
+  "Am Ende"
+ ],
+ "expression_notes": [
+  {
+   "de": "Was denkst du gerade?",
+   "easy": "Was ist jetzt in deinem Kopf?",
+   "ko": "지금 무슨 생각 해?"
+  },
+  {
+   "de": "Los, sag schon",
+   "easy": "Komm, erzähl es mir endlich",
+   "ko": "자, 얼른 말해"
+  },
+  {
+   "de": "Du zuerst",
+   "easy": "Fang du an",
+   "ko": "너 먼저"
+  },
+  {
+   "de": "An dich",
+   "easy": "Ich denke an dich",
+   "ko": "네 생각"
+  },
+  {
+   "de": "Am Ende",
+   "easy": "zum Schluss, wenn es so weitergeht",
+   "ko": "그러다 결국"
+  }
+ ],
+ "dictation": [
+  1,
+  3
+ ],
+ "level": "1 관사·격·활용 골격",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "es": "Jonas, du schaust so. Was denkst du gerade?",
+   "rd": "요나스, 두 샤우스트 조. 바스 덴크스트 두 게라데?",
+   "ko": "요나스, 그렇게 쳐다보네. 지금 무슨 생각 해?",
+   "note": "Was denkst du gerade? = 지금 무슨 생각 해?",
+   "tags": [],
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "schaust",
+     "schauen",
+     "샤우엔"
+    ],
+    [
+     "so",
+     "so",
+     "조"
+    ],
+    [
+     "denkst",
+     "denken",
+     "뎅켄"
+    ],
+    [
+     "gerade",
+     "gerade",
+     "게라데"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "es": "Nichts. Zwischen uns sitzen zu viele Leute.",
+   "rd": "니히츠. 츠비셴 운스 지첸 추 피레 로이테.",
+   "ko": "아무것도. 우리 사이에 사람이 너무 많이 앉아 있어.",
+   "note": "",
+   "tags": [],
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "sitzen",
+     "sitzen",
+     "지첸"
+    ],
+    [
+     "Leute",
+     "Leute",
+     "로이테"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "es": "Deshalb schreibe ich ja. Los, sag schon!",
+   "rd": "데스할프 슈라이베 이히 야. 로스, 자크 숀!",
+   "ko": "그래서 문자하는 거잖아. 자, 얼른 말해!",
+   "note": "Los, sag schon = 자, 얼른 말해",
+   "tags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "Deshalb",
+     "deshalb",
+     "데스할프"
+    ],
+    [
+     "schreibe",
+     "schreiben",
+     "슈라이벤"
+    ],
+    [
+     "ja",
+     "ja",
+     "야"
+    ],
+    [
+     "schon",
+     "schon",
+     "숀"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "es": "Du zuerst. Oder beide zusammen?",
+   "rd": "두 추에어스트. 오더 바이데 추자멘?",
+   "ko": "너 먼저. 아니면 둘이 같이?",
+   "note": "Du zuerst = 너 먼저",
+   "tags": [],
+   "emotion": "shy",
+   "lemmas": [
+    [
+     "zuerst",
+     "zuerst",
+     "추에어스트"
+    ],
+    [
+     "zusammen",
+     "zusammen",
+     "추자멘"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "es": "Okay. Eins, zwei, drei: an dich.",
+   "rd": "오케이. 아인스, 츠바이, 드라이: 안 디히.",
+   "ko": "좋아. 하나, 둘, 셋. 네 생각.",
+   "note": "An dich = 네 생각",
+   "tags": [],
+   "emotion": "shy",
+   "lemmas": [
+    [
+     "Okay",
+     "Okay",
+     "오케이"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "es": "An dich.",
+   "rd": "안 디히.",
+   "ko": "네 생각.",
+   "note": "An dich = 네 생각",
+   "tags": [],
+   "emotion": "shy",
+   "lemmas": []
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "es": "Aha! Und jetzt wirst du rot. Ich sehe es!",
+   "rd": "아하! 운트 예츠트 비어스트 두 로트. 이히 제 에스!",
+   "ko": "아하! 너 지금 얼굴 빨개진다. 다 보여!",
+   "note": "",
+   "tags": [],
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "Aha",
+     "aha",
+     "아하"
+    ],
+    [
+     "jetzt",
+     "jetzt",
+     "예츠트"
+    ],
+    [
+     "rot",
+     "rot",
+     "로트"
+    ],
+    [
+     "sehe",
+     "sehen",
+     "제엔"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "es": "Schau mir nicht in die Augen. Am Ende lache ich.",
+   "rd": "샤우 미어 니히트 인 디 아우겐. 암 엔데 라헤 이히.",
+   "ko": "내 눈 보지 마. 그러다 나 웃어 버려.",
+   "note": "Am Ende = 그러다 결국",
+   "tags": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "Schau",
+     "Schau",
+     "샤우"
+    ],
+    [
+     "Augen",
+     "Auge",
+     "아우게"
+    ],
+    [
+     "Ende",
+     "Ende",
+     "엔데"
+    ],
+    [
+     "lache",
+     "lachen",
+     "라헨"
+    ]
+   ]
+  }
+ ]
+}

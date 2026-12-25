@@ -1,0 +1,291 @@
+{
+ "id": "l1_n36",
+ "region": "R1",
+ "free": true,
+ "island": "love",
+ "kind": "chat",
+ "title": "잘못 보낸 문자",
+ "emoji": "💌",
+ "scene": "Mia 에게서 뜻밖의 문자가 오고, Mia 는 잘못 보냈다고 둘러대다가 사실을 털어놓는다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Mia"
+ },
+ "genders": {
+  "B": "female"
+ },
+ "register": "casual",
+ "twist": 7,
+ "twist_type": "reveal",
+ "flags": [
+  "romance"
+ ],
+ "purpose": [
+  "love",
+  "chat"
+ ],
+ "domain": [
+  "love"
+ ],
+ "expressions": [
+  "Ich denk an dich",
+  "Na gut",
+  "Ich langweile mich hier zu Tode",
+  "schon mal"
+ ],
+ "expression_notes": [
+  {
+   "de": "Ich denk an dich",
+   "easy": "Du bist in meinen Gedanken",
+   "ko": "네 생각 하고 있어"
+  },
+  {
+   "de": "Na gut",
+   "easy": "Okay, ich sage die Wahrheit",
+   "ko": "알았어"
+  },
+  {
+   "de": "Ich langweile mich hier zu Tode",
+   "easy": "Mir ist furchtbar langweilig",
+   "ko": "나 여기서 심심해 죽겠어"
+  },
+  {
+   "de": "schon mal",
+   "easy": "jetzt gleich, bevor ich da bin",
+   "ko": "미리"
+  }
+ ],
+ "dictation": [
+  1,
+  5
+ ],
+ "level": "1 관사·격·활용 골격",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "es": "Ich denk an dich. Könntest du heute kommen?",
+   "rd": "이히 덴크 안 디히. 쾬테스트 두 호이테 코멘?",
+   "ko": "네 생각 하고 있어. 오늘 올 수 있어?",
+   "note": "Ich denk an dich = 네 생각 하고 있어",
+   "tags": [],
+   "emotion": "shy",
+   "lemmas": [
+    [
+     "denk",
+     "denk",
+     "덴크"
+    ],
+    [
+     "Könntest",
+     "könntest",
+     "쾬테스트"
+    ],
+    [
+     "heute",
+     "heute",
+     "호이테"
+    ],
+    [
+     "kommen",
+     "kommen",
+     "코멘"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "es": "Mia? Ist die Nachricht wirklich für mich?",
+   "rd": "미아? 이스트 디 나흐리히트 비어클리히 퓌어 미히?",
+   "ko": "미아? 이 문자 진짜 나한테 보낸 거야?",
+   "note": "",
+   "tags": [],
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "Mia",
+     "en",
+     "엔"
+    ],
+    [
+     "Nachricht",
+     "Nachricht",
+     "나흐리히트"
+    ],
+    [
+     "wirklich",
+     "wirklich",
+     "비어클리히"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "es": "Ups. Die war für meinen Hund.",
+   "rd": "웁스. 디 바어 퓌어 마이넨 훈트.",
+   "ko": "앗. 그거 우리 개한테 보낸 거야.",
+   "note": "",
+   "tags": [],
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "Hund",
+     "Hund",
+     "훈트"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "es": "Dein Hund hat ein Handy? Cool.",
+   "rd": "다인 훈트 하트 아인 헨디? 쿨.",
+   "ko": "너희 개가 휴대폰이 있어? 멋지네.",
+   "note": "",
+   "tags": [],
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "Hund",
+     "Hund",
+     "훈트"
+    ],
+    [
+     "hat",
+     "haben",
+     "하벤"
+    ],
+    [
+     "Handy",
+     "Handy",
+     "헨디"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "es": "Na gut. Ich langweile mich hier zu Tode.",
+   "rd": "나 구트. 이히 랑바이레 미히 히어 추 토데.",
+   "ko": "알았어. 나 여기서 심심해 죽겠어.",
+   "note": "Na gut = 알았어 · Ich langweile mich hier zu Tode = 나 여기서 심심해 죽겠어",
+   "tags": [],
+   "emotion": "annoyed",
+   "lemmas": [
+    [
+     "gut",
+     "gut",
+     "구트"
+    ],
+    [
+     "langweile",
+     "langweilen",
+     ""
+    ],
+    [
+     "hier",
+     "hier",
+     "히어"
+    ],
+    [
+     "Tode",
+     "Tod",
+     "토트"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "es": "Also war sie doch für mich?",
+   "rd": "알조 바어 지 도흐 퓌어 미히?",
+   "ko": "그럼 결국 나한테 보낸 거였어?",
+   "note": "",
+   "tags": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "Also",
+     "also",
+     "알조"
+    ],
+    [
+     "doch",
+     "doch",
+     "도흐"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "es": "Ja. Dein Name stand schon richtig drauf.",
+   "rd": "야. 다인 나메 슈탄트 숀 리히티히 드라우프.",
+   "ko": "응. 네 이름은 처음부터 제대로 적혀 있었어.",
+   "note": "",
+   "tags": [],
+   "emotion": "shy",
+   "lemmas": [
+    [
+     "Name",
+     "Name",
+     "나메"
+    ],
+    [
+     "stand",
+     "stehen",
+     "슈테엔"
+    ],
+    [
+     "schon",
+     "schon",
+     "숀"
+    ],
+    [
+     "richtig",
+     "richtig",
+     "리히티히"
+    ],
+    [
+     "drauf",
+     "drauf",
+     "드라우프"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "es": "Ich komme. Räum schon mal dein Zimmer auf!",
+   "rd": "이히 코메. 로임 숀 말 다인 치머 아우프!",
+   "ko": "갈게. 네 방 미리 치워 놔!",
+   "note": "schon mal = 미리",
+   "tags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "komme",
+     "kommen",
+     "코멘"
+    ],
+    [
+     "schon",
+     "schon",
+     "숀"
+    ],
+    [
+     "mal",
+     "mal",
+     "말"
+    ],
+    [
+     "Zimmer",
+     "Zimmer",
+     "치머"
+    ]
+   ]
+  }
+ ]
+}

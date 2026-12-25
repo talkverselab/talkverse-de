@@ -1,0 +1,288 @@
+{
+ "id": "l1_n29",
+ "region": "R1",
+ "island": "life",
+ "kind": "chat",
+ "title": "상자 둘과 고양이",
+ "emoji": "🐈",
+ "scene": "이사를 도와 달라고 Jonas 에게 부탁하는데, 옮길 짐이 생각보다 훨씬 적다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Jonas"
+ },
+ "genders": {
+  "B": "male"
+ },
+ "register": "casual",
+ "twist": 5,
+ "twist_type": "reveal",
+ "flags": [],
+ "purpose": [
+  "life",
+  "chat"
+ ],
+ "domain": [
+  "life"
+ ],
+ "expressions": [
+  "Ich brauche Hilfe",
+  "Wie viel ist es?",
+  "Ich denke schon",
+  "Das ist alles?"
+ ],
+ "expression_notes": [
+  {
+   "de": "Ich brauche Hilfe",
+   "easy": "Kannst du mir bitte helfen?",
+   "ko": "도움이 필요해"
+  },
+  {
+   "de": "Wie viel ist es?",
+   "easy": "Wie viele Sachen hast du?",
+   "ko": "얼마나 돼?"
+  },
+  {
+   "de": "Ich denke schon",
+   "easy": "Ich glaube, ja",
+   "ko": "그럴 것 같아"
+  },
+  {
+   "de": "Das ist alles?",
+   "easy": "Mehr gibt es nicht?",
+   "ko": "그게 다야?"
+  }
+ ],
+ "dictation": [
+  1,
+  5
+ ],
+ "level": "1 관사·격·활용 골격",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "es": "Jonas, ich ziehe am Samstag um. Ich brauche Hilfe.",
+   "rd": "요나스, 이히 치에 암 잠스탁 움. 이히 브라우헤 힐페.",
+   "ko": "요나스, 나 토요일에 이사해. 도움이 필요해.",
+   "note": "Ich brauche Hilfe = 도움이 필요해",
+   "tags": [],
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "ziehe",
+     "ziehen",
+     "치엔"
+    ],
+    [
+     "Samstag",
+     "Samstag",
+     "잠스탁"
+    ],
+    [
+     "brauche",
+     "brauchen",
+     "브라우헨"
+    ],
+    [
+     "Hilfe",
+     "Hilfe",
+     "힐페"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "es": "Klar. Wie viel ist es?",
+   "rd": "클라어. 비 필 이스트 에스?",
+   "ko": "물론이지. 짐이 얼마나 돼?",
+   "note": "Wie viel ist es? = 얼마나 돼?",
+   "tags": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "Klar",
+     "klar",
+     "클라어"
+    ],
+    [
+     "Wie",
+     "wie",
+     "비"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "es": "Ich schreibe dir gleich eine Liste.",
+   "rd": "이히 슈라이베 디어 글라이히 아이네 리스테.",
+   "ko": "곧 목록 써서 보낼게.",
+   "note": "",
+   "tags": [],
+   "emotion": "stiff",
+   "lemmas": [
+    [
+     "schreibe",
+     "schreiben",
+     "슈라이벤"
+    ],
+    [
+     "gleich",
+     "gleich",
+     "글라이히"
+    ],
+    [
+     "Liste",
+     "Liste",
+     "리스테"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "es": "Okay. Passt alles in mein Auto?",
+   "rd": "오케이. 파스트 알레스 인 마인 아우토?",
+   "ko": "알았어. 내 차에 다 들어가?",
+   "note": "",
+   "tags": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "Okay",
+     "Okay",
+     "오케이"
+    ],
+    [
+     "Auto",
+     "Auto",
+     "아우토"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "es": "Ich denke schon. Zwei Kartons und eine Katze.",
+   "rd": "이히 덴케 숀. 츠바이 카어톤스 운트 아이네 카체.",
+   "ko": "그럴 것 같아. 상자 두 개랑 고양이 한 마리.",
+   "note": "Ich denke schon = 그럴 것 같아",
+   "tags": [],
+   "emotion": "shy",
+   "lemmas": [
+    [
+     "denke",
+     "denken",
+     "뎅켄"
+    ],
+    [
+     "schon",
+     "schon",
+     "숀"
+    ],
+    [
+     "Kartons",
+     "Karton",
+     ""
+    ],
+    [
+     "Katze",
+     "Katze",
+     "카체"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "es": "Das ist alles? Wie spannend.",
+   "rd": "다스 이스트 알레스? 비 슈파넨트.",
+   "ko": "그게 다야? 아주 흥미진진하네.",
+   "note": "Das ist alles? = 그게 다야?",
+   "tags": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "Wie",
+     "wie",
+     "비"
+    ],
+    [
+     "spannend",
+     "spannend",
+     "슈파넨트"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "es": "Lach nicht! Sie ist noch jung und hat Angst.",
+   "rd": "라흐 니히트! 지 이스트 노흐 융 운트 하트 앙스트.",
+   "ko": "웃지 마! 아직 어려서 겁이 많아.",
+   "note": "",
+   "tags": [],
+   "emotion": "tsukkomi",
+   "lemmas": [
+    [
+     "noch",
+     "noch",
+     "노흐"
+    ],
+    [
+     "jung",
+     "jung",
+     "융"
+    ],
+    [
+     "hat",
+     "haben",
+     "하벤"
+    ],
+    [
+     "Angst",
+     "Angst",
+     "앙스트"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "es": "Ein Mädchen also. Ich trage sie ganz vorsichtig.",
+   "rd": "아인 메트헨 알조. 이히 트라게 지 간츠 포어지히티히.",
+   "ko": "암컷이구나. 내가 아주 조심해서 들게.",
+   "note": "",
+   "tags": [],
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "Mädchen",
+     "Mädchen",
+     "메트헨"
+    ],
+    [
+     "also",
+     "also",
+     "알조"
+    ],
+    [
+     "trage",
+     "tragen",
+     "트라겐"
+    ],
+    [
+     "ganz",
+     "ganz",
+     "간츠"
+    ],
+    [
+     "vorsichtig",
+     "vorsichtig",
+     "포어지히티히"
+    ]
+   ]
+  }
+ ]
+}

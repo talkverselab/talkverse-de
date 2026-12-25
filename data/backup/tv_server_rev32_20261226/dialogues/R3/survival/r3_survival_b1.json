@@ -1,0 +1,383 @@
+{
+ "id": "r3_survival_b1",
+ "region": "R3",
+ "free": true,
+ "island": "survival",
+ "kind": "survival",
+ "title": "둘이 먹을 열두 개",
+ "emoji": "🥨",
+ "scene": "Jonas 와 빵집에서 브레첼 두 개를 주문하려다 「zwölf」라고 말해 버린다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Frau Fischer",
+  "C": "Jonas"
+ },
+ "register": "mixed",
+ "twist": 6,
+ "twist_type": "slip",
+ "flags": [],
+ "purpose": [
+  "ordering"
+ ],
+ "domain": [
+  "survival"
+ ],
+ "expressions": [
+  "Guten Tag",
+  "Zusammen oder getrennt?",
+  "Bar oder mit Karte?"
+ ],
+ "level": "3 그래머2",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "es": "Guten Tag! Was darf ich Ihnen bringen?",
+   "rd": "구텐 탁! 바스 다어프 이히 이넨 브링엔?",
+   "ko": "안녕하세요! 무엇을 드릴까요?",
+   "note": "가게 인사로 시작",
+   "tags": [],
+   "emotion": "polite",
+   "lemmas": [
+    [
+     "Guten",
+     "gut",
+     "구트"
+    ],
+    [
+     "Tag",
+     "Tag",
+     "탁"
+    ],
+    [
+     "bringen",
+     "bringen",
+     "브링엔"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "es": "Hallo, wir möchten gerne Brezeln.",
+   "rd": "할로, 비어 뫼히텐 게어네 브레첼느.",
+   "ko": "안녕하세요, 저희 프레첼 주문하고 싶어요.",
+   "note": "주문 시작",
+   "tags": [],
+   "emotion": "polite",
+   "lemmas": [
+    [
+     "gerne",
+     "gern",
+     "게언"
+    ],
+    [
+     "Brezeln",
+     "Brezel",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "C",
+   "es": "Zwei. Die großen.",
+   "rd": "츠바이. 디 그로센.",
+   "ko": "두 개. 큰 걸로.",
+   "note": "짧게 말함",
+   "tags": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "großen",
+     "groß",
+     "그로스"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "es": "Ja, genau. Zwei Brezeln bitte.",
+   "rd": "야, 게나우. 츠바이 브레첼느 비테.",
+   "ko": "네, 맞아요. 프레첼 두 개 주세요.",
+   "note": "정중히 확인",
+   "tags": [],
+   "emotion": "polite",
+   "lemmas": [
+    [
+     "genau",
+     "genau",
+     "게나우"
+    ],
+    [
+     "Brezeln",
+     "Brezel",
+     ""
+    ],
+    [
+     "bitte",
+     "bitte",
+     "비테"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "es": "Gerne. Zusammen oder getrennt?",
+   "rd": "게어네. 추자멘 오더 게트렌트?",
+   "ko": "네. 같이 계산할까요, 따로요?",
+   "note": "",
+   "tags": [],
+   "emotion": "polite",
+   "lemmas": [
+    [
+     "Gerne",
+     "gern",
+     "게언"
+    ],
+    [
+     "Zusammen",
+     "zusammen",
+     "추자멘"
+    ],
+    [
+     "getrennt",
+     "trennen",
+     "트렌넨"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "es": "Zwölf! Äh, ich meine zwei.",
+   "rd": "츠뵐프! 에, 이히 마이네 츠바이.",
+   "ko": "열두 개! 아, 두 개요.",
+   "note": "숫자 착각",
+   "tags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "Äh",
+     "äh",
+     ""
+    ],
+    [
+     "meine",
+     "meinen",
+     "마이넨"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "es": "Zwölf? Das sind aber viele Brezeln!",
+   "rd": "츠뵐프? 다스 진트 아버 피레 브레첼느!",
+   "ko": "열두 개요? 프레첼이 엄청 많네요!",
+   "note": "밝게 반응",
+   "tags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "aber",
+     "aber",
+     "아버"
+    ],
+    [
+     "Brezeln",
+     "Brezel",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "es": "Nein, zwei. Tut mir leid, ich habe mich versprochen.",
+   "rd": "나인, 츠바이. 투트 미어 라이트, 이히 하베 미히 페어스프로헨.",
+   "ko": "아니요, 두 개요. 죄송해요, 말실수했어요.",
+   "note": "정정",
+   "tags": [],
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "Tut",
+     "tut",
+     ""
+    ],
+    [
+     "leid",
+     "Leid",
+     "라이트"
+    ],
+    [
+     "versprochen",
+     "versprechen",
+     "페어슈프레헨"
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "C",
+   "es": "Zwölf für mich. Klingt gut.",
+   "rd": "츠뵐프 퓌어 미히. 클링트 구트.",
+   "ko": "나 혼자 열두 개. 괜찮아.",
+   "note": "장난치며",
+   "tags": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "Klingt",
+     "klingen",
+     "클링엔"
+    ],
+    [
+     "gut",
+     "gut",
+     "구트"
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "es": "Du isst doch nicht zwölf auf einmal!",
+   "rd": "두 이스트 도흐 니히트 츠뵐프 아우프 아인말!",
+   "ko": "너 한 번에 열두 개 먹지도 않아!",
+   "note": "지적",
+   "tags": [],
+   "emotion": "tsukkomi",
+   "lemmas": [
+    [
+     "isst",
+     "issen",
+     ""
+    ],
+    [
+     "doch",
+     "doch",
+     "도흐"
+    ],
+    [
+     "einmal",
+     "einmal",
+     "아인말"
+    ]
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "C",
+   "es": "Heute vielleicht.",
+   "rd": "호이테 필라이히트.",
+   "ko": "오늘은 그럴지도.",
+   "note": "짧게 웃으며",
+   "tags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "Heute",
+     "heute",
+     "호이테"
+    ],
+    [
+     "vielleicht",
+     "vielleicht",
+     "필라이히트"
+    ]
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "es": "Also zwei. Bar oder mit Karte?",
+   "rd": "알조 츠바이. 바어 오더 미트 카어테?",
+   "ko": "그럼 두 개요. 현금인가요, 카드인가요?",
+   "note": "결제 질문",
+   "tags": [],
+   "emotion": "polite",
+   "lemmas": [
+    [
+     "Also",
+     "also",
+     "알조"
+    ],
+    [
+     "Bar",
+     "Bar",
+     "바어"
+    ],
+    [
+     "Karte",
+     "Karte",
+     "카어테"
+    ]
+   ]
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "es": "Jonas zahlt das, oder?",
+   "rd": "요나스 찰트 다스, 오더?",
+   "ko": "요나스가 낼 거지, 응?",
+   "note": "놀리며",
+   "tags": [],
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "zahlt",
+     "zahlen",
+     "찰렌"
+    ]
+   ]
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "es": "Zusammen oder getrennt?",
+   "rd": "추자멘 오더 게트렌트?",
+   "ko": "같이 계산할까요, 따로요?",
+   "note": "다시 확인",
+   "tags": [],
+   "emotion": "polite",
+   "lemmas": [
+    [
+     "Zusammen",
+     "zusammen",
+     "추자멘"
+    ],
+    [
+     "getrennt",
+     "trennen",
+     "트렌넨"
+    ]
+   ]
+  },
+  {
+   "num": 15,
+   "speaker": "C",
+   "es": "Zusammen. Danke.",
+   "rd": "추자멘. 당케.",
+   "ko": "같이요. 고마워요.",
+   "note": "",
+   "tags": [],
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "Zusammen",
+     "zusammen",
+     "추자멘"
+    ],
+    [
+     "Danke",
+     "danke",
+     "당케"
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,268 @@
+{
+ "id": "l1_n22",
+ "region": "R1",
+ "island": "life",
+ "kind": "chat",
+ "title": "손님의 정체",
+ "emoji": "🚪",
+ "scene": "Felix 가 오늘 집에 누가 와도 되냐고 묻는데, 알고 보니 손님은 Felix 의 어머니다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Felix"
+ },
+ "genders": {
+  "B": "male"
+ },
+ "register": "casual",
+ "twist": 5,
+ "twist_type": "reveal",
+ "flags": [],
+ "purpose": [
+  "life",
+  "chat"
+ ],
+ "domain": [
+  "life"
+ ],
+ "expressions": [
+  "auf dem Weg",
+  "von weit her",
+  "Das wusste ich nicht",
+  "Keine Panik"
+ ],
+ "expression_notes": [
+  {
+   "de": "auf dem Weg",
+   "easy": "schon losgefahren und bald da",
+   "ko": "오는 중"
+  },
+  {
+   "de": "von weit her",
+   "easy": "aus einem Ort, der nicht nah ist",
+   "ko": "멀리서"
+  },
+  {
+   "de": "Das wusste ich nicht",
+   "easy": "Das ist neu für mich",
+   "ko": "그건 몰랐어"
+  },
+  {
+   "de": "Keine Panik",
+   "easy": "Bleib ganz ruhig",
+   "ko": "당황하지 마"
+  }
+ ],
+ "dictation": [
+  3,
+  6
+ ],
+ "level": "1 관사·격·활용 골격",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "es": "Darf heute jemand zu uns kommen?",
+   "rd": "다어프 호이테 예만트 추 운스 코멘?",
+   "ko": "오늘 우리 집에 누가 와도 돼?",
+   "note": "",
+   "tags": [],
+   "emotion": "polite",
+   "lemmas": [
+    [
+     "heute",
+     "heute",
+     "호이테"
+    ],
+    [
+     "kommen",
+     "kommen",
+     "코멘"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "es": "Klar. Wer denn?",
+   "rd": "클라어. 베어 덴?",
+   "ko": "그럼. 누군데?",
+   "note": "",
+   "tags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "Klar",
+     "klar",
+     "클라어"
+    ],
+    [
+     "denn",
+     "denn",
+     "덴"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "es": "Sie ist schon auf dem Weg. Mit dem Auto.",
+   "rd": "지 이스트 숀 아우프 뎀 베크. 미트 뎀 아우토.",
+   "ko": "벌써 오고 있어. 차 타고.",
+   "note": "auf dem Weg = 오는 중",
+   "tags": [],
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "schon",
+     "schon",
+     "숀"
+    ],
+    [
+     "Weg",
+     "weg",
+     "베크"
+    ],
+    [
+     "Auto",
+     "Auto",
+     "아우토"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "es": "Sie? Kommt sie von weit her?",
+   "rd": "지? 콤트 지 폰 바이트 헤어?",
+   "ko": "여자야? 멀리서 와?",
+   "note": "von weit her = 멀리서",
+   "tags": [],
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "Kommt",
+     "kommen",
+     "코멘"
+    ],
+    [
+     "weit",
+     "weit",
+     "바이트"
+    ],
+    [
+     "her",
+     "her",
+     "헤어"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "es": "Aus Hamburg. Es ist meine Mutter.",
+   "rd": "아우스 함부어크. 에스 이스트 마이네 무터.",
+   "ko": "함부르크에서. 우리 엄마야.",
+   "note": "",
+   "tags": [],
+   "emotion": "shy",
+   "lemmas": [
+    [
+     "Mutter",
+     "Mutter",
+     "무터"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "es": "Mist! Das wusste ich nicht. Die Küche ist ein Chaos!",
+   "rd": "미스트! 다스 부스테 이히 니히트. 디 퀴헤 이스트 아인 카오스!",
+   "ko": "큰일이다! 그건 몰랐어. 부엌이 엉망이야!",
+   "note": "Das wusste ich nicht = 그건 몰랐어",
+   "tags": [],
+   "emotion": "shout",
+   "lemmas": [
+    [
+     "wusste",
+     "wussten",
+     "부스텐"
+    ],
+    [
+     "Küche",
+     "Küche",
+     "퀴헤"
+    ],
+    [
+     "Chaos",
+     "Chaos",
+     "카오스"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "es": "Keine Panik. Sie hat immer Kuchen in der Hand.",
+   "rd": "카이네 파닉. 지 하트 이머 쿠헨 인 데어 한트.",
+   "ko": "당황하지 마. 엄마는 늘 케이크를 들고 오셔.",
+   "note": "Keine Panik = 당황하지 마",
+   "tags": [],
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "Panik",
+     "Panik",
+     "파닉"
+    ],
+    [
+     "immer",
+     "immer",
+     "이머"
+    ],
+    [
+     "Kuchen",
+     "Kuchen",
+     "쿠헨"
+    ],
+    [
+     "Hand",
+     "Hand",
+     "한트"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "es": "Gut. Ich trenne schnell noch den Müll!",
+   "rd": "구트. 이히 트레네 슈넬 노흐 덴 뮐!",
+   "ko": "좋아. 얼른 분리수거부터 할게!",
+   "note": "",
+   "tags": [],
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "Gut",
+     "gut",
+     "구트"
+    ],
+    [
+     "trenne",
+     "trennen",
+     "트렌넨"
+    ],
+    [
+     "schnell",
+     "schnell",
+     "슈넬"
+    ],
+    [
+     "Müll",
+     "Müll",
+     "뮐"
+    ]
+   ]
+  }
+ ]
+}

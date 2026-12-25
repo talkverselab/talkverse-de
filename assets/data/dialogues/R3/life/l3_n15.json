@@ -75,8 +75,8 @@
    "lemmas": [
     [
      "setz",
-     "Setz",
-     "제츠"
+     "setzen",
+     "제첸"
     ],
     [
      "Tee",
@@ -154,8 +154,8 @@
     ],
     [
      "Bad",
-     "baden",
-     "바덴"
+     "Bad",
+     ""
     ],
     [
      "Tag",
@@ -228,8 +228,8 @@
     ],
     [
      "stellt",
-     "stellen",
-     "슈텔렌"
+     "hinstellen",
+     ""
     ],
     [
      "Schuhe",
@@ -240,11 +240,6 @@
      "ordentlich",
      "ordentlich",
      "오어덴틀리히"
-    ],
-    [
-     "hin",
-     "hin",
-     "힌"
     ],
     [
      "dauert",
@@ -413,8 +408,8 @@
    "lemmas": [
     [
      "Siehst",
-     "siehst",
-     "지스트"
+     "sehen",
+     "제엔"
     ],
     [
      "Plan",

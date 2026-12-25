@@ -29,6 +29,7 @@ class WordService {
   static final WordService instance = WordService._();
 
   final Map<String, WordEntry> _byKey = {}; // 소문자 기본형 → 항목
+  final Map<String, WordEntry> _exact = {}; // 글자 그대로 → 항목(Laden 가게 · laden 싣다)
   final Set<String> _caseTwins = {}; // 대소문자만 다른 낱말이 둘 다 있는 것(소문자로)
   final List<WordEntry> _ranked = []; // 절벽 단어(학습범위 안, 순위순) — 대소문자만 다른 낱말(Essen·essen)도 둘 다
   Future<void>? _loading;
@@ -48,6 +49,7 @@ class WordService {
         if (w.isEmpty) continue;
         if (r.length > 8 && '${r[8]}'.trim().isNotEmpty) continue; // 가르치지 않는 낱말
         final e = WordEntry(word: w, reading: '${r[2]}', ko: '${r[3]}', en: '${r[4]}', pos: '${r[5]}', level: '${r[6]}', rank: int.tryParse('${r[0]}') ?? 0);
+        _exact.putIfAbsent(w, () => e);
         if (_byKey.putIfAbsent(w.toLowerCase(), () => e).word != w) _caseTwins.add(w.toLowerCase());
         if (e.rank > 0 && e.level != kOutOfRange) _ranked.add(e);
       }
@@ -61,20 +63,22 @@ class WordService {
             final m = w as Map;
             final tx = '${m['tx'] ?? ''}'.trim();
             if (tx.isEmpty) continue;
-            _byKey.putIfAbsent(tx.toLowerCase(), () => WordEntry(word: tx, reading: '${m['rd'] ?? ''}', ko: '${m['ko'] ?? ''}'));
+            final e = WordEntry(word: tx, reading: '${m['rd'] ?? ''}', ko: '${m['ko'] ?? ''}');
+            _exact.putIfAbsent(tx, () => e);
+            _byKey.putIfAbsent(tx.toLowerCase(), () => e);
           }
         }
       }
     } catch (_) {}
   }
 
-  /// 기본형(대소문자 무관)으로 단어장 항목 찾기 — 문장 레마 칩용. 반환: 기본형 → 항목.
+  /// 기본형(글자 그대로 먼저, 없으면 대소문자 무관)으로 단어장 항목 찾기 — 문장 레마 칩용. 반환: 기본형 → 항목.
   Future<Map<String, WordEntry>> byLemmas(Iterable<String> bases) async {
     await ensureLoaded();
     final out = <String, WordEntry>{};
     for (final b in bases) {
       if (b.isEmpty) continue;
-      final e = _byKey[b.toLowerCase()];
+      final e = lookup(b);
       if (e != null) out[b] = e;
     }
     return out;
@@ -83,7 +87,7 @@ class WordService {
   /// 대소문자만 다른 두 낱말이 다 있는 말인가(Weg 길 · weg 떠나서).
   bool differsByCase(String word) => _caseTwins.contains(word.toLowerCase());
 
-  WordEntry? lookup(String word) => _byKey[word.toLowerCase()];
+  WordEntry? lookup(String word) => _exact[word] ?? _byKey[word.toLowerCase()];
 
   /// 모든 항목(절벽 단어 + 여행 단어) — 단어 복습 퀴즈용. 불러온 뒤에 쓴다.
   List<WordEntry> get all => _byKey.values.toList();

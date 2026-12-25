@@ -1,0 +1,316 @@
+{
+ "id": "l1_n20",
+ "region": "R1",
+ "free": true,
+ "island": "love",
+ "kind": "chat",
+ "title": "문 앞의 차",
+ "emoji": "🍵",
+ "scene": "아파서 누워 있는데 Mia 가 안부를 묻더니 당장 문 앞에 나가 보라고 한다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Mia"
+ },
+ "genders": {
+  "B": "female"
+ },
+ "register": "casual",
+ "twist": 6,
+ "twist_type": "emotion",
+ "flags": [
+  "romance"
+ ],
+ "purpose": [
+  "love",
+  "chat"
+ ],
+ "domain": [
+  "love"
+ ],
+ "expressions": [
+  "wie geht's dir?",
+  "Immer noch krank?",
+  "Schau einfach nach",
+  "Nächstes Mal"
+ ],
+ "expression_notes": [
+  {
+   "de": "wie geht's dir?",
+   "easy": "Fühlst du dich gut oder schlecht?",
+   "ko": "좀 어때?"
+  },
+  {
+   "de": "Immer noch krank?",
+   "easy": "Bist du noch nicht gesund?",
+   "ko": "아직도 아파?"
+  },
+  {
+   "de": "Schau einfach nach",
+   "easy": "Geh hin und sieh es dir an",
+   "ko": "그냥 가서 봐"
+  },
+  {
+   "de": "Nächstes Mal",
+   "easy": "Wenn es wieder so ist",
+   "ko": "다음엔"
+  }
+ ],
+ "dictation": [
+  1,
+  8
+ ],
+ "level": "1 관사·격·활용 골격",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "es": "Na, wie geht's dir? Immer noch krank?",
+   "rd": "나, 비 게트스 디어? 이머 노흐 크랑크?",
+   "ko": "좀 어때? 아직도 아파?",
+   "note": "wie geht's dir? = 좀 어때? · Immer noch krank? = 아직도 아파?",
+   "tags": [],
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "geht's",
+     "gehen",
+     "게엔"
+    ],
+    [
+     "Immer",
+     "immer",
+     "이머"
+    ],
+    [
+     "noch",
+     "noch",
+     "노흐"
+    ],
+    [
+     "krank",
+     "krank",
+     "크랑크"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "es": "Ja. Ich liege im Bett. Niemand ist da.",
+   "rd": "야. 이히 리게 임 베트. 니만트 이스트 다.",
+   "ko": "응. 침대에 누워 있어. 아무도 없어.",
+   "note": "",
+   "tags": [],
+   "emotion": "sad",
+   "lemmas": [
+    [
+     "liege",
+     "liegen",
+     "리겐"
+    ],
+    [
+     "Bett",
+     "Bett",
+     "베트"
+    ],
+    [
+     "da",
+     "da",
+     "다"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "es": "Dann geh mal sofort zur Tür.",
+   "rd": "단 게 말 조포어트 추어 튀어.",
+   "ko": "그럼 지금 바로 문 앞에 가 봐.",
+   "note": "",
+   "tags": [],
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "Dann",
+     "dann",
+     "단"
+    ],
+    [
+     "mal",
+     "mal",
+     "말"
+    ],
+    [
+     "sofort",
+     "sofort",
+     "조포어트"
+    ],
+    [
+     "Tür",
+     "Tür",
+     "튀어"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "es": "Wieso? Hat es geklingelt? Ich hab nichts gehört.",
+   "rd": "비조? 하트 에스 게클링엘트? 이히 합 니히츠 게회어트.",
+   "ko": "왜? 초인종 울렸어? 아무 소리도 못 들었는데.",
+   "note": "",
+   "tags": [],
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "Wieso",
+     "wieso",
+     "비조"
+    ],
+    [
+     "geklingelt",
+     "klingeln",
+     "클링엘른"
+    ],
+    [
+     "gehört",
+     "gehören",
+     "게회렌"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "es": "Ich war nicht laut. Schau einfach nach!",
+   "rd": "이히 바어 니히트 라우트. 샤우 아인파흐 나흐!",
+   "ko": "내가 조용히 했거든. 그냥 가서 봐!",
+   "note": "Schau einfach nach = 그냥 가서 봐",
+   "tags": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "laut",
+     "laut",
+     "라우트"
+    ],
+    [
+     "Schau",
+     "Schau",
+     "샤우"
+    ],
+    [
+     "einfach",
+     "einfach",
+     "아인파흐"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "es": "Da steht Tee! Und ein Zettel mit meinem Namen.",
+   "rd": "다 슈테트 테! 운트 아인 체텔 미트 마이넴 나멘.",
+   "ko": "차가 놓여 있네! 내 이름이 적힌 쪽지도.",
+   "note": "",
+   "tags": [],
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "Da",
+     "da",
+     "다"
+    ],
+    [
+     "steht",
+     "stehen",
+     "슈테엔"
+    ],
+    [
+     "Tee",
+     "Tee",
+     "테"
+    ],
+    [
+     "Zettel",
+     "Zettel",
+     "체텔"
+    ],
+    [
+     "Namen",
+     "Name",
+     "나메"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "es": "Trink ihn warm und bleib ruhig im Bett.",
+   "rd": "트린크 인 바엄 운트 블라이프 루이히 임 베트.",
+   "ko": "따뜻할 때 마시고 그냥 침대에 있어.",
+   "note": "",
+   "tags": [],
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "Trink",
+     "trinken",
+     "트링켄"
+    ],
+    [
+     "warm",
+     "warm",
+     "바엄"
+    ],
+    [
+     "ruhig",
+     "ruhig",
+     "루이히"
+    ],
+    [
+     "Bett",
+     "Bett",
+     "베트"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "es": "Danke, Mia. Nächstes Mal koche ich für dich.",
+   "rd": "당케, 미아. 네히스테스 말 코헤 이히 퓌어 디히.",
+   "ko": "고마워, 미아. 다음엔 내가 요리해 줄게.",
+   "note": "Nächstes Mal = 다음엔",
+   "tags": [],
+   "emotion": "shy",
+   "lemmas": [
+    [
+     "Danke",
+     "danke",
+     "당케"
+    ],
+    [
+     "Mia",
+     "en",
+     "엔"
+    ],
+    [
+     "Nächstes",
+     "nächst",
+     "네히스트"
+    ],
+    [
+     "Mal",
+     "mal",
+     "말"
+    ],
+    [
+     "koche",
+     "kochen",
+     "코헨"
+    ]
+   ]
+  }
+ ]
+}

@@ -123,8 +123,8 @@
     ],
     [
      "Komm",
-     "komm",
-     "콤"
+     "kommen",
+     "코멘"
     ]
    ]
   },
@@ -219,13 +219,13 @@
     ],
     [
      "weißt",
-     "weißen",
-     "바이센"
+     "wissen",
+     "비센"
     ],
     [
      "Kennst",
-     "kennst",
-     "켄스트"
+     "kennen",
+     "케넨"
     ],
     [
      "Ort",
@@ -367,8 +367,8 @@
     ],
     [
      "lerne",
-     "lernen",
-     "레어넨"
+     "kennenlernen",
+     "케넨레어넨"
     ],
     [
      "ganz",
@@ -379,11 +379,6 @@
      "neu",
      "neu",
      "노이"
-    ],
-    [
-     "kennen",
-     "kennen",
-     "케넨"
     ]
    ]
   },

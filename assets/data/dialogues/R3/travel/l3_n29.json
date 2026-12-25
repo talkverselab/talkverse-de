@@ -85,8 +85,8 @@
     ],
     [
      "Fährt",
-     "fährt",
-     ""
+     "fahren",
+     "파렌"
     ],
     [
      "Bus",
@@ -117,18 +117,13 @@
     ],
     [
      "fahr",
-     "fahr",
-     "파어"
-    ],
-    [
-     "hin",
-     "hin",
-     "힌"
+     "hinfahren",
+     ""
     ],
     [
      "Zeigen",
-     "zeig",
-     "차이히"
+     "zeigen",
+     "차이겐"
     ],
     [
      "mal",
@@ -223,8 +218,8 @@
    "lemmas": [
     [
      "Automat",
-     "Auto",
-     "아우토"
+     "Automat",
+     ""
     ],
     [
      "komplett",
@@ -324,8 +319,8 @@
    "lemmas": [
     [
      "Zahlen",
-     "Zahl",
-     "찰"
+     "nachzahlen",
+     ""
     ],
     [
      "einfach",
@@ -344,8 +339,8 @@
     ],
     [
      "passt",
-     "Passt",
-     "파스트"
+     "passen",
+     "파센"
     ]
    ]
   },
@@ -393,8 +388,8 @@
    "lemmas": [
     [
      "Fragen",
-     "Frage",
-     "프라게"
+     "fragen",
+     "프라겐"
     ],
     [
      "kostet",
@@ -561,8 +556,8 @@
     ],
     [
      "verloren",
-     "verloren",
-     ""
+     "verlieren",
+     "페어리렌"
     ],
     [
      "gell",

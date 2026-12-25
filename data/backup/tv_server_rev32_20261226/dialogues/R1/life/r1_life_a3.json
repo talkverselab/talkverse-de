@@ -1,0 +1,200 @@
+{
+ "id": "r1_life_a3",
+ "region": "R1",
+ "island": "life",
+ "kind": "short",
+ "title": "열쇠 어디 있어?",
+ "emoji": "🚪",
+ "scene": "현관 앞. 내가 열쇠가 없다며 Lena 에게 전화한다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Lena"
+ },
+ "register": "casual",
+ "twist": 6,
+ "twist_type": "reveal",
+ "flags": [],
+ "purpose": [
+  "life"
+ ],
+ "domain": [
+  "life"
+ ],
+ "expressions": [
+  "Keine Ahnung!"
+ ],
+ "level": "1 관사·격·활용 골격",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "es": "Keine Ahnung. Kein Schlüssel!",
+   "rd": "카이네 아눙. 카인 슐뤼셀!",
+   "ko": "모르겠어. 열쇠가 없어!",
+   "note": "열쇠가 없다고",
+   "tags": [],
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "Ahnung",
+     "Ahnung",
+     "아눙"
+    ],
+    [
+     "Schlüssel",
+     "Schlüssel",
+     "슐뤼셀"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "es": "Hast du die Tasche gesehen?",
+   "rd": "하스트 두 디 타셰 게젠?",
+   "ko": "가방은 봤어?",
+   "note": "가방은 봤냐고",
+   "tags": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "Tasche",
+     "Tasche",
+     "타셰"
+    ],
+    [
+     "gesehen",
+     "sehen",
+     "제엔"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "es": "Ich habe die Tasche gesucht. Alles.",
+   "rd": "이히 하베 디 타셰 게주흐트. 알레스.",
+   "ko": "가방 다 찾았어.",
+   "note": "가방도 다 찾아봤다고 (현재완료)",
+   "tags": [],
+   "emotion": "annoyed",
+   "lemmas": [
+    [
+     "Tasche",
+     "Tasche",
+     "타셰"
+    ],
+    [
+     "gesucht",
+     "suchen",
+     "주헨"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "es": "Und die Hosentasche?",
+   "rd": "운트 디 호젠타셰?",
+   "ko": "주머니는?",
+   "note": "주머니는? 하고 묻기",
+   "tags": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "Hosentasche",
+     "Hosentasche",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "es": "Auch nicht.",
+   "rd": "아우흐 니히트.",
+   "ko": "거기에도 없어.",
+   "note": "주머니에도 없다고",
+   "tags": [],
+   "emotion": "sad",
+   "lemmas": [
+    [
+     "Auch",
+     "auch",
+     "아우흐"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "es": "Warte mal. Was hast du in der Hand?",
+   "rd": "바어테 말. 바스 하스트 두 인 데어 한트?",
+   "ko": "잠깐. 손에 든 게 뭐야?",
+   "note": "영상 통화 켜고 손에 든 게 뭐냐고",
+   "tags": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "Warte",
+     "warten",
+     "바어텐"
+    ],
+    [
+     "mal",
+     "mal",
+     "말"
+    ],
+    [
+     "Hand",
+     "Hand",
+     "한트"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "es": "Der Schlüssel! Zum Glück!",
+   "rd": "데어 슐뤼셀! 춤 글뤽!",
+   "ko": "열쇠! 다행이다!",
+   "note": "손에 열쇠가 있다는 걸 알고 놀람",
+   "tags": [],
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "Schlüssel",
+     "Schlüssel",
+     "슐뤼셀"
+    ],
+    [
+     "Glück",
+     "Glück",
+     "글뤽"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "es": "Du hast ihn die ganze Zeit!",
+   "rd": "두 하스트 인 디 간체 차이트!",
+   "ko": "계속 갖고 있었잖아!",
+   "note": "열쇠 안 갖고 왔다고 웃음",
+   "tags": [],
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "ganze",
+     "ganz",
+     "간츠"
+    ],
+    [
+     "Zeit",
+     "Zeit",
+     "차이트"
+    ]
+   ]
+  }
+ ]
+}

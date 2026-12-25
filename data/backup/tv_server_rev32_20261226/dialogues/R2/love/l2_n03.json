@@ -1,0 +1,483 @@
+{
+ "id": "l2_n03",
+ "region": "R2",
+ "island": "love",
+ "kind": "chat",
+ "title": "숨겨 둔 그곳",
+ "emoji": "📍",
+ "scene": "Mia 와 첫 데이트 장소를 채팅으로 정한다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Mia"
+ },
+ "genders": {
+  "B": "female"
+ },
+ "register": "casual",
+ "twist": 8,
+ "twist_type": "reveal",
+ "flags": [
+  "romance"
+ ],
+ "purpose": [
+  "love",
+  "chat"
+ ],
+ "domain": [
+  "love"
+ ],
+ "expressions": [
+  "du zuerst",
+  "Das gibt's nicht!",
+  "stell dir vor",
+  "Abgemacht"
+ ],
+ "expression_notes": [
+  {
+   "de": "du zuerst",
+   "easy": "du sollst anfangen",
+   "ko": "너 먼저"
+  },
+  {
+   "de": "Das gibt's nicht!",
+   "easy": "Das kann ich kaum glauben",
+   "ko": "말도 안 돼!"
+  },
+  {
+   "de": "stell dir vor",
+   "easy": "mach dir ein Bild davon im Kopf",
+   "ko": "상상해 봐"
+  },
+  {
+   "de": "Abgemacht",
+   "easy": "Okay, so machen wir das",
+   "ko": "좋아, 그렇게 하자"
+  }
+ ],
+ "dictation": [
+  9,
+  12
+ ],
+ "level": "2 챗 실전",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "es": "Also, wohin gehen wir am Samstag? Du darfst wählen.",
+   "rd": "알조, 보힌 게엔 비어 암 잠스탁? 두 다어프스트 벨렌.",
+   "ko": "자, 토요일에 어디 갈까? 네가 골라.",
+   "note": "",
+   "tags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "Also",
+     "also",
+     "알조"
+    ],
+    [
+     "wohin",
+     "wohin",
+     "보힌"
+    ],
+    [
+     "gehen",
+     "gehen",
+     "게엔"
+    ],
+    [
+     "Samstag",
+     "Samstag",
+     "잠스탁"
+    ],
+    [
+     "darfst",
+     "darfst",
+     ""
+    ],
+    [
+     "wählen",
+     "wählen",
+     "벨렌"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "es": "Hm, ich kenne da einen Ort. Aber der ist ein bisschen komisch.",
+   "rd": "흠, 이히 케네 다 아이넨 오어트. 아버 데어 이스트 아인 비스헨 코미슈.",
+   "ko": "음, 아는 데가 있긴 한데. 좀 이상한 곳이야.",
+   "note": "",
+   "tags": [],
+   "emotion": "shy",
+   "lemmas": [
+    [
+     "kenne",
+     "kennen",
+     "케넨"
+    ],
+    [
+     "da",
+     "da",
+     "다"
+    ],
+    [
+     "Ort",
+     "Ort",
+     "오어트"
+    ],
+    [
+     "bisschen",
+     "bissch",
+     "비스히"
+    ],
+    [
+     "komisch",
+     "komisch",
+     "코미슈"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "es": "Komisch ist gut. Ich hab auch eine Idee, aber sag du zuerst.",
+   "rd": "코미슈 이스트 구트. 이히 합 아우흐 아이네 이데, 아버 자크 두 추에어스트.",
+   "ko": "이상한 거 좋아. 나도 생각한 데가 있는데 너 먼저 말해.",
+   "note": "du zuerst = 너 먼저",
+   "tags": [],
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "Komisch",
+     "komisch",
+     "코미슈"
+    ],
+    [
+     "gut",
+     "gut",
+     "구트"
+    ],
+    [
+     "auch",
+     "auch",
+     "아우흐"
+    ],
+    [
+     "Idee",
+     "Idee",
+     "이데"
+    ],
+    [
+     "zuerst",
+     "zuerst",
+     "추에어스트"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "es": "Nein, du zuerst! Schick mir einfach ein Foto.",
+   "rd": "나인, 두 추에어스트! 시크 미어 아인파흐 아인 포토.",
+   "ko": "아니, 너 먼저! 그냥 사진 하나 보내 줘.",
+   "note": "du zuerst = 너 먼저",
+   "tags": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "zuerst",
+     "zuerst",
+     "추에어스트"
+    ],
+    [
+     "Schick",
+     "schick",
+     "시크"
+    ],
+    [
+     "einfach",
+     "einfach",
+     "아인파흐"
+    ],
+    [
+     "Foto",
+     "Foto",
+     "포토"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "es": "Kein Foto. Nur ein Wort: Dort kann man laut singen.",
+   "rd": "카인 포토. 누어 아인 보어트: 도어트 칸 만 라우트 징엔.",
+   "ko": "사진은 안 돼. 한마디만 할게. 거기선 크게 노래할 수 있어.",
+   "note": "",
+   "tags": [],
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "Foto",
+     "Foto",
+     "포토"
+    ],
+    [
+     "Nur",
+     "nur",
+     "누어"
+    ],
+    [
+     "Wort",
+     "Wort",
+     "보어트"
+    ],
+    [
+     "Dort",
+     "dort",
+     "도어트"
+    ],
+    [
+     "laut",
+     "laut",
+     "라우트"
+    ],
+    [
+     "singen",
+     "singen",
+     "징엔"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "es": "Moment. Ist das neben der alten Schule am Fluss?",
+   "rd": "모멘트. 이스트 다스 네벤 데어 알텐 슐레 암 플루스?",
+   "ko": "잠깐. 강가 옛날 학교 옆에 있는 데야?",
+   "note": "",
+   "tags": [],
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "Moment",
+     "Moment",
+     "모멘트"
+    ],
+    [
+     "alten",
+     "alt",
+     "알트"
+    ],
+    [
+     "Schule",
+     "Schule",
+     "슐레"
+    ],
+    [
+     "Fluss",
+     "Fluss",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "es": "Was? Ja! Die kleine Bar in dem alten Wagen. Woher weißt du das?",
+   "rd": "바스? 야! 디 클라이네 바어 인 뎀 알텐 바겐. 보헤어 바이스트 두 다스?",
+   "ko": "뭐? 맞아! 낡은 차 안에 있는 작은 바. 어떻게 알아?",
+   "note": "",
+   "tags": [],
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "kleine",
+     "klein",
+     "클라인"
+    ],
+    [
+     "Bar",
+     "Bar",
+     "바어"
+    ],
+    [
+     "alten",
+     "alt",
+     "알트"
+    ],
+    [
+     "Wagen",
+     "Wagen",
+     "바겐"
+    ],
+    [
+     "Woher",
+     "woher",
+     "보헤어"
+    ],
+    [
+     "weißt",
+     "weißen",
+     "바이센"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "es": "Das war mein Ort! Ich wollte ihn dir zeigen.",
+   "rd": "다스 바어 마인 오어트! 이히 볼테 인 디어 차이겐.",
+   "ko": "거기가 내가 말한 데야! 너한테 보여 주려고 했는데.",
+   "note": "",
+   "tags": [],
+   "emotion": "excited",
+   "lemmas": [
+    [
+     "Ort",
+     "Ort",
+     "오어트"
+    ],
+    [
+     "zeigen",
+     "zeigen",
+     "차이겐"
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "es": "Das gibt's nicht! Ich dachte, den kennt keiner.",
+   "rd": "다스 기프트스 니히트! 이히 다흐테, 덴 켄트 카이너.",
+   "ko": "말도 안 돼! 아무도 모르는 줄 알았는데.",
+   "note": "Das gibt's nicht! = 말도 안 돼!",
+   "tags": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "gibt's",
+     "gib",
+     "기프"
+    ],
+    [
+     "dachte",
+     "denken",
+     "뎅켄"
+    ],
+    [
+     "kennt",
+     "kennen",
+     "케넨"
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "es": "Ich lerne dort manchmal Deutsch. Die Lieder helfen total.",
+   "rd": "이히 레어네 도어트 만히말 도이치. 디 리더 헬펜 토탈.",
+   "ko": "나 거기서 가끔 독일어 공부해. 노래가 완전 도움 돼.",
+   "note": "",
+   "tags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "lerne",
+     "lernen",
+     "레어넨"
+    ],
+    [
+     "dort",
+     "dort",
+     "도어트"
+    ],
+    [
+     "manchmal",
+     "manchmal",
+     "만히말"
+    ],
+    [
+     "Deutsch",
+     "deutsch",
+     "도이치"
+    ],
+    [
+     "Lieder",
+     "Lied",
+     "리트"
+    ],
+    [
+     "helfen",
+     "helfen",
+     "헬펜"
+    ],
+    [
+     "total",
+     "total",
+     "토탈"
+    ]
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "es": "Dann stell dir vor: wir zwei, ein Lied, Samstag um acht.",
+   "rd": "단 슈텔 디어 포어: 비어 츠바이, 아인 리트, 잠스탁 움 아흐트.",
+   "ko": "그럼 상상해 봐. 우리 둘, 노래 한 곡, 토요일 여덟 시.",
+   "note": "stell dir vor = 상상해 봐",
+   "tags": [],
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "Dann",
+     "dann",
+     "단"
+    ],
+    [
+     "stell",
+     "stell",
+     "슈텔"
+    ],
+    [
+     "Lied",
+     "Lied",
+     "리트"
+    ],
+    [
+     "Samstag",
+     "Samstag",
+     "잠스탁"
+    ]
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "es": "Abgemacht. Aber du singst zuerst!",
+   "rd": "아프게마흐트. 아버 두 징스트 추에어스트!",
+   "ko": "좋아, 그렇게 하자. 근데 네가 먼저 불러!",
+   "note": "Abgemacht = 좋아, 그렇게 하자",
+   "tags": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "Abgemacht",
+     "Abgemacht",
+     ""
+    ],
+    [
+     "singst",
+     "singen",
+     "징엔"
+    ],
+    [
+     "zuerst",
+     "zuerst",
+     "추에어스트"
+    ]
+   ]
+  }
+ ]
+}

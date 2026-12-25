@@ -1,0 +1,423 @@
+{
+ "id": "l2_n25",
+ "region": "R2",
+ "island": "love",
+ "kind": "long",
+ "title": "연습이 아니었어",
+ "emoji": "💘",
+ "scene": "쉬는 시간의 Mia 에게 좋아한다는 말을 독일어로 연습하게 도와 달라고 한다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Mia"
+ },
+ "genders": {
+  "B": "female"
+ },
+ "register": "casual",
+ "twist": 8,
+ "twist_type": "reveal",
+ "flags": [
+  "romance"
+ ],
+ "purpose": [
+  "love"
+ ],
+ "domain": [
+  "love"
+ ],
+ "expressions": [
+  "Leg los!",
+  "War das richtig?",
+  "Ich mag dich sehr",
+  "ganz in der Nähe"
+ ],
+ "expression_notes": [
+  {
+   "de": "Leg los!",
+   "easy": "Fang jetzt an!",
+   "ko": "시작해 봐!"
+  },
+  {
+   "de": "War das richtig?",
+   "easy": "Habe ich das ohne Fehler gesagt?",
+   "ko": "맞게 했어?"
+  },
+  {
+   "de": "Ich mag dich sehr",
+   "easy": "Du bist mir sehr wichtig",
+   "ko": "나 너 많이 좋아해"
+  },
+  {
+   "de": "ganz in der Nähe",
+   "easy": "nicht weit weg von hier",
+   "ko": "아주 가까이에"
+  }
+ ],
+ "dictation": [
+  3,
+  5
+ ],
+ "level": "2 챗 실전",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "es": "Mia, hilfst du mir kurz? Ich übe einen schwierigen Satz.",
+   "rd": "미아, 힐프스트 두 미어 쿠어츠? 이히 위베 아이넨 슈비리겐 자츠.",
+   "ko": "미아, 잠깐 도와줄래? 어려운 문장 하나 연습 중이야.",
+   "note": "",
+   "tags": [],
+   "emotion": "shy",
+   "lemmas": [
+    [
+     "Mia",
+     "en",
+     "엔"
+    ],
+    [
+     "kurz",
+     "kurz",
+     "쿠어츠"
+    ],
+    [
+     "schwierigen",
+     "schwierig",
+     "슈비리히"
+    ],
+    [
+     "Satz",
+     "Satz",
+     "자츠"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "es": "Klar, ich hab sowieso gerade Pause. Leg los!",
+   "rd": "클라어, 이히 합 조비조 게라데 파우제. 레크 로스!",
+   "ko": "그럼, 어차피 지금 쉬는 시간이야. 해 봐!",
+   "note": "Leg los! = 시작해 봐!",
+   "tags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "Klar",
+     "klar",
+     "클라어"
+    ],
+    [
+     "sowieso",
+     "sowieso",
+     "조비조"
+    ],
+    [
+     "gerade",
+     "gerade",
+     "게라데"
+    ],
+    [
+     "Pause",
+     "Pause",
+     "파우제"
+    ],
+    [
+     "Leg",
+     "leg",
+     "레크"
+    ],
+    [
+     "los",
+     "los",
+     "로스"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "es": "Okay. Ich mag dich sehr. War das richtig?",
+   "rd": "오케이. 이히 마크 디히 제어. 바어 다스 리히티히?",
+   "ko": "좋아. 나 너 많이 좋아해. 맞게 했어?",
+   "note": "War das richtig? = 맞게 했어? · Ich mag dich sehr = 나 너 많이 좋아해",
+   "tags": [],
+   "emotion": "stiff",
+   "lemmas": [
+    [
+     "Okay",
+     "Okay",
+     "오케이"
+    ],
+    [
+     "sehr",
+     "sehr",
+     "제어"
+    ],
+    [
+     "richtig",
+     "richtig",
+     "리히티히"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "es": "Fast. Der erste Teil war zu leise. Gleich noch einmal!",
+   "rd": "파스트. 데어 에어스테 타일 바어 추 라이제. 글라이히 노흐 아인말!",
+   "ko": "거의. 앞부분이 너무 작았어. 바로 한 번 더!",
+   "note": "",
+   "tags": [],
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "Fast",
+     "fast",
+     "파스트"
+    ],
+    [
+     "erste",
+     "erste",
+     "에어스테"
+    ],
+    [
+     "Teil",
+     "Teil",
+     "타일"
+    ],
+    [
+     "leise",
+     "leise",
+     "라이제"
+    ],
+    [
+     "Gleich",
+     "gleich",
+     "글라이히"
+    ],
+    [
+     "noch",
+     "noch",
+     "노흐"
+    ],
+    [
+     "einmal",
+     "einmal",
+     "아인말"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "es": "Ich mag dich sehr. Ich denke überall an dich.",
+   "rd": "이히 마크 디히 제어. 이히 덴케 위버알 안 디히.",
+   "ko": "나 너 많이 좋아해. 어딜 가나 네 생각이 나.",
+   "note": "Ich mag dich sehr = 나 너 많이 좋아해",
+   "tags": [],
+   "emotion": "shy",
+   "lemmas": [
+    [
+     "sehr",
+     "sehr",
+     "제어"
+    ],
+    [
+     "denke",
+     "denken",
+     "뎅켄"
+    ],
+    [
+     "überall",
+     "überall",
+     "위버알"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "es": "Sehr gut! Wem willst du das denn sagen?",
+   "rd": "제어 구트! 벰 빌스트 두 다스 덴 자겐?",
+   "ko": "아주 좋아! 근데 그거 누구한테 말하려고?",
+   "note": "",
+   "tags": [],
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "Sehr",
+     "sehr",
+     "제어"
+    ],
+    [
+     "gut",
+     "gut",
+     "구트"
+    ],
+    [
+     "willst",
+     "willst",
+     "빌스트"
+    ],
+    [
+     "denn",
+     "denn",
+     "덴"
+    ],
+    [
+     "sagen",
+     "sagen",
+     "자겐"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "es": "Jemandem mit Pause. Irgendwo ganz in der Nähe.",
+   "rd": "예만뎀 미트 파우제. 이어겐트보 간츠 인 데어 네에.",
+   "ko": "지금 쉬는 시간인 어떤 사람한테. 아주 가까운 데 있어.",
+   "note": "ganz in der Nähe = 아주 가까이에",
+   "tags": [],
+   "emotion": "shy",
+   "lemmas": [
+    [
+     "Irgendwo",
+     "irgendwo",
+     "이어겐트보"
+    ],
+    [
+     "ganz",
+     "ganz",
+     "간츠"
+    ],
+    [
+     "Nähe",
+     "Nähe",
+     "네에"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "es": "Moment. Du bist ganz weiß im Gesicht. Das war keine Übung?",
+   "rd": "모멘트. 두 비스트 간츠 바이스 임 게지히트. 다스 바어 카이네 위붕?",
+   "ko": "잠깐. 너 얼굴이 하얗게 질렸어. 그거 연습 아니었어?",
+   "note": "",
+   "tags": [],
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "Moment",
+     "Moment",
+     "모멘트"
+    ],
+    [
+     "ganz",
+     "ganz",
+     "간츠"
+    ],
+    [
+     "weiß",
+     "wissen",
+     "비센"
+    ],
+    [
+     "Gesicht",
+     "Gesicht",
+     "게지히트"
+    ],
+    [
+     "Übung",
+     "üben",
+     "위벤"
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "es": "Nein. Ich weiß nur nicht, wie ich es anders sagen soll.",
+   "rd": "나인. 이히 바이스 누어 니히트, 비 이히 에스 안더스 자겐 졸.",
+   "ko": "응. 달리 어떻게 말해야 할지 몰라서.",
+   "note": "",
+   "tags": [],
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "weiß",
+     "wissen",
+     "비센"
+    ],
+    [
+     "nur",
+     "nur",
+     "누어"
+    ],
+    [
+     "anders",
+     "anders",
+     "안더스"
+    ],
+    [
+     "sagen",
+     "sagen",
+     "자겐"
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "es": "Dann nimm mich heute Abend mit zum Essen. Wir üben dort weiter.",
+   "rd": "단 님 미히 호이테 아벤트 미트 춤 에센. 비어 위벤 도어트 바이터.",
+   "ko": "그럼 오늘 저녁 먹으러 갈 때 나 데려가. 거기서 계속 연습하자.",
+   "note": "",
+   "tags": [],
+   "emotion": "shy",
+   "lemmas": [
+    [
+     "Dann",
+     "dann",
+     "단"
+    ],
+    [
+     "nimm",
+     "nimm",
+     "님"
+    ],
+    [
+     "heute",
+     "heute",
+     "호이테"
+    ],
+    [
+     "Abend",
+     "Abend",
+     "아벤트"
+    ],
+    [
+     "Essen",
+     "essen",
+     "에센"
+    ],
+    [
+     "üben",
+     "üben",
+     "위벤"
+    ],
+    [
+     "dort",
+     "dort",
+     "도어트"
+    ],
+    [
+     "weiter",
+     "weiter",
+     "바이터"
+    ]
+   ]
+  }
+ ]
+}

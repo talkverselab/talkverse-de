@@ -1,0 +1,291 @@
+{
+ "id": "l1_n40",
+ "region": "R1",
+ "free": true,
+ "island": "love",
+ "kind": "chat",
+ "title": "새해 첫 문자",
+ "emoji": "🎆",
+ "scene": "한 해 마지막 밤, 자정 십 분 전에 Mia 와 문자를 주고받다가 둘 다 같은 일을 하고 있었다는 걸 안다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Mia"
+ },
+ "genders": {
+  "B": "female"
+ },
+ "register": "casual",
+ "twist": 7,
+ "twist_type": "emotion",
+ "flags": [
+  "romance"
+ ],
+ "purpose": [
+  "love",
+  "chat"
+ ],
+ "domain": [
+  "love"
+ ],
+ "expressions": [
+  "Noch zehn Minuten",
+  "Wo feierst du?",
+  "An wen schreibst du",
+  "Guten Rutsch"
+ ],
+ "expression_notes": [
+  {
+   "de": "Noch zehn Minuten",
+   "easy": "Es dauert nur noch zehn Minuten",
+   "ko": "십 분 남았어"
+  },
+  {
+   "de": "Wo feierst du?",
+   "easy": "An welchem Ort bist du heute Abend?",
+   "ko": "어디서 보내고 있어?"
+  },
+  {
+   "de": "An wen schreibst du",
+   "easy": "Für welche Person ist deine Nachricht",
+   "ko": "누구한테 쓰는데"
+  },
+  {
+   "de": "Guten Rutsch",
+   "easy": "Komm gut ins neue Jahr",
+   "ko": "새해 복 많이 받아"
+  }
+ ],
+ "dictation": [
+  1,
+  6
+ ],
+ "level": "1 관사·격·활용 골격",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "es": "Noch zehn Minuten! Wo feierst du?",
+   "rd": "노흐 첸 미누텐! 보 파이에어스트 두?",
+   "ko": "십 분 남았어! 어디서 보내고 있어?",
+   "note": "Noch zehn Minuten = 십 분 남았어 · Wo feierst du? = 어디서 보내고 있어?",
+   "tags": [],
+   "emotion": "excited",
+   "lemmas": [
+    [
+     "Noch",
+     "noch",
+     "노흐"
+    ],
+    [
+     "Minuten",
+     "Minute",
+     "미누테"
+    ],
+    [
+     "Wo",
+     "wo",
+     "보"
+    ],
+    [
+     "feierst",
+     "Feier",
+     "파이어"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "es": "Auf dem Balkon, mit Felix. Und du?",
+   "rd": "아우프 뎀 발콘, 미트 페리크스. 운트 두?",
+   "ko": "발코니에서, 펠릭스랑. 너는?",
+   "note": "",
+   "tags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "Balkon",
+     "Balkon",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "es": "Im Proberaum. Die Band macht gleich Krach.",
+   "rd": "임 프로베라움. 디 반트 마흐트 글라이히 크라흐.",
+   "ko": "연습실에서. 밴드가 곧 시끄럽게 할 거야.",
+   "note": "",
+   "tags": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "Proberaum",
+     "Proberaum",
+     ""
+    ],
+    [
+     "Band",
+     "Band",
+     "반트"
+    ],
+    [
+     "macht",
+     "machen",
+     "마헨"
+    ],
+    [
+     "gleich",
+     "gleich",
+     "글라이히"
+    ],
+    [
+     "Krach",
+     "krachen",
+     "크라헨"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "es": "Ich tippe gerade schon eine Nachricht für Mitternacht.",
+   "rd": "이히 티페 게라데 숀 아이네 나흐리히트 퓌어 미터나흐트.",
+   "ko": "나 지금 자정에 보낼 문자를 미리 쓰고 있어.",
+   "note": "",
+   "tags": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "tippe",
+     "Tipp",
+     "티프"
+    ],
+    [
+     "gerade",
+     "gerade",
+     "게라데"
+    ],
+    [
+     "schon",
+     "schon",
+     "숀"
+    ],
+    [
+     "Nachricht",
+     "Nachricht",
+     "나흐리히트"
+    ],
+    [
+     "Mitternacht",
+     "Mitternacht",
+     "미터나흐트"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "es": "Ich auch! An wen schreibst du denn?",
+   "rd": "이히 아우흐! 안 벤 슈라이프스트 두 덴?",
+   "ko": "나도! 누구한테 쓰는데?",
+   "note": "An wen schreibst du = 누구한테 쓰는데",
+   "tags": [],
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "auch",
+     "auch",
+     "아우흐"
+    ],
+    [
+     "schreibst",
+     "schreiben",
+     "슈라이벤"
+    ],
+    [
+     "denn",
+     "denn",
+     "덴"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "es": "An dich. Du sollst die Erste sein.",
+   "rd": "안 디히. 두 졸스트 디 에어스테 자인.",
+   "ko": "너한테. 네가 첫 번째였으면 해서.",
+   "note": "",
+   "tags": [],
+   "emotion": "shy",
+   "lemmas": [
+    [
+     "Erste",
+     "erste",
+     "에어스테"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "es": "Lustig. Meine ist auch für dich.",
+   "rd": "루스티히. 마이네 이스트 아우흐 퓌어 디히.",
+   "ko": "재밌네. 내 것도 너한테 보낼 거야.",
+   "note": "",
+   "tags": [],
+   "emotion": "shy",
+   "lemmas": [
+    [
+     "Lustig",
+     "lustig",
+     "루스티히"
+    ],
+    [
+     "auch",
+     "auch",
+     "아우흐"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "es": "Dann schicken wir beide um Punkt zwölf. Guten Rutsch!",
+   "rd": "단 쉬켄 비어 바이데 움 풍크트 츠뵐프. 구텐 루치!",
+   "ko": "그럼 우리 둘 다 열두 시 정각에 보내자. 새해 복 많이 받아!",
+   "note": "Guten Rutsch = 새해 복 많이 받아",
+   "tags": [],
+   "emotion": "excited",
+   "lemmas": [
+    [
+     "Dann",
+     "dann",
+     "단"
+    ],
+    [
+     "schicken",
+     "schicken",
+     "쉬켄"
+    ],
+    [
+     "Punkt",
+     "Punkt",
+     "풍크트"
+    ],
+    [
+     "Guten",
+     "gut",
+     "구트"
+    ],
+    [
+     "Rutsch",
+     "Rutsch",
+     ""
+    ]
+   ]
+  }
+ ]
+}

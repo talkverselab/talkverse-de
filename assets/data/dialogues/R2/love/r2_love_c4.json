@@ -61,8 +61,8 @@
    "lemmas": [
     [
      "sitz",
-     "Sitz",
-     "지츠"
+     "sitzen",
+     "지첸"
     ],
     [
      "Café",
@@ -142,7 +142,7 @@
    "lemmas": [
     [
      "Zoom",
-     "Zoom",
+     "zoomen",
      ""
     ],
     [
@@ -181,8 +181,8 @@
    "lemmas": [
     [
      "Hör",
-     "hören",
-     "회렌"
+     "aufhören",
+     "아우프회렌"
     ],
     [
      "umdrehst",
@@ -223,7 +223,7 @@
     ],
     [
      "umgedreht",
-     "umgedrehen",
+     "umdrehen",
      ""
     ]
    ]
@@ -240,7 +240,7 @@
    "lemmas": [
     [
      "winke",
-     "winken",
+     "zuwinken",
      ""
     ]
    ]

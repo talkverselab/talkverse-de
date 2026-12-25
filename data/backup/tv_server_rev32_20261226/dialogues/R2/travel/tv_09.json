@@ -1,0 +1,424 @@
+{
+ "id": "tv_09",
+ "region": "R2",
+ "free": true,
+ "island": "travel",
+ "kind": "chat",
+ "title": "현재완료 · 함부르크에 갔어",
+ "emoji": "🚆",
+ "scene": "월요일, Jonas 가 주말에 뭐 했냐고 묻는다. 학습자는 haben 과 sein 을 자꾸 바꿔 말하고, 말수 적은 Jonas 가 한 낱말씩 고쳐 준다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Jonas"
+ },
+ "genders": {
+  "B": "male"
+ },
+ "register": "casual",
+ "twist": 12,
+ "twist_type": "reveal",
+ "series": "토크버스 필수 회화",
+ "flags": [],
+ "purpose": [
+  "travel",
+  "chat"
+ ],
+ "domain": [
+  "travel"
+ ],
+ "expressions": [
+  "am Wochenende",
+  "Ach so",
+  "Und dann?",
+  "Ich bin im Zug eingeschlafen"
+ ],
+ "expression_notes": [
+  {
+   "de": "am Wochenende",
+   "easy": "am Samstag und Sonntag",
+   "ko": "주말에"
+  },
+  {
+   "de": "Ach so",
+   "easy": "Jetzt verstehe ich",
+   "ko": "아, 그렇구나"
+  },
+  {
+   "de": "Und dann?",
+   "easy": "Was ist danach passiert?",
+   "ko": "그다음엔?"
+  },
+  {
+   "de": "Ich bin im Zug eingeschlafen",
+   "easy": "Ich habe im Zug geschlafen",
+   "ko": "기차에서 잠들었어"
+  }
+ ],
+ "dictation": [
+  6,
+  12
+ ],
+ "level": "2 챗 실전",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "es": "Na, was hast du am Wochenende gemacht?",
+   "rd": "나, 바스 하스트 두 암 보헨엔데 게마흐트?",
+   "ko": "그래, 주말에 뭐 했어?",
+   "note": "am Wochenende = 주말에",
+   "tags": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "Wochenende",
+     "Wochenende",
+     "보헨엔데"
+    ],
+    [
+     "gemacht",
+     "machen",
+     "마헨"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "es": "Ich habe nach Hamburg gefahren.",
+   "rd": "이히 하베 나흐 함부어크 게파렌.",
+   "ko": "나 함부르크에 갔어. (habe 라고 잘못 말함)",
+   "note": "",
+   "tags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "gefahren",
+     "fahren",
+     "파렌"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "es": "Bin. Ich bin gefahren.",
+   "rd": "빈. 이히 빈 게파렌.",
+   "ko": "bin. Ich bin gefahren 이야.",
+   "note": "",
+   "tags": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "gefahren",
+     "fahren",
+     "파렌"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "es": "Du auch? Wann bist du gefahren?",
+   "rd": "두 아우흐? 반 비스트 두 게파렌?",
+   "ko": "너도? 넌 언제 갔어?",
+   "note": "",
+   "tags": [],
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "auch",
+     "auch",
+     "아우흐"
+    ],
+    [
+     "Wann",
+     "wann",
+     "반"
+    ],
+    [
+     "gefahren",
+     "fahren",
+     "파렌"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "es": "Nein. Du sagst: Ich bin gefahren.",
+   "rd": "나인. 두 자크스트: 이히 빈 게파렌.",
+   "ko": "아니. 네가 그렇게 말해야 한다고. Ich bin gefahren.",
+   "note": "",
+   "tags": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "sagst",
+     "sagen",
+     "자겐"
+    ],
+    [
+     "gefahren",
+     "fahren",
+     "파렌"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "es": "Ach so! Ich bin nach Hamburg gefahren.",
+   "rd": "아흐 조! 이히 빈 나흐 함부어크 게파렌.",
+   "ko": "아, 그렇구나! 나 함부르크에 갔어.",
+   "note": "Ach so = 아, 그렇구나",
+   "tags": [],
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "so",
+     "so",
+     "조"
+    ],
+    [
+     "gefahren",
+     "fahren",
+     "파렌"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "es": "Gut. Und dann?",
+   "rd": "구트. 운트 단?",
+   "ko": "좋아. 그다음엔?",
+   "note": "Und dann? = 그다음엔?",
+   "tags": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "Gut",
+     "gut",
+     "구트"
+    ],
+    [
+     "dann",
+     "dann",
+     "단"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "es": "Im Zug bin ich ein Brötchen gegessen.",
+   "rd": "임 축 빈 이히 아인 브뢰트헨 게게센.",
+   "ko": "기차에서 빵을 먹었어. (이번엔 bin 이라고 잘못 말함)",
+   "note": "",
+   "tags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "Zug",
+     "Zug",
+     "축"
+    ],
+    [
+     "Brötchen",
+     "Brötchen",
+     ""
+    ],
+    [
+     "gegessen",
+     "gegessen",
+     "게게센"
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "es": "Habe. Fahren, gehen, kommen: sein. Essen: haben.",
+   "rd": "하베. 파렌, 게엔, 코멘: 자인. 에센: 하벤.",
+   "ko": "habe. 가다·걷다·오다는 sein. 먹다는 haben.",
+   "note": "",
+   "tags": [],
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "Fahren",
+     "fahren",
+     "파렌"
+    ],
+    [
+     "gehen",
+     "gehen",
+     "게엔"
+    ],
+    [
+     "kommen",
+     "kommen",
+     "코멘"
+    ],
+    [
+     "Essen",
+     "essen",
+     "에센"
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "es": "Okay. Ich habe ein Brötchen gegessen.",
+   "rd": "오케이. 이히 하베 아인 브뢰트헨 게게센.",
+   "ko": "알았어. 나 빵을 먹었어.",
+   "note": "",
+   "tags": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "Okay",
+     "Okay",
+     "오케이"
+    ],
+    [
+     "Brötchen",
+     "Brötchen",
+     ""
+    ],
+    [
+     "gegessen",
+     "gegessen",
+     "게게센"
+    ]
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "es": "Gut. Und was hast du in Hamburg gesehen?",
+   "rd": "구트. 운트 바스 하스트 두 인 함부어크 게젠?",
+   "ko": "좋아. 함부르크에서는 뭘 봤어?",
+   "note": "",
+   "tags": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "Gut",
+     "gut",
+     "구트"
+    ],
+    [
+     "gesehen",
+     "sehen",
+     "제엔"
+    ]
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "es": "Nichts. Ich bin im Zug eingeschlafen.",
+   "rd": "니히츠. 이히 빈 임 축 아인게슐라펜.",
+   "ko": "아무것도. 기차에서 잠들었어.",
+   "note": "Ich bin im Zug eingeschlafen = 기차에서 잠들었어",
+   "tags": [],
+   "emotion": "sad",
+   "lemmas": [
+    [
+     "Zug",
+     "Zug",
+     "축"
+    ],
+    [
+     "eingeschlafen",
+     "eingeschlafen",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "es": "Und dann?",
+   "rd": "운트 단?",
+   "ko": "그다음엔?",
+   "note": "Und dann? = 그다음엔?",
+   "tags": [],
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "dann",
+     "dann",
+     "단"
+    ]
+   ]
+  },
+  {
+   "num": 14,
+   "speaker": "A",
+   "es": "Ich bin wieder in Berlin aufgewacht. Der Zug ist zurückgefahren.",
+   "rd": "이히 빈 비더 인 베를린 아우프게바흐트. 데어 축 이스트 추뤼크게파렌.",
+   "ko": "깨어 보니 다시 베를린이었어. 기차가 돌아왔더라.",
+   "note": "",
+   "tags": [],
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "wieder",
+     "wieder",
+     "비더"
+    ],
+    [
+     "aufgewacht",
+     "aufwachen",
+     "아우프바헨"
+    ],
+    [
+     "Zug",
+     "Zug",
+     "축"
+    ],
+    [
+     "zurückgefahren",
+     "zurückfahren",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 15,
+   "speaker": "B",
+   "es": "Also bist du vier Stunden gefahren. Für ein Brötchen.",
+   "rd": "알조 비스트 두 피어 슈툰덴 게파렌. 퓌어 아인 브뢰트헨.",
+   "ko": "그러니까 네 시간을 탄 거네. 빵 하나 먹으려고.",
+   "note": "",
+   "tags": [],
+   "emotion": "tsukkomi",
+   "lemmas": [
+    [
+     "Also",
+     "also",
+     "알조"
+    ],
+    [
+     "Stunden",
+     "Stunde",
+     "슈툰데"
+    ],
+    [
+     "gefahren",
+     "fahren",
+     "파렌"
+    ],
+    [
+     "Brötchen",
+     "Brötchen",
+     ""
+    ]
+   ]
+  }
+ ]
+}

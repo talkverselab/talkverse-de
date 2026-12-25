@@ -1,0 +1,130 @@
+{
+ "id": "r0_friends_a3",
+ "region": "R0",
+ "free": true,
+ "island": "friends",
+ "kind": "short",
+ "title": "반만 줄게",
+ "emoji": "🥨",
+ "scene": "공원 벤치. 말수 적은 Jonas 가 브레첼을 꺼낸다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Jonas"
+ },
+ "register": "casual",
+ "twist": 4,
+ "twist_type": "slip",
+ "flags": [],
+ "purpose": [
+  "friends"
+ ],
+ "domain": [
+  "friends"
+ ],
+ "expressions": [
+  "Na?"
+ ],
+ "level": "0 입문",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "es": "Na? Hunger?",
+   "rd": "나? 훙어?",
+   "ko": "응? 배고파?",
+   "note": "한 단어로 배고프냐고 묻기",
+   "tags": [],
+   "emotion": "neutral",
+   "lemmas": []
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "es": "Ja! Ich auch!",
+   "rd": "야! 이히 아우흐!",
+   "ko": "응! 나도!",
+   "note": "배고프다고 짧게 답",
+   "tags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "auch",
+     "auch",
+     "아우흐"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "es": "Hier. Halb.",
+   "rd": "히어. 할프.",
+   "ko": "여기. 반.",
+   "note": "브레첼 반으로 쪼개 내밈",
+   "tags": [],
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "Hier",
+     "hier",
+     "히어"
+    ],
+    [
+     "Halb",
+     "halb",
+     "할프"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "es": "Lecker!",
+   "rd": "레커!",
+   "ko": "맛있어!",
+   "note": "먹기도 전에 맛있다고 말해버림",
+   "tags": [],
+   "emotion": "excited",
+   "lemmas": []
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "es": "Noch nicht.",
+   "rd": "노흐 니히트.",
+   "ko": "아직 아니야.",
+   "note": "아직 안 먹었다고 짧게 찌름",
+   "tags": [],
+   "emotion": "tsukkomi",
+   "lemmas": [
+    [
+     "Noch",
+     "noch",
+     "노흐"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "es": "Echt lecker!",
+   "rd": "에히트 레커!",
+   "ko": "진짜 맛있어!",
+   "note": "먹어 보고 다시 말함",
+   "tags": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "Echt",
+     "echt",
+     "에히트"
+    ],
+    [
+     "lecker",
+     "lecker",
+     "레커"
+    ]
+   ]
+  }
+ ]
+}

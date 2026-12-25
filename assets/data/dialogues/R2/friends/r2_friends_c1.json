@@ -89,8 +89,8 @@
     ],
     [
      "sitz",
-     "Sitz",
-     "지츠"
+     "sitzen",
+     "지첸"
     ],
     [
      "schon",
@@ -264,8 +264,8 @@
    "lemmas": [
     [
      "Hundert",
-     "Hund",
-     "훈트"
+     "hundert",
+     ""
     ],
     [
      "richtig",
@@ -288,8 +288,8 @@
    "lemmas": [
     [
      "Hundert",
-     "Hund",
-     "훈트"
+     "hundert",
+     ""
     ],
     [
      "fährt",
@@ -317,8 +317,8 @@
    "lemmas": [
     [
      "Oh",
-     "Oh",
-     ""
+     "oh",
+     "오"
     ],
     [
      "Mann",
@@ -327,8 +327,8 @@
     ],
     [
      "steig",
-     "steigen",
-     "슈타이겐"
+     "aussteigen",
+     "아우스슈타이겐"
     ],
     [
      "jetzt",
@@ -390,8 +390,8 @@
    "lemmas": [
     [
      "gibt's",
-     "gibt'sn",
-     ""
+     "geben",
+     "게벤"
     ],
     [
      "doch",

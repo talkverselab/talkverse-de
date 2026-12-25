@@ -1,0 +1,260 @@
+{
+ "id": "r1_travel_a1",
+ "region": "R1",
+ "island": "travel",
+ "kind": "short",
+ "title": "여기서 내려!",
+ "emoji": "🗺️",
+ "scene": "Lena 와 전철. Lena 휴대폰 배터리가 나가 내가 길을 안내한다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Lena"
+ },
+ "register": "casual",
+ "twist": 5,
+ "twist_type": "chaos",
+ "flags": [],
+ "purpose": [
+  "travel"
+ ],
+ "domain": [
+  "travel"
+ ],
+ "expressions": [
+  "Dann zu Fuß."
+ ],
+ "level": "1 관사·격·활용 골격",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "es": "Mein Handy ist aus. Der Akku ist leer.",
+   "rd": "마인 헨디 이스트 아우스. 데어 아쿠 이스트 레어.",
+   "ko": "내 휴대폰 꺼졌어. 배터리 다 됐어.",
+   "note": "",
+   "tags": [],
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "Handy",
+     "Handy",
+     "헨디"
+    ],
+    [
+     "leer",
+     "leer",
+     "레어"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "es": "Keine Sorge. Warte mal, ich kenn den Weg.",
+   "rd": "카이네 조어게. 바어테 말, 이히 켄 덴 베크.",
+   "ko": "걱정 마. 잠깐만, 내가 길 알아.",
+   "note": "",
+   "tags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "Sorge",
+     "Sorge",
+     "조어게"
+    ],
+    [
+     "Warte",
+     "warten",
+     "바어텐"
+    ],
+    [
+     "mal",
+     "mal",
+     "말"
+    ],
+    [
+     "Weg",
+     "weg",
+     "베크"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "es": "Wann aussteigen? Sag mal.",
+   "rd": "반 아우스타이겐? 자크 말.",
+   "ko": "언제 내려? 말해 봐.",
+   "note": "분리동사 자연스럽게 넣어",
+   "tags": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "Wann",
+     "wann",
+     "반"
+    ],
+    [
+     "aussteigen",
+     "aussteigen",
+     ""
+    ],
+    [
+     "mal",
+     "mal",
+     "말"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "es": "Jetzt aussteigen! Schnell, hier!",
+   "rd": "예츠트 아우스타이겐! 슈넬, 히어!",
+   "ko": "지금 내려! 빨리, 여기!",
+   "note": "짧은 명령으로",
+   "tags": [],
+   "emotion": "excited",
+   "lemmas": [
+    [
+     "Jetzt",
+     "jetzt",
+     "예츠트"
+    ],
+    [
+     "aussteigen",
+     "aussteigen",
+     ""
+    ],
+    [
+     "Schnell",
+     "schnell",
+     "슈넬"
+    ],
+    [
+     "hier",
+     "hier",
+     "히어"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "es": "Das ist die falsche Station! Echt?",
+   "rd": "다스 이스트 디 팔셰 슈타치온! 에히트?",
+   "ko": "이건 틀린 역이야! 진짜?",
+   "note": "놀라움 키워",
+   "tags": [],
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "falsche",
+     "falsch",
+     "팔슈"
+    ],
+    [
+     "Station",
+     "Station",
+     "슈타치온"
+    ],
+    [
+     "Echt",
+     "echt",
+     "에히트"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "es": "Genau, eine Station zu früh. Einsteigen?",
+   "rd": "게나우, 아이네 슈타치온 추 프뤼. 아인스타이겐?",
+   "ko": "맞아, 한 정거장 일찍. 타야 해?",
+   "note": "Genau와 einsteigen 넣어 당황스럽게",
+   "tags": [],
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "Genau",
+     "genau",
+     "게나우"
+    ],
+    [
+     "Station",
+     "Station",
+     "슈타치온"
+    ],
+    [
+     "früh",
+     "früh",
+     "프뤼"
+    ],
+    [
+     "Einsteigen",
+     "einsteigen",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "es": "Dann laufen. Langsamer als mein Fahrrad.",
+   "rd": "단 라우펜. 랑자머 알스 마인 파라트.",
+   "ko": "그럼 걷자. 내 자전거보다 느려.",
+   "note": "투덜대며",
+   "tags": [],
+   "emotion": "annoyed",
+   "lemmas": [
+    [
+     "Dann",
+     "dann",
+     "단"
+    ],
+    [
+     "laufen",
+     "laufen",
+     "라우펜"
+    ],
+    [
+     "Langsamer",
+     "langsam",
+     "랑잠"
+    ],
+    [
+     "Fahrrad",
+     "fahren",
+     "파렌"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "es": "Laufen ist auch gut. Haha.",
+   "rd": "라우펜 이스트 아우흐 구트. 하하.",
+   "ko": "걷는 것도 좋아. 하하.",
+   "note": "",
+   "tags": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "Laufen",
+     "laufen",
+     "라우펜"
+    ],
+    [
+     "auch",
+     "auch",
+     "아우흐"
+    ],
+    [
+     "gut",
+     "gut",
+     "구트"
+    ]
+   ]
+  }
+ ]
+}

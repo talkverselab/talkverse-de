@@ -1,0 +1,328 @@
+{
+ "id": "l1_n18",
+ "region": "R1",
+ "island": "life",
+ "kind": "chat",
+ "title": "오늘 저녁 당번",
+ "emoji": "🍳",
+ "scene": "오늘 저녁을 누가 할지 Felix 와 문자하다가 둘 다 요리를 못 한다는 걸 알고 같이 하기로 한다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Felix"
+ },
+ "genders": {
+  "B": "male"
+ },
+ "register": "casual",
+ "twist": 6,
+ "twist_type": "chaos",
+ "flags": [],
+ "purpose": [
+  "life",
+  "chat"
+ ],
+ "domain": [
+  "life"
+ ],
+ "expressions": [
+  "Wichtige Frage",
+  "Ich habe Angst vor",
+  "Zu zweit schaffen wir das",
+  "Sicher ist sicher"
+ ],
+ "expression_notes": [
+  {
+   "de": "Wichtige Frage",
+   "easy": "Ich muss etwas Wichtiges wissen",
+   "ko": "중요한 질문"
+  },
+  {
+   "de": "Ich habe Angst vor",
+   "easy": "Ich fürchte mich vor",
+   "ko": "~이 무서워"
+  },
+  {
+   "de": "Zu zweit schaffen wir das",
+   "easy": "Mit zwei Personen geht es gut",
+   "ko": "둘이면 해낼 수 있어"
+  },
+  {
+   "de": "Sicher ist sicher",
+   "easy": "Lieber vorsichtig sein",
+   "ko": "조심해서 나쁠 건 없지"
+  }
+ ],
+ "dictation": [
+  2,
+  6
+ ],
+ "level": "1 관사·격·활용 골격",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "es": "Wichtige Frage: Wer kocht heute Abend?",
+   "rd": "비히티게 프라게: 베어 코흐트 호이테 아벤트?",
+   "ko": "중요한 질문. 오늘 저녁은 누가 해?",
+   "note": "Wichtige Frage = 중요한 질문",
+   "tags": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "Wichtige",
+     "wichtig",
+     "비히티히"
+    ],
+    [
+     "Frage",
+     "Frage",
+     "프라게"
+    ],
+    [
+     "kocht",
+     "kochen",
+     "코헨"
+    ],
+    [
+     "heute",
+     "heute",
+     "호이테"
+    ],
+    [
+     "Abend",
+     "Abend",
+     "아벤트"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "es": "Ich nicht. Ich habe Angst vor unserem Herd.",
+   "rd": "이히 니히트. 이히 하베 앙스트 포어 운제렘 헤어트.",
+   "ko": "난 아니야. 우리 집 가스레인지가 무서워.",
+   "note": "Ich habe Angst vor = ~이 무서워",
+   "tags": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "Angst",
+     "Angst",
+     "앙스트"
+    ],
+    [
+     "Herd",
+     "her",
+     "헤어"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "es": "Ich auch! Ich lebe eigentlich nur von Brot.",
+   "rd": "이히 아우흐! 이히 레베 아이겐틀리히 누어 폰 브로트.",
+   "ko": "나도! 난 사실 빵만 먹고 살아.",
+   "note": "",
+   "tags": [],
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "auch",
+     "auch",
+     "아우흐"
+    ],
+    [
+     "lebe",
+     "Leben",
+     "레벤"
+    ],
+    [
+     "eigentlich",
+     "eigentlich",
+     "아이겐틀리히"
+    ],
+    [
+     "nur",
+     "nur",
+     "누어"
+    ],
+    [
+     "Brot",
+     "Brot",
+     "브로트"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "es": "Was? Du kannst auch nicht kochen?",
+   "rd": "바스? 두 칸스트 아우흐 니히트 코헨?",
+   "ko": "뭐? 너도 요리 못 해?",
+   "note": "",
+   "tags": [],
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "kannst",
+     "kannstn",
+     "칸스튼"
+    ],
+    [
+     "auch",
+     "auch",
+     "아우흐"
+    ],
+    [
+     "kochen",
+     "kochen",
+     "코헨"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "es": "Nein. Meine Mutter sagt: Mein Sohn verbrennt sogar Wasser.",
+   "rd": "나인. 마이네 무터 자크트: 마인 존 페어브렌트 조가어 바서.",
+   "ko": "못 해. 우리 엄마가 그래. 우리 아들은 물도 태운다고.",
+   "note": "",
+   "tags": [],
+   "emotion": "shy",
+   "lemmas": [
+    [
+     "Mutter",
+     "Mutter",
+     "무터"
+    ],
+    [
+     "sagt",
+     "sagen",
+     "자겐"
+    ],
+    [
+     "Sohn",
+     "Sohn",
+     "존"
+    ],
+    [
+     "verbrennt",
+     "verbrennen",
+     "페어브레넨"
+    ],
+    [
+     "sogar",
+     "sogar",
+     "조가어"
+    ],
+    [
+     "Wasser",
+     "Wasser",
+     "바서"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "es": "Dann kochen wir zusammen. Zu zweit schaffen wir das!",
+   "rd": "단 코헨 비어 추자멘. 추 츠바이트 샤펜 비어 다스!",
+   "ko": "그럼 같이 하자. 둘이면 해낼 수 있어!",
+   "note": "Zu zweit schaffen wir das = 둘이면 해낼 수 있어",
+   "tags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "Dann",
+     "dann",
+     "단"
+    ],
+    [
+     "kochen",
+     "kochen",
+     "코헨"
+    ],
+    [
+     "zusammen",
+     "zusammen",
+     "추자멘"
+    ],
+    [
+     "zweit",
+     "zwei",
+     "츠바이"
+    ],
+    [
+     "schaffen",
+     "schaffen",
+     "샤펜"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "es": "Gut. Aber wir lassen die Tür offen.",
+   "rd": "구트. 아버 비어 라센 디 튀어 오펜.",
+   "ko": "좋아. 대신 문은 열어 두자.",
+   "note": "",
+   "tags": [],
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "Gut",
+     "gut",
+     "구트"
+    ],
+    [
+     "lassen",
+     "lassen",
+     "라센"
+    ],
+    [
+     "Tür",
+     "Tür",
+     "튀어"
+    ],
+    [
+     "offen",
+     "offen",
+     "오펜"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "es": "Und das Fenster auch. Sicher ist sicher!",
+   "rd": "운트 다스 펜스터 아우흐. 지허 이스트 지허!",
+   "ko": "창문도. 조심해서 나쁠 건 없지!",
+   "note": "Sicher ist sicher = 조심해서 나쁠 건 없지",
+   "tags": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "Fenster",
+     "Fenster",
+     "펜스터"
+    ],
+    [
+     "auch",
+     "auch",
+     "아우흐"
+    ],
+    [
+     "Sicher",
+     "sicher",
+     "지허"
+    ],
+    [
+     "sicher",
+     "sicher",
+     "지허"
+    ]
+   ]
+  }
+ ]
+}

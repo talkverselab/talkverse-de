@@ -105,8 +105,8 @@
     ],
     [
      "nass",
-     "na",
-     "나"
+     "nass",
+     ""
     ]
    ]
   },
@@ -132,8 +132,8 @@
     ],
     [
      "sehen",
-     "sehen",
-     "제엔"
+     "aussehen",
+     "아우스제엔"
     ],
     [
      "aber",
@@ -189,8 +189,8 @@
     ],
     [
      "gehört",
-     "gehören",
-     "게회렌"
+     "hören",
+     "회렌"
     ]
    ]
   },
@@ -492,7 +492,7 @@
     ],
     [
      "Mal",
-     "mal",
+     "Mal",
      "말"
     ],
     [
@@ -514,8 +514,8 @@
    "lemmas": [
     [
      "Versprochen",
-     "versprochen",
-     ""
+     "versprechen",
+     "페어슈프레헨"
     ],
     [
      "dafür",
@@ -524,7 +524,7 @@
     ],
     [
      "morgen",
-     "Morgen",
+     "morgen",
      "모어겐"
     ],
     [

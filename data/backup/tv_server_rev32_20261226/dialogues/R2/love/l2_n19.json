@@ -1,0 +1,373 @@
+{
+ "id": "l2_n19",
+ "region": "R2",
+ "island": "love",
+ "kind": "long",
+ "title": "장갑 한 짝",
+ "emoji": "🧤",
+ "scene": "크리스마스 시장에서 Jonas 와 걷는데 손이 시리다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Jonas"
+ },
+ "genders": {
+  "B": "male"
+ },
+ "register": "casual",
+ "twist": 4,
+ "twist_type": "emotion",
+ "flags": [
+  "romance"
+ ],
+ "purpose": [
+  "love"
+ ],
+ "domain": [
+  "love"
+ ],
+ "expressions": [
+  "Nimm einen von mir",
+  "Wenn du willst",
+  "Wer zuerst da ist, gewinnt",
+  "Schluss mit"
+ ],
+ "expression_notes": [
+  {
+   "de": "Nimm einen von mir",
+   "easy": "Du bekommst einen von meinen",
+   "ko": "내 거 하나 가져"
+  },
+  {
+   "de": "Wenn du willst",
+   "easy": "Nur wenn du das auch möchtest",
+   "ko": "네가 좋다면"
+  },
+  {
+   "de": "Wer zuerst da ist, gewinnt",
+   "easy": "Die schnellere Person ist der Sieger",
+   "ko": "먼저 오는 사람이 이기는 거야"
+  },
+  {
+   "de": "Schluss mit",
+   "easy": "jetzt ist es vorbei mit",
+   "ko": "~은 이제 끝"
+  }
+ ],
+ "dictation": [
+  4,
+  8
+ ],
+ "level": "2 챗 실전",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "es": "Brr, meine Finger! Ich hab meine Handschuhe zu Hause vergessen.",
+   "rd": "브르, 마이네 핑어! 이히 합 마이네 한트슈에 추 하우제 페어게센.",
+   "ko": "으, 손가락! 장갑을 집에 두고 왔어.",
+   "note": "",
+   "tags": [],
+   "emotion": "annoyed",
+   "lemmas": [
+    [
+     "Finger",
+     "Finger",
+     "핑어"
+    ],
+    [
+     "Handschuhe",
+     "Handschuhe",
+     ""
+    ],
+    [
+     "Hause",
+     "Haus",
+     "하우스"
+    ],
+    [
+     "vergessen",
+     "vergessen",
+     "페어게센"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "es": "Hier. Nimm einen von mir.",
+   "rd": "히어. 님 아이넨 폰 미어.",
+   "ko": "자. 내 거 한 짝 껴.",
+   "note": "Nimm einen von mir = 내 거 하나 가져",
+   "tags": [],
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "Hier",
+     "hier",
+     "히어"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "es": "Nur einen? Und was mache ich mit der zweiten Hand?",
+   "rd": "누어 아이넨? 운트 바스 마헤 이히 미트 데어 츠바이텐 한트?",
+   "ko": "한 짝만? 그럼 다른 손은 어떡해?",
+   "note": "",
+   "tags": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "Nur",
+     "nur",
+     "누어"
+    ],
+    [
+     "mache",
+     "machen",
+     "마헨"
+    ],
+    [
+     "zweiten",
+     "zweite",
+     "츠바이테"
+    ],
+    [
+     "Hand",
+     "Hand",
+     "한트"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "es": "Die halte ich. Wenn du willst.",
+   "rd": "디 할테 이히. 벤 두 빌스트.",
+   "ko": "그 손은 내가 잡을게. 네가 좋다면.",
+   "note": "Wenn du willst = 네가 좋다면",
+   "tags": [],
+   "emotion": "shy",
+   "lemmas": [
+    [
+     "halte",
+     "halten",
+     "할텐"
+    ],
+    [
+     "willst",
+     "willst",
+     "빌스트"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "es": "Jonas! Das ist verrückt. Aber schön warm.",
+   "rd": "요나스! 다스 이스트 페어뤼크트. 아버 쇤 바엄.",
+   "ko": "요나스! 이거 말도 안 돼. 근데 따뜻하고 좋다.",
+   "note": "",
+   "tags": [],
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "verrückt",
+     "verrückt",
+     "페어뤼크트"
+    ],
+    [
+     "schön",
+     "schön",
+     "쇤"
+    ],
+    [
+     "warm",
+     "warm",
+     "바엄"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "es": "Gut. Dann ändern wir daran nichts mehr.",
+   "rd": "구트. 단 엔던 비어 다란 니히츠 메어.",
+   "ko": "좋아. 그럼 이대로 쭉 가자.",
+   "note": "",
+   "tags": [],
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "Gut",
+     "gut",
+     "구트"
+    ],
+    [
+     "Dann",
+     "dann",
+     "단"
+    ],
+    [
+     "ändern",
+     "ändern",
+     "엔던"
+    ],
+    [
+     "daran",
+     "daran",
+     "다란"
+    ],
+    [
+     "mehr",
+     "mehr",
+     "메어"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "es": "Cool. Komm, da unten gibt es heiße Schokolade.",
+   "rd": "쿨. 콤, 다 운텐 깁트 에스 하이세 쇼콜라데.",
+   "ko": "좋아. 가자, 저 아래에 핫초코 있어.",
+   "note": "",
+   "tags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "Komm",
+     "komm",
+     "콤"
+    ],
+    [
+     "unten",
+     "unten",
+     "운텐"
+    ],
+    [
+     "gibt",
+     "geben",
+     "게벤"
+    ],
+    [
+     "heiße",
+     "heiß",
+     "하이스"
+    ],
+    [
+     "Schokolade",
+     "Schokolade",
+     "쇼콜라데"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "es": "Wer zuerst da ist, gewinnt. Der andere zahlt.",
+   "rd": "베어 추에어스트 다 이스트, 게빈트. 데어 안데레 찰트.",
+   "ko": "먼저 도착하는 사람이 이기는 거야. 진 사람이 사고.",
+   "note": "Wer zuerst da ist, gewinnt = 먼저 오는 사람이 이기는 거야",
+   "tags": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "zuerst",
+     "zuerst",
+     "추에어스트"
+    ],
+    [
+     "da",
+     "da",
+     "다"
+    ],
+    [
+     "gewinnt",
+     "gewinnen",
+     "게빈넨"
+    ],
+    [
+     "zahlt",
+     "zahlen",
+     "찰렌"
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "es": "Wir halten uns doch an der Hand. Keiner kann gewinnen!",
+   "rd": "비어 할텐 운스 도흐 안 데어 한트. 카이너 칸 게빈넨!",
+   "ko": "우리 손 잡고 있잖아. 아무도 못 이겨!",
+   "note": "",
+   "tags": [],
+   "emotion": "tsukkomi",
+   "lemmas": [
+    [
+     "halten",
+     "halten",
+     "할텐"
+    ],
+    [
+     "doch",
+     "doch",
+     "도흐"
+    ],
+    [
+     "Hand",
+     "Hand",
+     "한트"
+    ],
+    [
+     "gewinnen",
+     "gewinnen",
+     "게빈넨"
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "es": "Genau. Dann zahlen wir zusammen. Schluss mit kalten Fingern.",
+   "rd": "게나우. 단 찰렌 비어 추자멘. 슐루스 미트 칼텐 핑에언.",
+   "ko": "맞아. 그럼 같이 내자. 시린 손은 이제 끝이야.",
+   "note": "Schluss mit = ~은 이제 끝",
+   "tags": [],
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "Genau",
+     "genau",
+     "게나우"
+    ],
+    [
+     "Dann",
+     "dann",
+     "단"
+    ],
+    [
+     "zahlen",
+     "zahlen",
+     "찰렌"
+    ],
+    [
+     "zusammen",
+     "zusammen",
+     "추자멘"
+    ],
+    [
+     "kalten",
+     "kalt",
+     "칼트"
+    ],
+    [
+     "Fingern",
+     "Finger",
+     "핑어"
+    ]
+   ]
+  }
+ ]
+}

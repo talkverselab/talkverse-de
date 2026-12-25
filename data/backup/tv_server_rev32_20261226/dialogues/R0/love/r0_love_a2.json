@@ -1,0 +1,122 @@
+{
+ "id": "r0_love_a2",
+ "region": "R0",
+ "free": true,
+ "island": "love",
+ "kind": "short",
+ "title": "내일 봐?",
+ "emoji": "☕",
+ "scene": "카페 앞. Mia 가 윙크하며 인사하는데 나는 뒤의 누군가에게 한 말인 줄 안다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Mia"
+ },
+ "register": "casual",
+ "twist": 3,
+ "twist_type": "slip",
+ "flags": [
+  "romance"
+ ],
+ "purpose": [
+  "love"
+ ],
+ "domain": [
+  "love"
+ ],
+ "expressions": [
+  "Bis morgen!"
+ ],
+ "level": "0 입문",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "es": "Bis morgen!",
+   "rd": "비스 모어겐!",
+   "ko": "내일 봐!",
+   "note": "윙크하며 먼저 내일 보자고",
+   "tags": [],
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "morgen",
+     "morgen",
+     "모어겐"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "es": "Wer?",
+   "rd": "베어?",
+   "ko": "누구?",
+   "note": "뒤를 돌아보며 누구한테 하는 말이냐고",
+   "tags": [],
+   "emotion": "surprised",
+   "lemmas": []
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "es": "Du!",
+   "rd": "두!",
+   "ko": "너!",
+   "note": "너한테, 하고 웃음",
+   "tags": [],
+   "emotion": "amused",
+   "lemmas": []
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "es": "Wirklich? Ich?",
+   "rd": "비어클리히? 이히?",
+   "ko": "진짜? 나?",
+   "note": "나? 하고 되묻기",
+   "tags": [],
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "Wirklich",
+     "wirklich",
+     "비어클리히"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "es": "Ja, du. Süß.",
+   "rd": "야, 두. 쥐스.",
+   "ko": "응, 너. 귀여워.",
+   "note": "그래 너, 내일 또 와 하고 손 흔듦",
+   "tags": [],
+   "emotion": "shy",
+   "lemmas": [
+    [
+     "Süß",
+     "süß",
+     "쥐스"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "es": "Ja, bis morgen!",
+   "rd": "야, 비스 모어겐!",
+   "ko": "응, 내일 봐!",
+   "note": "응, 내일 보자고 대답",
+   "tags": [],
+   "emotion": "shy",
+   "lemmas": [
+    [
+     "morgen",
+     "morgen",
+     "모어겐"
+    ]
+   ]
+  }
+ ]
+}

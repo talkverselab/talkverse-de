@@ -31,7 +31,7 @@ class LemmaChips extends StatelessWidget {
             for (final l in lemmas)
               _Chip(
                 label: l.base,
-                gloss: found[l.base]?.gloss,
+                gloss: switch (found[l.base]) { final WordEntry e => chipGloss(e), _ => null },
                 compact: compact,
                 onTap: found[l.base] == null ? null : () => showWordSheet(context, found[l.base]!),
               ),
@@ -42,6 +42,21 @@ class LemmaChips extends StatelessWidget {
       },
     );
   }
+}
+
+/// 칩에 보일 짧은 뜻 — 뜻 전체를 낱말로 찾아 옮긴 **뒤** 첫 뜻만 자른다.
+/// 먼저 자르면 「권리/법」의 「권리」가 번역 묶음에 없어 한국어로 나오거나 같은 글자의 화면 문구 번역이 붙는다(12-26).
+/// 괄호 안의 쉼표·빗금에서는 자르지 않는다.
+String chipGloss(WordEntry e) {
+  final s = UiLang.trWord(e.ko, e.word);
+  var depth = 0;
+  for (var i = 0; i < s.length; i++) {
+    final c = s[i];
+    if ('(（'.contains(c)) depth++;
+    if (')）'.contains(c)) depth--;
+    if (depth <= 0 && i > 0 && ',;·/、，；／'.contains(c)) return s.substring(0, i).trim();
+  }
+  return s.trim();
 }
 
 class _Chip extends StatelessWidget {
@@ -67,7 +82,7 @@ class _Chip extends StatelessWidget {
           Text(label, style: TextStyle(fontSize: compact ? 12 : 13.5, fontWeight: FontWeight.w800, color: on ? AppColors.sumi : AppColors.muted)),
           if (gloss != null && gloss!.isNotEmpty) ...[
             const SizedBox(width: 5),
-            Text(gloss!.split(RegExp(r'[,;·/]')).first.trim(), maxLines: 1, overflow: TextOverflow.ellipsis, style: TextStyle(fontSize: compact ? 10 : 11, color: AppColors.sumiLight)),
+            Text(gloss!, maxLines: 1, overflow: TextOverflow.ellipsis, style: TextStyle(fontSize: compact ? 10 : 11, color: AppColors.sumiLight)),
           ],
         ]),
       ),

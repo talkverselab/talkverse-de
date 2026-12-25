@@ -90,8 +90,8 @@
     ],
     [
      "hat",
-     "haben",
-     "하벤"
+     "zuhaben",
+     ""
     ],
     [
      "Reifen",
@@ -304,8 +304,8 @@
    "lemmas": [
     [
      "fährst",
-     "fährst",
-     "페어스트"
+     "fahren",
+     "파렌"
     ],
     [
      "doch",
@@ -368,8 +368,8 @@
     ],
     [
      "hol",
-     "hol",
-     "홀"
+     "rausholen",
+     ""
     ],
     [
      "mal",
@@ -377,14 +377,9 @@
      "말"
     ],
     [
-     "raus",
-     "raus",
-     "라우스"
-    ],
-    [
      "früher",
-     "früh",
-     "프뤼"
+     "früher",
+     ""
     ],
     [
      "oft",
@@ -420,8 +415,8 @@
     ],
     [
      "kannst",
-     "kannstn",
-     "칸스튼"
+     "können",
+     "쾨넨"
     ],
     [
      "Reifen",
@@ -452,8 +447,8 @@
     ],
     [
      "Stell",
-     "stell",
-     "슈텔"
+     "stellen",
+     "슈텔렌"
     ],
     [
      "Rad",
@@ -467,13 +462,8 @@
     ],
     [
      "halt",
-     "halt",
-     "할트"
-    ],
-    [
-     "fest",
-     "fest",
-     "페스트"
+     "festhalten",
+     "페스트할텐"
     ]
    ]
   },
@@ -541,12 +531,12 @@
     ],
     [
      "bringst",
-     "bringen",
-     "브링엔"
+     "mitbringen",
+     "미트브링엔"
     ],
     [
      "morgen",
-     "Morgen",
+     "morgen",
      "모어겐"
     ],
     [

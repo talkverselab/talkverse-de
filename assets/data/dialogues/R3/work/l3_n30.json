@@ -228,8 +228,8 @@
    "lemmas": [
     [
      "Rollen",
-     "Rolle",
-     "롤레"
+     "rollen",
+     ""
     ],
     [
      "drehen",
@@ -275,8 +275,8 @@
     ],
     [
      "sieht",
-     "sehen",
-     "제엔"
+     "aussehen",
+     "아우스제엔"
     ],
     [
      "furchtbar",
@@ -319,13 +319,13 @@
    "lemmas": [
     [
      "gewusst",
-     "wussen",
-     "부센"
+     "wissen",
+     "비센"
     ],
     [
      "hätt",
-     "hätt",
-     "헤트"
+     "haben",
+     "하벤"
     ],
     [
      "vorher",
@@ -371,8 +371,8 @@
     ],
     [
      "gibt's",
-     "gib",
-     "기프"
+     "geben",
+     "게벤"
     ]
    ]
   },
@@ -388,8 +388,8 @@
    "lemmas": [
     [
      "schau",
-     "schaun",
-     "샤운"
+     "schauen",
+     "샤우엔"
     ],
     [
      "mal",
@@ -440,8 +440,8 @@
     ],
     [
      "sieht",
-     "sehen",
-     "제엔"
+     "aussehen",
+     "아우스제엔"
     ],
     [
      "Herz",
@@ -509,7 +509,7 @@
     ],
     [
      "Morgen",
-     "Morgen",
+     "morgen",
      "모어겐"
     ],
     [
@@ -541,7 +541,7 @@
    "lemmas": [
     [
      "Morgen",
-     "Morgen",
+     "morgen",
      "모어겐"
     ],
     [

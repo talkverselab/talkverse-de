@@ -78,8 +78,8 @@
     ],
     [
      "Hast",
-     "hast",
-     "하스트"
+     "haben",
+     "하벤"
     ],
     [
      "Schirm",
@@ -142,18 +142,13 @@
     ],
     [
      "komme",
-     "kommen",
-     "코멘"
+     "vorbeikommen",
+     ""
     ],
     [
      "schnell",
      "schnell",
      "슈넬"
-    ],
-    [
-     "vorbei",
-     "vorbei",
-     "포어바이"
     ]
    ]
   },
@@ -223,8 +218,8 @@
    "lemmas": [
     [
      "hör",
-     "hör",
-     "회어"
+     "hören",
+     "회렌"
     ],
     [
      "mal",
@@ -292,8 +287,8 @@
     ],
     [
      "komm",
-     "kommn",
-     "콤느"
+     "kommen",
+     "코멘"
     ],
     [
      "trotzdem",

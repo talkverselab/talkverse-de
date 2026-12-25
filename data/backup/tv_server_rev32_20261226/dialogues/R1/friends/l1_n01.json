@@ -1,0 +1,319 @@
+{
+ "id": "l1_n01",
+ "region": "R1",
+ "free": true,
+ "island": "friends",
+ "kind": "chat",
+ "title": "같은 건물이라고?",
+ "emoji": "🏢",
+ "scene": "언어교류 앱 첫 대화에서 Lena 와 사는 곳 이야기를 하다가 주소가 같다는 걸 알게 된다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Lena"
+ },
+ "genders": {
+  "B": "female"
+ },
+ "register": "casual",
+ "twist": 5,
+ "twist_type": "reveal",
+ "flags": [],
+ "purpose": [
+  "friends",
+  "chat"
+ ],
+ "domain": [
+  "friends"
+ ],
+ "expressions": [
+  "Warte mal",
+  "Ich glaub's nicht",
+  "Wo denn?",
+  "bis gleich"
+ ],
+ "expression_notes": [
+  {
+   "de": "Warte mal",
+   "easy": "Einen Moment, bitte",
+   "ko": "잠깐만"
+  },
+  {
+   "de": "Ich glaub's nicht",
+   "easy": "Das kann doch nicht wahr sein",
+   "ko": "못 믿겠어"
+  },
+  {
+   "de": "Wo denn?",
+   "easy": "An welchem Ort genau?",
+   "ko": "어디?"
+  },
+  {
+   "de": "bis gleich",
+   "easy": "Wir sehen uns in ein paar Minuten",
+   "ko": "금방 봐"
+  }
+ ],
+ "dictation": [
+  4,
+  5
+ ],
+ "level": "1 관사·격·활용 골격",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "es": "Hallo {name}! Ich bin Lena. Warum lernst du Deutsch?",
+   "rd": "할로 {name}! 이히 빈 레나. 바룸 레언스트 두 도이치?",
+   "ko": "안녕 {name}! 난 레나야. 독일어는 왜 배워?",
+   "note": "",
+   "tags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "Warum",
+     "warum",
+     "바룸"
+    ],
+    [
+     "lernst",
+     "lernen",
+     "레어넨"
+    ],
+    [
+     "Deutsch",
+     "deutsch",
+     "도이치"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "es": "Weil ich jetzt hier wohne. Seit heute!",
+   "rd": "바일 이히 예츠트 히어 보네. 자이트 호이테!",
+   "ko": "이제 여기 사니까. 오늘부터!",
+   "note": "",
+   "tags": [],
+   "emotion": "excited",
+   "lemmas": [
+    [
+     "jetzt",
+     "jetzt",
+     "예츠트"
+    ],
+    [
+     "hier",
+     "hier",
+     "히어"
+    ],
+    [
+     "wohne",
+     "wohnen",
+     "보넨"
+    ],
+    [
+     "heute",
+     "heute",
+     "호이테"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "es": "Echt? Wo denn? Ich wohne in der Gartenstraße.",
+   "rd": "에히트? 보 덴? 이히 보네 인 데어 가어텐스트라세.",
+   "ko": "진짜? 어디? 난 가르텐 거리에 살아.",
+   "note": "Wo denn? = 어디?",
+   "tags": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "Echt",
+     "echt",
+     "에히트"
+    ],
+    [
+     "Wo",
+     "wo",
+     "보"
+    ],
+    [
+     "denn",
+     "denn",
+     "덴"
+    ],
+    [
+     "wohne",
+     "wohnen",
+     "보넨"
+    ],
+    [
+     "Gartenstraße",
+     "Gartenstraße",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "es": "Warte mal. Gartenstraße zwölf? Da wohne ich auch!",
+   "rd": "바어테 말. 가어텐스트라세 츠뵐프? 다 보네 이히 아우흐!",
+   "ko": "잠깐만. 가르텐 거리 십이 번지? 나도 거기 살아!",
+   "note": "Warte mal = 잠깐만",
+   "tags": [],
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "Warte",
+     "Warte",
+     "바어테"
+    ],
+    [
+     "mal",
+     "mal",
+     "말"
+    ],
+    [
+     "Gartenstraße",
+     "Gartenstraße",
+     ""
+    ],
+    [
+     "Da",
+     "da",
+     "다"
+    ],
+    [
+     "wohne",
+     "wohnen",
+     "보넨"
+    ],
+    [
+     "auch",
+     "auch",
+     "아우흐"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "es": "Nein! Ich glaub's nicht. Das ist unser Haus!",
+   "rd": "나인! 이히 글라우프스 니히트. 다스 이스트 운저 하우스!",
+   "ko": "말도 안 돼! 못 믿겠어. 거기 우리 건물이야!",
+   "note": "Ich glaub's nicht = 못 믿겠어",
+   "tags": [],
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "glaub's",
+     "glauben",
+     "글라우벤"
+    ],
+    [
+     "Haus",
+     "Haus",
+     "하우스"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "es": "Ich denke, wir sind Nachbarn. Wie finde ich dich?",
+   "rd": "이히 덴케, 비어 진트 나흐바언. 비 핀데 이히 디히?",
+   "ko": "우리 이웃인 것 같아. 널 어떻게 찾아?",
+   "note": "",
+   "tags": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "denke",
+     "denken",
+     "뎅켄"
+    ],
+    [
+     "Nachbarn",
+     "Nachbar",
+     "나흐바어"
+    ],
+    [
+     "Wie",
+     "wie",
+     "비"
+    ],
+    [
+     "finde",
+     "finden",
+     "핀덴"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "es": "Dritter Stock. Nicht die linke, die andere Tür!",
+   "rd": "드리터 슈톡. 니히트 디 린케, 디 안데레 튀어!",
+   "ko": "삼 층. 왼쪽 말고 다른 쪽 문!",
+   "note": "",
+   "tags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "Dritter",
+     "dritte",
+     "드리테"
+    ],
+    [
+     "Stock",
+     "Stock",
+     "슈톡"
+    ],
+    [
+     "linke",
+     "link",
+     "링크"
+    ],
+    [
+     "andere",
+     "ander",
+     "안더"
+    ],
+    [
+     "Tür",
+     "Tür",
+     "튀어"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "es": "Okay, bis gleich! Ich bringe Kekse mit.",
+   "rd": "오케이, 비스 글라이히! 이히 브링에 케크제 미트.",
+   "ko": "알았어, 금방 봐! 과자 들고 갈게.",
+   "note": "bis gleich = 금방 봐",
+   "tags": [],
+   "emotion": "excited",
+   "lemmas": [
+    [
+     "Okay",
+     "Okay",
+     "오케이"
+    ],
+    [
+     "gleich",
+     "gleich",
+     "글라이히"
+    ],
+    [
+     "bringe",
+     "bringen",
+     "브링엔"
+    ]
+   ]
+  }
+ ]
+}

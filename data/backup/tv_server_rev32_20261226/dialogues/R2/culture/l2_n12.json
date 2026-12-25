@@ -1,0 +1,482 @@
+{
+ "id": "l2_n12",
+ "region": "R2",
+ "island": "culture",
+ "kind": "long",
+ "title": "떨리는 드러머",
+ "emoji": "🥁",
+ "scene": "밴드 연습실에서 Mia 가 드럼 치는 것을 처음으로 본다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Mia"
+ },
+ "genders": {
+  "B": "female"
+ },
+ "register": "casual",
+ "twist": 9,
+ "twist_type": "emotion",
+ "flags": [
+  "romance"
+ ],
+ "purpose": [
+  "culture"
+ ],
+ "domain": [
+  "culture"
+ ],
+ "expressions": [
+  "Da bist du ja!",
+  "Alles klar",
+  "Ich hab kaum geschlafen",
+  "Zeig mir, was du kannst"
+ ],
+ "expression_notes": [
+  {
+   "de": "Da bist du ja!",
+   "easy": "Schön, du bist gekommen!",
+   "ko": "왔구나!"
+  },
+  {
+   "de": "Alles klar",
+   "easy": "Okay, ich habe verstanden",
+   "ko": "알았어"
+  },
+  {
+   "de": "Ich hab kaum geschlafen",
+   "easy": "Ich habe fast gar nicht geschlafen",
+   "ko": "거의 못 잤어"
+  },
+  {
+   "de": "Zeig mir, was du kannst",
+   "easy": "Spiel jetzt so gut, wie du kannst",
+   "ko": "실력 보여 줘"
+  }
+ ],
+ "dictation": [
+  7,
+  12
+ ],
+ "level": "2 챗 실전",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "es": "Da bist du ja! Komm rein, das ist unser Proberaum.",
+   "rd": "다 비스트 두 야! 콤 라인, 다스 이스트 운저 프로베라움.",
+   "ko": "왔네! 들어와, 여기가 우리 연습실이야.",
+   "note": "Da bist du ja! = 왔구나!",
+   "tags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "Da",
+     "da",
+     "다"
+    ],
+    [
+     "ja",
+     "ja",
+     "야"
+    ],
+    [
+     "Komm",
+     "komm",
+     "콤"
+    ],
+    [
+     "rein",
+     "rein",
+     "라인"
+    ],
+    [
+     "Proberaum",
+     "Proberaum",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "es": "Wow, euer Raum ist ja riesig. Wo soll ich sitzen?",
+   "rd": "와우, 오이어 라움 이스트 야 리지히. 보 졸 이히 지첸?",
+   "ko": "와, 너희 연습실 엄청 크다. 나 어디 앉을까?",
+   "note": "",
+   "tags": [],
+   "emotion": "excited",
+   "lemmas": [
+    [
+     "euer",
+     "euer",
+     "오이어"
+    ],
+    [
+     "Raum",
+     "Raum",
+     "라움"
+    ],
+    [
+     "ja",
+     "ja",
+     "야"
+    ],
+    [
+     "riesig",
+     "riesig",
+     "리지히"
+    ],
+    [
+     "Wo",
+     "wo",
+     "보"
+    ],
+    [
+     "sitzen",
+     "sitzen",
+     "지첸"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "es": "Am besten dort am Fenster. Da ist es ein wenig leiser.",
+   "rd": "암 베스텐 도어트 암 펜스터. 다 이스트 에스 아인 베니히 라이저.",
+   "ko": "저기 창가가 제일 좋아. 거기가 조금 덜 시끄러워.",
+   "note": "",
+   "tags": [],
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "besten",
+     "gut",
+     "구트"
+    ],
+    [
+     "dort",
+     "dort",
+     "도어트"
+    ],
+    [
+     "Fenster",
+     "Fenster",
+     "펜스터"
+    ],
+    [
+     "Da",
+     "da",
+     "다"
+    ],
+    [
+     "leiser",
+     "leise",
+     "라이제"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "es": "Alles klar. Sind die anderen aus der Band noch nicht da?",
+   "rd": "알레스 클라어. 진트 디 안데렌 아우스 데어 반트 노흐 니히트 다?",
+   "ko": "알았어. 다른 멤버들은 아직 안 왔어?",
+   "note": "Alles klar = 알았어",
+   "tags": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "klar",
+     "klar",
+     "클라어"
+    ],
+    [
+     "Band",
+     "Band",
+     "반트"
+    ],
+    [
+     "noch",
+     "noch",
+     "노흐"
+    ],
+    [
+     "da",
+     "da",
+     "다"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "es": "Die kommen später. Ich soll dich von ihnen grüßen.",
+   "rd": "디 코멘 슈페터. 이히 졸 디히 폰 이넨 그뤼센.",
+   "ko": "걔네는 이따 와. 너한테 안부 전해 달래.",
+   "note": "",
+   "tags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "kommen",
+     "kommen",
+     "코멘"
+    ],
+    [
+     "später",
+     "spät",
+     "슈페트"
+    ],
+    [
+     "grüßen",
+     "grüßen",
+     "그뤼센"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "es": "Danke. Sag mal, warum zittern deine Hände so?",
+   "rd": "당케. 자크 말, 바룸 치테언 다이네 헨데 조?",
+   "ko": "고마워. 근데 너 손이 왜 그렇게 떨려?",
+   "note": "",
+   "tags": [],
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "Danke",
+     "danke",
+     "당케"
+    ],
+    [
+     "mal",
+     "mal",
+     "말"
+    ],
+    [
+     "zittern",
+     "zittern",
+     ""
+    ],
+    [
+     "deine",
+     "dein",
+     "다인"
+    ],
+    [
+     "Hände",
+     "Hand",
+     "한트"
+    ],
+    [
+     "so",
+     "so",
+     "조"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "es": "Tun sie nicht! Okay, doch. Ich hab kaum geschlafen.",
+   "rd": "툰 지 니히트! 오케이, 도흐. 이히 합 카움 게슐라펜.",
+   "ko": "안 떨려! 알았어, 떨려. 나 거의 못 잤어.",
+   "note": "Ich hab kaum geschlafen = 거의 못 잤어",
+   "tags": [],
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "Tun",
+     "tun",
+     "툰"
+    ],
+    [
+     "Okay",
+     "Okay",
+     "오케이"
+    ],
+    [
+     "kaum",
+     "kaum",
+     "카움"
+    ],
+    [
+     "geschlafen",
+     "schlafen",
+     "슐라펜"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "es": "Du? Du spielst doch jede Woche vor hundert Leuten!",
+   "rd": "두? 두 슈필스트 도흐 예데 보헤 포어 훈데어트 로이텐!",
+   "ko": "네가? 매주 백 명 앞에서 치잖아!",
+   "note": "",
+   "tags": [],
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "spielst",
+     "spielen",
+     "슈필렌"
+    ],
+    [
+     "doch",
+     "doch",
+     "도흐"
+    ],
+    [
+     "Woche",
+     "Woche",
+     "보헤"
+    ],
+    [
+     "Leuten",
+     "Leute",
+     "로이테"
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "es": "Hundert Leute sind mir egal. Vor dir bin ich eher nervös.",
+   "rd": "훈데어트 로이테 진트 미어 에갈. 포어 디어 빈 이히 에어 네어뵈스.",
+   "ko": "백 명은 상관없어. 네 앞이라서 더 떨려.",
+   "note": "",
+   "tags": [],
+   "emotion": "shy",
+   "lemmas": [
+    [
+     "Leute",
+     "Leute",
+     "로이테"
+    ],
+    [
+     "egal",
+     "egal",
+     "에갈"
+    ],
+    [
+     "eher",
+     "eher",
+     "에어"
+    ],
+    [
+     "nervös",
+     "nervös",
+     "네어뵈스"
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "es": "Ach, Schatz. Ich finde dich immer toll. Auch mit Fehlern.",
+   "rd": "아흐, 샤츠. 이히 핀데 디히 이머 톨. 아우흐 미트 페레언.",
+   "ko": "에이, 자기야. 넌 언제나 멋져. 틀려도.",
+   "note": "",
+   "tags": [],
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "Schatz",
+     "Schatz",
+     "샤츠"
+    ],
+    [
+     "finde",
+     "finden",
+     "핀덴"
+    ],
+    [
+     "immer",
+     "immer",
+     "이머"
+    ],
+    [
+     "toll",
+     "toll",
+     "톨"
+    ],
+    [
+     "Auch",
+     "auch",
+     "아우흐"
+    ],
+    [
+     "Fehlern",
+     "Fehler",
+     "페얼러"
+    ]
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "es": "Gut. Dann entscheide du: schnell oder langsam?",
+   "rd": "구트. 단 엔트샤이데 두: 슈넬 오더 랑잠?",
+   "ko": "좋아. 그럼 네가 정해. 빠른 거, 느린 거?",
+   "note": "",
+   "tags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "Gut",
+     "gut",
+     "구트"
+    ],
+    [
+     "Dann",
+     "dann",
+     "단"
+    ],
+    [
+     "entscheide",
+     "entscheiden",
+     "엔트샤이덴"
+    ],
+    [
+     "schnell",
+     "schnell",
+     "슈넬"
+    ],
+    [
+     "langsam",
+     "langsam",
+     "랑잠"
+    ]
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "es": "Schnell! Zeig mir, was du kannst.",
+   "rd": "슈넬! 차이히 미어, 바스 두 칸스트.",
+   "ko": "빠른 거! 실력 보여 줘.",
+   "note": "Zeig mir, was du kannst = 실력 보여 줘",
+   "tags": [],
+   "emotion": "excited",
+   "lemmas": [
+    [
+     "Schnell",
+     "schnell",
+     "슈넬"
+    ],
+    [
+     "Zeig",
+     "zeig",
+     "차이히"
+    ],
+    [
+     "kannst",
+     "kannstn",
+     "칸스튼"
+    ]
+   ]
+  }
+ ]
+}

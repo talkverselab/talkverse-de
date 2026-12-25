@@ -13,7 +13,7 @@ rank,word,reading,ko,en,pos,level,picturable
 12,er,에어,그,he,pron,R1,N
 13,was,바스,무엇,what,pron,R1,N
 14,es,에스,그것,it,pron,R1,N
-15,ja,야,네,yes,part,R1,N
+15,ja,야,네/~잖아,yes,part,R1,N
 16,zu,추,~로,to,prep,R1,N
 17,ihr,이어,너희,you all,pron,R1,N
 18,mit,미트,~와 함께,with,prep,R1,N
@@ -30,7 +30,7 @@ rank,word,reading,ko,en,pos,level,picturable
 29,wie,비,어떻게,how,adv,R1,N
 30,dass,다스,~라는 것,that,conj,R1,N
 31,an,안,~에,at,prep,R1,N
-32,noch,노흐,아직,still,adv,R1,N
+32,noch,노흐,아직/더,still,adv,R1,N
 33,kommen,코멘,오다,come,verb,R1,N
 34,hier,히어,여기,here,adv,R1,N
 35,all,알,모든,all,pron,R1,N
@@ -42,12 +42,12 @@ rank,word,reading,ko,en,pos,level,picturable
 41,sagen,자겐,말하다,say,verb,R1,N
 42,jetzt,예츠트,지금,now,adv,R1,N
 43,sich,지히,자신,oneself,pron,R1,N
-44,gehen,게엔,가다,go,verb,R1,Y
-45,dann,단,그 다음,then,adv,R1,N
+44,gehen,게엔,가다/(일이) 되다,go,verb,R1,Y
+45,dann,단,그 다음/그러면,then,adv,R1,N
 46,wenn,벤,만약,if,conj,R1,N
-47,doch,도흐,그래도,yet,part,R1,N
+47,doch,도흐,그래도/~잖아,yet,part,R1,N
 48,wissen,비센,알다,know,verb,R1,N
-49,schon,숀,이미,already,adv,R1,N
+49,schon,숀,이미/(재촉) 어서,already,adv,R1,N
 50,nur,누어,단지,only,adv,R1,N
 51,nein,나인,아니요,no,part,R1,N
 52,Musik,무지크,음악,music,noun-f,R1,Y
@@ -61,7 +61,7 @@ rank,word,reading,ko,en,pos,level,picturable
 60,dieser,디저,이,this,pron,R1,N
 61,man,만,사람들,one,pron,R1,N
 62,nichts,니히츠,아무것도,nothing,pron,R1,N
-63,denn,덴,왜냐하면,because,conj,R1,N
+63,denn,덴,왜냐하면/(물음 강조) 도대체,because,conj,R1,N
 64,als,알스,~로서,as,conj,R1,N
 65,oder,오더,또는,or,conj,R1,N
 66,um,움,~주위에,around,prep,R1,N
@@ -78,7 +78,7 @@ rank,word,reading,ko,en,pos,level,picturable
 77,danke,당케,고마워,thanks,interj,R1,N
 78,immer,이머,항상,always,adv,R1,N
 79,lassen,라센,~하게 하다,let,verb,R1,N
-80,Mann,만,남자,man,noun-m,R1,Y
+80,Mann,만,남자/(감탄) 아이고,man,noun-m,R1,Y
 81,vor,포어,~앞에,before,prep,R1,N
 82,also,알조,그러니까,so,adv,R2,N
 83,warum,바룸,왜,why,adv,R2,N
@@ -90,7 +90,7 @@ rank,word,reading,ko,en,pos,level,picturable
 89,glauben,글라우벤,믿다,believe,verb,R2,N
 90,vielleicht,필라이히트,아마,maybe,adv,R2,N
 91,los,로스,자!/떨어져,off,adv,R2,N
-92,finden,핀덴,찾다,find,verb,R2,N
+92,finden,핀덴,찾다/~라고 생각하다,find,verb,R2,N
 93,brauchen,브라우헨,필요하다,need,verb,R2,N
 94,Tag,탁,날,day,noun-m,R2,N
 95,heute,호이테,오늘,today,adv,R2,N
@@ -103,7 +103,7 @@ rank,word,reading,ko,en,pos,level,picturable
 102,weg,베크,떠나서,away,adv,R2,N
 103,etwas,에트바스,무언가,something,pron,R2,N
 104,bis,비스,~까지,until,prep,R2,N
-105,stehen,슈테엔,서다,stand,verb,R2,Y
+105,stehen,슈테엔,서다/적혀 있다,stand,verb,R2,Y
 106,Jahr,야어,해/년,year,noun-n,R2,N
 107,kennen,케넨,알다,know,verb,R2,N
 108,nie,니,결코,never,adv,R2,N
@@ -119,7 +119,7 @@ rank,word,reading,ko,en,pos,level,picturable
 118,nehmen,네멘,잡다/가지다,take,verb,R3,N
 119,gar,가어,전혀,at all,adv,R3,N
 120,damit,다미트,그것으로,with it,adv,R3,N
-121,klar,클라어,분명한,clear,adj,R3,N
+121,klar,클라어,분명한/물론,clear,adj,R3,N
 122,warten,바어텐,기다리다,wait,verb,R3,Y
 123,verstehen,페어슈테엔,이해하다,understand,verb,R3,N
 124,wirklich,비어클리히,정말,really,adv,R3,N
@@ -130,7 +130,7 @@ rank,word,reading,ko,en,pos,level,picturable
 129,sprechen,슈프레헨,말하다,speak,verb,R3,Y
 130,klein,클라인,작은,small,adj,R3,Y
 131,gern,게언,기꺼이,gladly,adv,R3,N
-132,richtig,리히티히,옳은,right,adj,R3,N
+132,richtig,리히티히,옳은/정말,right,adj,R3,N
 133,neu,노이,새로운,new,adj,R3,N
 134,ab,압,~부터,from,prep,R3,N
 135,fragen,프라겐,묻다,ask,verb,R3,N
@@ -150,7 +150,7 @@ rank,word,reading,ko,en,pos,level,picturable
 149,ob,옵,~인지,whether,conj,R3,N
 150,weiter,바이터,계속,further,adv,R3,N
 151,selbst,젤프스트,스스로,self,adv,R3,N
-152,heißen,하이센,~라고 불리다,be called,verb,R3,N
+152,heißen,하이센,~라고 불리다/뜻하다,be called,verb,R3,N
 153,allein,알라인,혼자,alone,adv,R3,Y
 154,natürlich,나튀얼리히,물론,of course,adv,R3,N
 155,lachen,라헨,웃다,laugh,verb,R3,Y
@@ -166,7 +166,7 @@ rank,word,reading,ko,en,pos,level,picturable
 165,gehören,게회렌,~의 것이다,belong,verb,R3,N
 166,Freund,프로인트,친구,friend,noun-m,R3,Y
 168,raus,라우스,밖으로,out,adv,R3,N
-169,sonst,존스트,그렇지 않으면,otherwise,adv,R3,N
+169,sonst,존스트,그렇지 않으면/평소에,otherwise,adv,R3,N
 170,her,헤어,이쪽으로,here,adv,R3,N
 171,lange,랑에,오래,long,adv,R3,N
 172,wohl,볼,아마,probably,adv,R3,N
@@ -209,12 +209,12 @@ rank,word,reading,ko,en,pos,level,picturable
 209,unter,운터,~아래에,under,prep,R3,N
 210,darauf,다라우프,그 위에,on it,adv,R3,N
 211,Papa,파파,아빠,dad,noun-m,R3,Y
-212,ruhig,루이히,조용한,calm,adj,R3,N
+212,ruhig,루이히,조용한/편하게,calm,adj,R3,N
 213,dabei,다바이,그때/곁에,with it,adv,R3,N
 214,lang,랑,긴,long,adj,R3,N
 215,jung,융,젊은,young,adj,R3,Y
 216,gegen,게겐,~에 맞서,against,prep,R3,N
-217,spielen,슈필렌,놀다,play,verb,R3,Y
+217,spielen,슈필렌,놀다/연주하다,play,verb,R3,Y
 218,davon,다폰,그것에 대해,of it,adv,R3,N
 219,halt,할트,그냥,just,part,R3,N
 220,Moment,모멘트,순간,moment,noun-m,R3,N
@@ -315,7 +315,7 @@ rank,word,reading,ko,en,pos,level,picturable
 315,kümmern,큄먼,돌보다,take care,verb,R4,N
 316,meinen,마이넨,생각하다/뜻하다,mean,verb,R4,N
 317,stöhnen,슈퇴넨,신음하다,groan,verb,R4,N
-318,frei,프라이,자유로운,free,adj,R4,N
+318,frei,프라이,자유로운/비어 있는,free,adj,R4,N
 319,deshalb,데스할프,그래서,therefore,adv,R4,N
 320,Tod,토트,죽음,death,noun-m,R4,N
 321,woher,보헤어,어디서,where from,adv,R4,N
@@ -386,7 +386,7 @@ rank,word,reading,ko,en,pos,level,picturable
 386,halb,할프,절반의,half,adj,R4,Y
 387,heiraten,하이라텐,결혼하다,marry,verb,R4,Y
 388,Grund,그룬트,이유,reason,noun-m,R4,N
-389,irgendwie,이어겐트비,어떻게든,somehow,adv,R4,N
+389,irgendwie,이어겐트비,어떻게든/왠지,somehow,adv,R4,N
 390,Land,란트,나라,country,noun-n,R4,N
 392,atmen,아트멘,숨 쉬다,breathe,verb,R4,Y
 393,Schuld,슐트,잘못,fault,noun-f,R4,N
@@ -412,7 +412,7 @@ rank,word,reading,ko,en,pos,level,picturable
 413,töten,퇴텐,죽이다,kill,verb,R4,N
 414,Klang,클랑,소리,sound,noun-m,R4,N
 415,Waffe,바페,무기,weapon,noun-f,R4,Y
-416,tragen,트라겐,나르다,carry,verb,R4,Y
+416,tragen,트라겐,나르다/입다,carry,verb,R4,Y
 417,glücklich,글뤽리히,행복한,happy,adj,R4,Y
 418,zahlen,찰렌,지불하다,pay,verb,R4,Y
 419,dauern,다우언,걸리다,last,verb,R4,N
@@ -463,7 +463,7 @@ rank,word,reading,ko,en,pos,level,picturable
 464,außerdem,아우서뎀,게다가,besides,adv,R4,N
 465,fliegen,플리겐,날다,fly,verb,R4,Y
 466,vertrauen,페어트라우엔,믿다,trust,verb,R4,N
-467,etwa,에트바,약,about,adv,R4,N
+467,etwa,에트바,대략/혹시,about,adv,R4,N
 468,völlig,푈리히,완전히,completely,adv,R4,N
 469,ändern,엔던,바꾸다,change,verb,R4,N
 470,vorher,포어헤어,미리,before,adv,R4,N
@@ -491,7 +491,7 @@ rank,word,reading,ko,en,pos,level,picturable
 492,Auftrag,아우프트락,임무,assignment,noun-m,R4,N
 493,sanft,잔프트,부드러운,gentle,adj,R4,N
 494,wenigstens,베니히스텐스,적어도,at least,adv,R4,N
-495,direkt,디렉트,직접,directly,adv,R4,N
+495,direkt,디렉트,직접/바로,directly,adv,R4,N
 496,Gast,가스트,손님,guest,noun-m,R4,Y
 497,normal,노어말,보통의,normal,adj,R4,N
 498,Stelle,슈텔레,자리,place,noun-f,R4,N
@@ -538,7 +538,7 @@ rank,word,reading,ko,en,pos,level,picturable
 539,Leiche,라이헤,시체,corpse,noun-f,R4,Y
 540,irgendwo,이어겐트보,어딘가,somewhere,adv,R4,N
 541,niemals,니말스,결코,never,adv,R4,N
-542,süß,쥐스,달콤한,sweet,adj,R4,Y
+542,süß,쥐스,달콤한/귀여운,sweet,adj,R4,Y
 543,Straße,슈트라세,거리,street,noun-f,R4,Y
 544,derselbe,데어젤베,같은 것,same,pron,R4,N
 545,funktionieren,풍치오니렌,작동하다,work,verb,R4,N
@@ -616,7 +616,7 @@ rank,word,reading,ko,en,pos,level,picturable
 618,vorne,포어네,앞에,in front,adv,R4,N
 619,Beispiel,바이슈필,예,example,noun-n,R4,N
 620,Tisch,티슈,탁자,table,noun-m,R4,Y
-621,böse,뵈제,나쁜,evil,adj,R4,N
+621,böse,뵈제,나쁜/화난,evil,adj,R4,N
 622,Anwalt,안발트,변호사,lawyer,noun-m,R4,Y
 623,obwohl,옵볼,비록,although,conj,R4,N
 624,Stein,슈타인,돌,stone,noun-m,R4,Y
@@ -678,7 +678,7 @@ rank,word,reading,ko,en,pos,level,picturable
 680,bekannt,베칸트,유명한,known,adj,R4,N
 681,stopp,슈토프,멈춰,stop,interj,R4,Y
 682,Vorsicht,포어지히트,조심,caution,noun-f,R4,N
-683,trennen,트렌넨,헤어지다,separate,verb,R4,N
+683,trennen,트렌넨,헤어지다/나누다,separate,verb,R4,N
 684,vermutlich,페어무틀리히,아마,presumably,adv,R4,N
 685,nötig,뇌티히,필요한,necessary,adj,R4,N
 686,erleben,에어레벤,경험하다,experience,verb,R4,N
@@ -1388,7 +1388,7 @@ rank,word,reading,ko,en,pos,level,picturable
 1392,Panik,파닉,공황,panic,noun-f,R5,N
 1393,Form,포엄,형태,shape,noun-f,R5,N
 1394,Werkstatt,베어크슈타트,정비소,workshop,noun-f,R5,Y
-1395,Karte,카어테,카드,card,noun-f,R5,Y
+1395,Karte,카어테,카드/표,card,noun-f,R5,Y
 1396,Gemeinde,게마인데,공동체,community,noun-f,R5,N
 1397,daheim,다하임,집에,at home,adv,R5,N
 1398,danken,당켄,감사하다,thank,verb,R5,N

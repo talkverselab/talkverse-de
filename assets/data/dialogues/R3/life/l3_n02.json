@@ -210,18 +210,13 @@
     ],
     [
      "Kommt",
-     "kommen",
-     "코멘"
+     "reinkommen",
+     "라인코멘"
     ],
     [
      "Deckel",
-     "decken",
-     "데켄"
-    ],
-    [
-     "rein",
-     "rein",
-     "라인"
+     "Deckel",
+     ""
     ]
    ]
   },
@@ -237,18 +232,18 @@
    "lemmas": [
     [
      "Deckel",
-     "decken",
-     "데켄"
+     "Deckel",
+     ""
     ],
     [
      "drehst",
-     "drehen",
-     "드레엔"
+     "abdrehen",
+     ""
     ],
     [
      "wirfst",
-     "wir",
-     "비어"
+     "werfen",
+     "베어펜"
     ],
     [
      "gelben",
@@ -284,18 +279,13 @@
     ],
     [
      "kommt",
-     "kommen",
-     "코멘"
+     "hinkommen",
+     ""
     ],
     [
      "Biomüll",
      "Biomüll",
      ""
-    ],
-    [
-     "hin",
-     "hin",
-     "힌"
     ]
    ]
   },
@@ -321,8 +311,8 @@
     ],
     [
      "Eimer",
-     "Ei",
-     "아이"
+     "Eimer",
+     ""
     ],
     [
      "bitte",
@@ -331,7 +321,7 @@
     ],
     [
      "Plastiktüten",
-     "Plastiktüt",
+     "Plastiktüte",
      ""
     ],
     [
@@ -405,8 +395,8 @@
    "lemmas": [
     [
      "Zeig",
-     "zeig",
-     "차이히"
+     "zeigen",
+     "차이겐"
     ],
     [
      "her",
@@ -563,8 +553,8 @@
     ],
     [
      "Interessiert",
-     "interessiert",
-     "인테레시어트"
+     "interessieren",
+     "인테레시렌"
     ],
     [
      "dich",
@@ -615,7 +605,7 @@
     ],
     [
      "recht",
-     "Recht",
+     "recht",
      "레히트"
     ],
     [

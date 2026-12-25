@@ -75,13 +75,8 @@
    "lemmas": [
     [
      "Kommen",
-     "kommen",
-     "코멘"
-    ],
-    [
-     "rein",
-     "rein",
-     "라인"
+     "reinkommen",
+     "라인코멘"
     ],
     [
      "Zimmer",
@@ -245,8 +240,8 @@
    "lemmas": [
     [
      "Verstehe",
-     "Verstehe",
-     "페어스테"
+     "verstehen",
+     "페어슈테엔"
     ],
     [
      "wie",
@@ -346,8 +341,8 @@
     ],
     [
      "Machen",
-     "machen",
-     "마헨"
+     "aufmachen",
+     "아우프마헨"
     ],
     [
      "bitte",
@@ -420,8 +415,8 @@
     ],
     [
      "geht",
-     "gehen",
-     "게엔"
+     "untergehen",
+     ""
     ],
     [
      "Sonne",

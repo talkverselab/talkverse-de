@@ -130,8 +130,8 @@
    "lemmas": [
     [
      "Sieht",
-     "sieht",
-     "지트"
+     "aussehen",
+     "아우스제엔"
     ],
     [
      "aber",
@@ -145,8 +145,8 @@
     ],
     [
      "Fährst",
-     "fährst",
-     "페어스트"
+     "fahren",
+     "파렌"
     ]
    ]
   },
@@ -172,18 +172,13 @@
     ],
     [
      "komme",
-     "kommen",
-     "코멘"
+     "wegkommen",
+     ""
     ],
     [
      "hier",
      "hier",
      "히어"
-    ],
-    [
-     "weg",
-     "weg",
-     "베크"
     ]
    ]
   },
@@ -231,7 +226,7 @@
     ],
     [
      "morgen",
-     "Morgen",
+     "morgen",
      "모어겐"
     ],
     [
@@ -258,8 +253,8 @@
     ],
     [
      "sprich",
-     "sprich",
-     "슈프리히"
+     "sprechen",
+     "슈프레헨"
     ],
     [
      "bitte",

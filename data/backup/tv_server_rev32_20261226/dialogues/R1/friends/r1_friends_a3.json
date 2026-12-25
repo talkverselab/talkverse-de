@@ -1,0 +1,242 @@
+{
+ "id": "r1_friends_a3",
+ "region": "R1",
+ "free": true,
+ "island": "friends",
+ "kind": "short",
+ "title": "나도 집 앞이야!",
+ "emoji": "🚲",
+ "scene": "약속 시간에 칼같은 Lena 의 전화. 나는 벌써 도착했다고 둘러대는데…",
+ "speakers": {
+  "A": "{name}",
+  "B": "Lena"
+ },
+ "register": "casual",
+ "twist": 4,
+ "twist_type": "reveal",
+ "flags": [],
+ "purpose": [
+  "making_friends",
+  "grammar_preposition"
+ ],
+ "domain": [
+  "friends"
+ ],
+ "expressions": [
+  "Hallo",
+  "Na klar",
+  "Sag mal",
+  "Ach so",
+  "Ich auch",
+  "Oder?"
+ ],
+ "level": "1 관사·격·활용 골격",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "es": "Hallo Lena! Wo bist du jetzt?",
+   "rd": "할로 레나! 보 비스트 두 예츠트?",
+   "ko": "안녕 레나! 지금 어디야?",
+   "note": "약속 시간에 먼저 위치 물어보기",
+   "tags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "Wo",
+     "wo",
+     "보"
+    ],
+    [
+     "jetzt",
+     "jetzt",
+     "예츠트"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "es": "Auf dem Fahrrad. Und du? Schon bei Mia?",
+   "rd": "아우프 뎀 파라트. 운트 두? 숀 바이 미아?",
+   "ko": "자전거 타는 중. 너는? 벌써 미아네야?",
+   "note": "칼같이 도착 확인하며",
+   "tags": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "Fahrrad",
+     "fahren",
+     "파렌"
+    ],
+    [
+     "Schon",
+     "schon",
+     "숀"
+    ],
+    [
+     "Mia",
+     "Mia",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "es": "Na klar! Ich bin schon bei Mia.",
+   "rd": "나 클라어! 이히 빈 숀 바이 미아.",
+   "ko": "당연하지! 벌써 미아네 와 있어.",
+   "note": "둘러대며 거짓말로 대답",
+   "tags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "klar",
+     "klar",
+     "클라어"
+    ],
+    [
+     "schon",
+     "schon",
+     "숀"
+    ],
+    [
+     "Mia",
+     "Mia",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "es": "Echt? Sag mal … ich bin vor deinem Haus.",
+   "rd": "에히트? 자크 말 … 이히 빈 포어 다이넴 하우스.",
+   "ko": "진짜? 있잖아… 나 지금 너네 집 앞인데.",
+   "note": "집 앞이라고 밝혀 거짓말 들통",
+   "tags": [],
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "Echt",
+     "echt",
+     "에히트"
+    ],
+    [
+     "mal",
+     "mal",
+     "말"
+    ],
+    [
+     "Haus",
+     "Haus",
+     "하우스"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "es": "Vor meinem Haus? … Ach so. Ich auch!",
+   "rd": "포어 마이넴 하우스? … 아흐 조. 이히 아우흐!",
+   "ko": "우리 집 앞? …아 그래. 나도!",
+   "note": "당황해서 급히 맞장구",
+   "tags": [],
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "Haus",
+     "Haus",
+     "하우스"
+    ],
+    [
+     "so",
+     "so",
+     "조"
+    ],
+    [
+     "auch",
+     "auch",
+     "아우흐"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "es": "Ja, klar. Im Bett, oder?",
+   "rd": "야, 클라어. 임 베트, 오더?",
+   "ko": "그래, 퍽이나. 침대 속이겠지?",
+   "note": "바로 눈치채고 놀리기",
+   "tags": [],
+   "emotion": "tsukkomi",
+   "lemmas": [
+    [
+     "klar",
+     "klar",
+     "클라어"
+    ],
+    [
+     "Bett",
+     "Bett",
+     "베트"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "es": "Nein, nein! Ich komme gleich. Mit dir!",
+   "rd": "나인, 나인! 이히 코메 글라이히. 미트 디어!",
+   "ko": "아니, 아니! 바로 나갈게. 너랑 같이!",
+   "note": "변명하며 나가겠다고",
+   "tags": [],
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "komme",
+     "kommen",
+     "코멘"
+    ],
+    [
+     "gleich",
+     "gleich",
+     "글라이히"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "es": "Gut. Und mach mal die Musik aus.",
+   "rd": "구트. 운트 마흐 말 디 무지크 아우스.",
+   "ko": "좋아. 그리고 음악 좀 꺼.",
+   "note": "다 알고 있다는 듯 마지막 한 마디",
+   "tags": [],
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "Gut",
+     "gut",
+     "구트"
+    ],
+    [
+     "mach",
+     "machen",
+     "마헨"
+    ],
+    [
+     "mal",
+     "mal",
+     "말"
+    ],
+    [
+     "Musik",
+     "Musik",
+     "무지크"
+    ]
+   ]
+  }
+ ]
+}

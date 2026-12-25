@@ -1,0 +1,249 @@
+{
+ "id": "r1_life_a1",
+ "region": "R1",
+ "island": "life",
+ "kind": "short",
+ "speakers": {
+  "A": "{name}",
+  "B": "Felix"
+ },
+ "register": "casual",
+ "flags": [],
+ "purpose": [
+  "daily_life",
+  "grammar_dative"
+ ],
+ "domain": [
+  "life"
+ ],
+ "level": "1 관사·격·활용 골격",
+ "title": "소금 좀 줄래?",
+ "emoji": "🧂",
+ "scene": "셰어하우스 부엌. 파스타를 만들다 Felix 에게 이것저것 건네 달라고 한다",
+ "twist": 6,
+ "twist_type": "slip",
+ "expressions": [
+  "Klar",
+  "Ach so",
+  "Okay",
+  "Gerne"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "es": "Felix, gibst du mir mal das Salz?",
+   "rd": "페리크스, 기프스트 두 미어 말 다스 잘츠?",
+   "ko": "펠릭스, 소금 좀 줄래?",
+   "note": "부엌에서 파스타 만들다 소금 부탁",
+   "tags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "gibst",
+     "gibst",
+     ""
+    ],
+    [
+     "mal",
+     "mal",
+     "말"
+    ],
+    [
+     "Salz",
+     "Salz",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "es": "Klar, hier. Was machst du denn?",
+   "rd": "클라어, 히어. 바스 마흐스트 두 덴?",
+   "ko": "응, 여기. 뭐 만들어?",
+   "note": "바로 주며 궁금해서 물어보기",
+   "tags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "Klar",
+     "klar",
+     "클라어"
+    ],
+    [
+     "hier",
+     "hier",
+     "히어"
+    ],
+    [
+     "machst",
+     "machen",
+     "마헨"
+    ],
+    [
+     "denn",
+     "denn",
+     "덴"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "es": "Nudeln. Willst du auch?",
+   "rd": "누델느. 빌스트 두 아우흐?",
+   "ko": "파스타. 너도 먹을래?",
+   "note": "나눠 먹자고 제안",
+   "tags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "Nudeln",
+     "Nudeln",
+     ""
+    ],
+    [
+     "auch",
+     "auch",
+     "아우흐"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "es": "Ja, gerne! Mach mir auch was.",
+   "rd": "야, 게어네! 마흐 미어 아우흐 바스.",
+   "ko": "응, 좋아! 나도 좀 해 줘.",
+   "note": "기쁘게 부탁하기",
+   "tags": [],
+   "emotion": "excited",
+   "lemmas": [
+    [
+     "gerne",
+     "gern",
+     "게언"
+    ],
+    [
+     "auch",
+     "auch",
+     "아우흐"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "es": "Okay. Gib mir noch das da, bitte.",
+   "rd": "오케이. 기프 미어 노흐 다스 다, 비테.",
+   "ko": "알았어. 그것도 좀 줘.",
+   "note": "다음 재료 가리키며",
+   "tags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "Okay",
+     "Okay",
+     "오케이"
+    ],
+    [
+     "Gib",
+     "gib",
+     ""
+    ],
+    [
+     "noch",
+     "noch",
+     "노흐"
+    ],
+    [
+     "da",
+     "da",
+     "다"
+    ],
+    [
+     "bitte",
+     "bitte",
+     "비테"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "es": "Das hier? Das ist mein Tee.",
+   "rd": "다스 히어? 다스 이스트 마인 테.",
+   "ko": "이거? 이건 내 차인데.",
+   "note": "차를 잘못 집어 주는 실수",
+   "tags": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "hier",
+     "hier",
+     "히어"
+    ],
+    [
+     "Tee",
+     "Tee",
+     "테"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "es": "Nein, nicht das! Das Wasser da.",
+   "rd": "나인, 니히트 다스! 다스 바서 다.",
+   "ko": "아니, 그거 말고! 거기 물.",
+   "note": "당황해서 바로 정정",
+   "tags": [],
+   "emotion": "tsukkomi",
+   "lemmas": [
+    [
+     "Wasser",
+     "Wasser",
+     "바서"
+    ],
+    [
+     "da",
+     "da",
+     "다"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "es": "Ach so, hier. Aber mir machst du viel, ja?",
+   "rd": "아흐 조, 히어. 아버 미어 마흐스트 두 필, 야?",
+   "ko": "아 그거, 여기. 대신 내 건 많이 해 줘, 알았지?",
+   "note": "물 주며 장난스럽게 부탁",
+   "tags": [],
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "so",
+     "so",
+     "조"
+    ],
+    [
+     "hier",
+     "hier",
+     "히어"
+    ],
+    [
+     "machst",
+     "machen",
+     "마헨"
+    ],
+    [
+     "ja",
+     "ja",
+     "야"
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,266 @@
+{
+ "id": "r1_friends_a1",
+ "region": "R1",
+ "free": true,
+ "island": "friends",
+ "kind": "short",
+ "title": "데어? 디? 다스?",
+ "emoji": "🎵",
+ "scene": "공원에서 독일어 실력을 뽐내려다 관사를 전부 틀리는 나와 하나하나 고쳐 주는 Lena",
+ "speakers": {
+  "A": "{name}",
+  "B": "Lena"
+ },
+ "register": "casual",
+ "twist": 8,
+ "twist_type": "slip",
+ "flags": [],
+ "purpose": [
+  "making_friends",
+  "grammar_article"
+ ],
+ "domain": [
+  "friends"
+ ],
+ "expressions": [
+  "Hör mal",
+  "Oh Mann",
+  "Sag mal",
+  "Ach so",
+  "Okay"
+ ],
+ "level": "1 관사·격·활용 골격",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "es": "Lena, hör mal! Der Musik ist super!",
+   "rd": "레나, 회어 말! 데어 무지크 이스트 주퍼!",
+   "ko": "레나, 들어 봐! 이 음악 최고야!",
+   "note": "공원에서 실력 자랑하다 관사부터 틀리기",
+   "tags": [],
+   "emotion": "excited",
+   "lemmas": [
+    [
+     "mal",
+     "mal",
+     "말"
+    ],
+    [
+     "Musik",
+     "Musik",
+     "무지크"
+    ],
+    [
+     "super",
+     "super",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "es": "Die Musik. Nicht der. Hörst du?",
+   "rd": "디 무지크. 니히트 데어. 회어스트 두?",
+   "ko": "디 무지크야. 데어 말고. 들려?",
+   "note": "바로 정정하며 확인",
+   "tags": [],
+   "emotion": "tsukkomi",
+   "lemmas": [
+    [
+     "Musik",
+     "Musik",
+     "무지크"
+    ],
+    [
+     "Hörst",
+     "hören",
+     "회렌"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "es": "Okay. Die Musik ist gut. Und die Mann singt!",
+   "rd": "오케이. 디 무지크 이스트 구트. 운트 디 만 징트!",
+   "ko": "오케이. 음악 좋다. 그리고 저 남자 노래 잘해!",
+   "note": "고치고 또 다른 관사 틀리기",
+   "tags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "Okay",
+     "Okay",
+     "오케이"
+    ],
+    [
+     "Musik",
+     "Musik",
+     "무지크"
+    ],
+    [
+     "gut",
+     "gut",
+     "구트"
+    ],
+    [
+     "Mann",
+     "Mann",
+     "만"
+    ],
+    [
+     "singt",
+     "singen",
+     "징엔"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "es": "Der Mann! Oh Mann …",
+   "rd": "데어 만! 오 만 …",
+   "ko": "데어 만! 아이고 참…",
+   "note": "말장난으로 한숨 쉬며",
+   "tags": [],
+   "emotion": "tsukkomi",
+   "lemmas": [
+    [
+     "Mann",
+     "Mann",
+     "만"
+    ],
+    [
+     "Mann",
+     "Mann",
+     "만"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "es": "Oh Mann? Der Mann, die Musik … und das Frau?",
+   "rd": "오 만? 데어 만, 디 무지크 … 운트 다스 프라우?",
+   "ko": "아이고? 데어 만, 디 무지크… 그럼 여자는 다스?",
+   "note": "더 헷갈려서 물어보기",
+   "tags": [],
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "Mann",
+     "Mann",
+     "만"
+    ],
+    [
+     "Mann",
+     "Mann",
+     "만"
+    ],
+    [
+     "Musik",
+     "Musik",
+     "무지크"
+    ],
+    [
+     "Frau",
+     "Frau",
+     "프라우"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "es": "Die Frau! Sag mal, machst du das extra?",
+   "rd": "디 프라우! 자크 말, 마흐스트 두 다스 엑스트라?",
+   "ko": "디 프라우! 있잖아, 너 일부러 그러지?",
+   "note": "놀리듯 물어보기",
+   "tags": [],
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "Frau",
+     "Frau",
+     "프라우"
+    ],
+    [
+     "mal",
+     "mal",
+     "말"
+    ],
+    [
+     "machst",
+     "machen",
+     "마헨"
+    ],
+    [
+     "extra",
+     "extra",
+     "엑스트라"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "es": "Nein, ich mache das nicht extra! Das ist mein Deutsch.",
+   "rd": "나인, 이히 마헤 다스 니히트 엑스트라! 다스 이스트 마인 도이치.",
+   "ko": "아니, 일부러 아니야! 이게 내 독일어야.",
+   "note": "당황해서 변명",
+   "tags": [],
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "mache",
+     "machen",
+     "마헨"
+    ],
+    [
+     "extra",
+     "extra",
+     "엑스트라"
+    ],
+    [
+     "Deutsch",
+     "deutsch",
+     "도이치"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "es": "Ach so. Dann ist dein Deutsch ein Witz.",
+   "rd": "아흐 조. 단 이스트 다인 도이치 아인 비츠.",
+   "ko": "아 그렇구나. 그럼 네 독일어가 농담이네.",
+   "note": "마지막에 슬쩍 놀리며",
+   "tags": [],
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "so",
+     "so",
+     "조"
+    ],
+    [
+     "Dann",
+     "dann",
+     "단"
+    ],
+    [
+     "Deutsch",
+     "deutsch",
+     "도이치"
+    ],
+    [
+     "Witz",
+     "Witz",
+     "비츠"
+    ]
+   ]
+  }
+ ]
+}

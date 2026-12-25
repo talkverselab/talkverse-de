@@ -139,8 +139,8 @@
     ],
     [
      "Bestätigung",
-     "bestätigen",
-     "베슈테티겐"
+     "Bestätigung",
+     ""
     ],
     [
      "Vermieter",
@@ -176,8 +176,8 @@
     ],
     [
      "Bestätigung",
-     "bestätigen",
-     "베슈테티겐"
+     "Bestätigung",
+     ""
     ],
     [
      "meinen",
@@ -272,7 +272,7 @@
     ],
     [
      "schuld",
-     "Schuld",
+     "schuld",
      "슐트"
     ]
    ]
@@ -299,8 +299,8 @@
     ],
     [
      "Mail",
-     "Mai",
-     "마이"
+     "Mail",
+     ""
     ],
     [
      "schicken",
@@ -358,8 +358,8 @@
    "lemmas": [
     [
      "Verstehe",
-     "Verstehe",
-     "페어스테"
+     "verstehen",
+     "페어슈테엔"
     ],
     [
      "Dann",
@@ -390,8 +390,8 @@
    "lemmas": [
     [
      "Rufen",
-     "rufen",
-     "루펜"
+     "anrufen",
+     "안루펜"
     ],
     [
      "warte",
@@ -476,8 +476,8 @@
    "lemmas": [
     [
      "liebsten",
-     "lieb",
-     "립"
+     "gern",
+     "게언"
     ],
     [
      "Mittagessen",

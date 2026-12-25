@@ -1,0 +1,600 @@
+{
+ "id": "l3_n15",
+ "region": "R3",
+ "island": "life",
+ "kind": "long",
+ "title": "완벽한 당번표",
+ "emoji": "🧹",
+ "scene": "셰어하우스 식탁에서 Felix 가 색색의 청소 당번표를 내민다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Felix"
+ },
+ "genders": {
+  "B": "male"
+ },
+ "register": "casual",
+ "twist": 9,
+ "twist_type": "chaos",
+ "flags": [],
+ "purpose": [
+  "life"
+ ],
+ "domain": [
+  "life"
+ ],
+ "expressions": [
+  "ganz ehrlich",
+  "Schaffen wir das wirklich?",
+  "den packt kein Mensch",
+  "Was ist deine Meinung",
+  "so machen wir das"
+ ],
+ "expression_notes": [
+  {
+   "de": "ganz ehrlich",
+   "easy": "Ich sage jetzt offen, was ich denke",
+   "ko": "솔직히 말해서"
+  },
+  {
+   "de": "Schaffen wir das wirklich?",
+   "easy": "Können wir das am Ende wirklich machen?",
+   "ko": "우리가 진짜 해낼 수 있을까?"
+  },
+  {
+   "de": "den packt kein Mensch",
+   "easy": "Das kann niemand schaffen",
+   "ko": "그건 아무도 못 해내"
+  },
+  {
+   "de": "Was ist deine Meinung",
+   "easy": "Was denkst du darüber",
+   "ko": "네 생각은 어때"
+  },
+  {
+   "de": "so machen wir das",
+   "easy": "Das ist jetzt unser Plan",
+   "ko": "그렇게 하자"
+  }
+ ],
+ "dictation": [
+  6,
+  10
+ ],
+ "level": "3 그래머2",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "es": "{name}, setz dich. Ich hab Tee gemacht und einen Putzplan für uns.",
+   "rd": "{name}, 제츠 디히. 이히 합 테 게마흐트 운트 아이넨 푸츠플란 퓌어 운스.",
+   "ko": "{name}, 앉아 봐. 차 끓였고, 우리 청소 당번표도 만들었어.",
+   "note": "",
+   "tags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "setz",
+     "Setz",
+     "제츠"
+    ],
+    [
+     "Tee",
+     "Tee",
+     "테"
+    ],
+    [
+     "gemacht",
+     "machen",
+     "마헨"
+    ],
+    [
+     "Putzplan",
+     "Putzplan",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "es": "Oh, der hat ja Farben. Was bedeutet das Rot hier?",
+   "rd": "오, 데어 하트 야 파어벤. 바스 베도이테트 다스 로트 히어?",
+   "ko": "오, 색깔까지 있네. 여기 빨간색은 무슨 뜻이야?",
+   "note": "",
+   "tags": [],
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "hat",
+     "haben",
+     "하벤"
+    ],
+    [
+     "ja",
+     "ja",
+     "야"
+    ],
+    [
+     "Farben",
+     "Farbe",
+     "파어베"
+    ],
+    [
+     "bedeutet",
+     "bedeuten",
+     "베도이텐"
+    ],
+    [
+     "Rot",
+     "rot",
+     "로트"
+    ],
+    [
+     "hier",
+     "hier",
+     "히어"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "es": "Rot ist das Bad. Jeden Tag nach dem Baden kurz wischen.",
+   "rd": "로트 이스트 다스 바트. 예덴 탁 나흐 뎀 바덴 쿠어츠 비셴.",
+   "ko": "빨강은 욕실이야. 매일 씻고 나서 잠깐 닦는 거.",
+   "note": "",
+   "tags": [],
+   "emotion": "stiff",
+   "lemmas": [
+    [
+     "Rot",
+     "rot",
+     "로트"
+    ],
+    [
+     "Bad",
+     "baden",
+     "바덴"
+    ],
+    [
+     "Tag",
+     "Tag",
+     "탁"
+    ],
+    [
+     "Baden",
+     "baden",
+     "바덴"
+    ],
+    [
+     "kurz",
+     "kurz",
+     "쿠어츠"
+    ],
+    [
+     "wischen",
+     "wischen",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "es": "Jeden Tag? Und was ist das Grüne um sechs Uhr morgens?",
+   "rd": "예덴 탁? 운트 바스 이스트 다스 그뤼네 움 젝스 우어 모어겐스?",
+   "ko": "매일? 그럼 아침 여섯 시에 있는 초록색은 뭐야?",
+   "note": "",
+   "tags": [],
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "Tag",
+     "Tag",
+     "탁"
+    ],
+    [
+     "Grüne",
+     "grün",
+     "그륀"
+    ],
+    [
+     "Uhr",
+     "Uhr",
+     "우어"
+    ],
+    [
+     "morgens",
+     "morgens",
+     "모어겐스"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "es": "Da stellt man die Schuhe ordentlich hin. Das dauert nur zwei Minuten.",
+   "rd": "다 슈텔트 만 디 슈에 오어덴틀리히 힌. 다스 다우에어트 누어 츠바이 미누텐.",
+   "ko": "그때 신발을 가지런히 놓는 거야. 이 분밖에 안 걸려.",
+   "note": "",
+   "tags": [],
+   "emotion": "stiff",
+   "lemmas": [
+    [
+     "Da",
+     "da",
+     "다"
+    ],
+    [
+     "stellt",
+     "stellen",
+     "슈텔렌"
+    ],
+    [
+     "Schuhe",
+     "Schuh",
+     "슈"
+    ],
+    [
+     "ordentlich",
+     "ordentlich",
+     "오어덴틀리히"
+    ],
+    [
+     "hin",
+     "hin",
+     "힌"
+    ],
+    [
+     "dauert",
+     "dauern",
+     "다우언"
+    ],
+    [
+     "nur",
+     "nur",
+     "누어"
+    ],
+    [
+     "Minuten",
+     "Minute",
+     "미누테"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "es": "Ähm, Felix, ganz ehrlich: Schaffen wir das wirklich?",
+   "rd": "엠, 페리크스, 간츠 에얼리히: 샤펜 비어 다스 비어클리히?",
+   "ko": "음, 펠릭스, 솔직히 말해서 우리가 이걸 진짜 해낼 수 있을까?",
+   "note": "ganz ehrlich = 솔직히 말해서 · Schaffen wir das wirklich? = 우리가 진짜 해낼 수 있을까?",
+   "tags": [],
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "Ähm",
+     "Ähm",
+     "엠"
+    ],
+    [
+     "ganz",
+     "ganz",
+     "간츠"
+    ],
+    [
+     "ehrlich",
+     "ehrlich",
+     "에얼리히"
+    ],
+    [
+     "Schaffen",
+     "schaffen",
+     "샤펜"
+    ],
+    [
+     "wirklich",
+     "wirklich",
+     "비어클리히"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "es": "Na sicher. Ich hab den Plan letzte Woche schon allein getestet.",
+   "rd": "나 지허. 이히 합 덴 플란 레츠테 보헤 숀 알라인 게테스테트.",
+   "ko": "물론이지. 지난주에 나 혼자 미리 시험해 봤어.",
+   "note": "",
+   "tags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "sicher",
+     "sicher",
+     "지허"
+    ],
+    [
+     "Plan",
+     "Plan",
+     "플란"
+    ],
+    [
+     "letzte",
+     "letzt",
+     "레츠트"
+    ],
+    [
+     "Woche",
+     "Woche",
+     "보헤"
+    ],
+    [
+     "schon",
+     "schon",
+     "숀"
+    ],
+    [
+     "allein",
+     "allein",
+     "알라인"
+    ],
+    [
+     "getestet",
+     "testen",
+     "테스텐"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "es": "Und, hast du alles geschafft? Nicht lügen!",
+   "rd": "운트, 하스트 두 알레스 게샤프트? 니히트 뤼겐!",
+   "ko": "그래서, 다 해냈어? 거짓말하지 말고!",
+   "note": "",
+   "tags": [],
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "geschafft",
+     "schaffen",
+     "샤펜"
+    ],
+    [
+     "lügen",
+     "lügen",
+     "뤼겐"
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "es": "Na ja. Am Mittwoch hatte ich keine Kraft mehr.",
+   "rd": "나 야. 암 미트보흐 하테 이히 카이네 크라프트 메어.",
+   "ko": "그게… 수요일에는 힘이 다 빠졌어.",
+   "note": "",
+   "tags": [],
+   "emotion": "shy",
+   "lemmas": [
+    [
+     "ja",
+     "ja",
+     "야"
+    ],
+    [
+     "Mittwoch",
+     "Mittwoch",
+     ""
+    ],
+    [
+     "Kraft",
+     "Kraft",
+     "크라프트"
+    ],
+    [
+     "mehr",
+     "mehr",
+     "메어"
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "es": "Siehst du! Der Plan ist zu perfekt, den packt kein Mensch.",
+   "rd": "지스트 두! 데어 플란 이스트 추 페어펙트, 덴 파크트 카인 멘슈.",
+   "ko": "거봐! 표가 너무 완벽해서 아무도 못 지켜.",
+   "note": "den packt kein Mensch = 그건 아무도 못 해내",
+   "tags": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "Siehst",
+     "siehst",
+     "지스트"
+    ],
+    [
+     "Plan",
+     "Plan",
+     "플란"
+    ],
+    [
+     "perfekt",
+     "perfekt",
+     "페어펙트"
+    ],
+    [
+     "packt",
+     "packen",
+     "파켄"
+    ],
+    [
+     "Mensch",
+     "Mensch",
+     "멘슈"
+    ]
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "es": "Okay, okay. Was ist deine Meinung, was soll raus?",
+   "rd": "오케이, 오케이. 바스 이스트 다이네 마이눙, 바스 졸 라우스?",
+   "ko": "알았어, 알았어. 네 생각엔 뭘 빼야 할까?",
+   "note": "Was ist deine Meinung = 네 생각은 어때",
+   "tags": [],
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "Okay",
+     "Okay",
+     "오케이"
+    ],
+    [
+     "okay",
+     "Okay",
+     "오케이"
+    ],
+    [
+     "Meinung",
+     "Meinung",
+     "마이눙"
+    ],
+    [
+     "soll",
+     "sollen",
+     "졸렌"
+    ],
+    [
+     "raus",
+     "raus",
+     "라우스"
+    ]
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "es": "Alles vor acht Uhr. Und wer die Küche benutzt, macht sie danach sauber.",
+   "rd": "알레스 포어 아흐트 우어. 운트 베어 디 퀴헤 베누츠트, 마흐트 지 다나흐 자우버.",
+   "ko": "여덟 시 전에 있는 건 전부. 그리고 부엌 쓴 사람이 쓰고 나서 치우기.",
+   "note": "",
+   "tags": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "Uhr",
+     "Uhr",
+     "우어"
+    ],
+    [
+     "Küche",
+     "Küche",
+     "퀴헤"
+    ],
+    [
+     "benutzt",
+     "benutzen",
+     "베누첸"
+    ],
+    [
+     "macht",
+     "machen",
+     "마헨"
+    ],
+    [
+     "danach",
+     "danach",
+     "다나흐"
+    ],
+    [
+     "sauber",
+     "sauber",
+     "자우버"
+    ]
+   ]
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "es": "Einmal pro Woche das Bad, und sonntags kochen wir zusammen?",
+   "rd": "아인말 프로 보헤 다스 바트, 운트 존타크스 코헨 비어 추자멘?",
+   "ko": "욕실은 일주일에 한 번, 그리고 일요일엔 같이 요리할까?",
+   "note": "",
+   "tags": [],
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "Einmal",
+     "einmal",
+     "아인말"
+    ],
+    [
+     "Woche",
+     "Woche",
+     "보헤"
+    ],
+    [
+     "sonntags",
+     "Sonntag",
+     "존탁"
+    ],
+    [
+     "kochen",
+     "kochen",
+     "코헨"
+    ],
+    [
+     "zusammen",
+     "zusammen",
+     "추자멘"
+    ]
+   ]
+  },
+  {
+   "num": 14,
+   "speaker": "A",
+   "es": "Geil, so machen wir das. Diesen Plan unterschreibe ich sofort.",
+   "rd": "가일, 조 마헨 비어 다스. 디젠 플란 운테어슈라이베 이히 조포어트.",
+   "ko": "좋아, 그렇게 하자. 이 표라면 당장 서명할게.",
+   "note": "so machen wir das = 그렇게 하자",
+   "tags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "Geil",
+     "geil",
+     "가일"
+    ],
+    [
+     "so",
+     "so",
+     "조"
+    ],
+    [
+     "machen",
+     "machen",
+     "마헨"
+    ],
+    [
+     "Plan",
+     "Plan",
+     "플란"
+    ],
+    [
+     "unterschreibe",
+     "unterschreiben",
+     "운터슈라이벤"
+    ],
+    [
+     "sofort",
+     "sofort",
+     "조포어트"
+    ]
+   ]
+  }
+ ]
+}

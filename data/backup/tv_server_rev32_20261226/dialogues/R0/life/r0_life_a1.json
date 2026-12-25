@@ -1,0 +1,141 @@
+{
+ "id": "r0_life_a1",
+ "region": "R0",
+ "free": true,
+ "island": "life",
+ "kind": "short",
+ "title": "열쇠가 두 개",
+ "emoji": "🔑",
+ "scene": "WG 이사 첫날. 룸메이트 Felix 가 열쇠를 건넨다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Felix"
+ },
+ "register": "casual",
+ "twist": 4,
+ "twist_type": "chaos",
+ "flags": [],
+ "purpose": [
+  "life"
+ ],
+ "domain": [
+  "life"
+ ],
+ "expressions": [
+  "Hallo!"
+ ],
+ "level": "0 입문",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "es": "Hallo! Willkommen!",
+   "rd": "할로! 빌코멘!",
+   "ko": "안녕! 환영해!",
+   "note": "환영하며 인사",
+   "tags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "Willkommen",
+     "willkommen",
+     "빌코멘"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "es": "Hallo! Danke!",
+   "rd": "할로! 당케!",
+   "ko": "안녕! 고마워!",
+   "note": "고맙다며 인사",
+   "tags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "Danke",
+     "danke",
+     "당케"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "es": "Schlüssel. Oben, unten.",
+   "rd": "슐뤼셀. 오벤, 운텐.",
+   "ko": "열쇠. 위, 아래.",
+   "note": "열쇠 두 개 주며 짧게",
+   "tags": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "Schlüssel",
+     "Schlüssel",
+     "슐뤼셀"
+    ],
+    [
+     "Oben",
+     "oben",
+     "오벤"
+    ],
+    [
+     "unten",
+     "unten",
+     "운텐"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "es": "Passt nicht!",
+   "rd": "파스트 니히트!",
+   "ko": "안 맞아!",
+   "note": "위 열쇠로 아래 문 열려다 실패",
+   "tags": [],
+   "emotion": "flustered",
+   "lemmas": []
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "es": "Oben! Fürs Fahrrad.",
+   "rd": "오벤! 퓌어스 파라트.",
+   "ko": "위! 자전거용.",
+   "note": "위 열쇠라고, 자전거 창고라고",
+   "tags": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "Oben",
+     "oben",
+     "오벤"
+    ],
+    [
+     "Fahrrad",
+     "fahren",
+     "파렌"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "es": "Alles klar!",
+   "rd": "알레스 클라어!",
+   "ko": "알겠어!",
+   "note": "아 그렇구나 하고 웃음",
+   "tags": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "klar",
+     "klar",
+     "클라어"
+    ]
+   ]
+  }
+ ]
+}

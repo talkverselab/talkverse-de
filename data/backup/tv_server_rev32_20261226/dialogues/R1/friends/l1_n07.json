@@ -1,0 +1,330 @@
+{
+ "id": "l1_n07",
+ "region": "R1",
+ "free": true,
+ "island": "friends",
+ "kind": "chat",
+ "title": "지각한 레나",
+ "emoji": "⏰",
+ "scene": "오 분 늦는다고 문자를 보냈더니 늘 정시에 오던 Lena 가 오늘은 더 늦는다고 한다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Lena"
+ },
+ "genders": {
+  "B": "female"
+ },
+ "register": "casual",
+ "twist": 4,
+ "twist_type": "chaos",
+ "flags": [],
+ "purpose": [
+  "friends",
+  "chat"
+ ],
+ "domain": [
+  "friends"
+ ],
+ "expressions": [
+  "Kein Ding",
+  "zu spät",
+  "Wie lange brauchst du",
+  "Klar warte ich",
+  "Sehr witzig"
+ ],
+ "expression_notes": [
+  {
+   "de": "Kein Ding",
+   "easy": "Das ist nicht schlimm",
+   "ko": "괜찮아"
+  },
+  {
+   "de": "zu spät",
+   "easy": "nicht pünktlich",
+   "ko": "늦은"
+  },
+  {
+   "de": "Wie lange brauchst du",
+   "easy": "Wie viel Zeit ist noch nötig",
+   "ko": "얼마나 걸려"
+  },
+  {
+   "de": "Klar warte ich",
+   "easy": "Natürlich bleibe ich hier",
+   "ko": "당연히 기다리지"
+  },
+  {
+   "de": "Sehr witzig",
+   "easy": "Das finde ich gar nicht lustig",
+   "ko": "참 재밌네"
+  }
+ ],
+ "dictation": [
+  1,
+  7
+ ],
+ "level": "1 관사·격·활용 골격",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "es": "Lena, sorry! Ich komme fünf Minuten später.",
+   "rd": "레나, 소리! 이히 코메 퓐프 미누텐 슈페터.",
+   "ko": "레나, 미안! 오 분 늦을 거야.",
+   "note": "",
+   "tags": [],
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "komme",
+     "kommen",
+     "코멘"
+    ],
+    [
+     "Minuten",
+     "Minute",
+     "미누테"
+    ],
+    [
+     "später",
+     "spät",
+     "슈페트"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "es": "Kein Ding. Ich hab auch ein kleines Problem.",
+   "rd": "카인 딩. 이히 합 아우흐 아인 클라이네스 프로블렘.",
+   "ko": "괜찮아. 나도 작은 문제가 있어.",
+   "note": "Kein Ding = 괜찮아",
+   "tags": [],
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "Ding",
+     "Ding",
+     "딩"
+    ],
+    [
+     "auch",
+     "auch",
+     "아우흐"
+    ],
+    [
+     "kleines",
+     "klein",
+     "클라인"
+    ],
+    [
+     "Problem",
+     "Problem",
+     "프로블렘"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "es": "Du? Du bist doch nie zu spät!",
+   "rd": "두? 두 비스트 도흐 니 추 슈페트!",
+   "ko": "네가? 넌 절대 안 늦잖아!",
+   "note": "zu spät = 늦은",
+   "tags": [],
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "doch",
+     "doch",
+     "도흐"
+    ],
+    [
+     "nie",
+     "nie",
+     "니"
+    ],
+    [
+     "spät",
+     "spät",
+     "슈페트"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "es": "Mein Rad hat einen Platten. Zum ersten Mal im Leben!",
+   "rd": "마인 라트 하트 아이넨 플라텐. 춤 에어스텐 말 임 레벤!",
+   "ko": "자전거 바퀴에 펑크가 났어. 살면서 처음이야!",
+   "note": "",
+   "tags": [],
+   "emotion": "annoyed",
+   "lemmas": [
+    [
+     "Rad",
+     "Rad",
+     "라트"
+    ],
+    [
+     "hat",
+     "haben",
+     "하벤"
+    ],
+    [
+     "Platten",
+     "Platte",
+     ""
+    ],
+    [
+     "ersten",
+     "erste",
+     "에어스테"
+    ],
+    [
+     "Mal",
+     "mal",
+     "말"
+    ],
+    [
+     "Leben",
+     "Leben",
+     "레벤"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "es": "Verstehe. Wie lange brauchst du denn?",
+   "rd": "페어스테. 비 랑에 브라우흐스트 두 덴?",
+   "ko": "그렇구나. 얼마나 걸려?",
+   "note": "Wie lange brauchst du = 얼마나 걸려",
+   "tags": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "Verstehe",
+     "Verstehe",
+     "페어스테"
+    ],
+    [
+     "Wie",
+     "wie",
+     "비"
+    ],
+    [
+     "lange",
+     "lange",
+     "랑에"
+    ],
+    [
+     "brauchst",
+     "brauchen",
+     "브라우헨"
+    ],
+    [
+     "denn",
+     "denn",
+     "덴"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "es": "Zwanzig Minuten. Ich weiß nicht, ob du warten willst.",
+   "rd": "츠반치히 미누텐. 이히 바이스 니히트, 옵 두 바어텐 빌스트.",
+   "ko": "이십 분. 네가 기다려 줄지 모르겠다.",
+   "note": "",
+   "tags": [],
+   "emotion": "shy",
+   "lemmas": [
+    [
+     "Minuten",
+     "Minute",
+     "미누테"
+    ],
+    [
+     "weiß",
+     "wissen",
+     "비센"
+    ],
+    [
+     "warten",
+     "warten",
+     "바어텐"
+    ],
+    [
+     "willst",
+     "willst",
+     "빌스트"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "es": "Klar warte ich. Das muss ich sehen!",
+   "rd": "클라어 바어테 이히. 다스 무스 이히 제엔!",
+   "ko": "당연히 기다리지. 그건 꼭 봐야겠어!",
+   "note": "Klar warte ich = 당연히 기다리지",
+   "tags": [],
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "Klar",
+     "klar",
+     "클라어"
+    ],
+    [
+     "warte",
+     "warten",
+     "바어텐"
+    ],
+    [
+     "muss",
+     "muss",
+     "무스"
+    ],
+    [
+     "sehen",
+     "sehen",
+     "제엔"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "es": "Sehr witzig. Ich bring dir einen Kaffee mit.",
+   "rd": "제어 비치히. 이히 브링 디어 아이넨 카페 미트.",
+   "ko": "참 재밌네. 커피 하나 사 갈게.",
+   "note": "Sehr witzig = 참 재밌네",
+   "tags": [],
+   "emotion": "tsukkomi",
+   "lemmas": [
+    [
+     "Sehr",
+     "sehr",
+     "제어"
+    ],
+    [
+     "witzig",
+     "witzig",
+     "비치히"
+    ],
+    [
+     "bring",
+     "bring",
+     "브링"
+    ],
+    [
+     "Kaffee",
+     "Kaffee",
+     "카페"
+    ]
+   ]
+  }
+ ]
+}

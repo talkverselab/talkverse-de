@@ -1,0 +1,135 @@
+{
+ "id": "r0_friends_a4",
+ "region": "R0",
+ "free": true,
+ "island": "friends",
+ "kind": "short",
+ "title": "안녕, 또 안녕",
+ "emoji": "👋",
+ "scene": "카페 앞에서 Lena 와 헤어지는데 둘이 같은 방향으로 걷는다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Lena"
+ },
+ "register": "casual",
+ "twist": 3,
+ "twist_type": "chaos",
+ "flags": [],
+ "purpose": [
+  "friends"
+ ],
+ "domain": [
+  "friends"
+ ],
+ "expressions": [
+  "Tschüss!"
+ ],
+ "level": "0 입문",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "es": "Tschüss!",
+   "rd": "취스!",
+   "ko": "안녕!",
+   "note": "안녕하고 손 흔들기",
+   "tags": [],
+   "emotion": "cheerful",
+   "lemmas": []
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "es": "Bis dann!",
+   "rd": "비스 단!",
+   "ko": "또 봐!",
+   "note": "안녕하고 손 흔들기",
+   "tags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "dann",
+     "dann",
+     "단"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "es": "Oh Mann! Du auch?",
+   "rd": "오 만! 두 아우흐?",
+   "ko": "오 맨! 너도?",
+   "note": "같은 쪽으로 걷자 너도 이쪽이냐고",
+   "tags": [],
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "Oh",
+     "Oh",
+     ""
+    ],
+    [
+     "Mann",
+     "Mann",
+     "만"
+    ],
+    [
+     "auch",
+     "auch",
+     "아우흐"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "es": "Ja, ich auch!",
+   "rd": "야, 이히 아우흐!",
+   "ko": "응, 나도!",
+   "note": "나도 이쪽이라고 함",
+   "tags": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "auch",
+     "auch",
+     "아우흐"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "es": "Tschüss!",
+   "rd": "취스!",
+   "ko": "안녕!",
+   "note": "또 안녕하고 웃음",
+   "tags": [],
+   "emotion": "teasing",
+   "lemmas": []
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "es": "Echt, tschüss!",
+   "rd": "에히트, 취스!",
+   "ko": "진짜, 안녕!",
+   "note": "진짜 안녕하며 둘 다 웃음",
+   "tags": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "Echt",
+     "echt",
+     "에히트"
+    ],
+    [
+     "tschüss",
+     "Tschüss",
+     "츄스"
+    ]
+   ]
+  }
+ ]
+}

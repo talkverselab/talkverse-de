@@ -100,8 +100,8 @@
     ],
     [
      "sieht's",
-     "siehen",
-     "지엔"
+     "aussehen",
+     "아우스제엔"
     ]
    ]
   },
@@ -275,8 +275,8 @@
     ],
     [
      "Gefällt",
-     "gefällt",
-     "게펠트"
+     "gefallen",
+     "게팔렌"
     ],
     [
      "Tisch",
@@ -317,8 +317,8 @@
     ],
     [
      "sieht",
-     "sehen",
-     "제엔"
+     "aussehen",
+     "아우스제엔"
     ],
     [
      "hier",
@@ -332,7 +332,7 @@
     ],
     [
      "durchgerannt",
-     "durchgerannen",
+     "durchrennen",
      ""
     ]
    ]
@@ -349,8 +349,8 @@
    "lemmas": [
     [
      "räumen",
-     "räumen",
-     "로이멘"
+     "aufräumen",
+     ""
     ],
     [
      "gleich",
@@ -482,8 +482,8 @@
     ],
     [
      "steh",
-     "stehen",
-     "슈테엔"
+     "herumstehen",
+     ""
     ],
     [
      "hier",
@@ -499,11 +499,6 @@
      "Jogginghose",
      "Jogginghose",
      ""
-    ],
-    [
-     "herum",
-     "herum",
-     "헤룸"
     ]
    ]
   },
@@ -576,8 +571,8 @@
     ],
     [
      "Bad",
-     "baden",
-     "바덴"
+     "Bad",
+     ""
     ]
    ]
   },
@@ -593,8 +588,8 @@
    "lemmas": [
     [
      "geb",
-     "geb",
-     "게프"
+     "geben",
+     "게벤"
     ],
     [
      "Messer",

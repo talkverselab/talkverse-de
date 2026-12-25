@@ -1,0 +1,565 @@
+{
+ "id": "l3_n09",
+ "region": "R3",
+ "island": "friends",
+ "kind": "long",
+ "title": "무서운 판매자",
+ "emoji": "💡",
+ "scene": "벼룩시장 좌판 앞에서 Jonas 와 낡은 램프 값을 깎을지 고민한다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Jonas"
+ },
+ "genders": {
+  "B": "male"
+ },
+ "register": "casual",
+ "twist": 10,
+ "twist_type": "reveal",
+ "flags": [],
+ "purpose": [
+  "friends"
+ ],
+ "domain": [
+  "friends"
+ ],
+ "expressions": [
+  "Das gehört hier dazu",
+  "Ich trau mich nicht",
+  "Woher weißt du das alles?",
+  "Das hättest du längst sagen können!",
+  "Einverstanden"
+ ],
+ "expression_notes": [
+  {
+   "de": "Das gehört hier dazu",
+   "easy": "Das ist hier ganz normal",
+   "ko": "여기선 원래 그러는 거야"
+  },
+  {
+   "de": "Ich trau mich nicht",
+   "easy": "Ich habe nicht genug Mut",
+   "ko": "용기가 안 나"
+  },
+  {
+   "de": "Woher weißt du das alles?",
+   "easy": "Warum kennst du das so gut?",
+   "ko": "그걸 어떻게 다 알아?"
+  },
+  {
+   "de": "Das hättest du längst sagen können!",
+   "easy": "Warum hast du das nicht früher gesagt?",
+   "ko": "진작 말했어야지!"
+  },
+  {
+   "de": "Einverstanden",
+   "easy": "Okay, so machen wir es",
+   "ko": "좋아, 그렇게 하자"
+  }
+ ],
+ "dictation": [
+  5,
+  11
+ ],
+ "level": "3 그래머2",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "es": "Jonas, schau mal, die alte Lampe da! Die wäre perfekt für mein neues Zimmer.",
+   "rd": "요나스, 샤우 말, 디 알테 람페 다! 디 베레 페어펙트 퓌어 마인 노이에스 치머.",
+   "ko": "요나스, 저기 낡은 램프 좀 봐! 내 새 방에 딱일 텐데.",
+   "note": "",
+   "tags": [],
+   "emotion": "excited",
+   "lemmas": [
+    [
+     "schau",
+     "schaun",
+     "샤운"
+    ],
+    [
+     "mal",
+     "mal",
+     "말"
+    ],
+    [
+     "alte",
+     "alt",
+     "알트"
+    ],
+    [
+     "Lampe",
+     "Lampe",
+     ""
+    ],
+    [
+     "da",
+     "da",
+     "다"
+    ],
+    [
+     "perfekt",
+     "perfekt",
+     "페어펙트"
+    ],
+    [
+     "neues",
+     "neu",
+     "노이"
+    ],
+    [
+     "Zimmer",
+     "Zimmer",
+     "치머"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "es": "Du bist ja richtig interessiert. Was kostet sie denn?",
+   "rd": "두 비스트 야 리히티히 인테레시어트. 바스 코스테트 지 덴?",
+   "ko": "너 진짜 마음에 들었구나. 얼만데?",
+   "note": "",
+   "tags": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "ja",
+     "ja",
+     "야"
+    ],
+    [
+     "richtig",
+     "richtig",
+     "리히티히"
+    ],
+    [
+     "interessiert",
+     "interessiert",
+     "인테레시어트"
+    ],
+    [
+     "kostet",
+     "kosten",
+     "코스텐"
+    ],
+    [
+     "denn",
+     "denn",
+     "덴"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "es": "Zwanzig Euro steht da. Das ist allerdings ein bisschen viel.",
+   "rd": "츠반치히 오이로 슈테트 다. 다스 이스트 알러딩스 아인 비스헨 필.",
+   "ko": "이십 유로라고 써 있어. 근데 그건 좀 비싸.",
+   "note": "",
+   "tags": [],
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "Euro",
+     "Euro",
+     "오이로"
+    ],
+    [
+     "steht",
+     "stehen",
+     "슈테엔"
+    ],
+    [
+     "da",
+     "da",
+     "다"
+    ],
+    [
+     "allerdings",
+     "allerdings",
+     "알러딩스"
+    ],
+    [
+     "bisschen",
+     "bisschen",
+     "비스헨"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "es": "Dann geh ran und handel. Das gehört hier dazu.",
+   "rd": "단 게 란 운트 한델. 다스 게회어트 히어 다추.",
+   "ko": "그럼 가서 흥정해. 여기선 원래 그러는 거야.",
+   "note": "Das gehört hier dazu = 여기선 원래 그러는 거야",
+   "tags": [],
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "Dann",
+     "dann",
+     "단"
+    ],
+    [
+     "geh",
+     "geh",
+     "게"
+    ],
+    [
+     "ran",
+     "ran",
+     "란"
+    ],
+    [
+     "handel",
+     "Hand",
+     "한트"
+    ],
+    [
+     "gehört",
+     "gehören",
+     "게회렌"
+    ],
+    [
+     "hier",
+     "hier",
+     "히어"
+    ],
+    [
+     "dazu",
+     "dazu",
+     "다추"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "es": "Ich trau mich nicht. Der Verkäufer sieht so streng aus.",
+   "rd": "이히 트라우 미히 니히트. 데어 페어코이퍼 지트 조 슈트렝 아우스.",
+   "ko": "용기가 안 나. 파는 아저씨가 너무 무서워 보여.",
+   "note": "Ich trau mich nicht = 용기가 안 나",
+   "tags": [],
+   "emotion": "shy",
+   "lemmas": [
+    [
+     "trau",
+     "trauen",
+     "트라우엔"
+    ],
+    [
+     "Verkäufer",
+     "Verkäufer",
+     ""
+    ],
+    [
+     "sieht",
+     "sehen",
+     "제엔"
+    ],
+    [
+     "so",
+     "so",
+     "조"
+    ],
+    [
+     "streng",
+     "streng",
+     "슈트렝"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "es": "Der ist ganz lieb. Sag einfach zwölf.",
+   "rd": "데어 이스트 간츠 립. 자크 아인파흐 츠뵐프.",
+   "ko": "저분 엄청 착해. 그냥 십이 유로라고 해.",
+   "note": "",
+   "tags": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "ganz",
+     "ganz",
+     "간츠"
+    ],
+    [
+     "lieb",
+     "lieb",
+     "립"
+    ],
+    [
+     "einfach",
+     "einfach",
+     "아인파흐"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "es": "Zwölf? Und wenn er böse wird?",
+   "rd": "츠뵐프? 운트 벤 에어 뵈제 비어트?",
+   "ko": "십이? 화내면 어떡해?",
+   "note": "",
+   "tags": [],
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "böse",
+     "böse",
+     "뵈제"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "es": "Wird er nicht. Wir müssten nur kurz warten, bis er Zeit hat.",
+   "rd": "비어트 에어 니히트. 비어 뮈스텐 누어 쿠어츠 바어텐, 비스 에어 차이트 하트.",
+   "ko": "안 그래. 시간 날 때까지 잠깐만 기다리면 돼.",
+   "note": "",
+   "tags": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "nur",
+     "nur",
+     "누어"
+    ],
+    [
+     "kurz",
+     "kurz",
+     "쿠어츠"
+    ],
+    [
+     "warten",
+     "warten",
+     "바어텐"
+    ],
+    [
+     "Zeit",
+     "Zeit",
+     "차이트"
+    ],
+    [
+     "hat",
+     "haben",
+     "하벤"
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "es": "Woher weißt du das alles? Bist du so oft hier?",
+   "rd": "보헤어 바이스트 두 다스 알레스? 비스트 두 조 오프트 히어?",
+   "ko": "넌 그걸 어떻게 다 알아? 여기 그렇게 자주 와?",
+   "note": "Woher weißt du das alles? = 그걸 어떻게 다 알아?",
+   "tags": [],
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "Woher",
+     "woher",
+     "보헤어"
+    ],
+    [
+     "weißt",
+     "weißen",
+     "바이센"
+    ],
+    [
+     "so",
+     "so",
+     "조"
+    ],
+    [
+     "oft",
+     "oft",
+     "오프트"
+    ],
+    [
+     "hier",
+     "hier",
+     "히어"
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "es": "Jeden Monat. Das ist mein Onkel Karl.",
+   "rd": "예덴 모나트. 다스 이스트 마인 옹켈 카얼.",
+   "ko": "매달 와. 저분 우리 카를 삼촌이야.",
+   "note": "",
+   "tags": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "Monat",
+     "Monat",
+     "모나트"
+    ],
+    [
+     "Onkel",
+     "Onkel",
+     "옹켈"
+    ]
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "es": "Dein Onkel? Das hättest du längst sagen können!",
+   "rd": "다인 옹켈? 다스 헤테스트 두 렝스트 자겐 쾨넨!",
+   "ko": "너희 삼촌? 그걸 진작 말했어야지!",
+   "note": "Das hättest du längst sagen können! = 진작 말했어야지!",
+   "tags": [],
+   "emotion": "tsukkomi",
+   "lemmas": [
+    [
+     "Onkel",
+     "Onkel",
+     "옹켈"
+    ],
+    [
+     "hättest",
+     "hättesen",
+     "헤테젠"
+    ],
+    [
+     "längst",
+     "längst",
+     "렝스트"
+    ],
+    [
+     "sagen",
+     "sagen",
+     "자겐"
+    ]
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "es": "Wollte ich ja. Aber dein Gesicht war einfach zu schön.",
+   "rd": "볼테 이히 야. 아버 다인 게지히트 바어 아인파흐 추 쇤.",
+   "ko": "말하려고 했지. 근데 네 표정이 너무 볼만했어.",
+   "note": "",
+   "tags": [],
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "ja",
+     "ja",
+     "야"
+    ],
+    [
+     "Gesicht",
+     "Gesicht",
+     "게지히트"
+    ],
+    [
+     "einfach",
+     "einfach",
+     "아인파흐"
+    ],
+    [
+     "schön",
+     "schön",
+     "쇤"
+    ]
+   ]
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "es": "Na warte. Dann bekomme ich die Lampe für zehn, und du zahlst das Essen.",
+   "rd": "나 바어테. 단 베코메 이히 디 람페 퓌어 첸, 운트 두 찰스트 다스 에센.",
+   "ko": "두고 봐. 그럼 램프는 십 유로에 사고, 밥은 네가 사.",
+   "note": "",
+   "tags": [],
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "warte",
+     "warten",
+     "바어텐"
+    ],
+    [
+     "Dann",
+     "dann",
+     "단"
+    ],
+    [
+     "bekomme",
+     "bekommen",
+     "베코멘"
+    ],
+    [
+     "Lampe",
+     "Lampe",
+     ""
+    ],
+    [
+     "zahlst",
+     "zahlen",
+     "찰렌"
+    ],
+    [
+     "Essen",
+     "essen",
+     "에센"
+    ]
+   ]
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "es": "Einverstanden. Der Rest reicht dann noch für Brezeln.",
+   "rd": "아인페어슈탄덴. 데어 레스트 라이히트 단 노흐 퓌어 브레첼른.",
+   "ko": "좋아. 남는 돈으로 브레첼도 살 수 있겠다.",
+   "note": "Einverstanden = 좋아, 그렇게 하자",
+   "tags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "Einverstanden",
+     "einverstanden",
+     "아인페어슈탄덴"
+    ],
+    [
+     "Rest",
+     "Rest",
+     "레스트"
+    ],
+    [
+     "reicht",
+     "reichen",
+     "라이헨"
+    ],
+    [
+     "dann",
+     "dann",
+     "단"
+    ],
+    [
+     "noch",
+     "noch",
+     "노흐"
+    ],
+    [
+     "Brezeln",
+     "Brezel",
+     ""
+    ]
+   ]
+  }
+ ]
+}

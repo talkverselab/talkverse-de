@@ -77,8 +77,8 @@
    "lemmas": [
     [
      "Hast",
-     "hast",
-     "하스트"
+     "haben",
+     "하벤"
     ]
    ]
   },
@@ -141,18 +141,13 @@
     ],
     [
      "kommt",
-     "kommen",
-     "코멘"
+     "vorbeikommen",
+     ""
     ],
     [
      "oft",
      "oft",
      "오프트"
-    ],
-    [
-     "vorbei",
-     "vorbei",
-     "포어바이"
     ]
    ]
   },
@@ -173,8 +168,8 @@
     ],
     [
      "unterrichtet",
-     "Unterricht",
-     "운터리히트"
+     "unterrichten",
+     ""
     ],
     [
      "denn",
@@ -195,13 +190,13 @@
    "lemmas": [
     [
      "Deutsch",
-     "deutsch",
+     "Deutsch",
      "도이치"
     ],
     [
      "Hör",
-     "hör",
-     "회어"
+     "hören",
+     "회렌"
     ],
     [
      "mal",

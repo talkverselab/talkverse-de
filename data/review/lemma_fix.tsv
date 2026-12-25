@@ -1,0 +1,746 @@
+# 낱말 칩 기본형 바로잡기(12-26) — 문장⇥글자⇥도구가 붙인 기본형⇥바른 기본형(비면 칩을 뺀다). tools/add_lemmas.py 가 마지막에 덮어쓴다
+Oh Mann! Wie war's?	war's	war's	sein
+Tut mir leid!	Tut	tut	tun
+Tut mir leid!	leid	Leid	leid
+Kein Problem. Fahrrad okay.	Fahrrad	fahren	Fahrrad
+Oben! Fürs Fahrrad.	Fahrrad	fahren	Fahrrad
+Nebenan. Essen fertig.	Nebenan	neben	nebenan
+Nebenan. Essen fertig.	Essen	essen	Essen
+Oh, Regen!	Regen	regen	Regen
+Näher. Nicht nass.	Näher	Nähe	nah
+Wir spielen heute Abend! Kommst du?	Kommst	kommst	kommen
+Eigentlich muss ich lernen. Sind viele Menschen da?	muss	muss	müssen
+Ja, total voll. Du kommst kaum durch die Tür.	kommst	kommsen	kommen
+Mensch, Mia! Lach nicht, aber ich freu mich riesig.	Mia	en	Mia
+Mensch, Mia! Lach nicht, aber ich freu mich riesig.	freu	freu	freuen
+Du musst den Teig rühren.	musst	musst	müssen
+Ich tue alles ins Wasser!	tue	tuen	tun
+Ein Klumpen!	Klumpen	Klumpe	Klumpen
+Hallo {name}! Ich bin Lena. Warum lernst du Deutsch?	Deutsch	deutsch	Deutsch
+Warte mal. Gartenstraße zwölf? Da wohne ich auch!	Warte	Warte	warten
+Sieht aber super aus. Fährst du viel?	Sieht	sieht	aussehen
+Sieht aber super aus. Fährst du viel?	Fährst	fährst	fahren
+Jeden Tag. Ohne Rad komme ich hier nicht weg.	komme	kommen	wegkommen
+Dann fahr morgen mit mir! Ab zehn hab ich Zeit.	morgen	Morgen	morgen
+Gern! Aber sprich bitte langsam, ich fahre auch langsam.	sprich	sprich	sprechen
+Mein Rad hat einen Platten. Zum ersten Mal im Leben!	Platten	Platte	Platten
+Mein Rad hat einen Platten. Zum ersten Mal im Leben!	Mal	mal	Mal
+Verstehe. Wie lange brauchst du denn?	Verstehe	Verstehe	verstehen
+Zwanzig Minuten. Ich weiß nicht, ob du warten willst.	willst	willst	wollen
+Klar warte ich. Das muss ich sehen!	muss	muss	müssen
+Sehr witzig. Ich bring dir einen Kaffee mit.	bring	bring	mitbringen
+Hast du etwa auch für mich einen Platz?	Hast	hast	haben
+Meine Jacke liegt drauf. Beeil dich!	Beeil	beeil	beeilen
+Mein Vater hat bald Geburtstag. Mir fällt nichts ein.	fällt	fallen	einfallen
+Mein Vater hat bald Geburtstag. Mir fällt nichts ein.	ein	ein	einfallen
+Und ich hol dir danach eine Brezel.	hol	hol	holen
+Rate. Du triffst sie jede Woche.	triffst	triffst	treffen
+Nein! Ist das etwa Mia?	Mia	en	Mia
+Fertig mit Lachen? Jetzt will ich dein Kinderfoto.	Lachen	lachen	Lachen
+Hast du Geschwister, {name}?	Hast	hast	haben
+Einen Bruder. Er ist Lehrer und kommt oft vorbei.	kommt	kommen	vorbeikommen
+Lehrer? Was unterrichtet er denn?	unterrichtet	Unterricht	unterrichten
+Deutsch. Hör mal, er kennt dich sogar.	Deutsch	deutsch	Deutsch
+Deutsch. Hör mal, er kennt dich sogar.	Hör	hör	hören
+In derselben Sekunde. Das gibt's doch nicht!	gibt's	gib	geben
+Nein, ich mache das nicht extra! Das ist mein Deutsch.	Deutsch	deutsch	Deutsch
+Ach so. Dann ist dein Deutsch ein Witz.	Deutsch	deutsch	Deutsch
+Na ja, nichts. Was isst du da?	isst	issen	essen
+Ich weiß. Du willst eine, ich gebe alle.	willst	willn	wollen
+Auf dem Fahrrad. Und du? Schon bei Mia?	Fahrrad	fahren	Fahrrad
+Gut. Und mach mal die Musik aus.	mach	machen	ausmachen
+Hör auf! Wie gewinnst du immer?	Hör	hören	aufhören
+Gib mir den Ball!	Gib	Gib	geben
+Zu langsam! Gib mal her. Den Rest tippe ich.	Gib	gib	hergeben
+Danke! Fertig! Ich rufe dich an.	rufe	rufen	anrufen
+Zeig mal. Zwei, neun? Nein: neun, zwei!	Zeig	zeig	zeigen
+Ja. Auf Deutsch kommt die kleine Zahl zuerst.	Deutsch	deutsch	Deutsch
+Nicht löschen! Ruf noch mal an. Zehn Brezeln, bitte.	Ruf	Ruf	anrufen
+Erwischt. Ich kaufe neue, bleib du zu Hause.	bleib	Bleib	bleiben
+Felix, bist du zu Hause? Ich hab keinen Schlüssel.	hab	hab	haben
+Ich gerade auch. Schau mal nach links.	Schau	Schau	schauen
+Doch, meine Mama. Ich rufe sie an.	rufe	rufen	anrufen
+Endlich! Wann war der Bote denn da?	Bote	ben	Bote
+Das erzähle ich dir nicht. Mach es auf!	Mach	mach	aufmachen
+Es ist für uns beide. Schau doch einmal rein!	Schau	Schau	reinschauen
+Ich nicht. Ich habe Angst vor unserem Herd.	Herd	her	Herd
+Ich auch! Ich lebe eigentlich nur von Brot.	lebe	Leben	leben
+Was? Du kannst auch nicht kochen?	kannst	kannstn	können
+Sie ist schon auf dem Weg. Mit dem Auto.	Weg	weg	Weg
+Mist! Das wusste ich nicht. Die Küche ist ein Chaos!	wusste	wussten	wissen
+Komm rein! Dann verlieren wir eben beide etwas Schlaf.	Komm	komm	reinkommen
+Jonas, ich ziehe am Samstag um. Ich brauche Hilfe.	ziehe	ziehen	umziehen
+Morgen fahre ich weg. Kümmerst du dich um meine Pflanzen?	Morgen	Morgen	morgen
+Morgen fahre ich weg. Kümmerst du dich um meine Pflanzen?	fahre	fahren	wegfahren
+Morgen fahre ich weg. Kümmerst du dich um meine Pflanzen?	Kümmerst	kümmerst	kümmern
+Ein Glas am Montag. Und sprich mit ihm!	sprich	sprich	sprechen
+Felix, die Badtür geht wieder! Hast du das gemacht?	Hast	hast	haben
+Felix, die Badtür geht wieder! Hast du das gemacht?	Badtür	baden	Badtür
+Und ich dachte, du warst es. Falsch gedacht!	warst	warst	sein
+Felix, frierst du auch? Mein Zimmer ist ein Kühlschrank!	frierst	friersen	frieren
+Die Heizung ist kaputt. Der Techniker kommt erst morgen.	morgen	Morgen	morgen
+Morgen? Ich trage schon zwei Pullover!	Morgen	Morgen	morgen
+Hab ich schon. Meine Füße sind trotzdem eiskalt.	Hab	hab	haben
+Schau mal vor deine Tür.	Schau	Schau	schauen
+Deine dicke Decke? Und was nimmst du?	nimmst	nimmst	nehmen
+Ich hab noch den Schlafsack. Schlaf gut!	Schlaf	Schlaf	schlafen
+Felix, gibst du mir mal das Salz?	gibst	gibst	geben
+Okay. Gib mir noch das da, bitte.	Gib	gib	geben
+Du hast gewaschen. Die Socke ist rot.	Socke	so	Socke
+Um Viertel nach sieben vor dem Kino.	Viertel	vier	Viertel
+Viertel nach sieben … sieben Uhr fünfundvierzig?	Viertel	vier	Viertel
+Nein, das ist Viertel vor acht! Sieben Uhr fünfzehn.	Viertel	vier	Viertel
+Hey Mia, wann macht ihr heute auf?	macht	machen	aufmachen
+Heute gar nicht. Montags haben wir zu.	haben	haben	zuhaben
+Weißt du was? Ich lass dich rein.	Weißt	weißen	wissen
+Weißt du was? Ich lass dich rein.	lass	lass	reinlassen
+Echt jetzt? Ich freu mich wie ein Kind!	freu	freu	freuen
+Ich freu mich über Besuch. Klopf zweimal!	freu	freu	freuen
+Ich stehe gerade beim Bäcker. Brauchst du was?	Brauchst	brauchst	brauchen
+Bester Bäcker seit Jahren. Sagt mein Vater.	Bester	bester	gut
+Es regnet. Hast du einen Schirm?	Hast	hast	haben
+Lern ruhig weiter. Ich komme schnell vorbei.	komme	kommen	vorbeikommen
+Jonas, hör mal. Es regnet gar nicht mehr.	hör	hör	hören
+Dann komm trotzdem. Mit Schirm!	komm	kommn	kommen
+Die Leute im Café haben nur komisch geguckt.	geguckt	gegucken	gucken
+Mein Wort dafür ist: Mia. Das bist einfach du.	Mia	en	Mia
+Lauf damit ruhig stolz durch die Stadt!	Lauf	Lauf	laufen
+Gern. Ich stelle gleich ein paar Fotos rein.	stelle	stellen	reinstellen
+Moment. Da steht doch ein Name im Schaum.	Schaum	schauen	Schaum
+Wieso? Hat es geklingelt? Ich hab nichts gehört.	gehört	gehören	hören
+Ich war nicht laut. Schau einfach nach!	Schau	Schau	nachschauen
+Danke, Mia. Nächstes Mal koche ich für dich.	Mia	en	Mia
+Danke, Mia. Nächstes Mal koche ich für dich.	Mal	mal	Mal
+Endlich Feierabend! Kannst du mich abholen?	Kannst	kannst	können
+Warte. Schau mal aus dem Fenster.	Warte	Wart	warten
+Warte. Schau mal aus dem Fenster.	Schau	Schau	schauen
+Ich trage die Tasche. Und dazu gibt's ein Eis.	gibt's	gib	geben
+Mia, ich sitze in deinem Café. Ohne Geld!	Mia	en	Mia
+Ich weiß. Kannst du bitte für mich zahlen?	Kannst	kannst	können
+Schau mir nicht in die Augen. Am Ende lache ich.	Schau	Schau	schauen
+Ich denk an dich. Könntest du heute kommen?	Könntest	könntest	können
+Ich denk an dich. Könntest du heute kommen?	denk	denk	denken
+Mia? Ist die Nachricht wirklich für mich?	Mia	en	Mia
+Noch zehn Minuten! Wo feierst du?	feierst	Feier	feiern
+Im Proberaum. Die Band macht gleich Krach.	Krach	krachen	Krach
+Ich tippe gerade schon eine Nachricht für Mitternacht.	tippe	Tipp	tippen
+Du magst dich? Okay … und mich?	magst	magst	mögen
+Hey, {name}! Ich gehe zu Jonas. Kommst du mit?	Kommst	kommen	mitkommen
+Was musst du denn machen? Sag mal.	musst	musst	müssen
+Na ja … keine Ahnung. Ruf mich später an?	Ruf	rufen	anrufen
+Mit mir? … Warte mal. Ich komme mit!	komme	kommen	mitkommen
+Hey, nimmst du mal ein Foto von mir?	nimmst	nimmsen	nehmen
+Klar, gib mir mal dein Handy.	gib	gib	geben
+Hmm, nee. Das sieht echt komisch aus.	sieht	sehen	aussehen
+Mia! Welcher Tag ist heute?	Mia	en	Mia
+Und morgen? Am Dienstag?	morgen	Morgen	morgen
+Und morgen? Am Dienstag?	Dienstag	Dienst	Dienstag
+Morgen arbeite ich bis zehn im Café.	Morgen	Morgen	morgen
+Ich fahr gleich zur Probe und hab kein Geld dabei!	fahr	fahr	fahren
+Ich fahr gleich zur Probe und hab kein Geld dabei!	hab	hab	haben
+Zu schnell, Mia! Schreib das bitte noch mal langsam.	Mia	en	Mia
+Mein Wort ist rausgehen. Morgen gehe ich raus!	Morgen	Morgen	morgen
+Zwei Dinge gehören zusammen. Wie wir zwei wohl.	gehören	gehören	zusammengehören
+Moment. Meinst du das ernst?	ernst	Ernst	ernst
+Moment. Meinst du das ernst?	Meinst	meinst	meinen
+Frag nicht so viel. Schreib einfach zurück!	Frag	frag	fragen
+Lena, ich kriege das Wort Eichhörnchen einfach nicht hin.	kriege	kriegen	hinkriegen
+Doch. Und seine Tochter lacht jedes Mal.	Mal	mal	Mal
+Ehrlich? Ich kann Streichholzschächtelchen selbst nicht sagen.	Streichholzschächtelchen	Streichholzschächtelche	Streichholzschächtelchen
+Toll! Ich hab es gewusst.	gewusst	gewusst	wissen
+Ich lade dich ein. Du wählst das Eis.	lade	Laden	einladen
+Lena! Ich habe heute Nacht auf Deutsch geträumt!	Deutsch	deutsch	Deutsch
+Typisch ich. Versuch heute Nacht, mir zu antworten!	Versuch	Versuch	versuchen
+Nee, das. Deutsch ist halt so.	Deutsch	deutsch	Deutsch
+Deutsch ist echt gemein. Ich schreib das auf.	Deutsch	deutsch	Deutsch
+Hilfst du mir? Der Löffel, die Gabel, das Messer.	Gabel	gab	Gabel
+Hilfst du mir? Der Löffel, die Gabel, das Messer.	Hilfst	hilfst	helfen
+Und die Gabel ist eine Frau?	Gabel	gab	Gabel
+Auch nicht. Die Gabel, das Messer. Einfach so.	Gabel	gab	Gabel
+Hundert, tausend, zehntausend, hunderttausend, eine Million … Ich miete lieber!	miete	Miete	mieten
+Bis heute tausendzweihundert. Sie sind Nummer tausendzweihunderteins.	tausendzweihundert	tausendzweihunderen	tausendzweihundert
+Was siehst du?	siehst	siehen	sehen
+Ich hole dich gerne ab. Selbst im Regen.	hole	holen	abholen
+Wann müssen wir morgen los?	morgen	Morgen	morgen
+Der Zug fährt um sieben. Steh um halb sechs auf!	Steh	stehen	aufstehen
+Mein Wecker ist viel zu leise für mich.	Wecker	wecken	Wecker
+Dann rufe ich dich an. Punkt halb sechs.	rufe	rufen	anrufen
+Dann rufe ich noch mal an. Und noch mal.	rufe	rufen	anrufen
+Wow, das Meer! Mit wem warst du dort?	warst	warst	sein
+Dann komm nächstes Mal einfach mit!	Mal	mal	Mal
+Dann komm nächstes Mal einfach mit!	komm	komm	mitkommen
+Ohne Eltern. Nur wir und zwei Fahrräder.	Fahrräder	Fahrräd	Fahrrad
+Keine Sorge. Warte mal, ich kenn den Weg.	Weg	weg	Weg
+Dann laufen. Langsamer als mein Fahrrad.	Fahrrad	fahren	Fahrrad
+Ja! Ich hab ihn! Die Suche ist endlich vorbei.	hab	hab	haben
+Und was kaufst du vom ersten Gehalt?	Gehalt	gehen	Gehalt
+Bester Plan. Ich bin stolz auf dich.	Bester	bester	gut
+Na ja, heute machst du den Schaum.	Schaum	schauen	Schaum
+Oh! Der Schaum läuft über!	Schaum	schauen	Schaum
+Oh! Der Schaum läuft über!	läuft	laufen	überlaufen
+Stopp! Zu viel Schaum!	Schaum	schauen	Schaum
+Voll! Der Tresen ist nur Schaum. Haha.	Schaum	schauen	Schaum
+Lecker! Nächstes Mal du in den Becher.	Mal	mal	Mal
+Und, wie fandest du den Film?	fandest	fandest	finden
+Gut. Glaub ich. Am Ende haben die zwei geheiratet, oder?	Glaub	glaub	glauben
+Geheiratet? Ich dachte, der Mann ist einfach verschwunden.	Geheiratet	geheiratet	heiraten
+Hm. Dann erinnere ich mich wohl nicht richtig.	erinnere	erinneren	erinnern
+Ich mich auch nicht. Ich hab eh kaum hingeschaut.	hingeschaut	hingeschauen	hinschauen
+Dann darfst du jetzt. Du musst nicht mal darum bitten.	darfst	darfst	dürfen
+Dann darfst du jetzt. Du musst nicht mal darum bitten.	musst	musstn	müssen
+Gut. Und den Film schauen wir bestimmt noch mal.	bestimmt	bestimmen	bestimmt
+Da bist du ja! Komm rein, das ist unser Proberaum.	Komm	komm	reinkommen
+Schnell! Zeig mir, was du kannst.	Zeig	zeig	zeigen
+Schnell! Zeig mir, was du kannst.	kannst	kannstn	können
+Mia, du warst mega! Ich höre jetzt nichts mehr 😂	warst	warst	sein
+Aber ich hab's gelesen. Fünf Mal 🙈	Mal	mal	Mal
+Fünf Mal?	Mal	mal	Mal
+Wusste, dass du das sagst.	Wusste	Wusste	wissen
+Lena, bist du noch wach? Ich glaub, ich hab ein Problem.	hab	hab	haben
+Lena, bist du noch wach? Ich glaub, ich hab ein Problem.	glaub	glaub	glauben
+Es klopft irgendwie zu schnell. Eigentlich gar nicht mein Typ!	klopft	Klopfen	klopfen
+Woher weißt du das? Ich hab nie darüber gesprochen!	weißt	weißen	wissen
+Du redest seit Wochen von nichts anderem. Ich wusste es längst.	wusste	wussten	wissen
+Du redest seit Wochen von nichts anderem. Ich wusste es längst.	redest	redest	reden
+Hör auf zu stöhnen und schreib einfach Hallo. Jetzt.	Hör	hör	aufhören
+Natürlich. Ihr habt fünf Minuten lang gelacht. Erzähl!	Erzähl	erzähl	erzählen
+Ich hab da so ein Gefühl. Du bist verliebt, gib es zu!	hab	hab	haben
+Ich hab da so ein Gefühl. Du bist verliebt, gib es zu!	gib	gib	zugeben
+Vielleicht. Stell ihn mir vor. Das ist doch leicht für dich.	Stell	stell	vorstellen
+Okay. Aber wenn du den Müll falsch trennst, gibt's Mord und Totschlag.	gibt's	gib	geben
+Aber mein Herz klopft schon, wenn ich nur das Handy sehe.	klopft	Klopfen	klopfen
+Du bist stark genug. Oder gib mir einfach die Nummer.	gib	gib	geben
+Wozu brauchst du die Nummer?	brauchst	brauchst	brauchen
+Nur nett? Du wolltest doch unbedingt jemanden kennenlernen!	wolltest	wolltest	wollen
+Quatsch! Ich hab euch vorgestellt, ich hab wenigstens ein paar Infos verdient.	Infos	in	Info
+Wer, wir? Wie kommst du denn darauf?	kommst	kommsen	kommen
+Streit wegen Pizza? Das klingt schon sehr nach Paar.	Paar	paar	Paar
+Warte kurz. Ich schick dir was.	schick	schick	schicken
+Warte kurz. Ich schick dir was.	Warte	Wart	warten
+Den Ring kenn ich! Also hatte ich recht. Seit wann?	recht	Recht	recht
+Seit gestern. Hoffentlich bist du nicht sauer, weil ich nichts gesagt hab.	hab	hab	haben
+Wie lange denn? Ich sitz schon im Café und warte 😤	sitz	Sitz	sitzen
+Die Hundert. Ist das richtig?	Hundert	Hund	hundert
+Die Hundert fährt in beide Richtungen, ne? 😂	Hundert	Hund	hundert
+Oh Mann. Ich steig jetzt aus.	steig	steigen	aussteigen
+Lena! Das gibt's doch nicht!	gibt's	gibt'sn	geben
+Super, weil meine Klingel kaputt ist.	Klingel	klingen	Klingel
+Ok, ich tu überrascht. Versprochen.	Versprochen	versprochen	versprechen
+Erdbeere besser.	Erdbeere	Erdbeer	Erdbeere
+Das gibt's doch nicht. Gruppe von Jonas Handy.	gibt's	gibt'sn	geben
+Komm rein. Du bist heute mein Gast, also setz dich.	Komm	komm	reinkommen
+Komm rein. Du bist heute mein Gast, also setz dich.	setz	Setz	setzen
+Oh nein. Zeig mal. Was sollte das werden?	Zeig	zeig	zeigen
+Perfekt. Brezeln, und danach bestellen wir Pizza. Bester Abend.	Bester	bester	gut
+Ja. Die Küche sieht jetzt aus wie nach einem Krieg.	sieht	sehen	aussehen
+Oh, das klingt ernst. Frag ruhig.	ernst	Ernst	ernst
+Oh, das klingt ernst. Frag ruhig.	Frag	frag	fragen
+Schön! Deine jetzige ist ja ziemlich düster. Ziehst du um?	Ziehst	ziehen	umziehen
+Vielleicht. Aber vorher: Magst du Katzen?	Magst	magen	mögen
+Ja. Zwei Zimmer sind zu viel für mich allein. Zieh bei uns ein.	Zieh	zieh	einziehen
+Verdammt, ja! In deine Katze hab ich mich eh schon verliebt.	Verdammt	verdammen	verdammt
+Du bringst sie zum Supermarkt. Pro Flasche gibt's Geld zurück.	gibt's	gibt's	geben
+Felix, du bist der Beste!	Beste	Gute	gut
+Aber du bringst sie weg. Regel Nummer eins 😏	Regel	regen	Regel
+Hey, ich bin grad einkaufen. Brauchst du noch was?	grad	grad	gerade
+Käse, Äpfel und Klopapier auch noch!	Äpfel	Äpfel	Apfel
+Ich rufe dich an. … Es klingelt im Kühlschrank.	rufe	rufen	anrufen
+Sag mal, du warst heute drei Stunden bei uns im Café.	warst	warst	sein
+Seit einem Monat kommst du jeden Tag. Ist das der einzige Grund?	kommst	kommsen	kommen
+Das hab ich gehofft. Dein Blick lässt mich nämlich auch nicht los.	lässt	lässt	loslassen
+Dann komm ich morgen wieder. Aber diesmal bleib ich bis zum Schluss.	morgen	Morgen	morgen
+Dann komm ich morgen wieder. Aber diesmal bleib ich bis zum Schluss.	bleib	Bleib	bleiben
+Ich auch. Du warst heute so still, deswegen frag ich.	frag	frag	fragen
+Ich auch. Du warst heute so still, deswegen frag ich.	warst	warst	sein
+Fand ich auch. Kommst du oft zu dem Treffen?	Treffen	treffen	Treffen
+Fand ich auch. Kommst du oft zu dem Treffen?	Kommst	kommst	kommen
+Gut. Um drei am Markt. Ich melde mich morgen noch mal.	morgen	Morgen	morgen
+Also, wohin gehen wir am Samstag? Du darfst wählen.	darfst	darfst	dürfen
+Hm, ich kenne da einen Ort. Aber der ist ein bisschen komisch.	bisschen	bissch	bisschen
+Nein, du zuerst! Schick mir einfach ein Foto.	Schick	schick	schicken
+Was? Ja! Die kleine Bar in dem alten Wagen. Woher weißt du das?	weißt	weißen	wissen
+Das gibt's nicht! Ich dachte, den kennt keiner.	gibt's	gib	geben
+Ich lerne dort manchmal Deutsch. Die Lieder helfen total.	Deutsch	deutsch	Deutsch
+Dann stell dir vor: wir zwei, ein Lied, Samstag um acht.	stell	stell	vorstellen
+Abgemacht. Aber du singst zuerst!	Abgemacht	Abgemacht	abmachen
+Für dich immer. Setz dich.	Setz	Setz	setzen
+Gut. Ich musste erst mal atmen, bevor ich reingegangen bin.	musste	mussen	müssen
+Gut. Ich musste erst mal atmen, bevor ich reingegangen bin.	reingegangen	reingegangen	reingehen
+So fühl ich mich gerade auch. Ähm, ich hab was für dich.	hab	hab	haben
+Echt? Okay, wir machen beide gleichzeitig auf. Eins, zwei, drei!	machen	machen	aufmachen
+Lena bringt mich um, wenn sie das hört. Sie hat ihn ausgesucht.	bringt	bringen	umbringen
+Du bist ja noch wach. Kannst du auch nicht schlafen?	Kannst	kannst	können
+Nein, leg du auf. Ich kann das nicht.	leg	leg	auflegen
+Ich auch nicht. Dann bleiben wir dran, bis einer schläft. Versprochen?	Versprochen	versprochen	versprechen
+Ich auch nicht. Dann bleiben wir dran, bis einer schläft. Versprochen?	schläft	Schläft	schlafen
+Versprochen. Aber wenn ich schnarche, sagst du es keinem.	Versprochen	versprochen	versprechen
+Ähm, ja. Tut mir leid. Ich war viel draußen.	Tut	tut	tun
+Weil ich danach ein bisschen traurig war. Du warst ja weg.	warst	warst	sein
+Mia. Ich bin doch nur nach Hause gefahren.	Mia	en	Mia
+Dann lass uns nicht warten. Morgen nach deiner Schicht?	Morgen	Morgen	morgen
+Dann lass uns nicht warten. Morgen nach deiner Schicht?	lass	lass	lassen
+Kaum. Ich muss heute zwar nicht in die Firma, aber ich bin müde.	muss	muss	müssen
+Tut mir so leid, dass ich nicht bei dir sein kann.	Tut	tut	tun
+Schon gut. Du musst ja arbeiten. Ich bin trotzdem glücklich.	musst	musst	müssen
+Ich hab dir ein Bild geschickt. Schau mal!	Schau	Schau	schauen
+Egal. Eine Dame mit Kuchen lässt man nicht warten.	lässt	lässt	lassen
+So ein blödes Wetter! Und ich hab keinen Schirm dabei.	hab	hab	haben
+Komm auf meine Seite. Hier wirst du nicht nass.	nass	na	nass
+Komm auf meine Seite. Hier wirst du nicht nass.	Komm	komm	kommen
+Danke. Bei solchem Regen kommt der Bus bestimmt zu spät.	bestimmt	bestimmen	bestimmt
+Typisch! Schau, da kommt unser Bus.	Schau	Schau	schauen
+Ich weiß nicht. Auf Fotos sehe ich aus wie nach einem Unfall.	sehe	sehen	aussehen
+Trag, was du willst. Samstag am Fluss, vor dem alten Hotel?	willst	willst	wollen
+Klingt gut. Aber du stellst es nicht online, oder?	Klingt	klingt	klingen
+Warum hast du vorhin im Café so böse geguckt?	geguckt	gegucken	gucken
+Ach so, darum geht es! Wen meinst du, den Großen?	meinst	meinst	meinen
+Ich auch. Sagt man das auf Deutsch so: Ich war ein Idiot?	Deutsch	deutsch	Deutsch
+Guck mal, das Büro da oben. Da hat meine letzte Beziehung angefangen.	Guck	guck	gucken
+Kaum. Wir haben einfach nicht zusammengepasst. Irgendwann war es vorbei.	zusammengepasst	zusammengepasst	zusammenpassen
+Dann halt meine Hand ganz fest. Ich lass nicht los.	halt	halt	halten
+Dann halt meine Hand ganz fest. Ich lass nicht los.	lass	lass	loslassen
+Brr, meine Finger! Ich hab meine Handschuhe zu Hause vergessen.	Handschuhe	Handschuhe	Handschuh
+Die halte ich. Wenn du willst.	willst	willst	wollen
+Cool. Komm, da unten gibt es heiße Schokolade.	Komm	komm	kommen
+Morgen fliegst du also wirklich. Ich kann es kaum glauben.	Morgen	Morgen	morgen
+Ich wollte dich hinbringen, aber ich hab morgen früh einen Termin.	morgen	Morgen	morgen
+Trotzdem schön, dass du mich so vermisst. Ich schick dir Fotos.	schick	schick	schicken
+Hallo. Danke, dass du rangehst.	rangehst	rangehst	rangehen
+Einen Plan? Jetzt meinst du es aber ernst.	ernst	Ernst	ernst
+Einen Plan? Jetzt meinst du es aber ernst.	meinst	meinst	meinen
+Warum wir gestritten haben. Ging es um den Schlüssel oder das Spiel?	Ging	ging	gehen
+Warte. Ich weiß es auch nicht mehr! Wirklich nicht.	Warte	Wart	warten
+Stimmt. Komm vorbei, ich öffne dir schon mal die Tür.	Komm	komm	vorbeikommen
+Mia, ich brauch deine Hilfe. Was soll ich morgen sagen?	Mia	en	Mia
+Mia, ich brauch deine Hilfe. Was soll ich morgen sagen?	morgen	Morgen	morgen
+Mia, ich brauch deine Hilfe. Was soll ich morgen sagen?	brauch	brauch	brauchen
+Du brauchst keine perfekten Sätze. Sei einfach du.	brauchst	brauchst	brauchen
+Warte, ich zeig dir was. Eine Nachricht von meiner Mutter.	Warte	Wart	warten
+Warte, ich zeig dir was. Eine Nachricht von meiner Mutter.	zeig	zeig	zeigen
+Und wie! Glaub mir, sie haben dich schon ins Herz geschlossen.	Glaub	glaub	glauben
+Entschuldige, ich rede zu viel, oder? Du bist so still.	Entschuldige	Entschuldige	entschuldigen
+Macht nichts. Ich höre dir gern zu.	Macht	Macht	machen
+Macht nichts. Ich höre dir gern zu.	höre	hören	zuhören
+Mia, hilfst du mir kurz? Ich übe einen schwierigen Satz.	Mia	en	Mia
+Klar, ich hab sowieso gerade Pause. Leg los!	Leg	leg	loslegen
+Sehr gut! Wem willst du das denn sagen?	willst	willst	wollen
+Moment. Du bist ganz weiß im Gesicht. Das war keine Übung?	weiß	wissen	weiß
+Moment. Du bist ganz weiß im Gesicht. Das war keine Übung?	Übung	üben	Übung
+Dann nimm mich heute Abend mit zum Essen. Wir üben dort weiter.	nimm	nimm	mitnehmen
+Dann nimm mich heute Abend mit zum Essen. Wir üben dort weiter.	Essen	essen	Essen
+Mia, ich muss dir was sagen. Bitte nicht weinen.	Mia	en	Mia
+Mia, ich muss dir was sagen. Bitte nicht weinen.	muss	muss	müssen
+Gestern? Warte mal. Wirklich gestern?	Warte	Warte	warten
+Dann feiern wir heute. Ich koche, du bringst frisches Brot mit.	bringst	bringen	mitbringen
+Aber: du und ich. Der Esel nennt sich immer zuerst 😜	Esel	es	Esel
+Ich mach gleich zu. Du bist immer noch hier?	mach	machen	zumachen
+Ich lern Deutsch. Der Kaffee ist gut.	Deutsch	deutsch	Deutsch
+Warte mal. Weißt du, warum ich jeden Tag so langsam zumache?	Weißt	weiß	wissen
+Hey, schläfst du schon? 🌙	schläfst	schläfen	schlafen
+Warst du heute beschäftigt?	Warst	warst	sein
+Hab dich vermisst. Du warst nicht da.	warst	warst	sein
+Dann schau ich die Tür an. Schlaf gut.	schau	schauen	anschauen
+Ich sitz im Café und les ein Buch.	sitz	Sitz	sitzen
+Zoom mal hinter dich.	Zoom	Zoom	zoomen
+Hör auf, wenn du dich umdrehst, ist der Spaß weg.	Hör	hören	aufhören
+Ehrlich? Ich hab mich schon umgedreht.	umgedreht	umgedrehen	umdrehen
+Ich winke dir zu.	winke	winken	zuwinken
+Hast du heute Abend Zeit? Ich lade dich …	lade	Laden	einladen
+Du lädst mich … ein? Oder aus?	lädst	lädstn	einladen
+Du lädst mich … ein? Oder aus?	ein	ein	einladen
+Warte doch! Das Wichtigste kommt am Ende: ein!	Warte	Warte	warten
+Warte doch! Das Wichtigste kommt am Ende: ein!	ein	ein	einladen
+Puh! Wann fängt das Essen an?	Essen	essen	Essen
+Puh! Wann fängt das Essen an?	fängt	fangen	anfangen
+Um sieben. Ich hole dich um halb sieben ab.	hole	holen	abholen
+Super. Ich ziehe meine beste Jacke an.	ziehe	ziehen	anziehen
+Kommt Felix eigentlich auch mit?	Kommt	kommen	mitkommen
+Nein. Er räumt heute die Küche auf.	räumt	räumen	aufräumen
+Lena, ich muss dir etwas sagen. Ich höre …	muss	muss	müssen
+Du hörst … auf? Womit hörst du auf?	hörst	hören	aufhören
+Du hörst … auf? Womit hörst du auf?	hörst	hörst	aufhören
+Warte doch! Ich höre dir so gern zu.	höre	hören	zuhören
+Warte doch! Ich höre dir so gern zu.	Warte	Warte	warten
+Oh. … Ich hole dich schon um sechs ab.	hole	holen	abholen
+Schon um sechs? Dann ziehe ich mich jetzt um.	ziehe	ziehen	umziehen
+Zu Fuß sind es nur vierzig Minuten. Komm.	Komm	komm	kommen
+Natürlich weißt du das. Kennst du jeden Ort mit Brezeln?	weißt	weißen	wissen
+Natürlich weißt du das. Kennst du jeden Ort mit Brezeln?	Kennst	kennst	kennen
+Heute lerne ich dich ganz neu kennen.	lerne	lernen	kennenlernen
+Fünf Uhr morgens. Für dich steh ich sogar so früh auf.	steh	stehen	aufstehen
+Musst du wirklich drei Tage weg? Ohne mich?	Musst	musst	müssen
+Mach es mir nicht so schwer. Du brichst mir das Herz.	brichst	brichsen	brechen
+Der Automat da funktioniert übrigens wieder. Ich hab ihn gerade getestet.	Automat	Auto	Automat
+Echt? Ein zweites Ticket? Du kommst mit?	kommst	kommsen	mitkommen
+Sie wird dich lieben. Komm, unser Zug fährt gleich!	Komm	komm	kommen
+Wochenende nach Hamburg, kommst du mit?	kommst	kommen	mitkommen
+Fischbrötchen: Laden eins, zwei, drei, alle geil!	Laden	laden	Laden
+Im Zug bin ich ein Brötchen gegessen.	gegessen	gegessen	essen
+Okay. Ich habe ein Brötchen gegessen.	gegessen	gegessen	essen
+Nichts. Ich bin im Zug eingeschlafen.	eingeschlafen	eingeschlafen	einschlafen
+Na gut, wenn du meinst. Da, es geht los!	meinst	meinst	meinen
+Na gut, wenn du meinst. Da, es geht los!	geht	gehen	losgehen
+Entschuldige. Ich dachte, das ist bekannt.	Entschuldige	Entschuldige	entschuldigen
+Schade. Ich war so gespannt auf die alten Landkarten.	Landkarten	Landkart	Landkarte
+Die Landkarten? Die hängen in einem kleinen Raum gleich hier vorne.	Landkarten	Landkart	Landkarte
+Passen Sie auf: Für zehn Minuten nehme ich kein Geld. Gehen Sie einfach rein.	Passen	passen	aufpassen
+Passen Sie auf: Für zehn Minuten nehme ich kein Geld. Gehen Sie einfach rein.	Gehen	gehen	reingehen
+Ein ganzes Museum nur für mich. Das muss ich nutzen.	muss	muss	müssen
+Aber bitte nichts anfassen. Sonst taucht hier sofort mein Kollege auf.	taucht	tauchen	auftauchen
+Versprochen. Ich schaue nur, ganz leise.	Versprochen	versprochen	versprechen
+Jonas, schau mal, die alte Lampe da! Die wäre perfekt für mein neues Zimmer.	schau	schaun	schauen
+Dann geh ran und handel. Das gehört hier dazu.	geh	geh	rangehen
+Dann geh ran und handel. Das gehört hier dazu.	handel	Hand	handeln
+Dann geh ran und handel. Das gehört hier dazu.	gehört	gehören	dazugehören
+Ich trau mich nicht. Der Verkäufer sieht so streng aus.	sieht	sehen	aussehen
+Woher weißt du das alles? Bist du so oft hier?	weißt	weißen	wissen
+Dein Onkel? Das hättest du längst sagen können!	hättest	hättesen	haben
+Na warte. Dann bekomme ich die Lampe für zehn, und du zahlst das Essen.	Essen	essen	Essen
+So ein Mist! Der Laden hat zu, und mein Reifen ist platt.	hat	haben	zuhaben
+Du? Du fährst doch jeden Tag Fahrrad!	fährst	fährst	fahren
+Dann hol es mal raus. Ich hab das früher oft gemacht.	hol	hol	rausholen
+Dann hol es mal raus. Ich hab das früher oft gemacht.	früher	früh	früher
+Echt jetzt? Du kannst Reifen flicken?	kannst	kannstn	können
+Klar. Stell das Rad neben den Baum und halt es fest.	Stell	stell	stellen
+Klar. Stell das Rad neben den Baum und halt es fest.	halt	halt	festhalten
+Gern geschehen. Dafür bringst du mir morgen einen Kaffee mit.	bringst	bringen	mitbringen
+Gern geschehen. Dafür bringst du mir morgen einen Kaffee mit.	morgen	Morgen	morgen
+Okay, die Suppe kocht. Und der Salat? Wie sieht's bei dir aus?	sieht's	siehen	aussehen
+Das beruhigt mich. Gefällt dir der Tisch so?	Gefällt	gefällt	gefallen
+Sehr. Nur die Küche sieht aus, als wäre hier ein Wolf durchgerannt.	sieht	sehen	aussehen
+Sehr. Nur die Küche sieht aus, als wäre hier ein Wolf durchgerannt.	durchgerannt	durchgerannen	durchrennen
+Das räumen wir gleich auf. Wir haben ja Zeit.	räumen	räumen	aufräumen
+Eine Stunde zu früh! Und ich steh hier noch in der Jogginghose herum.	steh	stehen	herumstehen
+Was machen wir jetzt? Ich renne schnell ins Bad!	Bad	baden	Bad
+Mach das. Ich geb ihm ein Messer, dann schneidet er das Brot.	geb	geb	geben
+Was schaust du dir da an, Jonas? Ist das ein altes Foto?	schaust	schauen	anschauen
+Das ist ja riesig! Und der Garten sieht richtig wild aus.	sieht	sehen	aussehen
+Witzig! Und was haben die Hühner gesagt?	Hühner	Hühner	Huhn
+Glaub mir, es hätte dir gefallen. Im Hof hat es immer nach Brot gerochen.	Glaub	glaub	glauben
+Glaub mir, es hätte dir gefallen. Im Hof hat es immer nach Brot gerochen.	gefallen	fallen	gefallen
+Glaub mir, es hätte dir gefallen. Im Hof hat es immer nach Brot gerochen.	gerochen	rochen	riechen
+Dann fahren wir im Sommer hin und schauen es uns von außen an.	schauen	schauen	anschauen
+Dann fahren wir im Sommer hin und schauen es uns von außen an.	fahren	fahren	hinfahren
+Okay. Und ich zeig dir den Apfelbaum, falls er noch steht.	zeig	zeig	zeigen
+Na ja, ich muss mein Fahrrad reparieren.	Fahrrad	fahren	Fahrrad
+Ihr beide gleichzeitig? Das ist total verdächtig!	verdächtig	verdächtigen	verdächtig
+Tut mir wirklich leid.	Tut	tut	tun
+Tut mir wirklich leid.	leid	Leid	leid
+Okay, wir sind ein Paar. Morgen Date.	Paar	paar	Paar
+Danke. Die Party lassen wir aber aus.	lassen	lassen	auslassen
+Und das Glas hier? Kommt der Deckel mit rein oder nicht?	Kommt	kommen	reinkommen
+Und das Glas hier? Kommt der Deckel mit rein oder nicht?	Deckel	decken	Deckel
+Ohne! Den Deckel drehst du ab und wirfst ihn in den gelben Sack.	Deckel	decken	Deckel
+Ohne! Den Deckel drehst du ab und wirfst ihn in den gelben Sack.	drehst	drehen	abdrehen
+Ohne! Den Deckel drehst du ab und wirfst ihn in den gelben Sack.	wirfst	wir	werfen
+Alles klar. Und wo kommt der Biomüll hin?	kommt	kommen	hinkommen
+Der gehört in den braunen Eimer. Aber bitte keine Plastiktüten, das ist echt wichtig.	Eimer	Ei	Eimer
+Der gehört in den braunen Eimer. Aber bitte keine Plastiktüten, das ist echt wichtig.	Plastiktüten	Plastiktüt	Plastiktüte
+Zeig her! Das war sicher … oh je.	Zeig	zeig	zeigen
+Das passiert mir jedenfalls nie wieder. Interessiert dich der Rest überhaupt noch?	Interessiert	interessiert	interessieren
+Klar. Jetzt hör ich dir erst recht zu, Herr Müllprofi.	recht	Recht	recht
+Mia, schlechte Nachricht: Ich war vorhin beim Supermarkt, und der hat zu.	Mia	en	Mia
+Mia, schlechte Nachricht: Ich war vorhin beim Supermarkt, und der hat zu.	hat	haben	zuhaben
+Na logisch, heute ist Sonntag. Da hat alles zu.	hat	haben	zuhaben
+Das vergesse ich jedes Mal! Und mein Kühlschrank ist total leer.	Mal	mal	Mal
+Mach dir keine Sorgen. Lass mich mal sehen, was noch da ist.	Lass	lass	lassen
+Drei Eier, eine Zwiebel, ein bisschen Käse und altes Brot.	bisschen	bissch	bisschen
+Das ist doch eine Menge! Hast du auch Butter und Milch?	Hast	hast	haben
+Warte ab. Das kommt alles zusammen in die Pfanne.	Warte	Wart	abwarten
+Warte ab. Das kommt alles zusammen in die Pfanne.	Pfanne	Pfann	Pfanne
+Wow! Das ist ehrlich das beste Essen seit Wochen.	Essen	essen	Essen
+Siehst du? Und das an einem Sonntag ohne Einkaufen.	Siehst	siehst	sehen
+Ab jetzt lasse ich meinen Kühlschrank immer leer, wenn du kommst.	kommst	kommst	kommen
+Guten Morgen, {name}! Vorsicht, die Stufe links ist noch nass.	nass	na	nass
+Danke, Frau Becker! Sie sehen aber müde aus.	sehen	sehen	aussehen
+Ich habe kaum geschlafen. Haben Sie den Lärm gestern Nacht auch gehört?	gehört	gehören	hören
+Aber vielleicht übt er das nächste Mal vor zehn Uhr?	Mal	mal	Mal
+Versprochen. Darf ich Sie dafür morgen zum Kaffee einladen?	Versprochen	versprochen	versprechen
+Versprochen. Darf ich Sie dafür morgen zum Kaffee einladen?	morgen	Morgen	morgen
+{name}, setz dich. Ich hab Tee gemacht und einen Putzplan für uns.	setz	Setz	setzen
+Rot ist das Bad. Jeden Tag nach dem Baden kurz wischen.	Bad	baden	Bad
+Da stellt man die Schuhe ordentlich hin. Das dauert nur zwei Minuten.	stellt	stellen	hinstellen
+Siehst du! Der Plan ist zu perfekt, den packt kein Mensch.	Siehst	siehst	sehen
+Kommen Sie rein. Das ist das Zimmer, von dem ich am Telefon erzählt habe.	Kommen	kommen	reinkommen
+Verstehe. Und wie viel kostet das Zimmer im Monat?	Verstehe	Verstehe	verstehen
+Probieren Sie mal etwas: Machen Sie bitte das Fenster auf.	Machen	machen	aufmachen
+Und abends geht die Sonne genau dort hinter der Brücke unter.	geht	gehen	untergehen
+Mia, die Tasche ist so schwer. Wie viele Flaschen hast du gesammelt?	Mia	en	Mia
+Alle seit Weihnachten. Komm, ich zeig dir, wie der Automat funktioniert.	zeig	zeig	zeigen
+Alle seit Weihnachten. Komm, ich zeig dir, wie der Automat funktioniert.	Komm	komm	kommen
+Alle seit Weihnachten. Komm, ich zeig dir, wie der Automat funktioniert.	Automat	Auto	Automat
+Ich hasse dieses Ding. Bei mir kommt die Flasche immer wieder raus.	kommt	kommen	rauskommen
+Kein Stress. Du musst sie vorsichtig reinlegen, mit dem Boden zuerst.	musst	mussen	müssen
+Siehst du, ein voller Erfolg. Jetzt die nächsten vierzig.	Siehst	siehst	sehen
+Genau. Schau mal: zehn Euro fünfundzwanzig!	Schau	Schau	schauen
+Ich bin wach. Das ist der Rauchmelder, glaub ich.	glaub	glaub	glauben
+Nein, nein, bleib ruhig. Es brennt nichts, es ist nur ein bisschen Rauch.	bisschen	bissch	bisschen
+Nein, nein, bleib ruhig. Es brennt nichts, es ist nur ein bisschen Rauch.	bleib	Bleib	bleiben
+Nein, nein, bleib ruhig. Es brennt nichts, es ist nur ein bisschen Rauch.	Rauch	rauchen	Rauch
+Ein bisschen Rauch? Wovon denn, mitten in der Nacht?	bisschen	bissch	bisschen
+Ein bisschen Rauch? Wovon denn, mitten in der Nacht?	Rauch	rauchen	Rauch
+Ich hab mich kurz hingesetzt und bin eingeschlafen. Das passiert mir echt selten.	eingeschlafen	eingeschlafen	einschlafen
+Danke. Morgen entschuldige ich mich selbstverständlich im ganzen Haus.	Morgen	Morgen	morgen
+Guten Abend! Ich habe gehört, Sie haben mein Paket angenommen.	gehört	gehören	hören
+Das ist wirklich nett. Der Bote wartet ja nie, das macht mich jedes Mal wütend.	Mal	mal	Mal
+Das ist wirklich nett. Der Bote wartet ja nie, das macht mich jedes Mal wütend.	Bote	ben	Bote
+Kommen Sie am Sonntag zum Essen. Dann probieren wir die neue Maschine zusammen aus.	Essen	essen	Essen
+Kommen Sie am Sonntag zum Essen. Dann probieren wir die neue Maschine zusammen aus.	probieren	probieren	ausprobieren
+Sehr gern, das ist mir eine Ehre! Ich bringe dann den Nachtisch mit.	bringe	bringen	mitbringen
+Ich hör's. Sie pfeift, und sobald sie schleudert, springt sie fast durchs Bad.	Bad	baden	Bad
+Okay, letzter Versuch. Ich mach mal unten die kleine Klappe auf.	mach	machen	aufmachen
+Pass auf deinen Rücken auf. Und, siehst du was?	siehst	siehst	sehen
+Vier Euro zwanzig. Und ich bin überzeugt, die sind aus deiner Jeans.	Jeans	je	Jeans
+Vier Euro zwanzig. Und ich bin überzeugt, die sind aus deiner Jeans.	überzeugt	überzeugen	überzeugt
+Ups. Stimmt, ich hab die Taschen nicht kontrolliert.	Ups	en	ups
+Neue Regel: Taschen leeren vor dem Waschen. Von dem Geld kaufen wir Eis.	leeren	leer	leeren
+Also, auf drei heben wir an. Eins, zwei, drei!	heben	heben	anheben
+Uff! Das Ding ist unheimlich schwer. Wir hätten die Jungs fragen sollen.	Uff	en	uff
+Uff! Das Ding ist unheimlich schwer. Wir hätten die Jungs fragen sollen.	Jungs	jung	Junge
+Nur noch zwei? Die Strecke kommt mir vor wie ein Marathon.	kommt	kommen	vorkommen
+Warte, ich stecke fest. Gibst du mir mal ein bisschen Platz?	bisschen	bissch	bisschen
+Warte, ich stecke fest. Gibst du mir mal ein bisschen Platz?	stecke	stecken	feststecken
+Warte, ich stecke fest. Gibst du mir mal ein bisschen Platz?	Gibst	gibst	geben
+Warte, ich stecke fest. Gibst du mir mal ein bisschen Platz?	Warte	Wart	warten
+Geschafft. Jetzt nur noch durch die Tür, dann sind wir fertig.	Geschafft	geschafft	schaffen
+Lena. Halt mal kurz an. Schau dir die Tür an.	Halt	halt	anhalten
+Lena. Halt mal kurz an. Schau dir die Tür an.	Schau	Schau	anschauen
+Das Sofa passt weder gerade noch schräg durch. Es ist einfach zu breit.	Sofa	so	Sofa
+Das Sofa passt weder gerade noch schräg durch. Es ist einfach zu breit.	passt	Passt	durchpassen
+Tut mir leid. Ich wusste das nicht.	Tut	tut	tun
+Tut mir leid. Ich wusste das nicht.	leid	Leid	leid
+Tut mir leid. Ich wusste das nicht.	wusste	wussten	wissen
+Er sagt, früh am Morgen geht das. Entschuldigung.	Morgen	morgen	Morgen
+Der Felix? Der große Junge von nebenan?	nebenan	neben	nebenan
+Halt! Die grüne Flasche gehört in den grünen Behälter!!	Halt	halt	halten
+Die Regeln sind klar. Getrennt nach Farbe.	Regeln	regeln	Regel
+Felix, du übertreibst mal wieder total.	übertreibst	übertreibst	übertreiben
+Tut mir leid, Frau Becker. Ich wollte nur helfen.	Tut	tut	tun
+Tut mir leid, Frau Becker. Ich wollte nur helfen.	leid	Leid	leid
+Wollen wir uns duzen? Dann ist es einfacher.	duzen	du	duzen
+Guten Tag. Kommen Sie bitte rein.	Kommen	kommen	reinkommen
+Bei mir auch. Aber sag mal, was war dein schönster Tag?	schönster	schönst	schön
+Hm. Da muss ich nicht lange überlegen. Aber du zuerst.	muss	muss	müssen
+Und haben uns die ganze Nacht unterhalten. Meine Füße tun heute noch weh.	tun	tun	wehtun
+Meine auch. Aber ich hab selten so viel gelacht.	Meine	meinen	mein
+Im Ernst? Du sagst das nicht nur, weil ich es gesagt hab?	hab	hab	haben
+Weil es unser erstes Date ist.	erstes	erst	erste
+Weil es unser erstes Date ist.	Date	Daten	Date
+Date hast du zum ersten Mal gesagt.	Mal	mal	Mal
+Date hast du zum ersten Mal gesagt.	ersten	erst	erste
+Als ich auf Toilette war. Stimmt so, nächstes Mal du.	Mal	mal	Mal
+Dann ist das nächste Date fest.	Date	Daten	Date
+Bist du bereit für morgen? Ich hab ständig Panik, dass ich alles vergesse.	morgen	Morgen	morgen
+Für morgen? Was ist denn da los?	morgen	Morgen	morgen
+{name}, die Prüfung ist erst nächste Woche. Schau mal in den Plan.	Schau	Schau	schauen
+Gute Entscheidung. Aber erst hole ich mir einen Kaffee, egal wie er schmeckt.	hole	hol	holen
+Beeil dich, {name}! Die Schlange wird jede Minute länger.	Beeil	beeil	beeilen
+Perfekt. Bisher hab ich hier immer nur Nudeln gegessen.	gegessen	gegessen	essen
+Nichts. Schau einfach mal auf das Schild da vorne.	Schau	Schau	schauen
+Du wirkst gar nicht überrascht. Wusstest du das?	Wusstest	wusstesen	wissen
+Na gut. Aber morgen stehen wir um zwölf hier, ganz vorne!	morgen	Morgen	morgen
+Stimmt. Nachdem ich angekommen war, hab ich zwei Tage nur geschlafen.	hab	hab	haben
+Das kommt rein. Und was erzählst du über mich?	erzählst	erzählst	erzählen
+Dass du auf jeder Party zuerst das Essen suchst.	Essen	essen	Essen
+Lena! Das kannst du doch nicht sagen!	kannst	kannstn	können
+Keine Sorge. Ich sag auch, dass du der netteste Mensch im Kurs bist.	sag	sag	sagen
+Keine Sorge. Ich sag auch, dass du der netteste Mensch im Kurs bist.	netteste	nette	nett
+Okay, jetzt hab ich fast Angst vor Freitag. Aber danke.	danke	danken	danke
+Entschuldige, ich konnte nicht schneller. Mir schlägt das Herz bis zum Hals.	Entschuldige	Entschuldige	entschuldigen
+Komm, wir schauen zusammen. Ich stehe auf dem blauen Blatt, bestanden.	Komm	komm	kommen
+Glückwunsch! Und ich? Siehst du meinen Namen irgendwo?	Siehst	siehst	sehen
+Hab ich. Du stehst nicht drauf, {name}.	Hab	hab	haben
+Warte mal. Da hängt noch ein zweites Blatt dahinter.	Warte	Warte	warten
+Da bist du! Bestanden, und sogar mit einer besseren Note als ich.	Bestanden	Bestanden	bestehen
+Da bist du! Bestanden, und sogar mit einer besseren Note als ich.	Note	Not	Note
+Entschuldigung angenommen. Komm, das feiern wir, ich lade dich ein.	Komm	komm	kommen
+Entschuldigung angenommen. Komm, das feiern wir, ich lade dich ein.	lade	Laden	einladen
+Entschuldigung angenommen. Komm, das feiern wir, ich lade dich ein.	ein	ein	einladen
+Morgen! Ja, und ich muss dringend etwas frühstücken.	muss	muss	müssen
+Ich hätte gern zwei Königsbrötchen.	Königsbrötchen	Königsbrötche	Königsbrötchen
+Königsbrötchen? Oh, Sie meinen bestimmt die Kaiserbrötchen hier!	Königsbrötchen	Königsbrötche	Königsbrötchen
+Königsbrötchen? Oh, Sie meinen bestimmt die Kaiserbrötchen hier!	bestimmt	bestimmen	bestimmt
+Königsbrötchen? Oh, Sie meinen bestimmt die Kaiserbrötchen hier!	Kaiserbrötchen	Kaiserbrötche	Kaiserbrötchen
+Genau, die sehen gut aus. Was kosten die Brötchen?	sehen	sehen	aussehen
+Mmh, lecker! Ich wollte eigentlich lieber Körnerbrötchen.	lieber	lieb	lieber
+Dann komme ich morgen wieder für zwei Königsbrötchen!	morgen	Morgen	morgen
+Oh je. Haben Sie Fieber oder nur Husten und Schnupfen?	Husten	husten	Husten
+Oh je. Haben Sie Fieber oder nur Husten und Schnupfen?	Schnupfen	Schnupfe	Schnupfen
+Und was nehme ich da am besten? Ich muss morgen fit sein.	muss	muss	müssen
+Und was nehme ich da am besten? Ich muss morgen fit sein.	morgen	Morgen	morgen
+Ehrlich gesagt: Tee mit Honig und heute früh ins Bett.	Honig	Ho	Honig
+Entschuldigung, warum bringen Sie einen Kuchen mit zwei Gabeln und nur eine Rechnung?	Gabeln	gab	Gabel
+Natürlich. Und der Kuchen bleibt, wie er ist, mit zwei Gabeln.	Gabeln	gab	Gabel
+Ausweis, Formular und die Bestätigung vom Vermieter, bitte.	Bestätigung	bestätigen	Bestätigung
+Hier sind Ausweis und Formular. Welche Bestätigung meinen Sie?	Bestätigung	bestätigen	Bestätigung
+Das ist eine blöde Situation, ich weiß. Sie sind nicht schuld.	schuld	Schuld	schuld
+Mein Vermieter könnte sie mir sofort per Mail schicken. Geht das auch?	Mail	Mai	Mail
+Verstehe. Dann will ich Ihnen keinen Ärger machen.	Verstehe	Verstehe	verstehen
+Ach was. Rufen Sie ihn an, ich warte so lange.	Rufen	rufen	anrufen
+Vielen Dank! Ich würde Ihnen am liebsten ein Mittagessen bestellen.	liebsten	lieb	gern
+Nicht direkt am Arm. Hier, wo man ihn beugt, ich kenne das Wort nicht.	beugt	be	beugen
+Offenbar genau auf den Ellbogen. Tut es weh, wenn ich hier drücke?	Tut	tut	tun
+Ja, eine Flasche Saft. Deshalb habe ich viel Papier drübergelegt.	drübergelegt	drübergelegen	drüberlegen
+Dann bringe ich es diesmal selbst vorbei. Das wird ein Spaß!	vorbei	vorbei	vorbeibringen
+Gelb? Oh nein. In Gelb sehe ich schrecklich aus, das sagt meine ganze Familie.	sehe	sehen	aussehen
+Ja, die Größe passt genau. Aber Moment mal.	passt	Passt	passen
+Das gibt's doch nicht. Die Farbe steht mir ja richtig gut!	gibt's	gib	geben
+Sehr gern. Haben Sie Ihren Ausweis und die Anmeldung dabei?	Anmeldung	anmelden	Anmeldung
+Natürlich. Und geben Sie nicht auf, beim zweiten Mal klappt es immer.	geben	geben	aufgeben
+Natürlich. Und geben Sie nicht auf, beim zweiten Mal klappt es immer.	Mal	mal	Mal
+Nein danke. Ich hätte gern nur die Spitzen geschnitten, bitte.	danke	danken	danke
+Nein danke. Ich hätte gern nur die Spitzen geschnitten, bitte.	geschnitten	geschnitten	schneiden
+Verstehe. Also nur ein bisschen?	Verstehe	Verstehe	verstehen
+Gut. Dann mache ich kurz die Augen zu.	mache	machen	zumachen
+Na ja. Immerhin sieht es schick aus. Und es wächst ja wieder.	sieht	sehen	aussehen
+Doch, schon. Aber nächstes Mal zeige ich es Ihnen mit den Fingern.	Mal	mal	Mal
+Da vorne an der Ampel, mitten auf dem Gehweg.	Ampel	Amen	Ampel
+Da vorne an der Ampel, mitten auf dem Gehweg.	Gehweg	gehen	Gehweg
+Haben Sie schon reingeschaut?	reingeschaut	reingeschauen	reinschauen
+Der da, mit dem roten Schal? Der sieht wirklich verzweifelt aus.	sieht	sehen	aussehen
+Und er sieht aus wie der Mann auf dem Ausweis hier!	sieht	sehen	aussehen
+Nein, zwei. Tut mir leid, ich habe mich versprochen.	Tut	tut	tun
+Nein, zwei. Tut mir leid, ich habe mich versprochen.	leid	Leid	leid
+Du isst doch nicht zwölf auf einmal!	isst	issen	essen
+Also zwei. Bar oder mit Karte?	Bar	Bar	bar
+Versuch das Etikett nach oben.	Versuch	Versuch	versuchen
+Das gibt's doch nicht. Der Automat ist voll.	gibt's	gibt'sn	geben
+Das gibt's doch nicht. Der Automat ist voll.	Automat	Auto	Automat
+Die Flaschen fallen alle raus, während wir leeren.	leeren	leer	leeren
+Wir sammeln sie alle ein. Haha.	ein	ein	einsammeln
+Nein, das brauchen Sie nicht. Gute Besserung!	Besserung	besser	Besserung
+Verzeihung, auf der Tafel steht alles in Rot. Fährt mein Zug nach Leipzig nicht mehr?	Fährt	fährt	fahren
+Leider nein. Der Zug fällt heute aus.	fällt	fallen	ausfallen
+Mist! Ich muss heute unbedingt nach Leipzig, ich bin dort zu Besuch.	muss	muss	müssen
+Erst das Zelt, dann das Essen. Gib mir mal die Anleitung.	Essen	essen	Essen
+Erst das Zelt, dann das Essen. Gib mir mal die Anleitung.	Gib	gib	geben
+Nee. Aber ich hab mich vorbereitet. Ich hab ein Video geguckt.	geguckt	gegucken	gucken
+Oben quer drüber. Glaub ich jedenfalls.	Glaub	glaub	glauben
+Jonas, das sieht nicht aus wie ein Zelt. Das sieht aus wie ein Kleid.	sieht	sehen	aussehen
+Quatsch. Wir drehen das Blatt um und fangen noch mal von vorne an.	fangen	fangen	anfangen
+Jawohl. Und danach gibt's Brezeln, die hab ich im Dorf gekauft.	gibt's	gib	geben
+Na, zumindest das Essen klappt bei dir immer.	Essen	essen	Essen
+So, ich hab Pause. Zeig mal, was hast du für unser langes Wochenende gefunden?	Zeig	zeig	zeigen
+Einige Sachen. Am besten gefällt mir eine kleine Hütte in den Bergen.	gefällt	fällen	gefallen
+Na ja. Vielleicht gibt's ja eine Lösung, mit der wir beide leben können.	gibt's	gib	geben
+Na ja. Vielleicht gibt's ja eine Lösung, mit der wir beide leben können.	leben	Leben	leben
+Warte mal. Meine Oma stammt aus ner kleinen Stadt an einem See.	Warte	Warte	warten
+Warte mal. Meine Oma stammt aus ner kleinen Stadt an einem See.	ner	ner	ein
+Der See liegt mitten in den Bergen. Du wanderst, ich schwimme.	wanderst	wanderst	wandern
+Ist mir gerade erst eingefallen. Und das Frühstück bei Oma ist legendär.	legendär	legen	legendär
+Dann ruf ich sie nachher an. Abgemacht?	ruf	Ruf	anrufen
+Abgemacht. Aber einen Tag kommst du mit auf den Berg.	kommst	kommsen	mitkommen
+Guten Morgen. Fährt dieser Bus zum Stadtpark?	Fährt	fährt	fahren
+Ja, da fahr ich hin. Zeigen Sie mal Ihren Fahrschein, bitte.	fahr	fahr	hinfahren
+Ja, da fahr ich hin. Zeigen Sie mal Ihren Fahrschein, bitte.	Zeigen	zeig	zeigen
+Was? Oh nein. Der Automat war für mich komplett unverständlich.	Automat	Auto	Automat
+Ach was. Zahlen Sie einfach den Rest bei mir nach, dann passt das.	Zahlen	Zahl	nachzahlen
+Ach was. Zahlen Sie einfach den Rest bei mir nach, dann passt das.	passt	Passt	passen
+Fragen kostet nichts. Wo genau wollen Sie denn hin?	Fragen	Frage	fragen
+Setzen Sie sich ruhig hin. Bei mir geht keiner verloren, gell?	verloren	verloren	verlieren
+Das Fahrrad braucht eine Extra-Karte.	Fahrrad	fahren	Fahrrad
+Das Fahrrad braucht eine Extra-Karte.	Extra-Karte	Extra-Kart	Extra-Karte
+Oh Mann, wir haben das nicht gewusst.	gewusst	gewusst	wissen
+Das Fahrrad steht auch im falschen Wagen.	Fahrrad	fahren	Fahrrad
+Nächstes Mal besser planen.	Mal	mal	Mal
+Nein, diesmal nur eine Warnung. Guten Tag.	Warnung	warnen	Warnung
+Dein Fahrrad macht immer Chaos, Lena.	Fahrrad	fahren	Fahrrad
+Verstanden. Und wo soll ich die alten Kassenzettel hinwerfen?	Verstanden	verstanden	verstehen
+Da in den schwarzen Eimer. Den Kaffee für die Kollegen machen Sie bitte auch.	Eimer	Ei	Eimer
+Kein Thema. Und wann hören wir heute auf?	hören	hören	aufhören
+Ganz im Gegenteil! Wir duzen uns hier alle miteinander, ich bin Thomas.	duzen	du	duzen
+Oh, gerne! Dann ... hättest du vielleicht auch einen Kaffee für mich, Thomas?	hättest	hättesen	haben
+Danke, Thomas! Das ist noch etwas ungewohnt, aber schön.	ungewohnt	ungewohnen	ungewohnt
+Hey {name}, bist du bereit? Gleich nimmst du deine erste Bestellung auf.	nimmst	nimmst	aufnehmen
+Hey {name}, bist du bereit? Gleich nimmst du deine erste Bestellung auf.	Bestellung	bestellen	Bestellung
+Solange du lächelst, ist alles gut. Manche Gäste merken das gar nicht.	lächelst	lächelen	lächeln
+Schau doch mal genau hin. Den kennst du.	Schau	Schau	hinschauen
+Das ist ja Jonas! Hast du ihm etwa Bescheid gesagt?	Hast	hast	haben
+Eine Brezel und ein Glas Apfelschorle, wie immer. Ich geh dann mal!	geh	geh	gehen
+Herr Wagner, hätten Sie kurz Zeit? Ich muss mit Ihnen reden.	muss	muss	müssen
+Rollen, drehen, andrücken. Nicht hauen, ganz sanft.	Rollen	Rolle	rollen
+So? Oh nein. Meine sieht furchtbar aus, wie ein Knoten.	sieht	sehen	aussehen
+Wenn ich das gewusst hätte, hätt ich vorher geübt.	gewusst	wussen	wissen
+Wenn ich das gewusst hätte, hätt ich vorher geübt.	hätt	hätt	haben
+Egal. Wir backen sie trotzdem mit. Wegwerfen gibt's bei mir nicht.	gibt's	gib	geben
+Jonas, schau mal! Die erste Kundin zeigt genau auf meine Brezel.	schau	schaun	schauen
+Sie hat gesagt, die sieht aus wie ein Herz. Verkauft.	sieht	sehen	aussehen
+Applaus für dich. Morgen machst du zehn Stück davon.	Morgen	Morgen	morgen
+Morgen? Ich dachte, nach heute hab ich für immer Feierabend.	Morgen	Morgen	morgen
+Herr Wagner, darf ich kurz stören? Es geht um eine Bitte.	Bitte	bitte	Bitte
+Kommen Sie rein. Haben Sie eigentlich heute schon etwas gegessen?	gegessen	gegessen	essen
+Moment, zuerst ich. Sie sehen müde aus. Nehmen Sie sich bitte eine Woche frei.	sehen	sehen	aussehen
+Eine Hochzeit! Dann kriegen Sie die Woche erst recht.	recht	Recht	recht
+Ich hab einmal Schaum gemacht.	Schaum	schauen	Schaum
+Und den Tresen mit Schaum bedeckt.	Schaum	schauen	Schaum
+Und den Tresen mit Schaum bedeckt.	bedeckt	bedeckt	bedecken
+Wollen wir uns duzen?	duzen	du	duzen
+Erste Schicht: Schaum putzen.	Erste	erst	erste
+Erste Schicht: Schaum putzen.	Schaum	schauen	Schaum
+Mia, ist der Song wirklich über ihn?!	Song	so	Song
+Felix, du übertreibst mit den Farben mal wieder.	übertreibst	übertreibst	übertreiben
+Wenn der Computer nicht ausginge, wären wir schon fertig.	ausginge	ausgingen	ausgehen
+Die Regeln sind Regeln. Farben helfen immer.	Regeln	regeln	Regel
+Nächstes Mal nehme ich weniger Farben mit.	Mal	mal	Mal
+Sag mal, der Rhythmus, den du auf den Tisch trommelst, ist fast Musik.	trommelst	trommelst	trommeln
+Oh, das ist mir peinlich. Ich hab nicht gemerkt, dass jemand zuhört.	zuhört	zuhört	zuhören
+Kein Stress. Ich bin Drummerin, deshalb fällt mir sowas auf.	fällt	fallen	auffallen
+Wenn du öfter hier wärst, würde ich dir ein paar Tricks zeigen.	wärst	wärst	sein
+Genau. Und ich schließe gleich. Du trommelst bis zum Schluss.	trommelst	trommelen	trommeln
+Warte. Der Rhythmus, den du machst, erinnert mich an einen Song.	Song	so	Song
+Echt? Welchen?	Welchen	welchen	welcher
+Das ist... krass. Ich wusste nicht, dass du so denkst.	wusste	wussten	wissen
+Na ja, jetzt weißt du es. Komm mal wieder vorbei.	weißt	weiß	wissen
+Na ja, jetzt weißt du es. Komm mal wieder vorbei.	vorbei	vorbei	vorbeikommen
+Wenn er dich feuern würde, hätte er mehr gesagt.	feuern	Feuer	feuern
+Moment mal. Der Fernseher ist zu laut für Sonntagabend.	Fernseher	Fernsehen	Fernseher
+Der Typ, der die Tür aufmacht, ist total verdächtig.	verdächtig	verdächtigen	verdächtig
+Warte mal. Im Hintergrund steht eine gelbe Tonne. Falsch sortiert!	Tonne	Ton	Tonne
+Echt jetzt? Das ist der entscheidende Moment!	entscheidende	entscheiden	entscheidend
+Schon gut. Aber die Tonne war wirklich falsch.	Tonne	Ton	Tonne
+Genau. Regeln gelten überall. Auch im Fernsehen.	Regeln	regeln	Regel
+Eigentlich sieht das nach einem riesigen Chaos aus.	sieht	sehen	aussehen
+Guten Tag! Bitte stellen Sie sich hinten an.	stellen	stellen	anstellen
+Hör auf, das sind wirklich so viele Menschen?	Hör	hören	aufhören
+Hör auf! Im Zimmer steht doch der Glascontainer!	Hör	hören	aufhören
+Felix, hör auf mit den Flaschen. Wir wollen die Wohnung.	hör	hören	aufhören
+Ach komm, Lena. Nächstes Mal sagst du die Wahrheit.	Mal	mal	Mal
+Jonas, du solltest draußen warten!	solltest	solltest	sollen
+Jeden Tag. Ohne Rad komme ich hier nicht weg.	weg	weg	
+Einen Bruder. Er ist Lehrer und kommt oft vorbei.	vorbei	vorbei	
+Zu langsam! Gib mal her. Den Rest tippe ich.	her	her	
+Es ist für uns beide. Schau doch einmal rein!	rein	rein	
+Komm rein! Dann verlieren wir eben beide etwas Schlaf.	rein	rein	
+Morgen fahre ich weg. Kümmerst du dich um meine Pflanzen?	weg	weg	
+Weißt du was? Ich lass dich rein.	rein	rein	
+Lern ruhig weiter. Ich komme schnell vorbei.	vorbei	vorbei	
+Gern. Ich stelle gleich ein paar Fotos rein.	rein	rein	
+Zwei Dinge gehören zusammen. Wie wir zwei wohl.	zusammen	zusammen	
+Lena, ich kriege das Wort Eichhörnchen einfach nicht hin.	hin	hin	
+Ich lade dich ein. Du wählst das Eis.	ein	ein	
+Da bist du ja! Komm rein, das ist unser Proberaum.	rein	rein	
+Komm rein. Du bist heute mein Gast, also setz dich.	rein	rein	
+Schön! Deine jetzige ist ja ziemlich düster. Ziehst du um?	um	um	
+Ja. Zwei Zimmer sind zu viel für mich allein. Zieh bei uns ein.	ein	ein	
+Das hab ich gehofft. Dein Blick lässt mich nämlich auch nicht los.	los	los	
+Dann halt meine Hand ganz fest. Ich lass nicht los.	los	los	
+Stimmt. Komm vorbei, ich öffne dir schon mal die Tür.	vorbei	vorbei	
+Klar, ich hab sowieso gerade Pause. Leg los!	los	los	
+Heute lerne ich dich ganz neu kennen.	kennen	kennen	
+Na gut, wenn du meinst. Da, es geht los!	los	los	
+Passen Sie auf: Für zehn Minuten nehme ich kein Geld. Gehen Sie einfach rein.	rein	rein	
+Dann hol es mal raus. Ich hab das früher oft gemacht.	raus	raus	
+Klar. Stell das Rad neben den Baum und halt es fest.	fest	fest	
+Eine Stunde zu früh! Und ich steh hier noch in der Jogginghose herum.	herum	herum	
+Dann fahren wir im Sommer hin und schauen es uns von außen an.	hin	hin	
+Und das Glas hier? Kommt der Deckel mit rein oder nicht?	rein	rein	
+Alles klar. Und wo kommt der Biomüll hin?	hin	hin	
+Da stellt man die Schuhe ordentlich hin. Das dauert nur zwei Minuten.	hin	hin	
+Kommen Sie rein. Das ist das Zimmer, von dem ich am Telefon erzählt habe.	rein	rein	
+Ich hasse dieses Ding. Bei mir kommt die Flasche immer wieder raus.	raus	raus	
+Nur noch zwei? Die Strecke kommt mir vor wie ein Marathon.	vor	vor	
+Warte, ich stecke fest. Gibst du mir mal ein bisschen Platz?	fest	fest	
+Guten Tag. Kommen Sie bitte rein.	rein	rein	
+Und haben uns die ganze Nacht unterhalten. Meine Füße tun heute noch weh.	weh	weh	
+Ja, da fahr ich hin. Zeigen Sie mal Ihren Fahrschein, bitte.	hin	hin	
+Schau doch mal genau hin. Den kennst du.	hin	hin	

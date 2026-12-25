@@ -174,13 +174,13 @@
     ],
     [
      "Essen",
-     "essen",
+     "Essen",
      "에센"
     ],
     [
      "Gib",
-     "gib",
-     "기프"
+     "geben",
+     "게벤"
     ],
     [
      "mal",
@@ -263,8 +263,8 @@
     ],
     [
      "geguckt",
-     "gegucken",
-     ""
+     "gucken",
+     "구켄"
     ]
    ]
   },
@@ -332,8 +332,8 @@
     ],
     [
      "Glaub",
-     "glaub",
-     "글라우프"
+     "glauben",
+     "글라우벤"
     ],
     [
      "jedenfalls",
@@ -354,8 +354,8 @@
    "lemmas": [
     [
      "sieht",
-     "sehen",
-     "제엔"
+     "aussehen",
+     "아우스제엔"
     ],
     [
      "Zelt",
@@ -364,8 +364,8 @@
     ],
     [
      "sieht",
-     "sehen",
-     "제엔"
+     "aussehen",
+     "아우스제엔"
     ],
     [
      "Kleid",
@@ -561,8 +561,8 @@
     ],
     [
      "fangen",
-     "fangen",
-     "팡엔"
+     "anfangen",
+     "안팡엔"
     ],
     [
      "noch",
@@ -603,8 +603,8 @@
     ],
     [
      "gibt's",
-     "gib",
-     "기프"
+     "geben",
+     "게벤"
     ],
     [
      "Brezeln",
@@ -640,7 +640,7 @@
     ],
     [
      "Essen",
-     "essen",
+     "Essen",
      "에센"
     ],
     [

@@ -17,15 +17,16 @@ nlp = spacy.load('de_core_news_sm')
 
 # 단어장: 소문자 기본형 → (표기, 독음)
 db = {}
+exact = {}  # 글자 그대로(Laden 가게 · laden 싣다를 가린다)
 with open(ROOT / 'assets/data/freq/lang_de_top.csv', encoding='utf-8') as f:
     for r in csv.DictReader(f):
-        db.setdefault(r['word'].lower(), (r['word'], r['reading']))
+        db.setdefault(r['word'].lower(), (r['word'], r['reading'])); exact.setdefault(r['word'], (r['word'], r['reading']))
 try:
     tw = json.load(open(ROOT / 'assets/data/vocab/travel_words.json', encoding='utf-8'))
     for t in tw.get('themes', []):
         for s in t.get('sections', []):
             for w in s.get('words', []):
-                if w.get('tx'): db.setdefault(w['tx'].lower(), (w['tx'], w.get('rd', '')))
+                if w.get('tx'): db.setdefault(w['tx'].lower(), (w['tx'], w.get('rd', ''))); exact.setdefault(w['tx'], (w['tx'], w.get('rd', '')))
 except FileNotFoundError:
     pass
 
@@ -39,12 +40,28 @@ def norm(tok):
 
 def resolve(tok, base):
     """소형 모델의 기본형 오류(kommst→kommsen) 보정: 단어장에 있는 후보를 찾는다 — 없으면 모델 기본형 그대로."""
-    t = tok.text.lower()
-    cands = [base, t, t + 'en', t[:-1] + 'en', t[:-2] + 'en', t[:-3] + 'en', t[:-1], t[:-2], t[:-3]]
+    # 품사가 맞는 낱말만 — 명사는 대문자, 나머지는 소문자. 끝을 잘라 다른 품사에 붙이면 Schaum→schauen, Gabel→gab 이 된다(12-26).
+    noun = tok.pos_ == 'NOUN'
+    t = tok.text[:1].upper() + tok.text[1:] if noun else tok.text.lower()
+    cands = [base, t] + ([t[:-1], t[:-2]] if noun else [t + 'en', t[:-1] + 'en', t[:-2] + 'en', t[:-3] + 'en', t[:-1], t[:-2], t[:-3]])
     for c in cands:
-        if len(c) >= 2 and c.lower() in db:
-            return db[c.lower()][0]
+        if len(c) >= (4 if noun and c not in (base, t) else 2) and c in exact:
+            return c
     return base
+
+# 사람이 바로잡은 것 — (문장, 글자, 도구가 붙인 기본형) → 바른 기본형(비면 칩을 뺀다). 새 도구가 다른 기본형을 붙여도 문장·글자만 맞으면 바로잡은 것을 쓴다
+FIX = {}
+for line in open(ROOT / 'data/review/lemma_fix.tsv', encoding='utf-8'):
+    if line.startswith('#') or not line.strip(): continue
+    a = line.rstrip('\n').split('\t'); FIX.setdefault((a[0], a[1]), {})[a[2]] = a[3]
+
+def fixed(text, surface, base):
+    """바로잡은 기본형 — 없으면 None. 같은 문장에 같은 글자가 두 번(ein … ein) 나와 답이 갈리면 옛 기본형까지 맞아야 쓴다."""
+    f = FIX.get((text, surface))
+    if not f: return None
+    if base in f: return f[base]
+    if base in f.values() or text.split().count(surface) > 1: return None
+    return next(iter(f.values())) or None
 
 miss = Counter(); ex = {}; tot = hit = 0
 files = sorted(glob.glob(str(ROOT / 'assets/data/dialogues/*.json')) + glob.glob(str(ROOT / 'assets/data/dialogues/R*/*/*.json')))
@@ -68,7 +85,10 @@ for fpath in files:
                 base = resolve(tok, norm(tok))
                 if len(base) < 2:
                     continue
-                e = db.get(base.lower())
+                fx = fixed(text, tok.text, base)
+                if fx == '': continue
+                base = fx or base
+                e = exact.get(base) or db.get(base.lower())
                 rd = e[1] if e else ''
                 if e: base = e[0]
                 out.append([tok.text, base, rd]); tot += 1

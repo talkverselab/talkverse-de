@@ -108,8 +108,8 @@
     ],
     [
      "Bote",
-     "ben",
-     "벤"
+     "Bote",
+     ""
     ],
     [
      "denn",
@@ -182,8 +182,8 @@
     ],
     [
      "Mach",
-     "mach",
-     "마흐"
+     "aufmachen",
+     "아우프마헨"
     ]
    ]
   },
@@ -231,8 +231,8 @@
    "lemmas": [
     [
      "Schau",
-     "Schau",
-     "샤우"
+     "reinschauen",
+     ""
     ],
     [
      "doch",
@@ -243,11 +243,6 @@
      "einmal",
      "einmal",
      "아인말"
-    ],
-    [
-     "rein",
-     "rein",
-     "라인"
     ]
    ]
   },

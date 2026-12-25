@@ -75,8 +75,8 @@
    "lemmas": [
     [
      "Mia",
-     "en",
-     "엔"
+     "Mia",
+     ""
     ],
     [
      "schlechte",
@@ -100,8 +100,8 @@
     ],
     [
      "hat",
-     "haben",
-     "하벤"
+     "zuhaben",
+     ""
     ]
    ]
   },
@@ -137,8 +137,8 @@
     ],
     [
      "hat",
-     "haben",
-     "하벤"
+     "zuhaben",
+     ""
     ]
    ]
   },
@@ -159,7 +159,7 @@
     ],
     [
      "Mal",
-     "mal",
+     "Mal",
      "말"
     ],
     [
@@ -196,8 +196,8 @@
     ],
     [
      "Lass",
-     "lass",
-     "라스"
+     "lassen",
+     "라센"
     ],
     [
      "mal",
@@ -243,8 +243,8 @@
     ],
     [
      "bisschen",
-     "bissch",
-     "비스히"
+     "bisschen",
+     "비스헨"
     ],
     [
      "Käse",
@@ -285,8 +285,8 @@
     ],
     [
      "Hast",
-     "hast",
-     "하스트"
+     "haben",
+     "하벤"
     ],
     [
      "auch",
@@ -418,8 +418,8 @@
    "lemmas": [
     [
      "Warte",
-     "Wart",
-     "바어트"
+     "abwarten",
+     "아프바어텐"
     ],
     [
      "kommt",
@@ -433,7 +433,7 @@
     ],
     [
      "Pfanne",
-     "Pfann",
+     "Pfanne",
      ""
     ]
    ]
@@ -539,7 +539,7 @@
     ],
     [
      "Essen",
-     "essen",
+     "Essen",
      "에센"
     ],
     [
@@ -561,8 +561,8 @@
    "lemmas": [
     [
      "Siehst",
-     "siehst",
-     "지스트"
+     "sehen",
+     "제엔"
     ],
     [
      "Sonntag",
@@ -613,8 +613,8 @@
     ],
     [
      "kommst",
-     "kommst",
-     "콤스트"
+     "kommen",
+     "코멘"
     ]
    ]
   },

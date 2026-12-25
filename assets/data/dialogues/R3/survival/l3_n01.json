@@ -127,8 +127,8 @@
     ],
     [
      "muss",
-     "muss",
-     "무스"
+     "müssen",
+     "뮈센"
     ],
     [
      "dringend",
@@ -270,7 +270,7 @@
     ],
     [
      "Königsbrötchen",
-     "Königsbrötche",
+     "Königsbrötchen",
      ""
     ]
    ]
@@ -287,7 +287,7 @@
    "lemmas": [
     [
      "Königsbrötchen",
-     "Königsbrötche",
+     "Königsbrötchen",
      ""
     ],
     [
@@ -297,12 +297,12 @@
     ],
     [
      "bestimmt",
-     "bestimmen",
-     "베슈티멘"
+     "bestimmt",
+     "베슈팀트"
     ],
     [
      "Kaiserbrötchen",
-     "Kaiserbrötche",
+     "Kaiserbrötchen",
      ""
     ],
     [
@@ -329,8 +329,8 @@
     ],
     [
      "sehen",
-     "sehen",
-     "제엔"
+     "aussehen",
+     "아우스제엔"
     ],
     [
      "gut",
@@ -413,8 +413,8 @@
     ],
     [
      "lieber",
-     "lieb",
-     "립"
+     "lieber",
+     "리버"
     ],
     [
      "Körnerbrötchen",
@@ -561,7 +561,7 @@
     ],
     [
      "morgen",
-     "Morgen",
+     "morgen",
      "모어겐"
     ],
     [

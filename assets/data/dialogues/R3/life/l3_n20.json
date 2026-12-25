@@ -69,8 +69,8 @@
    "lemmas": [
     [
      "Mia",
-     "en",
-     "엔"
+     "Mia",
+     ""
     ],
     [
      "Tasche",
@@ -121,18 +121,18 @@
     ],
     [
      "Komm",
-     "komm",
-     "콤"
+     "kommen",
+     "코멘"
     ],
     [
      "zeig",
-     "zeig",
-     "차이히"
+     "zeigen",
+     "차이겐"
     ],
     [
      "Automat",
-     "Auto",
-     "아우토"
+     "Automat",
+     ""
     ],
     [
      "funktioniert",
@@ -163,8 +163,8 @@
     ],
     [
      "kommt",
-     "kommen",
-     "코멘"
+     "rauskommen",
+     "라우스코멘"
     ],
     [
      "Flasche",
@@ -180,11 +180,6 @@
      "wieder",
      "wieder",
      "비더"
-    ],
-    [
-     "raus",
-     "raus",
-     "라우스"
     ]
    ]
   },
@@ -205,8 +200,8 @@
     ],
     [
      "musst",
-     "mussen",
-     "무센"
+     "müssen",
+     "뮈센"
     ],
     [
      "vorsichtig",
@@ -264,8 +259,8 @@
    "lemmas": [
     [
      "Siehst",
-     "siehst",
-     "지스트"
+     "sehen",
+     "제엔"
     ],
     [
      "voller",
@@ -402,8 +397,8 @@
     ],
     [
      "Schau",
-     "Schau",
-     "샤우"
+     "schauen",
+     "샤우엔"
     ],
     [
      "mal",

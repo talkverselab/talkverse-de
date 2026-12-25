@@ -77,8 +77,8 @@
    "lemmas": [
     [
      "Guck",
-     "guck",
-     "구크"
+     "gucken",
+     "구켄"
     ],
     [
      "mal",
@@ -344,7 +344,7 @@
     ],
     [
      "zusammengepasst",
-     "zusammengepasst",
+     "zusammenpassen",
      ""
     ],
     [
@@ -468,8 +468,8 @@
     ],
     [
      "halt",
-     "halt",
-     "할트"
+     "halten",
+     "할텐"
     ],
     [
      "Hand",
@@ -488,13 +488,8 @@
     ],
     [
      "lass",
-     "lass",
-     "라스"
-    ],
-    [
-     "los",
-     "los",
-     "로스"
+     "loslassen",
+     ""
     ]
    ]
   }

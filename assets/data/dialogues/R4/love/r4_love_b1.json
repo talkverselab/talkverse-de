@@ -58,7 +58,7 @@
     ],
     [
      "trommelst",
-     "trommelst",
+     "trommeln",
      ""
     ],
     [
@@ -95,7 +95,7 @@
     ],
     [
      "zuhört",
-     "zuhört",
+     "zuhören",
      ""
     ]
    ]
@@ -127,8 +127,8 @@
     ],
     [
      "fällt",
-     "fallen",
-     "팔렌"
+     "auffallen",
+     "아우프팔렌"
     ]
    ]
   },
@@ -240,8 +240,8 @@
     ],
     [
      "wärst",
-     "wärst",
-     ""
+     "sein",
+     "자인"
     ],
     [
      "Tricks",
@@ -319,7 +319,7 @@
     ],
     [
      "trommelst",
-     "trommelen",
+     "trommeln",
      ""
     ]
    ]
@@ -388,8 +388,8 @@
     ],
     [
      "Song",
-     "so",
-     "조"
+     "Song",
+     "송"
     ]
    ]
   },
@@ -410,8 +410,8 @@
     ],
     [
      "Welchen",
-     "welchen",
-     ""
+     "welcher",
+     "벨허"
     ]
    ]
   },
@@ -469,8 +469,8 @@
     ],
     [
      "wusste",
-     "wussten",
-     ""
+     "wissen",
+     "비센"
     ],
     [
      "so",
@@ -501,8 +501,8 @@
     ],
     [
      "weißt",
-     "weiß",
-     "바이스"
+     "wissen",
+     "비센"
     ],
     [
      "Komm",
@@ -521,8 +521,8 @@
     ],
     [
      "vorbei",
-     "vorbei",
-     "포어바이"
+     "vorbeikommen",
+     ""
     ]
    ]
   }

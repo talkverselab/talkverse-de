@@ -75,7 +75,7 @@
     ],
     [
      "morgen",
-     "Morgen",
+     "morgen",
      "모어겐"
     ],
     [
@@ -107,8 +107,8 @@
     ],
     [
      "Steh",
-     "stehen",
-     "슈테엔"
+     "aufstehen",
+     "아우프슈테엔"
     ],
     [
      "halb",
@@ -183,8 +183,8 @@
    "lemmas": [
     [
      "Wecker",
-     "wecken",
-     "베켄"
+     "Wecker",
+     ""
     ],
     [
      "viel",
@@ -215,8 +215,8 @@
     ],
     [
      "rufe",
-     "rufen",
-     "루펜"
+     "anrufen",
+     "안루펜"
     ],
     [
      "Punkt",
@@ -274,8 +274,8 @@
     ],
     [
      "rufe",
-     "rufen",
-     "루펜"
+     "anrufen",
+     "안루펜"
     ],
     [
      "noch",

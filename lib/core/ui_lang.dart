@@ -57,6 +57,7 @@ class UiLang {
 
   static Map<String, String> _s = const {};
   static List<(RegExp, String)> _t = const [];
+  static Map<String, String> _cf = const {}; // 영어 묶음의 낱말 뜻 — 고른 언어 번역이 전혀 없을 때만 쓴다
   static Map<String, String> _c = const {}; // 화면 문구와 한국어가 겹치는 낱말 뜻(「나」= Me / I, 「금」= Fri / gold)
   static final Map<String, String> _memo = {};
   static final _hangul = RegExp('[가-힣]');
@@ -120,7 +121,7 @@ class UiLang {
       _memo.clear();
       _s = const {};
       _t = const [];
-      _c = const {};
+      _c = _cf = const {};
       return;
     }
     // 화면 문구 묶음(앱 안 + 서버 원고) → 그 위에 학습 자료 뜻풀이 묶음(기기에 받아 둔 것, 고른 언어 것 → 없는 문장은 영어 것)
@@ -160,14 +161,14 @@ class UiLang {
   static void useBundle(String text, {String? content, String? fallback}) {
     final s = <String, String>{};
     final t = <(RegExp, String)>[];
-    final c = <String, String>{};
-    void add(String text) {
+    final c = <String, String>{}, cf = <String, String>{};
+    void add(String text, [bool en = false]) {
       final j = json.decode(text) as Map<String, dynamic>;
       (j['s'] as Map<String, dynamic>? ?? const {}).forEach((k, v) {
         if (v is String && v.isNotEmpty) s.putIfAbsent(k, () => v);
       });
       (j['c'] as Map<String, dynamic>? ?? const {}).forEach((k, v) {
-        if (v is String && v.isNotEmpty) c.putIfAbsent(k, () => v);
+        if (v is String && v.isNotEmpty) (en ? cf : c).putIfAbsent(k, () => v);
       });
       for (final e in (j['t'] as List? ?? const [])) {
         final ko = e[0] as String, tr = e[1] as String;
@@ -185,16 +186,17 @@ class UiLang {
     }
 
     add(text);
-    for (final extra in [content, fallback]) {
+    for (final (i, extra) in [content, fallback].indexed) {
       if (extra == null) continue;
       try {
-        add(extra);
+        add(extra, i == 1);
       } catch (_) {}
     }
     _memo.clear();
     _s = s;
     _t = t;
     _c = c;
+    _cf = cf;
   }
 
   /// 시험용 — 저장·묶음 없이 언어만 바꾼다.
@@ -204,7 +206,7 @@ class UiLang {
     _memo.clear();
     _s = const {};
     _t = const [];
-    _c = const {};
+    _c = _cf = const {};
     if (bundle != null || content != null || fallback != null) useBundle(bundle ?? '{}', content: content, fallback: fallback);
   }
 
@@ -213,7 +215,15 @@ class UiLang {
   /// 낱말 뜻(학습 자료)을 고른 화면 언어로 — 같은 한국어가 화면 문구에도 있으면(「나」·「금」) 학습 자료 쪽 번역을 쓴다.
   /// [word] = 배우는 말 낱말 — 한국어 뜻이 같은 다른 낱말(차 = Wagen·Tee)을 가려 찾는다(묶음 c 의 「낱말<탭>뜻」).
   /// 여행 단어처럼 관사가 붙은 말(der Tee)은 관사를 떼고 찾는다.
-  static String trWord(String ko, [String? word]) => code == 'ko' ? ko : ((word == null ? null : _c['${word.replaceFirst(_article, '')}\t${ko.trim()}']) ?? _c[ko] ?? _c[ko.trim()] ?? tr(ko));
+  static String trWord(String ko, [String? word]) {
+    if (code == 'ko') return ko;
+    final k = ko.trim(), wk = word == null ? null : '${word.replaceFirst(_article, '')}\t$k';
+    final own = (wk == null ? null : _c[wk]) ?? _c[ko] ?? _c[k];
+    if (own != null) return own;
+    // 고른 언어의 번역이 어디에도 없을 때만 영어 낱말 뜻 — 먼저 보면 제 번역이 있는데도 영어가 나온다(12-26)
+    if (!_s.containsKey(k) && !_s.containsKey(ko)) return (wk == null ? null : _cf[wk]) ?? _cf[k] ?? tr(ko);
+    return tr(ko);
+  }
 
   /// 한국어 문장을 고른 화면 언어로. 표에 없으면 그대로.
   static String tr(String ko) {

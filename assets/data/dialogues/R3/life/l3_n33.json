@@ -141,8 +141,8 @@
     ],
     [
      "Bad",
-     "baden",
-     "바덴"
+     "Bad",
+     ""
     ]
    ]
   },
@@ -259,8 +259,8 @@
     ],
     [
      "mach",
-     "machen",
-     "마헨"
+     "aufmachen",
+     "아우프마헨"
     ],
     [
      "mal",
@@ -301,8 +301,8 @@
     ],
     [
      "siehst",
-     "siehst",
-     "지스트"
+     "sehen",
+     "제엔"
     ]
    ]
   },
@@ -402,13 +402,13 @@
     ],
     [
      "überzeugt",
-     "überzeugen",
-     "위버초이겐"
+     "überzeugt",
+     ""
     ],
     [
      "Jeans",
-     "je",
-     "예"
+     "Jeans",
+     ""
     ]
    ]
   },
@@ -424,8 +424,8 @@
    "lemmas": [
     [
      "Ups",
-     "en",
-     "엔"
+     "ups",
+     ""
     ],
     [
      "Stimmt",
@@ -471,8 +471,8 @@
     ],
     [
      "leeren",
-     "leer",
-     "레어"
+     "leeren",
+     ""
     ],
     [
      "Waschen",

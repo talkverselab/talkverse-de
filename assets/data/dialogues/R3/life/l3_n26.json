@@ -107,8 +107,8 @@
     ],
     [
      "glaub",
-     "glaub",
-     "글라우프"
+     "glauben",
+     "글라우벤"
     ]
    ]
   },
@@ -156,8 +156,8 @@
    "lemmas": [
     [
      "bleib",
-     "Bleib",
-     "블라이프"
+     "bleiben",
+     "블라이벤"
     ],
     [
      "ruhig",
@@ -176,13 +176,13 @@
     ],
     [
      "bisschen",
-     "bissch",
-     "비스히"
+     "bisschen",
+     "비스헨"
     ],
     [
      "Rauch",
-     "rauchen",
-     "라우헨"
+     "Rauch",
+     ""
     ]
    ]
   },
@@ -198,13 +198,13 @@
    "lemmas": [
     [
      "bisschen",
-     "bissch",
-     "비스히"
+     "bisschen",
+     "비스헨"
     ],
     [
      "Rauch",
-     "rauchen",
-     "라우헨"
+     "Rauch",
+     ""
     ],
     [
      "Wovon",
@@ -319,7 +319,7 @@
     ],
     [
      "eingeschlafen",
-     "eingeschlafen",
+     "einschlafen",
      ""
     ],
     [
@@ -398,7 +398,7 @@
     ],
     [
      "Morgen",
-     "Morgen",
+     "morgen",
      "모어겐"
     ],
     [

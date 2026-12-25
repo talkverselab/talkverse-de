@@ -1,0 +1,479 @@
+{
+ "id": "tv_08",
+ "region": "R2",
+ "free": true,
+ "island": "life",
+ "kind": "chat",
+ "title": "격 · 어디로? 어디에?",
+ "emoji": "🧊",
+ "scene": "셰어하우스 부엌에서 Felix 와 장 본 것을 정리한다. 어디로(wohin) 넣느냐와 어디에(wo) 있느냐에 따라 관사가 den/dem, die/der 로 바뀐다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Felix"
+ },
+ "genders": {
+  "B": "male"
+ },
+ "register": "casual",
+ "twist": 14,
+ "twist_type": "reveal",
+ "series": "토크버스 필수 회화",
+ "flags": [],
+ "purpose": [
+  "life",
+  "chat"
+ ],
+ "domain": [
+  "life"
+ ],
+ "expressions": [
+  "Fertig",
+  "Perfekt",
+  "Wo ist mein Handy?",
+  "Ich rufe dich an"
+ ],
+ "expression_notes": [
+  {
+   "de": "Fertig",
+   "easy": "Ich bin fertig",
+   "ko": "다 했어"
+  },
+  {
+   "de": "Perfekt",
+   "easy": "Sehr gut",
+   "ko": "완벽해"
+  },
+  {
+   "de": "Wo ist mein Handy?",
+   "easy": "Ich finde mein Handy nicht",
+   "ko": "내 휴대폰 어디 있지?"
+  },
+  {
+   "de": "Ich rufe dich an",
+   "easy": "Ich telefoniere mit dir",
+   "ko": "너한테 전화할게"
+  }
+ ],
+ "dictation": [
+  3,
+  7
+ ],
+ "level": "2 챗 실전",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "es": "Felix, wohin kommt die Milch?",
+   "rd": "펠릭스, 보힌 콤트 디 밀히?",
+   "ko": "펠릭스, 우유는 어디로 가?",
+   "note": "",
+   "tags": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "kommt",
+     "kommen",
+     "코멘"
+    ],
+    [
+     "Milch",
+     "Milch",
+     "밀히"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "es": "In den Kühlschrank.",
+   "rd": "인 덴 퀼슈란크.",
+   "ko": "냉장고 안으로.",
+   "note": "",
+   "tags": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "Kühlschrank",
+     "Kühlschrank",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "es": "Okay. Die Milch ist jetzt in dem Kühlschrank.",
+   "rd": "오케이. 디 밀히 이스트 예츠트 인 뎀 퀼슈란크.",
+   "ko": "알았어. 우유는 이제 냉장고 안에 있어.",
+   "note": "",
+   "tags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "Okay",
+     "Okay",
+     "오케이"
+    ],
+    [
+     "Milch",
+     "Milch",
+     "밀히"
+    ],
+    [
+     "jetzt",
+     "jetzt",
+     "예츠트"
+    ],
+    [
+     "Kühlschrank",
+     "Kühlschrank",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "es": "Richtig! Kurz sagen wir: im Kühlschrank.",
+   "rd": "리히티히! 쿠어츠 자겐 비어: 임 퀼슈란크.",
+   "ko": "맞아! 줄여서 im Kühlschrank 라고 해.",
+   "note": "",
+   "tags": [],
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "Richtig",
+     "richtig",
+     "리히티히"
+    ],
+    [
+     "Kurz",
+     "kurz",
+     "쿠어츠"
+    ],
+    [
+     "sagen",
+     "sagen",
+     "자겐"
+    ],
+    [
+     "Kühlschrank",
+     "Kühlschrank",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "es": "Und wohin kommt das Brot?",
+   "rd": "운트 보힌 콤트 다스 브로트?",
+   "ko": "그럼 빵은 어디로 가?",
+   "note": "",
+   "tags": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "wohin",
+     "wohin",
+     "보힌"
+    ],
+    [
+     "kommt",
+     "kommen",
+     "코멘"
+    ],
+    [
+     "Brot",
+     "Brot",
+     "브로트"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "es": "Auf den Tisch.",
+   "rd": "아우프 덴 티슈.",
+   "ko": "식탁 위로.",
+   "note": "",
+   "tags": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "Tisch",
+     "Tisch",
+     "티슈"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "es": "Gut. Das Brot liegt jetzt auf dem Tisch.",
+   "rd": "구트. 다스 브로트 리크트 예츠트 아우프 뎀 티슈.",
+   "ko": "좋아. 빵은 이제 식탁 위에 있어.",
+   "note": "",
+   "tags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "Gut",
+     "gut",
+     "구트"
+    ],
+    [
+     "Brot",
+     "Brot",
+     "브로트"
+    ],
+    [
+     "liegt",
+     "liegen",
+     "리겐"
+    ],
+    [
+     "jetzt",
+     "jetzt",
+     "예츠트"
+    ],
+    [
+     "Tisch",
+     "Tisch",
+     "티슈"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "es": "Super! Der Tisch. Wohin: den. Wo: dem.",
+   "rd": "주퍼! 데어 티슈. 보힌: 덴. 보: 뎀.",
+   "ko": "잘했어! der Tisch 는 어디로: den. 어디에: dem.",
+   "note": "",
+   "tags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "Tisch",
+     "Tisch",
+     "티슈"
+    ],
+    [
+     "Wohin",
+     "wohin",
+     "보힌"
+    ],
+    [
+     "Wo",
+     "wo",
+     "보"
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "es": "Und die leeren Flaschen? Wohin kommen sie?",
+   "rd": "운트 디 레렌 플라셴? 보힌 코멘 지?",
+   "ko": "그럼 빈 병은? 어디로 가?",
+   "note": "",
+   "tags": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "leeren",
+     "leer",
+     "레어"
+    ],
+    [
+     "Flaschen",
+     "Flasche",
+     "플라셰"
+    ],
+    [
+     "Wohin",
+     "wohin",
+     "보힌"
+    ],
+    [
+     "kommen",
+     "kommen",
+     "코멘"
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "es": "In die Kiste. Bitte nicht in den Müll!",
+   "rd": "인 디 키스테. 비테 니히트 인 덴 뮐!",
+   "ko": "상자 안으로. 제발 쓰레기통에는 넣지 마!",
+   "note": "",
+   "tags": [],
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "Kiste",
+     "Kiste",
+     "키스테"
+    ],
+    [
+     "Bitte",
+     "bitte",
+     "비테"
+    ],
+    [
+     "Müll",
+     "Müll",
+     "뮐"
+    ]
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "es": "Fertig. Die Flaschen sind in der Kiste.",
+   "rd": "페어티히. 디 플라셴 진트 인 데어 키스테.",
+   "ko": "다 했어. 병은 상자 안에 있어.",
+   "note": "Fertig = 다 했어",
+   "tags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "Fertig",
+     "fertig",
+     "페어티히"
+    ],
+    [
+     "Flaschen",
+     "Flasche",
+     "플라셰"
+    ],
+    [
+     "Kiste",
+     "Kiste",
+     "키스테"
+    ]
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "es": "Perfekt! Die Kiste. Wohin: die. Wo: der.",
+   "rd": "페어펙트! 디 키스테. 보힌: 디. 보: 데어.",
+   "ko": "완벽해! die Kiste 는 어디로: die. 어디에: der.",
+   "note": "Perfekt = 완벽해",
+   "tags": [],
+   "emotion": "excited",
+   "lemmas": [
+    [
+     "Perfekt",
+     "perfekt",
+     "페어펙트"
+    ],
+    [
+     "Kiste",
+     "Kiste",
+     "키스테"
+    ],
+    [
+     "Wohin",
+     "wohin",
+     "보힌"
+    ],
+    [
+     "Wo",
+     "wo",
+     "보"
+    ]
+   ]
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "es": "Moment. Wo ist mein Handy?",
+   "rd": "모멘트. 보 이스트 마인 헨디?",
+   "ko": "잠깐. 내 휴대폰 어디 있지?",
+   "note": "Wo ist mein Handy? = 내 휴대폰 어디 있지?",
+   "tags": [],
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "Moment",
+     "Moment",
+     "모멘트"
+    ],
+    [
+     "Wo",
+     "wo",
+     "보"
+    ],
+    [
+     "Handy",
+     "Handy",
+     "헨디"
+    ]
+   ]
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "es": "Ich rufe dich an. … Es klingelt im Kühlschrank.",
+   "rd": "이히 루페 디히 안. … 에스 클링엘트 임 퀼슈란크.",
+   "ko": "내가 전화해 볼게. …냉장고 안에서 울리는데.",
+   "note": "Ich rufe dich an = 너한테 전화할게",
+   "tags": [],
+   "emotion": "tsukkomi",
+   "lemmas": [
+    [
+     "rufe",
+     "rufen",
+     "루펜"
+    ],
+    [
+     "klingelt",
+     "klingeln",
+     "클링엘른"
+    ],
+    [
+     "Kühlschrank",
+     "Kühlschrank",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 15,
+   "speaker": "A",
+   "es": "Oh. Dann ist es jetzt schön kalt.",
+   "rd": "오. 단 이스트 에스 예츠트 쇤 칼트.",
+   "ko": "아. 그럼 지금 시원하겠네.",
+   "note": "",
+   "tags": [],
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "Dann",
+     "dann",
+     "단"
+    ],
+    [
+     "jetzt",
+     "jetzt",
+     "예츠트"
+    ],
+    [
+     "schön",
+     "schön",
+     "쇤"
+    ],
+    [
+     "kalt",
+     "kalt",
+     "칼트"
+    ]
+   ]
+  }
+ ]
+}

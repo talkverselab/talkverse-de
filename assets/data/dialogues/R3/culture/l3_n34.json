@@ -253,7 +253,7 @@
     ],
     [
      "Landkarten",
-     "Landkart",
+     "Landkarte",
      ""
     ]
    ]
@@ -270,7 +270,7 @@
    "lemmas": [
     [
      "Landkarten",
-     "Landkart",
+     "Landkarte",
      ""
     ],
     [
@@ -354,8 +354,8 @@
    "lemmas": [
     [
      "Passen",
-     "passen",
-     "파센"
+     "aufpassen",
+     "아우프파센"
     ],
     [
      "Minuten",
@@ -374,18 +374,13 @@
     ],
     [
      "Gehen",
-     "gehen",
-     "게엔"
+     "reingehen",
+     ""
     ],
     [
      "einfach",
      "einfach",
      "아인파흐"
-    ],
-    [
-     "rein",
-     "rein",
-     "라인"
     ]
    ]
   },
@@ -485,8 +480,8 @@
     ],
     [
      "muss",
-     "muss",
-     "무스"
+     "müssen",
+     "뮈센"
     ],
     [
      "nutzen",
@@ -522,8 +517,8 @@
     ],
     [
      "taucht",
-     "tauchen",
-     "타우헨"
+     "auftauchen",
+     "아우프타우헨"
     ],
     [
      "hier",
@@ -554,8 +549,8 @@
    "lemmas": [
     [
      "Versprochen",
-     "versprochen",
-     ""
+     "versprechen",
+     "페어슈프레헨"
     ],
     [
      "schaue",

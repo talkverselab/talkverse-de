@@ -1,0 +1,497 @@
+{
+ "id": "l2_n26",
+ "region": "R2",
+ "island": "travel",
+ "kind": "long",
+ "title": "놓쳐서 다행",
+ "emoji": "🌙",
+ "scene": "막차를 놓치고 Jonas 와 밤길을 걸어서 돌아간다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Jonas"
+ },
+ "genders": {
+  "B": "male"
+ },
+ "register": "casual",
+ "twist": 11,
+ "twist_type": "emotion",
+ "flags": [
+  "romance"
+ ],
+ "purpose": [
+  "travel"
+ ],
+ "domain": [
+  "travel"
+ ],
+ "expressions": [
+  "Na super",
+  "Zu Fuß",
+  "Das hast du mir nie erzählt!",
+  "den Zug verpasst"
+ ],
+ "expression_notes": [
+  {
+   "de": "Na super",
+   "easy": "Das ist ja gar nicht gut (man meint das Gegenteil)",
+   "ko": "아주 잘됐네(반어)"
+  },
+  {
+   "de": "Zu Fuß",
+   "easy": "ohne Bus und Bahn, man geht selbst",
+   "ko": "걸어서"
+  },
+  {
+   "de": "Das hast du mir nie erzählt!",
+   "easy": "Davon hast du noch nie gesprochen!",
+   "ko": "그런 얘기 한 번도 안 했잖아!"
+  },
+  {
+   "de": "den Zug verpasst",
+   "easy": "wir waren zu spät für den Zug",
+   "ko": "기차를 놓쳤다"
+  }
+ ],
+ "dictation": [
+  2,
+  11
+ ],
+ "level": "2 챗 실전",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "es": "Da fährt er. Unser letzter Zug. Na super.",
+   "rd": "다 페어트 에어. 운저 레츠터 축. 나 주퍼.",
+   "ko": "저기 간다. 우리 막차. 아주 잘됐네.",
+   "note": "Na super = 아주 잘됐네(반어)",
+   "tags": [],
+   "emotion": "annoyed",
+   "lemmas": [
+    [
+     "Da",
+     "da",
+     "다"
+    ],
+    [
+     "fährt",
+     "fahren",
+     "파렌"
+    ],
+    [
+     "letzter",
+     "letzt",
+     "레츠트"
+    ],
+    [
+     "Zug",
+     "Zug",
+     "축"
+    ],
+    [
+     "super",
+     "super",
+     "주퍼"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "es": "Zu Fuß sind es nur vierzig Minuten. Komm.",
+   "rd": "추 푸스 진트 에스 누어 피어치히 미누텐. 콤.",
+   "ko": "걸어가면 사십 분밖에 안 걸려. 가자.",
+   "note": "Zu Fuß = 걸어서",
+   "tags": [],
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "Fuß",
+     "Fuß",
+     "푸스"
+    ],
+    [
+     "nur",
+     "nur",
+     "누어"
+    ],
+    [
+     "Minuten",
+     "Minute",
+     "미누테"
+    ],
+    [
+     "Komm",
+     "komm",
+     "콤"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "es": "Vierzig? Puh. Hat hier noch irgendwas offen?",
+   "rd": "피어치히? 푸. 하트 히어 노흐 이어겐트바스 오펜?",
+   "ko": "사십 분? 휴. 여기 아직 문 연 데 있어?",
+   "note": "",
+   "tags": [],
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "hier",
+     "hier",
+     "히어"
+    ],
+    [
+     "noch",
+     "noch",
+     "노흐"
+    ],
+    [
+     "offen",
+     "offen",
+     "오펜"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "es": "Der Kiosk an der Ecke. Da gibt es übrigens gute Brezeln.",
+   "rd": "데어 키오스크 안 데어 에케. 다 깁트 에스 위브리겐스 구테 브레첼른.",
+   "ko": "모퉁이 매점. 참고로 거기 브레첼 맛있어.",
+   "note": "",
+   "tags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "Kiosk",
+     "Kiosk",
+     ""
+    ],
+    [
+     "Ecke",
+     "Ecke",
+     "에케"
+    ],
+    [
+     "Da",
+     "da",
+     "다"
+    ],
+    [
+     "gibt",
+     "geben",
+     "게벤"
+    ],
+    [
+     "übrigens",
+     "übrigens",
+     "위브리겐스"
+    ],
+    [
+     "gute",
+     "gut",
+     "구트"
+    ],
+    [
+     "Brezeln",
+     "Brezel",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "es": "Natürlich weißt du das. Kennst du jeden Ort mit Brezeln?",
+   "rd": "나튀얼리히 바이스트 두 다스. 켄스트 두 예덴 오어트 미트 브레첼른?",
+   "ko": "당연히 네가 알지. 브레첼 파는 데는 다 알아?",
+   "note": "",
+   "tags": [],
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "Natürlich",
+     "natürlich",
+     "나튀얼리히"
+    ],
+    [
+     "weißt",
+     "weißen",
+     "바이센"
+    ],
+    [
+     "Kennst",
+     "kennst",
+     "켄스트"
+    ],
+    [
+     "Ort",
+     "Ort",
+     "오어트"
+    ],
+    [
+     "Brezeln",
+     "Brezel",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "es": "Fast jeden. Hier in der Straße hab ich als Kind gewohnt.",
+   "rd": "파스트 예덴. 히어 인 데어 슈트라세 합 이히 알스 킨트 게본트.",
+   "ko": "거의 다. 어릴 때 이 거리에 살았어.",
+   "note": "",
+   "tags": [],
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "Fast",
+     "fast",
+     "파스트"
+    ],
+    [
+     "Hier",
+     "hier",
+     "히어"
+    ],
+    [
+     "Straße",
+     "Straße",
+     "슈트라세"
+    ],
+    [
+     "Kind",
+     "Kind",
+     "킨트"
+    ],
+    [
+     "gewohnt",
+     "wohnen",
+     "보넨"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "es": "Wirklich? Das hast du mir nie erzählt!",
+   "rd": "비어클리히? 다스 하스트 두 미어 니 에어첼트!",
+   "ko": "정말? 그런 얘기 한 번도 안 했잖아!",
+   "note": "Das hast du mir nie erzählt! = 그런 얘기 한 번도 안 했잖아!",
+   "tags": [],
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "Wirklich",
+     "wirklich",
+     "비어클리히"
+    ],
+    [
+     "nie",
+     "nie",
+     "니"
+    ],
+    [
+     "erzählt",
+     "erzählen",
+     "에어첼렌"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "es": "Da oben, das Fenster. Dort hab ich mein erstes Buch gelesen.",
+   "rd": "다 오벤, 다스 펜스터. 도어트 합 이히 마인 에어스테스 부흐 게레젠.",
+   "ko": "저 위, 저 창문. 저기서 내 첫 책을 읽었어.",
+   "note": "",
+   "tags": [],
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "Da",
+     "da",
+     "다"
+    ],
+    [
+     "oben",
+     "oben",
+     "오벤"
+    ],
+    [
+     "Fenster",
+     "Fenster",
+     "펜스터"
+    ],
+    [
+     "Dort",
+     "dort",
+     "도어트"
+    ],
+    [
+     "erstes",
+     "erste",
+     "에어스테"
+    ],
+    [
+     "Buch",
+     "Buch",
+     "부흐"
+    ],
+    [
+     "gelesen",
+     "lesen",
+     "레젠"
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "es": "Heute lerne ich dich ganz neu kennen.",
+   "rd": "호이테 레어네 이히 디히 간츠 노이 케넨.",
+   "ko": "오늘 널 완전히 새로 알게 되네.",
+   "note": "",
+   "tags": [],
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "Heute",
+     "heute",
+     "호이테"
+    ],
+    [
+     "lerne",
+     "lernen",
+     "레어넨"
+    ],
+    [
+     "ganz",
+     "ganz",
+     "간츠"
+    ],
+    [
+     "neu",
+     "neu",
+     "노이"
+    ],
+    [
+     "kennen",
+     "kennen",
+     "케넨"
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "es": "Ich hab nämlich überlegt, ob ich dir das mal zeige.",
+   "rd": "이히 합 넴리히 위베어레크트, 옵 이히 디어 다스 말 차이게.",
+   "ko": "사실 이걸 너한테 보여 줄까 생각하고 있었거든.",
+   "note": "",
+   "tags": [],
+   "emotion": "shy",
+   "lemmas": [
+    [
+     "nämlich",
+     "nämlich",
+     "넴리히"
+    ],
+    [
+     "überlegt",
+     "überlegen",
+     "위버레겐"
+    ],
+    [
+     "mal",
+     "mal",
+     "말"
+    ],
+    [
+     "zeige",
+     "zeigen",
+     "차이겐"
+    ]
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "es": "Dann bin ich froh, dass wir den Zug verpasst haben.",
+   "rd": "단 빈 이히 프로, 다스 비어 덴 축 페어파스트 하벤.",
+   "ko": "그럼 기차 놓친 게 다행이다.",
+   "note": "den Zug verpasst = 기차를 놓쳤다",
+   "tags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "Dann",
+     "dann",
+     "단"
+    ],
+    [
+     "froh",
+     "froh",
+     "프로"
+    ],
+    [
+     "Zug",
+     "Zug",
+     "축"
+    ],
+    [
+     "verpasst",
+     "verpassen",
+     "페어파센"
+    ]
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "es": "Ich auch. Vielleicht beginnt hier ja etwas Neues.",
+   "rd": "이히 아우흐. 필라이히트 베긴트 히어 야 에트바스 노이에스.",
+   "ko": "나도. 어쩌면 여기서 뭔가 새로 시작될지도.",
+   "note": "",
+   "tags": [],
+   "emotion": "shy",
+   "lemmas": [
+    [
+     "auch",
+     "auch",
+     "아우흐"
+    ],
+    [
+     "Vielleicht",
+     "vielleicht",
+     "필라이히트"
+    ],
+    [
+     "beginnt",
+     "beginnen",
+     "베긴넨"
+    ],
+    [
+     "hier",
+     "hier",
+     "히어"
+    ],
+    [
+     "ja",
+     "ja",
+     "야"
+    ],
+    [
+     "Neues",
+     "neu",
+     "노이"
+    ]
+   ]
+  }
+ ]
+}

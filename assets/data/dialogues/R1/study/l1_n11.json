@@ -104,7 +104,7 @@
     ],
     [
      "Morgen",
-     "Morgen",
+     "morgen",
      "모어겐"
     ],
     [
@@ -185,13 +185,8 @@
     ],
     [
      "gehören",
-     "gehören",
-     "게회렌"
-    ],
-    [
-     "zusammen",
-     "zusammen",
-     "추자멘"
+     "zusammengehören",
+     ""
     ],
     [
      "wohl",
@@ -217,12 +212,12 @@
     ],
     [
      "Meinst",
-     "meinst",
-     "마인스트"
+     "meinen",
+     "마이넨"
     ],
     [
      "ernst",
-     "Ernst",
+     "ernst",
      "에언스트"
     ]
    ]
@@ -239,8 +234,8 @@
    "lemmas": [
     [
      "Frag",
-     "frag",
-     "프라크"
+     "fragen",
+     "프라겐"
     ],
     [
      "so",

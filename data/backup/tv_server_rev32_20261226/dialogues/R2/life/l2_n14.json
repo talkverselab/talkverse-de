@@ -1,0 +1,472 @@
+{
+ "id": "l2_n14",
+ "region": "R2",
+ "island": "life",
+ "kind": "long",
+ "title": "탄 그라탱의 밤",
+ "emoji": "🍳",
+ "scene": "Jonas 가 요리해 주겠다고 집으로 초대한 저녁",
+ "speakers": {
+  "A": "{name}",
+  "B": "Jonas"
+ },
+ "genders": {
+  "B": "male"
+ },
+ "register": "casual",
+ "twist": 10,
+ "twist_type": "chaos",
+ "flags": [
+  "romance"
+ ],
+ "purpose": [
+  "life"
+ ],
+ "domain": [
+  "life"
+ ],
+ "expressions": [
+  "Zeig mal",
+  "Ich hab Mist gebaut",
+  "Gar nicht!",
+  "Was denn?"
+ ],
+ "expression_notes": [
+  {
+   "de": "Zeig mal",
+   "easy": "Lass mich das bitte sehen",
+   "ko": "보여 줘 봐"
+  },
+  {
+   "de": "Ich hab Mist gebaut",
+   "easy": "Ich habe einen dummen Fehler gemacht",
+   "ko": "내가 망쳤어"
+  },
+  {
+   "de": "Gar nicht!",
+   "easy": "Nein, überhaupt nicht!",
+   "ko": "전혀 아니야!"
+  },
+  {
+   "de": "Was denn?",
+   "easy": "Was meinst du genau?",
+   "ko": "뭔데?"
+  }
+ ],
+ "dictation": [
+  7,
+  11
+ ],
+ "level": "2 챗 실전",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "es": "Komm rein. Du bist heute mein Gast, also setz dich.",
+   "rd": "콤 라인. 두 비스트 호이테 마인 가스트, 알조 제츠 디히.",
+   "ko": "들어와. 오늘은 네가 손님이니까 앉아.",
+   "note": "",
+   "tags": [],
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "Komm",
+     "komm",
+     "콤"
+    ],
+    [
+     "rein",
+     "rein",
+     "라인"
+    ],
+    [
+     "heute",
+     "heute",
+     "호이테"
+    ],
+    [
+     "Gast",
+     "Gast",
+     "가스트"
+    ],
+    [
+     "also",
+     "also",
+     "알조"
+    ],
+    [
+     "setz",
+     "Setz",
+     "제츠"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "es": "Danke! Hier riecht es aber komisch. Ist das normal?",
+   "rd": "당케! 히어 리히트 에스 아버 코미슈. 이스트 다스 노어말?",
+   "ko": "고마워! 근데 냄새가 좀 이상한데. 원래 이래?",
+   "note": "",
+   "tags": [],
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "Danke",
+     "Dank",
+     "당크"
+    ],
+    [
+     "Hier",
+     "hier",
+     "히어"
+    ],
+    [
+     "riecht",
+     "riechen",
+     "리헨"
+    ],
+    [
+     "aber",
+     "aber",
+     "아버"
+    ],
+    [
+     "komisch",
+     "komisch",
+     "코미슈"
+    ],
+    [
+     "normal",
+     "normal",
+     "노어말"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "es": "Nein. Ich hab zu früh angefangen und dann den Ofen vergessen.",
+   "rd": "나인. 이히 합 추 프뤼 안게팡엔 운트 단 덴 오펜 페어게센.",
+   "ko": "아니. 너무 일찍 시작해 놓고 오븐을 깜빡했어.",
+   "note": "",
+   "tags": [],
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "früh",
+     "früh",
+     "프뤼"
+    ],
+    [
+     "angefangen",
+     "anfangen",
+     "안팡엔"
+    ],
+    [
+     "dann",
+     "dann",
+     "단"
+    ],
+    [
+     "Ofen",
+     "Ofen",
+     ""
+    ],
+    [
+     "vergessen",
+     "vergessen",
+     "페어게센"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "es": "Oh nein. Zeig mal. Was sollte das werden?",
+   "rd": "오 나인. 차이히 말. 바스 졸테 다스 베어덴?",
+   "ko": "저런. 보여 줘. 뭐 만들려던 거야?",
+   "note": "Zeig mal = 보여 줘 봐",
+   "tags": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "Zeig",
+     "zeig",
+     "차이히"
+    ],
+    [
+     "mal",
+     "mal",
+     "말"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "es": "Ein Auflauf. Jetzt ist es eher Kohle.",
+   "rd": "아인 아우프라우프. 예츠트 이스트 에스 에어 콜레.",
+   "ko": "그라탱. 지금은 거의 숯이야.",
+   "note": "",
+   "tags": [],
+   "emotion": "sad",
+   "lemmas": [
+    [
+     "Auflauf",
+     "Auflauf",
+     ""
+    ],
+    [
+     "Jetzt",
+     "jetzt",
+     "예츠트"
+    ],
+    [
+     "eher",
+     "eher",
+     "에어"
+    ],
+    [
+     "Kohle",
+     "Kohle",
+     "콜레"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "es": "Ich bin ehrlich: Das können wir nicht mehr essen.",
+   "rd": "이히 빈 에얼리히: 다스 쾨넨 비어 니히트 메어 에센.",
+   "ko": "솔직히 말할게. 이건 못 먹겠다.",
+   "note": "",
+   "tags": [],
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "ehrlich",
+     "ehrlich",
+     "에얼리히"
+    ],
+    [
+     "mehr",
+     "mehr",
+     "메어"
+    ],
+    [
+     "essen",
+     "essen",
+     "에센"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "es": "Ich weiß. Ich hab Mist gebaut. Der Abend ist kaputt.",
+   "rd": "이히 바이스. 이히 합 미스트 게바우트. 데어 아벤트 이스트 카푸트.",
+   "ko": "알아. 내가 망쳤어. 저녁 다 망했네.",
+   "note": "Ich hab Mist gebaut = 내가 망쳤어",
+   "tags": [],
+   "emotion": "sad",
+   "lemmas": [
+    [
+     "weiß",
+     "wissen",
+     "비센"
+    ],
+    [
+     "Mist",
+     "Mist",
+     "미스트"
+    ],
+    [
+     "gebaut",
+     "bauen",
+     "바우엔"
+    ],
+    [
+     "Abend",
+     "Abend",
+     "아벤트"
+    ],
+    [
+     "kaputt",
+     "kaputt",
+     "카푸트"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "es": "Gar nicht! Außerdem hab ich gerade etwas Neues erfahren.",
+   "rd": "가어 니히트! 아우서뎀 합 이히 게라데 에트바스 노이에스 에어파렌.",
+   "ko": "전혀! 게다가 방금 새로운 걸 하나 알았어.",
+   "note": "Gar nicht! = 전혀 아니야!",
+   "tags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "Gar",
+     "gar",
+     "가어"
+    ],
+    [
+     "Außerdem",
+     "außerdem",
+     "아우서뎀"
+    ],
+    [
+     "gerade",
+     "gerade",
+     "게라데"
+    ],
+    [
+     "Neues",
+     "neu",
+     "노이"
+    ],
+    [
+     "erfahren",
+     "erfahren",
+     "에어파렌"
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "es": "Was denn? Dass ich nicht kochen kann?",
+   "rd": "바스 덴? 다스 이히 니히트 코헨 칸?",
+   "ko": "뭔데? 내가 요리 못한다는 거?",
+   "note": "Was denn? = 뭔데?",
+   "tags": [],
+   "emotion": "stiff",
+   "lemmas": [
+    [
+     "denn",
+     "denn",
+     "덴"
+    ],
+    [
+     "kochen",
+     "kochen",
+     "코헨"
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "es": "Dass du für mich drei Stunden in der Küche stehst.",
+   "rd": "다스 두 퓌어 미히 드라이 슈툰덴 인 데어 퀴헤 슈테스트.",
+   "ko": "네가 날 위해 세 시간이나 부엌에 서 있었다는 거.",
+   "note": "",
+   "tags": [],
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "Stunden",
+     "Stunde",
+     "슈툰데"
+    ],
+    [
+     "Küche",
+     "Küche",
+     "퀴헤"
+    ],
+    [
+     "stehst",
+     "stehen",
+     "슈테엔"
+    ]
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "es": "Hm. Dann bin ich froh, dass du da bist. Brezeln hab ich noch.",
+   "rd": "흠. 단 빈 이히 프로, 다스 두 다 비스트. 브레첼른 합 이히 노흐.",
+   "ko": "음. 그럼 네가 와 줘서 다행이야. 브레첼은 아직 있어.",
+   "note": "",
+   "tags": [],
+   "emotion": "shy",
+   "lemmas": [
+    [
+     "Dann",
+     "dann",
+     "단"
+    ],
+    [
+     "froh",
+     "froh",
+     "프로"
+    ],
+    [
+     "da",
+     "da",
+     "다"
+    ],
+    [
+     "Brezeln",
+     "Brezel",
+     ""
+    ],
+    [
+     "noch",
+     "noch",
+     "노흐"
+    ]
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "es": "Perfekt. Brezeln, und danach bestellen wir Pizza. Bester Abend.",
+   "rd": "페어펙트. 브레첼른, 운트 다나흐 베슈텔렌 비어 피차. 베스터 아벤트.",
+   "ko": "완벽해. 브레첼 먹고 그다음에 피자 시키자. 최고의 저녁이야.",
+   "note": "",
+   "tags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "Perfekt",
+     "perfekt",
+     "페어펙트"
+    ],
+    [
+     "Brezeln",
+     "Brezel",
+     ""
+    ],
+    [
+     "danach",
+     "danach",
+     "다나흐"
+    ],
+    [
+     "bestellen",
+     "bestellen",
+     "베슈텔렌"
+    ],
+    [
+     "Pizza",
+     "Pizza",
+     "피차"
+    ],
+    [
+     "Bester",
+     "bester",
+     ""
+    ],
+    [
+     "Abend",
+     "Abend",
+     "아벤트"
+    ]
+   ]
+  }
+ ]
+}

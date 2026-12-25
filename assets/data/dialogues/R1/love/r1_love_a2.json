@@ -51,8 +51,8 @@
     ],
     [
      "Kommst",
-     "kommen",
-     "코멘"
+     "mitkommen",
+     "미트코멘"
     ]
    ]
   },
@@ -95,8 +95,8 @@
    "lemmas": [
     [
      "musst",
-     "musst",
-     ""
+     "müssen",
+     "뮈센"
     ],
     [
      "denn",
@@ -137,8 +137,8 @@
     ],
     [
      "Ruf",
-     "rufen",
-     "루펜"
+     "anrufen",
+     "안루펜"
     ],
     [
      "später",
@@ -249,8 +249,8 @@
     ],
     [
      "komme",
-     "kommen",
-     "코멘"
+     "mitkommen",
+     "미트코멘"
     ]
    ]
   }

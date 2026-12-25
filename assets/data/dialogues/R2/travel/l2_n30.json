@@ -81,8 +81,8 @@
     ],
     [
      "steh",
-     "stehen",
-     "슈테엔"
+     "aufstehen",
+     "아우프슈테엔"
     ],
     [
      "sogar",
@@ -155,8 +155,8 @@
    "lemmas": [
     [
      "Musst",
-     "musst",
-     "무스트"
+     "müssen",
+     "뮈센"
     ],
     [
      "wirklich",
@@ -276,8 +276,8 @@
     ],
     [
      "brichst",
-     "brichsen",
-     ""
+     "brechen",
+     "브레헨"
     ],
     [
      "Herz",
@@ -298,8 +298,8 @@
    "lemmas": [
     [
      "Automat",
-     "Auto",
-     "아우토"
+     "Automat",
+     ""
     ],
     [
      "da",
@@ -434,8 +434,8 @@
     ],
     [
      "kommst",
-     "kommsen",
-     "콤젠"
+     "mitkommen",
+     "미트코멘"
     ]
    ]
   },
@@ -493,8 +493,8 @@
     ],
     [
      "Komm",
-     "komm",
-     "콤"
+     "kommen",
+     "코멘"
     ],
     [
      "Zug",

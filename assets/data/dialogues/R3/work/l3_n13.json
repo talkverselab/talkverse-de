@@ -79,8 +79,8 @@
     ],
     [
      "nimmst",
-     "nimmst",
-     "님스트"
+     "aufnehmen",
+     "아우프네멘"
     ],
     [
      "erste",
@@ -89,8 +89,8 @@
     ],
     [
      "Bestellung",
-     "bestellen",
-     "베슈텔렌"
+     "Bestellung",
+     ""
     ]
    ]
   },
@@ -138,8 +138,8 @@
    "lemmas": [
     [
      "lächelst",
-     "lächelen",
-     ""
+     "lächeln",
+     "레헬른"
     ],
     [
      "gut",
@@ -281,8 +281,8 @@
    "lemmas": [
     [
      "Schau",
-     "Schau",
-     "샤우"
+     "hinschauen",
+     ""
     ],
     [
      "doch",
@@ -298,11 +298,6 @@
      "genau",
      "genau",
      "게나우"
-    ],
-    [
-     "hin",
-     "hin",
-     "힌"
     ],
     [
      "kennst",
@@ -328,8 +323,8 @@
     ],
     [
      "Hast",
-     "hast",
-     "하스트"
+     "haben",
+     "하벤"
     ],
     [
      "etwa",
@@ -466,8 +461,8 @@
     ],
     [
      "geh",
-     "geh",
-     "게"
+     "gehen",
+     "게엔"
     ],
     [
      "dann",

@@ -1,0 +1,170 @@
+{
+ "id": "r0_love_a1",
+ "region": "R0",
+ "free": true,
+ "island": "love",
+ "kind": "short",
+ "title": "지금… 꽤 좋아",
+ "emoji": "🌸",
+ "scene": "길에서 Mia 가 먼저 인사하더니, 「지금」 한마디만 남기고 도망친다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Mia"
+ },
+ "register": "casual",
+ "twist": 3,
+ "twist_type": "emotion",
+ "flags": [
+  "romance"
+ ],
+ "purpose": [
+  "love",
+  "greeting"
+ ],
+ "domain": [
+  "love"
+ ],
+ "expressions": [
+  "Hallo",
+  "Wie geht's?",
+  "Echt?",
+  "Na ja",
+  "Tschüss",
+  "Moment mal"
+ ],
+ "level": "0 입문",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "es": "Hey du! Wie geht's?",
+   "rd": "헤이 두! 비 게트스?",
+   "ko": "안녕! 잘 지내?",
+   "note": "길에서 먼저 다가가 가볍게 인사, 장난기 있게",
+   "tags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "Wie",
+     "wie",
+     "비"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "es": "Gut, danke! Und du?",
+   "rd": "구트, 당케! 운트 두?",
+   "ko": "좋아, 고마워! 너는?",
+   "note": "자연스럽게 되묻기",
+   "tags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "Gut",
+     "gut",
+     "구트"
+    ],
+    [
+     "danke",
+     "danken",
+     "당켄"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "es": "Mir … jetzt ganz gut.",
+   "rd": "미어 … 예츠트 간츠 구트.",
+   "ko": "나는… 지금 꽤 좋아.",
+   "note": "너를 보고 갑자기 수줍어지며 감정 터짐",
+   "tags": [],
+   "emotion": "shy",
+   "lemmas": [
+    [
+     "jetzt",
+     "jetzt",
+     "예츠트"
+    ],
+    [
+     "ganz",
+     "ganz",
+     "간츠"
+    ],
+    [
+     "gut",
+     "gut",
+     "구트"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "es": "Jetzt? Echt?",
+   "rd": "예츠트? 에히트?",
+   "ko": "지금? 진짜?",
+   "note": "뜻밖의 말에 놀라 되묻기",
+   "tags": [],
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "Jetzt",
+     "jetzt",
+     "예츠트"
+    ],
+    [
+     "Echt",
+     "echt",
+     "에히트"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "es": "Na ja … Tschüss!",
+   "rd": "나 야 … 취스!",
+   "ko": "뭐… 안녕!",
+   "note": "당황해서 도망치듯 짧게 인사",
+   "tags": [],
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "ja",
+     "ja",
+     "야"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "es": "Mia? Moment mal!",
+   "rd": "미아? 모멘트 말!",
+   "ko": "미아? 잠깐만!",
+   "note": "붙잡으려다 놀라며",
+   "tags": [],
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "Mia",
+     "mia",
+     ""
+    ],
+    [
+     "Moment",
+     "Moment",
+     "모멘트"
+    ],
+    [
+     "mal",
+     "mal",
+     "말"
+    ]
+   ]
+  }
+ ]
+}

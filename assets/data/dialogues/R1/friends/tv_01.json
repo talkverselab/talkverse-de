@@ -161,18 +161,13 @@
     ],
     [
      "Gib",
-     "gib",
-     "기프"
+     "hergeben",
+     ""
     ],
     [
      "mal",
      "mal",
      "말"
-    ],
-    [
-     "her",
-     "her",
-     "헤어"
     ],
     [
      "Rest",
@@ -208,8 +203,8 @@
     ],
     [
      "rufe",
-     "rufen",
-     "루펜"
+     "anrufen",
+     "안루펜"
     ]
    ]
   },
@@ -279,8 +274,8 @@
    "lemmas": [
     [
      "Zeig",
-     "zeig",
-     "차이히"
+     "zeigen",
+     "차이겐"
     ],
     [
      "mal",
@@ -323,7 +318,7 @@
    "lemmas": [
     [
      "Deutsch",
-     "deutsch",
+     "Deutsch",
      "도이치"
     ],
     [
@@ -451,8 +446,8 @@
     ],
     [
      "Ruf",
-     "Ruf",
-     "루프"
+     "anrufen",
+     "안루펜"
     ],
     [
      "noch",

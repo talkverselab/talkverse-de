@@ -89,8 +89,8 @@
     ],
     [
      "lade",
-     "Laden",
-     "라덴"
+     "einladen",
+     "아인라덴"
     ]
    ]
   },
@@ -106,13 +106,13 @@
    "lemmas": [
     [
      "lädst",
-     "lädstn",
-     ""
+     "einladen",
+     "아인라덴"
     ],
     [
      "ein",
-     "ein",
-     "아인"
+     "einladen",
+     "아인라덴"
     ]
    ]
   },
@@ -128,8 +128,8 @@
    "lemmas": [
     [
      "Warte",
-     "Warte",
-     "바어테"
+     "warten",
+     "바어텐"
     ],
     [
      "doch",
@@ -153,8 +153,8 @@
     ],
     [
      "ein",
-     "ein",
-     "아인"
+     "einladen",
+     "아인라덴"
     ]
    ]
   },
@@ -175,12 +175,12 @@
     ],
     [
      "fängt",
-     "fangen",
-     "팡엔"
+     "anfangen",
+     "안팡엔"
     ],
     [
      "Essen",
-     "essen",
+     "Essen",
      "에센"
     ]
    ]
@@ -197,8 +197,8 @@
    "lemmas": [
     [
      "hole",
-     "holen",
-     "홀렌"
+     "abholen",
+     "압홀렌"
     ],
     [
      "halb",
@@ -219,8 +219,8 @@
    "lemmas": [
     [
      "ziehe",
-     "ziehen",
-     "치엔"
+     "anziehen",
+     "안치엔"
     ],
     [
      "beste",
@@ -246,8 +246,8 @@
    "lemmas": [
     [
      "Kommt",
-     "kommen",
-     "코멘"
+     "mitkommen",
+     "미트코멘"
     ],
     [
      "eigentlich",
@@ -273,8 +273,8 @@
    "lemmas": [
     [
      "räumt",
-     "räumen",
-     "로이멘"
+     "aufräumen",
+     ""
     ],
     [
      "heute",
@@ -327,8 +327,8 @@
    "lemmas": [
     [
      "muss",
-     "muss",
-     "무스"
+     "müssen",
+     "뮈센"
     ],
     [
      "sagen",
@@ -354,8 +354,8 @@
    "lemmas": [
     [
      "hörst",
-     "hören",
-     "회렌"
+     "aufhören",
+     "아우프회렌"
     ],
     [
      "Womit",
@@ -364,8 +364,8 @@
     ],
     [
      "hörst",
-     "hörst",
-     "회어스트"
+     "aufhören",
+     "아우프회렌"
     ]
    ]
   },
@@ -381,8 +381,8 @@
    "lemmas": [
     [
      "Warte",
-     "Warte",
-     "바어테"
+     "warten",
+     "바어텐"
     ],
     [
      "doch",
@@ -391,8 +391,8 @@
     ],
     [
      "höre",
-     "hören",
-     "회렌"
+     "zuhören",
+     ""
     ],
     [
      "so",
@@ -418,8 +418,8 @@
    "lemmas": [
     [
      "hole",
-     "holen",
-     "홀렌"
+     "abholen",
+     "압홀렌"
     ],
     [
      "schon",
@@ -450,8 +450,8 @@
     ],
     [
      "ziehe",
-     "ziehen",
-     "치엔"
+     "umziehen",
+     "움치엔"
     ],
     [
      "jetzt",

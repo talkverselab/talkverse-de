@@ -91,13 +91,13 @@
     ],
     [
      "fällt",
-     "fallen",
-     "팔렌"
+     "einfallen",
+     "아인팔렌"
     ],
     [
      "ein",
-     "ein",
-     "아인"
+     "einfallen",
+     "아인팔렌"
     ]
    ]
   },
@@ -274,8 +274,8 @@
    "lemmas": [
     [
      "hol",
-     "hol",
-     "홀"
+     "holen",
+     "홀렌"
     ],
     [
      "danach",

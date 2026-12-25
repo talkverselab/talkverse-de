@@ -68,15 +68,20 @@ class _WordQuizScreenState extends State<WordQuizScreen> {
       final w = picked[k];
       final toKo = k.isEven;
       // 틀린 보기 — 뜻(또는 낱말)이 겹치지 않는 다른 단어 셋. 같은 품사를 먼저 쓴다.
-      final seen = {toKo ? w.ko : _id(w)};
+      // 화면에 보일 뜻이 정답과 같은 말(보다 = sehen·schauen)은 보기에 넣지 않는다 — 넣으면 정답이 둘이 된다.
+      final ids = {_id(w)}, kos = {w.ko}, shown = {UiLang.trWord(w.ko, w.word)};
       final others = <WordEntry>[];
       bool same(WordEntry o) => w.pos.isNotEmpty && o.pos == w.pos;
       final samePos = uniq.where((o) => !identical(o, w) && same(o)).toList()..shuffle(_rnd);
       final rest = uniq.where((o) => !identical(o, w) && !same(o)).toList()..shuffle(_rnd);
       for (final o in [...samePos, ...rest]) {
         if (others.length == 3) break;
-        final key = toKo ? o.ko : _id(o);
-        if (seen.add(key)) others.add(o);
+        final t = UiLang.trWord(o.ko, o.word);
+        if (ids.contains(_id(o)) || kos.contains(o.ko) || shown.contains(t)) continue;
+        ids.add(_id(o));
+        kos.add(o.ko);
+        shown.add(t);
+        others.add(o);
       }
       qs.add(_Q(w, toKo, [w, ...others]..shuffle(_rnd)));
     }

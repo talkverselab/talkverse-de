@@ -1,0 +1,549 @@
+{
+ "id": "l3_n16",
+ "region": "R3",
+ "island": "culture",
+ "kind": "long",
+ "title": "누구 편이야",
+ "emoji": "⚽",
+ "scene": "축구 경기를 틀어 주는 술집에서 Jonas 와 나란히 앉아 응원한다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Jonas"
+ },
+ "genders": {
+  "B": "male"
+ },
+ "register": "casual",
+ "twist": 10,
+ "twist_type": "slip",
+ "flags": [],
+ "purpose": [
+  "culture"
+ ],
+ "domain": [
+  "culture"
+ ],
+ "expressions": [
+  "besser geht's nicht",
+  "es geht los",
+  "Ich bin doch für die Roten",
+  "Das hast du mir nie verraten!",
+  "Ganz einfach"
+ ],
+ "expression_notes": [
+  {
+   "de": "besser geht's nicht",
+   "easy": "Das ist das Beste, mehr ist nicht möglich",
+   "ko": "이보다 좋을 순 없어"
+  },
+  {
+   "de": "es geht los",
+   "easy": "Es fängt jetzt an",
+   "ko": "시작한다"
+  },
+  {
+   "de": "Ich bin doch für die Roten",
+   "easy": "Ich möchte, dass die Roten gewinnen",
+   "ko": "나는 빨간 팀 편이야"
+  },
+  {
+   "de": "Das hast du mir nie verraten!",
+   "easy": "Du hast mir das nie gesagt!",
+   "ko": "그걸 한 번도 말 안 했잖아!"
+  },
+  {
+   "de": "Ganz einfach",
+   "easy": "Das ist nicht schwer",
+   "ko": "아주 간단해"
+  }
+ ],
+ "dictation": [
+  2,
+  13
+ ],
+ "level": "3 그래머2",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "es": "Jonas, hier! Ich hab uns zwei Plätze direkt vor dem Bildschirm besorgt.",
+   "rd": "요나스, 히어! 이히 합 운스 츠바이 플레체 디렉트 포어 뎀 빌트시엄 베조어크트.",
+   "ko": "요나스, 여기! 화면 바로 앞에 두 자리 잡아 놨어.",
+   "note": "",
+   "tags": [],
+   "emotion": "excited",
+   "lemmas": [
+    [
+     "hier",
+     "hier",
+     "히어"
+    ],
+    [
+     "Plätze",
+     "Platz",
+     "플라츠"
+    ],
+    [
+     "direkt",
+     "direkt",
+     "디렉트"
+    ],
+    [
+     "Bildschirm",
+     "Bildschirm",
+     ""
+    ],
+    [
+     "besorgt",
+     "besorgen",
+     "베조어겐"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "es": "Super. Zwei Meter vom Fernseher, besser geht's nicht.",
+   "rd": "주퍼. 츠바이 메터 폼 페언제어, 베서 게트스 니히트.",
+   "ko": "좋네. 텔레비전에서 이 미터, 이보다 좋을 순 없지.",
+   "note": "besser geht's nicht = 이보다 좋을 순 없어",
+   "tags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "Meter",
+     "Meter",
+     "메터"
+    ],
+    [
+     "Fernseher",
+     "Fernseher",
+     "페언제어"
+    ],
+    [
+     "besser",
+     "gut",
+     "구트"
+    ],
+    [
+     "geht's",
+     "gehen",
+     "게엔"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "es": "Das wird spannend heute. Ich bin schon total nervös.",
+   "rd": "다스 비어트 슈파넨트 호이테. 이히 빈 숀 토탈 네어뵈스.",
+   "ko": "오늘 재밌겠다. 나 벌써 엄청 떨려.",
+   "note": "",
+   "tags": [],
+   "emotion": "excited",
+   "lemmas": [
+    [
+     "spannend",
+     "spannend",
+     "슈파넨트"
+    ],
+    [
+     "heute",
+     "heute",
+     "호이테"
+    ],
+    [
+     "schon",
+     "schon",
+     "숀"
+    ],
+    [
+     "total",
+     "total",
+     "토탈"
+    ],
+    [
+     "nervös",
+     "nervös",
+     "네어뵈스"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "es": "Ich auch. Wir brauchen heute ein Wunder.",
+   "rd": "이히 아우흐. 비어 브라우헨 호이테 아인 분더.",
+   "ko": "나도. 오늘 우리한텐 기적이 필요해.",
+   "note": "",
+   "tags": [],
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "auch",
+     "auch",
+     "아우흐"
+    ],
+    [
+     "brauchen",
+     "brauchen",
+     "브라우헨"
+    ],
+    [
+     "heute",
+     "heute",
+     "호이테"
+    ],
+    [
+     "Wunder",
+     "Wunder",
+     "분더"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "es": "Wieso ein Wunder? Wir gewinnen das locker!",
+   "rd": "비조 아인 분더? 비어 게빈넨 다스 로커!",
+   "ko": "기적이 왜 필요해? 우리가 가볍게 이기지!",
+   "note": "",
+   "tags": [],
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "Wieso",
+     "wieso",
+     "비조"
+    ],
+    [
+     "Wunder",
+     "Wunder",
+     "분더"
+    ],
+    [
+     "gewinnen",
+     "gewinnen",
+     "게빈넨"
+    ],
+    [
+     "locker",
+     "locker",
+     "로커"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "es": "Na gut, wenn du meinst. Da, es geht los!",
+   "rd": "나 구트, 벤 두 마인스트. 다, 에스 게트 로스!",
+   "ko": "그래, 네가 그렇게 생각한다면. 저기, 시작한다!",
+   "note": "es geht los = 시작한다",
+   "tags": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "gut",
+     "gut",
+     "구트"
+    ],
+    [
+     "meinst",
+     "meinst",
+     "마인스트"
+    ],
+    [
+     "geht",
+     "gehen",
+     "게엔"
+    ],
+    [
+     "los",
+     "los",
+     "로스"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "es": "Tor! Jaaa, eins zu null!",
+   "rd": "토어! 야아, 아인스 추 눌!",
+   "ko": "골! 예에, 일 대 영!",
+   "note": "",
+   "tags": [],
+   "emotion": "shout",
+   "lemmas": [
+    [
+     "Tor",
+     "Tor",
+     "토어"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "es": "Oh nein, wieder in die falsche Richtung.",
+   "rd": "오 나인, 비더 인 디 팔셰 리히퉁.",
+   "ko": "아, 안 돼, 또 엉뚱한 방향으로.",
+   "note": "",
+   "tags": [],
+   "emotion": "sad",
+   "lemmas": [
+    [
+     "wieder",
+     "wieder",
+     "비더"
+    ],
+    [
+     "falsche",
+     "falsch",
+     "팔슈"
+    ],
+    [
+     "Richtung",
+     "Richtung",
+     "리히퉁"
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "es": "Moment mal. Warum freust du dich nicht?",
+   "rd": "모멘트 말. 바룸 프로이스트 두 디히 니히트?",
+   "ko": "잠깐만. 넌 왜 안 좋아해?",
+   "note": "",
+   "tags": [],
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "Moment",
+     "Moment",
+     "모멘트"
+    ],
+    [
+     "mal",
+     "mal",
+     "말"
+    ],
+    [
+     "Warum",
+     "warum",
+     "바룸"
+    ],
+    [
+     "freust",
+     "freuen",
+     "프로이엔"
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "es": "Warum freust du dich? Das Tor war gegen uns.",
+   "rd": "바룸 프로이스트 두 디히? 다스 토어 바어 게겐 운스.",
+   "ko": "넌 왜 좋아하는데? 그 골은 우리가 먹은 거야.",
+   "note": "",
+   "tags": [],
+   "emotion": "tsukkomi",
+   "lemmas": [
+    [
+     "Warum",
+     "warum",
+     "바룸"
+    ],
+    [
+     "freust",
+     "freuen",
+     "프로이엔"
+    ],
+    [
+     "Tor",
+     "Tor",
+     "토어"
+    ]
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "es": "Gegen uns? Ich bin doch für die Roten!",
+   "rd": "게겐 운스? 이히 빈 도흐 퓌어 디 로텐!",
+   "ko": "우리가 먹었다고? 나는 빨간 팀 응원하는데!",
+   "note": "Ich bin doch für die Roten = 나는 빨간 팀 편이야",
+   "tags": [],
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "doch",
+     "doch",
+     "도흐"
+    ],
+    [
+     "Roten",
+     "rot",
+     "로트"
+    ]
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "es": "Und ich für die Blauen, schon seit ich klein bin.",
+   "rd": "운트 이히 퓌어 디 블라우엔, 숀 자이트 이히 클라인 빈.",
+   "ko": "난 파란 팀이야, 어릴 때부터 쭉.",
+   "note": "",
+   "tags": [],
+   "emotion": "stiff",
+   "lemmas": [
+    [
+     "Blauen",
+     "blau",
+     "블라우"
+    ],
+    [
+     "schon",
+     "schon",
+     "숀"
+    ],
+    [
+     "klein",
+     "klein",
+     "클라인"
+    ]
+   ]
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "es": "Das hast du mir nie verraten! Ich finde das unglaublich.",
+   "rd": "다스 하스트 두 미어 니 페어라텐! 이히 핀데 다스 운글라우플리히.",
+   "ko": "그걸 나한테 한 번도 말 안 했잖아! 진짜 어이없다.",
+   "note": "Das hast du mir nie verraten! = 그걸 한 번도 말 안 했잖아!",
+   "tags": [],
+   "emotion": "tsukkomi",
+   "lemmas": [
+    [
+     "nie",
+     "nie",
+     "니"
+    ],
+    [
+     "verraten",
+     "verraten",
+     "페어라텐"
+    ],
+    [
+     "finde",
+     "finden",
+     "핀덴"
+    ],
+    [
+     "unglaublich",
+     "unglaublich",
+     "운글라우플리히"
+    ]
+   ]
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "es": "Entschuldige. Ich dachte, das ist bekannt.",
+   "rd": "엔치울디게. 이히 다흐테, 다스 이스트 베칸트.",
+   "ko": "미안. 다들 아는 줄 알았어.",
+   "note": "",
+   "tags": [],
+   "emotion": "shy",
+   "lemmas": [
+    [
+     "Entschuldige",
+     "Entschuldige",
+     "엔치울디게"
+    ],
+    [
+     "dachte",
+     "denken",
+     "뎅켄"
+    ],
+    [
+     "bekannt",
+     "bekannt",
+     "베칸트"
+    ]
+   ]
+  },
+  {
+   "num": 15,
+   "speaker": "A",
+   "es": "Okay, wie lösen wir das jetzt? Ich will nicht mit dir streiten.",
+   "rd": "오케이, 비 뢰젠 비어 다스 예츠트? 이히 빌 니히트 미트 디어 슈트라이텐.",
+   "ko": "좋아, 이제 이걸 어떻게 풀지? 너랑 싸우긴 싫어.",
+   "note": "",
+   "tags": [],
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "Okay",
+     "Okay",
+     "오케이"
+    ],
+    [
+     "lösen",
+     "lösen",
+     "뢰젠"
+    ],
+    [
+     "jetzt",
+     "jetzt",
+     "예츠트"
+    ],
+    [
+     "streiten",
+     "streiten",
+     "슈트라이텐"
+    ]
+   ]
+  },
+  {
+   "num": 16,
+   "speaker": "B",
+   "es": "Ganz einfach: Wer verliert, zahlt die Brezeln.",
+   "rd": "간츠 아인파흐: 베어 페어리어트, 찰트 디 브레첼른.",
+   "ko": "아주 간단해. 지는 쪽이 브레첼 사기.",
+   "note": "Ganz einfach = 아주 간단해",
+   "tags": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "Ganz",
+     "ganz",
+     "간츠"
+    ],
+    [
+     "einfach",
+     "einfach",
+     "아인파흐"
+    ],
+    [
+     "verliert",
+     "verlieren",
+     "페어리렌"
+    ],
+    [
+     "zahlt",
+     "zahlen",
+     "찰렌"
+    ],
+    [
+     "Brezeln",
+     "Brezel",
+     ""
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,475 @@
+{
+ "id": "tv_01",
+ "region": "R1",
+ "free": true,
+ "island": "friends",
+ "kind": "chat",
+ "title": "숫자 · 이십구가 아니라 구십이",
+ "emoji": "📱",
+ "scene": "빵집 앞에서 학습자가 Jonas 의 휴대폰 번호를 받아 적는다. Jonas 는 독일식으로 두 자리씩 부르고, 학습자는 들리는 차례대로 적는다. 학습자가 느리자 Jonas 가 휴대폰을 가져가 나머지 숫자는 앞자리를 보지도 않고 직접 눌러 준다. 독일어 92 는 zwei-und-neunzig, 2 를 먼저 말한다 (번호는 지어낸 가상 번호이고, 끝자리는 소리 내어 말하지 않는다)",
+ "speakers": {
+  "A": "{name}",
+  "B": "Jonas"
+ },
+ "genders": {
+  "B": "male"
+ },
+ "register": "casual",
+ "twist": 9,
+ "twist_type": "reveal",
+ "series": "토크버스 필수 회화",
+ "flags": [],
+ "purpose": [
+  "friends",
+  "chat"
+ ],
+ "domain": [
+  "friends"
+ ],
+ "expressions": [
+  "Fertig",
+  "falsche Nummer",
+  "Zeig mal",
+  "Ruf noch mal an"
+ ],
+ "expression_notes": [
+  {
+   "de": "Fertig",
+   "easy": "Ich bin fertig",
+   "ko": "다 됐어"
+  },
+  {
+   "de": "falsche Nummer",
+   "easy": "nicht die richtige Nummer",
+   "ko": "잘못 건 번호"
+  },
+  {
+   "de": "Zeig mal",
+   "easy": "Lass mich mal sehen",
+   "ko": "좀 보여 줘"
+  },
+  {
+   "de": "Ruf noch mal an",
+   "easy": "Telefonier noch einmal",
+   "ko": "다시 전화해 봐"
+  }
+ ],
+ "dictation": [
+  2,
+  13
+ ],
+ "level": "1 관사·격·활용 골격",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "es": "Jonas, wie ist deine Handynummer?",
+   "rd": "요나스, 비 이스트 다이네 헨디누머?",
+   "ko": "요나스, 휴대폰 번호가 뭐야?",
+   "note": "",
+   "tags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "wie",
+     "wie",
+     "비"
+    ],
+    [
+     "Handynummer",
+     "Handynummer",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "es": "Null, eins, vier, null.",
+   "rd": "눌, 아인스, 피어, 눌.",
+   "ko": "영, 일, 사, 영.",
+   "note": "",
+   "tags": [],
+   "emotion": "neutral",
+   "lemmas": []
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "es": "Null, eins, vier, null. Weiter!",
+   "rd": "눌, 아인스, 피어, 눌. 바이터!",
+   "ko": "영, 일, 사, 영. 계속!",
+   "note": "",
+   "tags": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "Weiter",
+     "weiter",
+     "바이터"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "es": "Zweiundneunzig, sechsunddreißig.",
+   "rd": "츠바이운트노인치히, 제히준드라이시히.",
+   "ko": "구십이, 삼십육.",
+   "note": "",
+   "tags": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "sechsunddreißig",
+     "sechsunddreißig",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "es": "Zwei … neun … sechs … drei. Okay!",
+   "rd": "츠바이 … 노인 … 젝스 … 드라이. 오케이!",
+   "ko": "이… 구… 육… 삼. 됐어!",
+   "note": "",
+   "tags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "Okay",
+     "Okay",
+     "오케이"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "es": "Zu langsam! Gib mal her. Den Rest tippe ich.",
+   "rd": "추 랑잠! 기프 말 헤어. 덴 레스트 티페 이히.",
+   "ko": "너무 느려! 이리 줘 봐. 나머지는 내가 누를게.",
+   "note": "",
+   "tags": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "langsam",
+     "langsam",
+     "랑잠"
+    ],
+    [
+     "Gib",
+     "gib",
+     "기프"
+    ],
+    [
+     "mal",
+     "mal",
+     "말"
+    ],
+    [
+     "her",
+     "her",
+     "헤어"
+    ],
+    [
+     "Rest",
+     "Rest",
+     "레스트"
+    ],
+    [
+     "tippe",
+     "tippen",
+     "티펜"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "es": "Danke! Fertig! Ich rufe dich an.",
+   "rd": "당케! 페어티히! 이히 루페 디히 안.",
+   "ko": "고마워! 다 됐어! 전화 걸어 볼게.",
+   "note": "Fertig = 다 됐어",
+   "tags": [],
+   "emotion": "excited",
+   "lemmas": [
+    [
+     "Danke",
+     "danke",
+     "당케"
+    ],
+    [
+     "Fertig",
+     "fertig",
+     "페어티히"
+    ],
+    [
+     "rufe",
+     "rufen",
+     "루펜"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "es": "Komisch. Mein Handy klingelt nicht.",
+   "rd": "코미슈. 마인 헨디 클링엘트 니히트.",
+   "ko": "이상하네. 내 휴대폰은 안 울리는데.",
+   "note": "",
+   "tags": [],
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "Komisch",
+     "komisch",
+     "코미슈"
+    ],
+    [
+     "Handy",
+     "Handy",
+     "헨디"
+    ],
+    [
+     "klingelt",
+     "klingeln",
+     "클링엘른"
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "es": "Hallo, Jonas? … Oh! Entschuldigung, falsche Nummer!",
+   "rd": "할로, 요나스? … 오! 엔트슐디궁, 팔셰 눔머!",
+   "ko": "여보세요, 요나스? …앗! 죄송합니다, 잘못 걸었어요!",
+   "note": "falsche Nummer = 잘못 건 번호",
+   "tags": [],
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "Entschuldigung",
+     "Entschuldigung",
+     "엔트슐디궁"
+    ],
+    [
+     "falsche",
+     "falsch",
+     "팔슈"
+    ],
+    [
+     "Nummer",
+     "Nummer",
+     "눔머"
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "es": "Zeig mal. Zwei, neun? Nein: neun, zwei!",
+   "rd": "차이히 말. 츠바이, 노인? 나인: 노인, 츠바이!",
+   "ko": "좀 보여 줘. 이, 구? 아니야, 구, 이야!",
+   "note": "Zeig mal = 좀 보여 줘",
+   "tags": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "Zeig",
+     "zeig",
+     "차이히"
+    ],
+    [
+     "mal",
+     "mal",
+     "말"
+    ]
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "es": "Aber du sagst doch: zwei und neunzig!",
+   "rd": "아버 두 자크스트 도흐: 츠바이 운트 노인치히!",
+   "ko": "그치만 네가 「이, 그리고 구십」이라고 했잖아!",
+   "note": "",
+   "tags": [],
+   "emotion": "annoyed",
+   "lemmas": [
+    [
+     "sagst",
+     "sagen",
+     "자겐"
+    ],
+    [
+     "doch",
+     "doch",
+     "도흐"
+    ]
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "es": "Ja. Auf Deutsch kommt die kleine Zahl zuerst.",
+   "rd": "야. 아우프 도이치 콤트 디 클라이네 찰 추에어스트.",
+   "ko": "응. 독일어에서는 작은 수가 먼저 와.",
+   "note": "",
+   "tags": [],
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "Deutsch",
+     "deutsch",
+     "도이치"
+    ],
+    [
+     "kommt",
+     "kommen",
+     "코멘"
+    ],
+    [
+     "kleine",
+     "klein",
+     "클라인"
+    ],
+    [
+     "Zahl",
+     "Zahl",
+     "찰"
+    ],
+    [
+     "zuerst",
+     "zuerst",
+     "추에어스트"
+    ]
+   ]
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "es": "Also neun, zwei, drei, sechs. Und der Rest stimmt?",
+   "rd": "알조 노인, 츠바이, 드라이, 젝스. 운트 데어 레스트 슈팀트?",
+   "ko": "그럼 구, 이, 삼, 육. 나머지는 맞는 거지?",
+   "note": "",
+   "tags": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "Also",
+     "also",
+     "알조"
+    ],
+    [
+     "Rest",
+     "Rest",
+     "레스트"
+    ],
+    [
+     "stimmt",
+     "stimmen",
+     "슈티멘"
+    ]
+   ]
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "es": "Richtig. Jetzt klingelt es.",
+   "rd": "리히티히. 예츠트 클링엘트 에스.",
+   "ko": "맞아. 이제 울린다.",
+   "note": "",
+   "tags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "Richtig",
+     "richtig",
+     "리히티히"
+    ],
+    [
+     "Jetzt",
+     "jetzt",
+     "예츠트"
+    ],
+    [
+     "klingelt",
+     "klingeln",
+     "클링엘른"
+    ]
+   ]
+  },
+  {
+   "num": 15,
+   "speaker": "A",
+   "es": "Die falsche Nummer war übrigens eine Bäckerei.",
+   "rd": "디 팔셰 눔머 바어 위브리겐스 아이네 베케라이.",
+   "ko": "참, 아까 잘못 건 번호는 빵집이었어.",
+   "note": "falsche Nummer = 잘못 건 번호",
+   "tags": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "falsche",
+     "falsch",
+     "팔슈"
+    ],
+    [
+     "Nummer",
+     "Nummer",
+     "눔머"
+    ],
+    [
+     "übrigens",
+     "übrigens",
+     "위브리겐스"
+    ],
+    [
+     "Bäckerei",
+     "Bäckerei",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 16,
+   "speaker": "B",
+   "es": "Nicht löschen! Ruf noch mal an. Zehn Brezeln, bitte.",
+   "rd": "니히트 뢰셴! 루프 노흐 말 안. 첸 브레첼른, 비테.",
+   "ko": "지우지 마! 다시 전화해 봐. 브레첼 열 개 부탁해.",
+   "note": "Ruf noch mal an = 다시 전화해 봐",
+   "tags": [],
+   "emotion": "excited",
+   "lemmas": [
+    [
+     "löschen",
+     "löschen",
+     "뢰셴"
+    ],
+    [
+     "Ruf",
+     "Ruf",
+     "루프"
+    ],
+    [
+     "noch",
+     "noch",
+     "노흐"
+    ],
+    [
+     "mal",
+     "mal",
+     "말"
+    ],
+    [
+     "Brezeln",
+     "Brezel",
+     ""
+    ]
+   ]
+  }
+ ]
+}

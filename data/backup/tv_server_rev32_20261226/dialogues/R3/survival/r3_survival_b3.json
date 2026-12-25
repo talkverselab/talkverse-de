@@ -1,0 +1,374 @@
+{
+ "id": "r3_survival_b3",
+ "region": "R3",
+ "free": true,
+ "island": "survival",
+ "kind": "long",
+ "title": "약국에서",
+ "emoji": "💊",
+ "scene": "약국. 목이 아픈 내가 증상을 설명하다 단어를 헷갈린다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Frau Lange"
+ },
+ "register": "polite",
+ "twist": 7,
+ "twist_type": "slip",
+ "flags": [],
+ "purpose": [
+  "survival"
+ ],
+ "domain": [
+  "survival"
+ ],
+ "expressions": [
+  "Guten Tag."
+ ],
+ "level": "3 그래머2",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "es": "Guten Tag, wie kann ich Ihnen helfen?",
+   "rd": "구텐 탁, 비 칸 이히 이넨 헬펜?",
+   "ko": "안녕하세요, 무엇을 도와드릴까요?",
+   "note": "약사가 Sie로 인사하며 도움 물음, Guten Tag 삽입",
+   "tags": [],
+   "emotion": "polite",
+   "lemmas": [
+    [
+     "Guten",
+     "gut",
+     "구트"
+    ],
+    [
+     "Tag",
+     "Tag",
+     "탁"
+    ],
+    [
+     "wie",
+     "wie",
+     "비"
+    ],
+    [
+     "helfen",
+     "helfen",
+     "헬펜"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "es": "Ich habe Halsschmerzen.",
+   "rd": "이히 하베 할스히메어첸.",
+   "ko": "목이 아파요.",
+   "note": "목이 아프다고 슬프게",
+   "tags": [],
+   "emotion": "sad",
+   "lemmas": [
+    [
+     "Halsschmerzen",
+     "Halsschmerz",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "es": "Seit wann haben Sie die Schmerzen?",
+   "rd": "자이트 반 하벤 지 디 슈메어첸?",
+   "ko": "언제부터 아프셨나요?",
+   "note": "언제부터인지 정중히 물음",
+   "tags": [],
+   "emotion": "polite",
+   "lemmas": [
+    [
+     "wann",
+     "wann",
+     "반"
+    ],
+    [
+     "haben",
+     "haben",
+     "하벤"
+    ],
+    [
+     "Schmerzen",
+     "Schmerz",
+     "슈메어츠"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "es": "Seit gestern.",
+   "rd": "자이트 게스턴.",
+   "ko": "어제부터요.",
+   "note": "어제부터라고 현재완료 느낌으로 슬프게",
+   "tags": [],
+   "emotion": "sad",
+   "lemmas": [
+    [
+     "gestern",
+     "gestern",
+     "게스턴"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "es": "Haben Sie auch Fieber?",
+   "rd": "하벤 지 아우흐 피버?",
+   "ko": "열도 있으신가요?",
+   "note": "열 있는지 물음",
+   "tags": [],
+   "emotion": "polite",
+   "lemmas": [
+    [
+     "auch",
+     "auch",
+     "아우흐"
+    ],
+    [
+     "Fieber",
+     "Fieber",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "es": "Nein, aber morgens war es etwas höher.",
+   "rd": "나인, 아버 모어겐스 바어 에스 에트바스 회어.",
+   "ko": "아니요, 그런데 아침에 조금 높았어요.",
+   "note": "열은 없고 아침에 조금 높았다고",
+   "tags": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "morgens",
+     "morgens",
+     "모어겐스"
+    ],
+    [
+     "etwas",
+     "etwas",
+     "에트바스"
+    ],
+    [
+     "höher",
+     "hoch",
+     "호흐"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "es": "Mein Bauch tut weh... nein, mein Hals.",
+   "rd": "마인 바우흐 투트 베... 나인, 마인 할스.",
+   "ko": "배가 아파요... 아니, 목이요.",
+   "note": "배와 목을 섞어 당황하며 말함",
+   "tags": [],
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "Bauch",
+     "Bauch",
+     "바우흐"
+    ],
+    [
+     "tut",
+     "tun",
+     "툰"
+    ],
+    [
+     "weh",
+     "weh",
+     "베"
+    ],
+    [
+     "Hals",
+     "Hals",
+     "할스"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "es": "Wie bitte? Bauch oder Hals?",
+   "rd": "비 비테? 바우흐 오더 할스?",
+   "ko": "네? 배요, 목이요?",
+   "note": "배인지 목인지 되물으며 Wie bitte? 삽입",
+   "tags": [],
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "Wie",
+     "wie",
+     "비"
+    ],
+    [
+     "bitte",
+     "bitte",
+     "비테"
+    ],
+    [
+     "Bauch",
+     "Bauch",
+     "바우흐"
+    ],
+    [
+     "Hals",
+     "Hals",
+     "할스"
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "es": "Der Hals, hier. Noch einmal, bitte: Halsschmerzen.",
+   "rd": "데어 할스, 히어. 노흐 아인말, 비테: 할스히메어첸.",
+   "ko": "목이요, 여기요. 다시 한 번: 목 아픔.",
+   "note": "목을 가리키며 고치고 Noch einmal, bitte 삽입",
+   "tags": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "Hals",
+     "Hals",
+     "할스"
+    ],
+    [
+     "hier",
+     "hier",
+     "히어"
+    ],
+    [
+     "Noch",
+     "noch",
+     "노흐"
+    ],
+    [
+     "einmal",
+     "einmal",
+     "아인말"
+    ],
+    [
+     "bitte",
+     "bitte",
+     "비테"
+    ],
+    [
+     "Halsschmerzen",
+     "Halsschmerz",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "es": "Nehmen Sie die Tablette zweimal am Tag und trinken Sie warmen Tee.",
+   "rd": "네멘 지 디 타블레테 츠바이말 암 탁 운트 트링켄 지 바어멘 테.",
+   "ko": "사탕형 약을 하루 두 번 드시고 따뜻한 차를 드세요.",
+   "note": "하루 두 번 약과 따뜻한 차 권함",
+   "tags": [],
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "Nehmen",
+     "nehmen",
+     "네멘"
+    ],
+    [
+     "Tablette",
+     "Tablette",
+     ""
+    ],
+    [
+     "zweimal",
+     "zweimal",
+     "츠바이말"
+    ],
+    [
+     "Tag",
+     "Tag",
+     "탁"
+    ],
+    [
+     "trinken",
+     "trinken",
+     "트링켄"
+    ],
+    [
+     "warmen",
+     "warm",
+     "바엄"
+    ],
+    [
+     "Tee",
+     "Tee",
+     "테"
+    ]
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "es": "Brauche ich ein Rezept?",
+   "rd": "브라우헤 이히 아인 레체프트?",
+   "ko": "처방전이 필요한가요?",
+   "note": "처방전 필요한지 정중히 물음",
+   "tags": [],
+   "emotion": "polite",
+   "lemmas": [
+    [
+     "Brauche",
+     "brauchen",
+     "브라우헨"
+    ],
+    [
+     "Rezept",
+     "Rezept",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "es": "Nein, das brauchen Sie nicht. Gute Besserung!",
+   "rd": "나인, 다스 브라우헨 지 니히트. 구테 베세룽!",
+   "ko": "아니요, 필요 없어요. 빨리 나으세요!",
+   "note": "필요 없다며 빨리 나으라고 다정히",
+   "tags": [],
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "brauchen",
+     "brauchen",
+     "브라우헨"
+    ],
+    [
+     "Gute",
+     "gut",
+     "구트"
+    ],
+    [
+     "Besserung",
+     "besser",
+     "베서"
+    ]
+   ]
+  }
+ ]
+}

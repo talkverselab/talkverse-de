@@ -73,8 +73,8 @@
    "lemmas": [
     [
      "macht",
-     "machen",
-     "마헨"
+     "aufmachen",
+     "아우프마헨"
     ],
     [
      "heute",
@@ -110,8 +110,8 @@
     ],
     [
      "haben",
-     "haben",
-     "하벤"
+     "zuhaben",
+     ""
     ]
    ]
   },
@@ -159,18 +159,13 @@
    "lemmas": [
     [
      "Weißt",
-     "weißen",
-     "바이센"
+     "wissen",
+     "비센"
     ],
     [
      "lass",
-     "lass",
-     "라스"
-    ],
-    [
-     "rein",
-     "rein",
-     "라인"
+     "reinlassen",
+     ""
     ]
    ]
   },
@@ -196,8 +191,8 @@
     ],
     [
      "freu",
-     "freu",
-     "프로이"
+     "freuen",
+     "프로이엔"
     ],
     [
      "Kind",
@@ -267,8 +262,8 @@
    "lemmas": [
     [
      "freu",
-     "freu",
-     "프로이"
+     "freuen",
+     "프로이엔"
     ],
     [
      "Besuch",
@@ -277,7 +272,7 @@
     ],
     [
      "Klopf",
-     "Klopfen",
+     "klopfen",
      "클로펜"
     ],
     [

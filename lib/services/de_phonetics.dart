@@ -152,7 +152,7 @@ const List<DeSoundUnit> kDeUnits = [
       ko: [_kE, _kI],
       note: '긴 e[eː]는 「에」보다 위(「이」 쪽), 짧은 e[ɛ]는 「에」보다 조금 아래. 끝 -e[ə]는 입안 한가운데.',
     ),
-    ex: [DeExample('gehen', '게엔', '가다'), DeExample('denn', '덴', '왜냐하면'), DeExample('danke', '당케', '고마워')],
+    ex: [DeExample('gehen', '게엔', '가다/(일이) 되다'), DeExample('denn', '덴', '왜냐하면/(물음 강조) 도대체'), DeExample('danke', '당케', '고마워')],
   ),
   DeSoundUnit(
     id: 'i', glyph: 'i', group: 'vowel', ko: '이', ipa: 'iː · ɪ', name: 'I', nameKo: '이', speakName: 'I',
@@ -230,7 +230,7 @@ const List<DeSoundUnit> kDeUnits = [
     korSim: 'ㅅ / ㅆ',
     korDiff: "한국어 'ㅅ'·'ㅆ' 사이의 날카로운 [s]. 모음 사이에서도 절대 울리지 않는다(s 와 달리 'ㅈ'가 되지 않음). 대문자가 거의 없어 단어 첫머리에는 나오지 않는다.",
     place: 'alveolar',
-    ex: [DeExample('groß', '그로스', '큰'), DeExample('heißen', '하이센', '~라고 불리다'), DeExample('Straße', '슈트라세', '거리')],
+    ex: [DeExample('groß', '그로스', '큰'), DeExample('heißen', '하이센', '~라고 불리다/뜻하다'), DeExample('Straße', '슈트라세', '거리')],
   ),
 
   // ───────── 이중모음 ─────────
@@ -325,7 +325,7 @@ const List<DeSoundUnit> kDeUnits = [
     korSim: 'ㄱ',
     korDiff: "목이 울리는 ㄱ(영어 g). 음절 끝에서는 [k] — Tag = '탁'. 끝 -ig 는 '이히'.",
     place: 'velar',
-    ex: [DeExample('gut', '구트', '좋은'), DeExample('gehen', '게엔', '가다'), DeExample('Geld', '겔트', '돈')],
+    ex: [DeExample('gut', '구트', '좋은'), DeExample('gehen', '게엔', '가다/(일이) 되다'), DeExample('Geld', '겔트', '돈')],
   ),
   DeSoundUnit(
     id: 'h', glyph: 'h', group: 'cons', ko: 'ㅎ', ipa: 'h', name: 'Ha', nameKo: '하', speakName: 'H',
@@ -341,7 +341,7 @@ const List<DeSoundUnit> kDeUnits = [
     korSim: "'야·예·유'의 첫소리",
     korDiff: "영어 j(ㅈ)가 아니다! 영어 yes 의 y. ja = '야', jetzt = '예츠트'.",
     place: 'palatal',
-    ex: [DeExample('ja', '야', '네'), DeExample('jetzt', '예츠트', '지금'), DeExample('jung', '융', '젊은')],
+    ex: [DeExample('ja', '야', '네/~잖아'), DeExample('jetzt', '예츠트', '지금'), DeExample('jung', '융', '젊은')],
   ),
   DeSoundUnit(
     id: 'k', glyph: 'k', group: 'cons', ko: 'ㅋ', ipa: 'k', name: 'Ka', nameKo: '카', speakName: 'K',
@@ -365,7 +365,7 @@ const List<DeSoundUnit> kDeUnits = [
     korSim: 'ㅁ',
     korDiff: "한국어 ㅁ과 같다.",
     place: 'bilabial',
-    ex: [DeExample('machen', '마헨', '하다/만들다'), DeExample('Mann', '만', '남자'), DeExample('Mutter', '무터', '어머니')],
+    ex: [DeExample('machen', '마헨', '하다/만들다'), DeExample('Mann', '만', '남자/(감탄) 아이고'), DeExample('Mutter', '무터', '어머니')],
   ),
   DeSoundUnit(
     id: 'n', glyph: 'n', group: 'cons', ko: 'ㄴ', ipa: 'n', name: 'En', nameKo: '엔', speakName: 'N',
@@ -397,7 +397,7 @@ const List<DeSoundUnit> kDeUnits = [
     korSim: "ㄹ 로 적지만 소리는 목 안쪽 'ㅎ'에 가깝다",
     korDiff: "한국어 ㄹ(혀끝 튕김)과 전혀 다르다. 가글하듯 목 안쪽에서, 'ㅎ'에 목소리를 실어 약하게 긁는 느낌. 음절 끝(der, mehr)에서는 '어' — 「음절 끝 규칙」 참고.",
     place: 'uvular',
-    ex: [DeExample('richtig', '리히티히', '옳은'), DeExample('rot', '로트', '빨간'), DeExample('Frau', '프라우', '여자')],
+    ex: [DeExample('richtig', '리히티히', '옳은/정말'), DeExample('rot', '로트', '빨간'), DeExample('Frau', '프라우', '여자')],
   ),
   DeSoundUnit(
     id: 's', glyph: 's', group: 'cons', ko: 'ㅈ · ㅅ', ipa: 'z · s', name: 'Es', nameKo: '에스', speakName: 'S',
@@ -471,7 +471,7 @@ const List<DeSoundUnit> kDeUnits = [
     korSim: '흐',
     korDiff: "한국어 'ㅎ'보다 훨씬 거칠게, 목 안쪽에서 '흐-' 긁는다. 'ㅋ'처럼 막지 않고 바람이 계속 나온다.",
     place: 'velar',
-    ex: [DeExample('noch', '노흐', '아직'), DeExample('machen', '마헨', '하다/만들다'), DeExample('auch', '아우흐', '~도')],
+    ex: [DeExample('noch', '노흐', '아직/더'), DeExample('machen', '마헨', '하다/만들다'), DeExample('auch', '아우흐', '~도')],
   ),
   DeSoundUnit(
     id: 'sch', glyph: 'sch', group: 'cluster', ko: '슈', ipa: 'ʃ',
@@ -495,7 +495,7 @@ const List<DeSoundUnit> kDeUnits = [
     korSim: '슈트',
     korDiff: "첫머리만 '슈트'. 끝의 -st(ist, bist)는 [st] '스트'.",
     place: 'postalveolar',
-    ex: [DeExample('Stadt', '슈타트', '도시'), DeExample('Stunde', '슈툰데', '시간'), DeExample('stehen', '슈테엔', '서다')],
+    ex: [DeExample('Stadt', '슈타트', '도시'), DeExample('Stunde', '슈툰데', '시간'), DeExample('stehen', '슈테엔', '서다/적혀 있다')],
   ),
   DeSoundUnit(
     id: 'pf', glyph: 'pf', group: 'cluster', ko: 'ㅍ', ipa: 'p͡f',
@@ -593,7 +593,7 @@ const List<DeSoundUnit> kDeUnits = [
     korSim: '이히',
     korDiff: "'이크'가 아니라 '이히'. richtig = '리히티히'. 남부·오스트리아에서는 [ɪk]도 쓴다.",
     place: 'palatal',
-    ex: [DeExample('richtig', '리히티히', '옳은'), DeExample('wichtig', '비히티히', '중요한'), DeExample('König', '쾨니히', '왕')],
+    ex: [DeExample('richtig', '리히티히', '옳은/정말'), DeExample('wichtig', '비히티히', '중요한'), DeExample('König', '쾨니히', '왕')],
   ),
   DeSoundUnit(
     id: 'fin_s', glyph: 's+모음', group: 'final', ko: 'ㅈ', ipa: 'z',

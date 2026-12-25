@@ -1,0 +1,457 @@
+{
+ "id": "l2_n05",
+ "region": "R2",
+ "island": "love",
+ "kind": "long",
+ "title": "똑같은 선물",
+ "emoji": "🎁",
+ "scene": "공원 벤치에서 Jonas 에게 선물을 건네려다 망설인다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Jonas"
+ },
+ "genders": {
+  "B": "male"
+ },
+ "register": "casual",
+ "twist": 8,
+ "twist_type": "reveal",
+ "flags": [
+  "romance"
+ ],
+ "purpose": [
+  "love"
+ ],
+ "domain": [
+  "love"
+ ],
+ "expressions": [
+  "Ist der Platz hier noch frei?",
+  "Für dich immer",
+  "ich hab was für dich",
+  "bringt mich um"
+ ],
+ "expression_notes": [
+  {
+   "de": "Ist der Platz hier noch frei?",
+   "easy": "Darf ich hier sitzen?",
+   "ko": "여기 자리 비었어?"
+  },
+  {
+   "de": "Für dich immer",
+   "easy": "Für dich habe ich immer Platz und Zeit",
+   "ko": "너한테는 언제나"
+  },
+  {
+   "de": "ich hab was für dich",
+   "easy": "ich möchte dir etwas schenken",
+   "ko": "너한테 줄 게 있어"
+  },
+  {
+   "de": "bringt mich um",
+   "easy": "ist dann sehr böse auf mich",
+   "ko": "날 가만 안 둘 거야"
+  }
+ ],
+ "dictation": [
+  1,
+  5
+ ],
+ "level": "2 챗 실전",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "es": "Ist der Platz hier noch frei?",
+   "rd": "이스트 데어 플라츠 히어 노흐 프라이?",
+   "ko": "여기 자리 비었어?",
+   "note": "Ist der Platz hier noch frei? = 여기 자리 비었어?",
+   "tags": [],
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "Platz",
+     "Platz",
+     "플라츠"
+    ],
+    [
+     "hier",
+     "hier",
+     "히어"
+    ],
+    [
+     "noch",
+     "noch",
+     "노흐"
+    ],
+    [
+     "frei",
+     "frei",
+     "프라이"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "es": "Für dich immer. Setz dich.",
+   "rd": "퓌어 디히 이머. 제츠 디히.",
+   "ko": "너한테는 언제나. 앉아.",
+   "note": "Für dich immer = 너한테는 언제나",
+   "tags": [],
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "immer",
+     "immer",
+     "이머"
+    ],
+    [
+     "Setz",
+     "Setz",
+     "제츠"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "es": "Danke. Wie war dein erster Tag im neuen Job?",
+   "rd": "당케. 비 바어 다인 에어스터 탁 임 노이엔 좁?",
+   "ko": "고마워. 새 직장 첫날 어땠어?",
+   "note": "",
+   "tags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "Danke",
+     "danke",
+     "당케"
+    ],
+    [
+     "Wie",
+     "wie",
+     "비"
+    ],
+    [
+     "erster",
+     "erste",
+     "에어스테"
+    ],
+    [
+     "Tag",
+     "Tag",
+     "탁"
+    ],
+    [
+     "neuen",
+     "neu",
+     "노이"
+    ],
+    [
+     "Job",
+     "Job",
+     "좁"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "es": "Gut. Ich musste erst mal atmen, bevor ich reingegangen bin.",
+   "rd": "구트. 이히 무스테 에어스트 말 아트멘, 베포어 이히 라인게강엔 빈.",
+   "ko": "좋았어. 들어가기 전에 일단 숨부터 골랐어.",
+   "note": "",
+   "tags": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "Gut",
+     "gut",
+     "구트"
+    ],
+    [
+     "musste",
+     "mussen",
+     "무센"
+    ],
+    [
+     "erst",
+     "erst",
+     "에어스트"
+    ],
+    [
+     "mal",
+     "mal",
+     "말"
+    ],
+    [
+     "atmen",
+     "atmen",
+     "아트멘"
+    ],
+    [
+     "reingegangen",
+     "reingegangen",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "es": "So fühl ich mich gerade auch. Ähm, ich hab was für dich.",
+   "rd": "조 퓔 이히 미히 게라데 아우흐. 엠, 이히 합 바스 퓌어 디히.",
+   "ko": "나도 지금 딱 그 기분이야. 저기, 너 주려고 가져온 게 있어.",
+   "note": "ich hab was für dich = 너한테 줄 게 있어",
+   "tags": [],
+   "emotion": "shy",
+   "lemmas": [
+    [
+     "So",
+     "so",
+     "조"
+    ],
+    [
+     "fühl",
+     "fühlen",
+     "퓔렌"
+    ],
+    [
+     "gerade",
+     "gerade",
+     "게라데"
+    ],
+    [
+     "auch",
+     "auch",
+     "아우흐"
+    ],
+    [
+     "Ähm",
+     "Ähm",
+     "엠"
+    ],
+    [
+     "hab",
+     "hab",
+     "합"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "es": "Komisch. Ich hab auch was dabei. Für dich.",
+   "rd": "코미슈. 이히 합 아우흐 바스 다바이. 퓌어 디히.",
+   "ko": "신기하네. 나도 가져온 게 있어. 너 주려고.",
+   "note": "",
+   "tags": [],
+   "emotion": "shy",
+   "lemmas": [
+    [
+     "Komisch",
+     "komisch",
+     "코미슈"
+    ],
+    [
+     "auch",
+     "auch",
+     "아우흐"
+    ],
+    [
+     "dabei",
+     "dabei",
+     "다바이"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "es": "Echt? Okay, wir machen beide gleichzeitig auf. Eins, zwei, drei!",
+   "rd": "에히트? 오케이, 비어 마헨 바이데 글라이히차이티히 아우프. 아인스, 츠바이, 드라이!",
+   "ko": "진짜? 좋아, 둘이 동시에 열자. 하나, 둘, 셋!",
+   "note": "",
+   "tags": [],
+   "emotion": "excited",
+   "lemmas": [
+    [
+     "Echt",
+     "echt",
+     "에히트"
+    ],
+    [
+     "machen",
+     "machen",
+     "마헨"
+    ],
+    [
+     "gleichzeitig",
+     "gleichzeitig",
+     "글라이히차이티히"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "es": "Ein Schlüsselanhänger mit Brezel. Den hab ich dir auch gekauft!",
+   "rd": "아인 슐뤼셀안헹어 미트 브레첼. 덴 합 이히 디어 아우흐 게카우프트!",
+   "ko": "브레첼 열쇠고리네. 나도 너한테 이거 샀는데!",
+   "note": "",
+   "tags": [],
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "Schlüsselanhänger",
+     "Schlüsselanhänger",
+     ""
+    ],
+    [
+     "auch",
+     "auch",
+     "아우흐"
+    ],
+    [
+     "gekauft",
+     "kaufen",
+     "카우펜"
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "es": "Nein! Den verkaufen sie doch nur am Stand die Straße runter!",
+   "rd": "나인! 덴 페어카우펜 지 도흐 누어 암 슈탄트 디 슈트라세 룬터!",
+   "ko": "말도 안 돼! 이거 저 아래 가판대에서만 파는 건데!",
+   "note": "",
+   "tags": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "verkaufen",
+     "verkaufen",
+     "페어카우펜"
+    ],
+    [
+     "doch",
+     "doch",
+     "도흐"
+    ],
+    [
+     "nur",
+     "nur",
+     "누어"
+    ],
+    [
+     "Stand",
+     "Stand",
+     "슈탄트"
+    ],
+    [
+     "Straße",
+     "Straße",
+     "슈트라세"
+    ],
+    [
+     "runter",
+     "runter",
+     "룬터"
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "es": "Da war ich heute Mittag. Wir haben uns knapp verpasst.",
+   "rd": "다 바어 이히 호이테 미탁. 비어 하벤 운스 크나프 페어파스트.",
+   "ko": "오늘 점심에 거기 갔었어. 아슬아슬하게 엇갈렸네.",
+   "note": "",
+   "tags": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "Da",
+     "da",
+     "다"
+    ],
+    [
+     "heute",
+     "heute",
+     "호이테"
+    ],
+    [
+     "Mittag",
+     "Mittag",
+     "미탁"
+    ],
+    [
+     "knapp",
+     "knapp",
+     "크나프"
+    ],
+    [
+     "verpasst",
+     "verpassen",
+     "페어파센"
+    ]
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "es": "Lena bringt mich um, wenn sie das hört. Sie hat ihn ausgesucht.",
+   "rd": "레나 브링트 미히 움, 벤 지 다스 회어트. 지 하트 인 아우스게주흐트.",
+   "ko": "레나가 들으면 날 가만 안 둘걸. 걔가 골라 준 거거든.",
+   "note": "bringt mich um = 날 가만 안 둘 거야",
+   "tags": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "bringt",
+     "bringen",
+     "브링엔"
+    ],
+    [
+     "hört",
+     "hören",
+     "회렌"
+    ],
+    [
+     "ausgesucht",
+     "aussuchen",
+     "아우스주헨"
+    ]
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "es": "Ich rede mit ihr. Mit einer Brezel hab ich vielleicht eine Chance.",
+   "rd": "이히 레데 미트 이어. 미트 아이너 브레첼 합 이히 필라이히트 아이네 샹세.",
+   "ko": "내가 얘기할게. 브레첼 하나 들고 가면 봐줄지도 몰라.",
+   "note": "",
+   "tags": [],
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "rede",
+     "reden",
+     "레덴"
+    ],
+    [
+     "vielleicht",
+     "vielleicht",
+     "필라이히트"
+    ],
+    [
+     "Chance",
+     "Chance",
+     "샹세"
+    ]
+   ]
+  }
+ ]
+}

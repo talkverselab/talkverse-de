@@ -1,0 +1,291 @@
+{
+ "id": "l1_n02",
+ "region": "R1",
+ "free": true,
+ "island": "love",
+ "kind": "chat",
+ "title": "쉬는 날의 카페",
+ "emoji": "☕",
+ "scene": "카페 여는 시간을 묻자 Mia 가 오늘은 쉬는 날이라면서도 문을 열어 주겠다고 한다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Mia"
+ },
+ "genders": {
+  "B": "female"
+ },
+ "register": "casual",
+ "twist": 4,
+ "twist_type": "emotion",
+ "flags": [
+  "romance"
+ ],
+ "purpose": [
+  "love",
+  "chat"
+ ],
+ "domain": [
+  "love"
+ ],
+ "expressions": [
+  "Weißt du was?",
+  "Echt jetzt?",
+  "Ich lass dich rein",
+  "Ich bin eh hier"
+ ],
+ "expression_notes": [
+  {
+   "de": "Weißt du was?",
+   "easy": "Ich habe eine Idee",
+   "ko": "있잖아"
+  },
+  {
+   "de": "Echt jetzt?",
+   "easy": "Ist das wirklich wahr?",
+   "ko": "진짜로?"
+  },
+  {
+   "de": "Ich lass dich rein",
+   "easy": "Ich mache dir die Tür auf",
+   "ko": "내가 들여보내 줄게"
+  },
+  {
+   "de": "Ich bin eh hier",
+   "easy": "Ich bin sowieso schon da",
+   "ko": "어차피 여기 있어"
+  }
+ ],
+ "dictation": [
+  4,
+  6
+ ],
+ "level": "1 관사·격·활용 골격",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "es": "Hey Mia, wann macht ihr heute auf?",
+   "rd": "헤이 미아, 반 마흐트 이어 호이테 아우프?",
+   "ko": "미아, 오늘 너희 몇 시에 열어?",
+   "note": "",
+   "tags": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "macht",
+     "machen",
+     "마헨"
+    ],
+    [
+     "heute",
+     "heute",
+     "호이테"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "es": "Heute gar nicht. Montags haben wir zu.",
+   "rd": "호이테 가어 니히트. 몬타크스 하벤 비어 추.",
+   "ko": "오늘은 안 열어. 월요일은 쉬어.",
+   "note": "",
+   "tags": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "Heute",
+     "heute",
+     "호이테"
+    ],
+    [
+     "gar",
+     "gar",
+     "가어"
+    ],
+    [
+     "Montags",
+     "Montag",
+     "몬탁"
+    ],
+    [
+     "haben",
+     "haben",
+     "하벤"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "es": "Schade. Ich muss etwas lernen und brauche Kaffee.",
+   "rd": "샤데. 이히 무스 에트바스 레어넨 운트 브라우헤 카페.",
+   "ko": "아쉽다. 공부할 게 있어서 커피가 필요한데.",
+   "note": "",
+   "tags": [],
+   "emotion": "sad",
+   "lemmas": [
+    [
+     "Schade",
+     "schade",
+     "샤데"
+    ],
+    [
+     "lernen",
+     "lernen",
+     "레어넨"
+    ],
+    [
+     "brauche",
+     "brauchen",
+     "브라우헨"
+    ],
+    [
+     "Kaffee",
+     "Kaffee",
+     "카페"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "es": "Weißt du was? Ich lass dich rein.",
+   "rd": "바이스트 두 바스? 이히 라스 디히 라인.",
+   "ko": "있잖아, 내가 들여보내 줄게.",
+   "note": "Weißt du was? = 있잖아 · Ich lass dich rein = 내가 들여보내 줄게",
+   "tags": [],
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "Weißt",
+     "weißen",
+     "바이센"
+    ],
+    [
+     "lass",
+     "lass",
+     "라스"
+    ],
+    [
+     "rein",
+     "rein",
+     "라인"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "es": "Echt jetzt? Ich freu mich wie ein Kind!",
+   "rd": "에히트 예츠트? 이히 프로이 미히 비 아인 킨트!",
+   "ko": "진짜로? 애처럼 신난다!",
+   "note": "Echt jetzt? = 진짜로?",
+   "tags": [],
+   "emotion": "excited",
+   "lemmas": [
+    [
+     "Echt",
+     "echt",
+     "에히트"
+    ],
+    [
+     "jetzt",
+     "jetzt",
+     "예츠트"
+    ],
+    [
+     "freu",
+     "freu",
+     "프로이"
+    ],
+    [
+     "Kind",
+     "Kind",
+     "킨트"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "es": "Ich bin eh hier und putze die Maschine.",
+   "rd": "이히 빈 에 히어 운트 푸체 디 마시네.",
+   "ko": "어차피 여기서 기계 닦고 있거든.",
+   "note": "Ich bin eh hier = 어차피 여기 있어",
+   "tags": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "eh",
+     "eh",
+     "에"
+    ],
+    [
+     "hier",
+     "hier",
+     "히어"
+    ],
+    [
+     "putze",
+     "putzen",
+     "푸첸"
+    ],
+    [
+     "Maschine",
+     "Maschine",
+     "마시네"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "es": "Super, ich bin in zehn Minuten bei euch.",
+   "rd": "주퍼, 이히 빈 인 첸 미누텐 바이 오이히.",
+   "ko": "좋아, 십 분 뒤에 너희 가게로 갈게.",
+   "note": "",
+   "tags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "Minuten",
+     "Minute",
+     "미누테"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "es": "Ich freu mich über Besuch. Klopf zweimal!",
+   "rd": "이히 프로이 미히 위버 베주흐. 클로프 츠바이말!",
+   "ko": "손님 오면 좋지. 두 번 두드려!",
+   "note": "",
+   "tags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "freu",
+     "freu",
+     "프로이"
+    ],
+    [
+     "Besuch",
+     "Besuch",
+     "베주흐"
+    ],
+    [
+     "Klopf",
+     "Klopfen",
+     "클로펜"
+    ],
+    [
+     "zweimal",
+     "zweimal",
+     "츠바이말"
+    ]
+   ]
+  }
+ ]
+}

@@ -70,23 +70,18 @@
    "lemmas": [
     [
      "Morgen",
-     "Morgen",
+     "morgen",
      "모어겐"
     ],
     [
      "fahre",
-     "fahren",
-     "파렌"
-    ],
-    [
-     "weg",
-     "weg",
-     "베크"
+     "wegfahren",
+     ""
     ],
     [
      "Kümmerst",
-     "kümmerst",
-     ""
+     "kümmern",
+     "큄먼"
     ],
     [
      "Pflanzen",
@@ -272,8 +267,8 @@
     ],
     [
      "sprich",
-     "sprich",
-     "슈프리히"
+     "sprechen",
+     "슈프레헨"
     ]
    ]
   },

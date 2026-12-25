@@ -1,0 +1,334 @@
+{
+ "id": "r2_life_c2",
+ "region": "R2",
+ "island": "life",
+ "kind": "chat",
+ "title": "장 볼 목록",
+ "emoji": "💬",
+ "scene": "Felix 가 장 보러 간 나에게 목록을 하나씩 늘려 보낸다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Felix"
+ },
+ "register": "chat",
+ "twist": 7,
+ "twist_type": "chaos",
+ "flags": [],
+ "purpose": [
+  "life"
+ ],
+ "domain": [
+  "life"
+ ],
+ "expressions": [
+  "Noch was?"
+ ],
+ "level": "2 챗 실전",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "es": "Hey, ich bin grad einkaufen. Brauchst du noch was?",
+   "rd": "헤이, 이히 빈 그라트 아인카우펜. 브라우흐스트 두 노흐 바스?",
+   "ko": "야, 나 지금 장 보고 있어. 더 필요한 거 있어?",
+   "note": "슈퍼 채팅 시작을 구어체 grad로 자연스럽게",
+   "tags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "grad",
+     "grad",
+     ""
+    ],
+    [
+     "einkaufen",
+     "einkaufen",
+     "아인카우펜"
+    ],
+    [
+     "Brauchst",
+     "brauchen",
+     "브라우헨"
+    ],
+    [
+     "noch",
+     "noch",
+     "노흐"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "es": "Nur Milch bitte.",
+   "rd": "누어 밀히 비테.",
+   "ko": "우유만 부탁.",
+   "note": "최소 요청을 짧게 직접적으로",
+   "tags": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "Nur",
+     "nur",
+     "누어"
+    ],
+    [
+     "Milch",
+     "Milch",
+     "밀히"
+    ],
+    [
+     "bitte",
+     "bitte",
+     "비테"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "es": "Ach, und Brot noch.",
+   "rd": "아흐, 운트 브로트 노흐.",
+   "ko": "아, 그리고 빵도.",
+   "note": "덧붙이는 말투로 자연 연결",
+   "tags": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "Brot",
+     "Brot",
+     "브로트"
+    ],
+    [
+     "noch",
+     "noch",
+     "노흐"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "es": "Milch und Brot, alles klar.",
+   "rd": "밀히 운트 브로트, 알레스 클라어.",
+   "ko": "우유랑 빵, 알겠어.",
+   "note": "확인하면서 Alles klar 그대로 삽입",
+   "tags": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "Milch",
+     "Milch",
+     "밀히"
+    ],
+    [
+     "Brot",
+     "Brot",
+     "브로트"
+    ],
+    [
+     "klar",
+     "klar",
+     "클라어"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "es": "Käse, Äpfel und Klopapier auch noch!",
+   "rd": "케제, 에펠 운트 클로파피어 아우흐 노흐!",
+   "ko": "치즈, 사과, 휴지까지!",
+   "note": "연달아 항목을 흥분해서 쏟아냄",
+   "tags": [],
+   "emotion": "excited",
+   "lemmas": [
+    [
+     "Käse",
+     "Käse",
+     ""
+    ],
+    [
+     "Äpfel",
+     "Äpfel",
+     ""
+    ],
+    [
+     "auch",
+     "auch",
+     "아우흐"
+    ],
+    [
+     "noch",
+     "noch",
+     "노흐"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "es": "Die Liste wird echt lang, ne?",
+   "rd": "디 리스테 비어트 에히트 랑, 네?",
+   "ko": "목록이 진짜 길어지네.",
+   "note": "투덜대며 길어짐을 지적",
+   "tags": [],
+   "emotion": "annoyed",
+   "lemmas": [
+    [
+     "Liste",
+     "Liste",
+     "리스테"
+    ],
+    [
+     "echt",
+     "echt",
+     "에히트"
+    ],
+    [
+     "lang",
+     "lang",
+     "랑"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "es": "Äh, heute kommen zehn Freunde zu Besuch...",
+   "rd": "에, 호이테 코멘 첸 프로인데 추 베주흐...",
+   "ko": "어, 오늘 친구 열 명이 놀러 온대...",
+   "note": "반전 고백을 당황한 채팅으로",
+   "tags": [],
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "heute",
+     "heute",
+     "호이테"
+    ],
+    [
+     "kommen",
+     "kommen",
+     "코멘"
+    ],
+    [
+     "Freunde",
+     "Freund",
+     "프로인트"
+    ],
+    [
+     "Besuch",
+     "Besuch",
+     "베주흐"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "es": "Ach komm, warum sagst du das jetzt erst?",
+   "rd": "아흐 콤, 바룸 자크스트 두 다스 예츠트 에어스트?",
+   "ko": "에이, 왜 이제야 말하는데?",
+   "note": "Ach komm 그대로 넣고 따짐",
+   "tags": [],
+   "emotion": "tsukkomi",
+   "lemmas": [
+    [
+     "komm",
+     "kommen",
+     "코멘"
+    ],
+    [
+     "sagst",
+     "sagen",
+     "자겐"
+    ],
+    [
+     "jetzt",
+     "jetzt",
+     "예츠트"
+    ],
+    [
+     "erst",
+     "erst",
+     "에어스트"
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "es": "Weil ich Angst hatte, dass du Nein sagst.",
+   "rd": "바일 이히 앙스트 하테, 다스 두 나인 자크스트.",
+   "ko": "네가 안 된다고 할까 봐 그랬어.",
+   "note": "weil·dass로 이유 설명하며 걱정",
+   "tags": [],
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "Angst",
+     "Angst",
+     "앙스트"
+    ],
+    [
+     "hatte",
+     "haben",
+     "하벤"
+    ],
+    [
+     "Nein",
+     "nein",
+     "나인"
+    ],
+    [
+     "sagst",
+     "sagen",
+     "자겐"
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "es": "Ok, dann hol ich noch nen Wagen. Geht klar!",
+   "rd": "오케이, 단 홀 이히 노흐 넨 바겐. 게트 클라어!",
+   "ko": "오케이, 그럼 카트 하나 더 가져올게. 할 수 있어!",
+   "note": "웃으며 대응하고 Geht klar 삽입",
+   "tags": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "dann",
+     "dann",
+     "단"
+    ],
+    [
+     "hol",
+     "holen",
+     "홀렌"
+    ],
+    [
+     "noch",
+     "noch",
+     "노흐"
+    ],
+    [
+     "Wagen",
+     "Wagen",
+     "바겐"
+    ],
+    [
+     "Geht",
+     "gehen",
+     "게엔"
+    ],
+    [
+     "klar",
+     "klar",
+     "클라어"
+    ]
+   ]
+  }
+ ]
+}

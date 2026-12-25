@@ -1,0 +1,368 @@
+{
+ "id": "l2_n06",
+ "region": "R2",
+ "island": "love",
+ "kind": "long",
+ "title": "네가 먼저 끊어",
+ "emoji": "📞",
+ "scene": "잠이 안 오는 늦은 밤, Mia 와 통화한다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Mia"
+ },
+ "genders": {
+  "B": "female"
+ },
+ "register": "casual",
+ "twist": 8,
+ "twist_type": "emotion",
+ "flags": [
+  "romance"
+ ],
+ "purpose": [
+  "love"
+ ],
+ "domain": [
+  "love"
+ ],
+ "expressions": [
+  "es hilft nicht",
+  "Mir fehlt irgendwas",
+  "Leg du auf",
+  "bleiben wir dran"
+ ],
+ "expression_notes": [
+  {
+   "de": "es hilft nicht",
+   "easy": "es macht die Sache nicht besser",
+   "ko": "소용없어"
+  },
+  {
+   "de": "Mir fehlt irgendwas",
+   "easy": "Ich habe das Gefühl, etwas ist nicht da",
+   "ko": "뭔가 허전해"
+  },
+  {
+   "de": "Leg du auf",
+   "easy": "Mach du das Gespräch zu Ende",
+   "ko": "네가 끊어"
+  },
+  {
+   "de": "bleiben wir dran",
+   "easy": "wir machen das Telefon nicht aus",
+   "ko": "끊지 말고 있자"
+  }
+ ],
+ "dictation": [
+  2,
+  7
+ ],
+ "level": "2 챗 실전",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "es": "Du bist ja noch wach. Kannst du auch nicht schlafen?",
+   "rd": "두 비스트 야 노흐 바흐. 칸스트 두 아우흐 니히트 슐라펜?",
+   "ko": "아직 안 자네. 너도 잠이 안 와?",
+   "note": "",
+   "tags": [],
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "ja",
+     "ja",
+     "야"
+    ],
+    [
+     "noch",
+     "noch",
+     "노흐"
+    ],
+    [
+     "wach",
+     "wach",
+     "바흐"
+    ],
+    [
+     "Kannst",
+     "kannst",
+     "칸스트"
+    ],
+    [
+     "auch",
+     "auch",
+     "아우흐"
+    ],
+    [
+     "schlafen",
+     "schlafen",
+     "슐라펜"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "es": "Nein. Ich hab versucht zu lesen, aber es hilft nicht.",
+   "rd": "나인. 이히 합 페어주흐트 추 레젠, 아버 에스 힐프트 니히트.",
+   "ko": "응. 책 읽어 보려고 했는데 소용없어.",
+   "note": "es hilft nicht = 소용없어",
+   "tags": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "versucht",
+     "versuchen",
+     "페어주헨"
+    ],
+    [
+     "lesen",
+     "lesen",
+     "레젠"
+    ],
+    [
+     "hilft",
+     "helfen",
+     "헬펜"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "es": "Mir fehlt irgendwas. Wahrscheinlich das Schlagzeug, heute war keine Probe.",
+   "rd": "미어 펠트 이어겐트바스. 바샤인리히 다스 슐라크초이크, 호이테 바어 카이네 프로베.",
+   "ko": "뭔가 허전해. 아마 드럼일 거야, 오늘 연습이 없었거든.",
+   "note": "Mir fehlt irgendwas = 뭔가 허전해",
+   "tags": [],
+   "emotion": "sad",
+   "lemmas": [
+    [
+     "fehlt",
+     "fehlen",
+     "페엘렌"
+    ],
+    [
+     "Wahrscheinlich",
+     "wahrscheinlich",
+     "바샤인리히"
+    ],
+    [
+     "Schlagzeug",
+     "Schlagzeug",
+     ""
+    ],
+    [
+     "heute",
+     "heute",
+     "호이테"
+    ],
+    [
+     "Probe",
+     "Probe",
+     "프로베"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "es": "Erzähl mir halt was. Deine Stimme macht mich müde.",
+   "rd": "에어첼 미어 할트 바스. 다이네 슈팀메 마흐트 미히 뮈데.",
+   "ko": "그냥 아무 얘기나 해 줘. 네 목소리 들으면 졸려.",
+   "note": "",
+   "tags": [],
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "halt",
+     "halt",
+     "할트"
+    ],
+    [
+     "Stimme",
+     "Stimme",
+     "슈팀메"
+    ],
+    [
+     "macht",
+     "machen",
+     "마헨"
+    ],
+    [
+     "müde",
+     "müde",
+     "뮈데"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "es": "Hey! Das ist kein Kompliment.",
+   "rd": "헤이! 다스 이스트 카인 콤플리멘트.",
+   "ko": "야! 그거 칭찬 아니거든.",
+   "note": "",
+   "tags": [],
+   "emotion": "tsukkomi",
+   "lemmas": [
+    [
+     "Hey",
+     "hey",
+     "헤이"
+    ],
+    [
+     "Kompliment",
+     "Kompliment",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "es": "Doch. Ich mag den Klang, wenn du langsam redest.",
+   "rd": "도흐. 이히 마크 덴 클랑, 벤 두 랑잠 레데스트.",
+   "ko": "칭찬 맞아. 네가 천천히 말할 때 그 소리가 좋아.",
+   "note": "",
+   "tags": [],
+   "emotion": "shy",
+   "lemmas": [
+    [
+     "Klang",
+     "Klang",
+     "클랑"
+    ],
+    [
+     "langsam",
+     "langsam",
+     "랑잠"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "es": "Okay. Jetzt bin ich ganz wach. Leg du auf, es ist spät.",
+   "rd": "오케이. 예츠트 빈 이히 간츠 바흐. 레크 두 아우프, 에스 이스트 슈페트.",
+   "ko": "알았어. 이제 잠이 다 깼네. 네가 끊어, 늦었어.",
+   "note": "Leg du auf = 네가 끊어",
+   "tags": [],
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "Okay",
+     "Okay",
+     "오케이"
+    ],
+    [
+     "Jetzt",
+     "jetzt",
+     "예츠트"
+    ],
+    [
+     "ganz",
+     "ganz",
+     "간츠"
+    ],
+    [
+     "wach",
+     "wach",
+     "바흐"
+    ],
+    [
+     "spät",
+     "spät",
+     "슈페트"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "es": "Nein, leg du auf. Ich kann das nicht.",
+   "rd": "나인, 레크 두 아우프. 이히 칸 다스 니히트.",
+   "ko": "아니, 네가 끊어. 난 못 하겠어.",
+   "note": "Leg du auf = 네가 끊어",
+   "tags": [],
+   "emotion": "shy",
+   "lemmas": [
+    [
+     "leg",
+     "leg",
+     "레크"
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "es": "Ich auch nicht. Dann bleiben wir dran, bis einer schläft. Versprochen?",
+   "rd": "이히 아우흐 니히트. 단 블라이벤 비어 드란, 비스 아이너 슐레프트. 페어스프로헨?",
+   "ko": "나도 못 해. 그럼 한 명이 잠들 때까지 끊지 말자. 약속?",
+   "note": "bleiben wir dran = 끊지 말고 있자",
+   "tags": [],
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "auch",
+     "auch",
+     "아우흐"
+    ],
+    [
+     "Dann",
+     "dann",
+     "단"
+    ],
+    [
+     "bleiben",
+     "bleiben",
+     "블라이벤"
+    ],
+    [
+     "dran",
+     "dran",
+     "드란"
+    ],
+    [
+     "schläft",
+     "Schläft",
+     ""
+    ],
+    [
+     "Versprochen",
+     "versprochen",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "es": "Versprochen. Aber wenn ich schnarche, sagst du es keinem.",
+   "rd": "페어스프로헨. 아버 벤 이히 슈나어헤, 자크스트 두 에스 카이넴.",
+   "ko": "약속. 근데 내가 코 골면 아무한테도 말하지 마.",
+   "note": "",
+   "tags": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "Versprochen",
+     "versprochen",
+     ""
+    ],
+    [
+     "schnarche",
+     "schnarchen",
+     "슈나어헨"
+    ],
+    [
+     "sagst",
+     "sagen",
+     "자겐"
+    ]
+   ]
+  }
+ ]
+}

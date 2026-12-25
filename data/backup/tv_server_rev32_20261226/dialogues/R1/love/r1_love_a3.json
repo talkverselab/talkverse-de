@@ -1,0 +1,192 @@
+{
+ "id": "r1_love_a3",
+ "region": "R1",
+ "free": true,
+ "island": "love",
+ "kind": "short",
+ "title": "드럼 스틱",
+ "emoji": "🎁",
+ "scene": "공연 뒤 Mia 가 나에게 작은 선물을 준다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Mia"
+ },
+ "register": "casual",
+ "twist": 6,
+ "twist_type": "emotion",
+ "flags": [
+  "romance"
+ ],
+ "purpose": [
+  "love"
+ ],
+ "domain": [
+  "love"
+ ],
+ "expressions": [
+  "Süß!"
+ ],
+ "level": "1 관사·격·활용 골격",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "es": "Für dich.",
+   "rd": "퓌어 디히.",
+   "ko": "너 주려고.",
+   "note": "너 주려고 가져왔다며 뭔가를 내밈",
+   "tags": [],
+   "emotion": "shy",
+   "lemmas": []
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "es": "Wirklich? Süß!",
+   "rd": "비어클리히? 쥐스!",
+   "ko": "진짜? 귀여워!",
+   "note": "선물이냐고 묻기",
+   "tags": [],
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "Wirklich",
+     "wirklich",
+     "비어클리히"
+    ],
+    [
+     "Süß",
+     "süß",
+     "쥐스"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "es": "Ein Stick.",
+   "rd": "아인 슈티크.",
+   "ko": "스틱 하나.",
+   "note": "드럼 스틱 하나라고",
+   "tags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "Stick",
+     "Stick",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "es": "Ich habe kein Schlagzeug!",
+   "rd": "이히 하베 카인 슐라크초이크!",
+   "ko": "나 드럼 없어!",
+   "note": "나는 드럼이 없는데, 하고 웃음",
+   "tags": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "habe",
+     "haben",
+     "하벤"
+    ],
+    [
+     "Schlagzeug",
+     "Schlagzeug",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "es": "Ich habe einen.",
+   "rd": "이히 하베 아이넨.",
+   "ko": "나는 하나 있어.",
+   "note": "하나는 자기가 갖고 있다고",
+   "tags": [],
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "habe",
+     "haben",
+     "하벤"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "es": "Einer für dich. Einer für mich. Komm wieder.",
+   "rd": "아이너 퓌어 디히. 아이너 퓌어 미히. 콤 비더.",
+   "ko": "하나는 네 거. 하나는 내 거. 또 와.",
+   "note": "하나는 네 거 하나는 내 거 — 다음 공연에도 오라는 뜻",
+   "tags": [],
+   "emotion": "shy",
+   "lemmas": [
+    [
+     "Komm",
+     "kommen",
+     "코멘"
+    ],
+    [
+     "wieder",
+     "wieder",
+     "비더"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "es": "Ich behalte ihn. Immer.",
+   "rd": "이히 베할테 인. 이머.",
+   "ko": "꼭 가지고 다닐게.",
+   "note": "그럼 꼭 가지고 다니겠다고",
+   "tags": [],
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "behalte",
+     "behalten",
+     "베할텐"
+    ],
+    [
+     "Immer",
+     "immer",
+     "이머"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "es": "Nicht verlieren! Schlaf gut.",
+   "rd": "니히트 페어리렌! 슐라프 구트.",
+   "ko": "잃어버리면 안 돼! 잘 자.",
+   "note": "잃어버리면 안 된다고 다짐받음",
+   "tags": [],
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "verlieren",
+     "verlieren",
+     "페어리렌"
+    ],
+    [
+     "Schlaf",
+     "schlafen",
+     "슐라펜"
+    ],
+    [
+     "gut",
+     "gut",
+     "구트"
+    ]
+   ]
+  }
+ ]
+}

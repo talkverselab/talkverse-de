@@ -1,0 +1,468 @@
+{
+ "id": "l2_n16",
+ "region": "R2",
+ "island": "love",
+ "kind": "chat",
+ "title": "들켜 버린 질투",
+ "emoji": "☕",
+ "scene": "카페에서 질투한 것을 Mia 에게 들킨 뒤의 채팅",
+ "speakers": {
+  "A": "{name}",
+  "B": "Mia"
+ },
+ "genders": {
+  "B": "female"
+ },
+ "register": "casual",
+ "twist": 7,
+ "twist_type": "slip",
+ "flags": [
+  "romance"
+ ],
+ "purpose": [
+  "love",
+  "chat"
+ ],
+ "domain": [
+  "love"
+ ],
+ "expressions": [
+  "darum geht es",
+  "wie Luft",
+  "Vielleicht ein bisschen",
+  "Ich finde es süß"
+ ],
+ "expression_notes": [
+  {
+   "de": "darum geht es",
+   "easy": "das ist also das Thema",
+   "ko": "그 얘기구나"
+  },
+  {
+   "de": "wie Luft",
+   "easy": "so, als ob ich gar nicht da bin",
+   "ko": "없는 사람 취급, 투명 인간"
+  },
+  {
+   "de": "Vielleicht ein bisschen",
+   "easy": "Es kann sein, aber nur wenig",
+   "ko": "조금은 그럴지도"
+  },
+  {
+   "de": "Ich finde es süß",
+   "easy": "Das gefällt mir, es ist lieb",
+   "ko": "귀엽다고 생각해"
+  }
+ ],
+ "dictation": [
+  6,
+  10
+ ],
+ "level": "2 챗 실전",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "es": "Warum hast du vorhin im Café so böse geguckt?",
+   "rd": "바룸 하스트 두 포어힌 임 카페 조 뵈제 게구크트?",
+   "ko": "아까 카페에서 왜 그렇게 무섭게 쳐다봤어?",
+   "note": "",
+   "tags": [],
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "Warum",
+     "warum",
+     "바룸"
+    ],
+    [
+     "vorhin",
+     "vorhin",
+     "포어힌"
+    ],
+    [
+     "Café",
+     "Café",
+     ""
+    ],
+    [
+     "so",
+     "so",
+     "조"
+    ],
+    [
+     "böse",
+     "böse",
+     "뵈제"
+    ],
+    [
+     "geguckt",
+     "gegucken",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "es": "Ich? Böse? Ich hab nur aus dem Fenster geschaut.",
+   "rd": "이히? 뵈제? 이히 합 누어 아우스 뎀 펜스터 게샤우트.",
+   "ko": "내가? 무섭게? 난 그냥 창밖 본 건데.",
+   "note": "",
+   "tags": [],
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "Böse",
+     "böse",
+     "뵈제"
+    ],
+    [
+     "nur",
+     "nur",
+     "누어"
+    ],
+    [
+     "Fenster",
+     "Fenster",
+     "펜스터"
+    ],
+    [
+     "geschaut",
+     "schauen",
+     "샤우엔"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "es": "Zehn Minuten lang? Genau in meine Richtung?",
+   "rd": "첸 미누텐 랑? 게나우 인 마이네 리히퉁?",
+   "ko": "십 분 동안? 딱 내 쪽으로?",
+   "note": "",
+   "tags": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "Minuten",
+     "Minute",
+     "미누테"
+    ],
+    [
+     "lang",
+     "lang",
+     "랑"
+    ],
+    [
+     "Genau",
+     "genau",
+     "게나우"
+    ],
+    [
+     "Richtung",
+     "Richtung",
+     "리히퉁"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "es": "Okay. Mit wem hast du da so lange geredet?",
+   "rd": "오케이. 미트 벰 하스트 두 다 조 랑에 게레데트?",
+   "ko": "알았어. 그때 누구랑 그렇게 오래 얘기했어?",
+   "note": "",
+   "tags": [],
+   "emotion": "stiff",
+   "lemmas": [
+    [
+     "Okay",
+     "Okay",
+     "오케이"
+    ],
+    [
+     "da",
+     "da",
+     "다"
+    ],
+    [
+     "so",
+     "so",
+     "조"
+    ],
+    [
+     "lange",
+     "lange",
+     "랑에"
+    ],
+    [
+     "geredet",
+     "reden",
+     "레덴"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "es": "Ach so, darum geht es! Wen meinst du, den Großen?",
+   "rd": "아흐 조, 다룸 게트 에스! 벤 마인스트 두, 덴 그로센?",
+   "ko": "아, 그 얘기구나! 누구, 그 키 큰 사람?",
+   "note": "darum geht es = 그 얘기구나",
+   "tags": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "so",
+     "so",
+     "조"
+    ],
+    [
+     "darum",
+     "darum",
+     "다룸"
+    ],
+    [
+     "geht",
+     "gehen",
+     "게엔"
+    ],
+    [
+     "meinst",
+     "meinst",
+     "마인스트"
+    ],
+    [
+     "Großen",
+     "groß",
+     "그로스"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "es": "Ja. Ihr habt so viel gelacht. Ich war für dich wie Luft.",
+   "rd": "야. 이어 하프트 조 필 게라흐트. 이히 바어 퓌어 디히 비 루프트.",
+   "ko": "응. 둘이 엄청 웃더라. 난 너한테 투명 인간이었어.",
+   "note": "wie Luft = 없는 사람 취급, 투명 인간",
+   "tags": [],
+   "emotion": "sad",
+   "lemmas": [
+    [
+     "so",
+     "so",
+     "조"
+    ],
+    [
+     "viel",
+     "viel",
+     "필"
+    ],
+    [
+     "gelacht",
+     "lachen",
+     "라헨"
+    ],
+    [
+     "Luft",
+     "Luft",
+     "루프트"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "es": "Das ist mein Cousin! Und er hat nur nach dir gefragt.",
+   "rd": "다스 이스트 마인 쿠쟁! 운트 에어 하트 누어 나흐 디어 게프라크트.",
+   "ko": "걔 내 사촌이야! 그리고 네 얘기만 물어봤어.",
+   "note": "",
+   "tags": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "Cousin",
+     "Cousin",
+     ""
+    ],
+    [
+     "nur",
+     "nur",
+     "누어"
+    ],
+    [
+     "gefragt",
+     "fragen",
+     "프라겐"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "es": "Dein Cousin? Alter, warum sagst du das nicht vorher?",
+   "rd": "다인 쿠쟁? 알터, 바룸 자크스트 두 다스 니히트 포어헤어?",
+   "ko": "사촌? 와, 그걸 왜 미리 말 안 해?",
+   "note": "",
+   "tags": [],
+   "emotion": "tsukkomi",
+   "lemmas": [
+    [
+     "Cousin",
+     "Cousin",
+     ""
+    ],
+    [
+     "Alter",
+     "Alter",
+     "알터"
+    ],
+    [
+     "sagst",
+     "sagen",
+     "자겐"
+    ],
+    [
+     "vorher",
+     "vorher",
+     "포어헤어"
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "es": "Ich hab nicht erwartet, dass du so eifersüchtig bist.",
+   "rd": "이히 합 니히트 에어바어테트, 다스 두 조 아이퍼쥐히티히 비스트.",
+   "ko": "네가 이렇게 질투할 줄은 몰랐지.",
+   "note": "",
+   "tags": [],
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "erwartet",
+     "erwarten",
+     "에어바어텐"
+    ],
+    [
+     "so",
+     "so",
+     "조"
+    ],
+    [
+     "eifersüchtig",
+     "eifersüchtig",
+     "아이퍼쥐히티히"
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "es": "Bin ich gar nicht. Na ja. Vielleicht ein bisschen.",
+   "rd": "빈 이히 가어 니히트. 나 야. 필라이히트 아인 비스헨.",
+   "ko": "질투 아니거든. 뭐. 조금은 했을지도.",
+   "note": "Vielleicht ein bisschen = 조금은 그럴지도",
+   "tags": [],
+   "emotion": "shy",
+   "lemmas": [
+    [
+     "gar",
+     "gar",
+     "가어"
+    ],
+    [
+     "ja",
+     "ja",
+     "야"
+    ],
+    [
+     "Vielleicht",
+     "vielleicht",
+     "필라이히트"
+    ],
+    [
+     "bisschen",
+     "bisschen",
+     "비스헨"
+    ]
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "es": "Ich finde es süß. Ich muss gerade so lachen!",
+   "rd": "이히 핀데 에스 쥐스. 이히 무스 게라데 조 라헨!",
+   "ko": "귀여워. 나 지금 웃겨 죽겠어!",
+   "note": "Ich finde es süß = 귀엽다고 생각해",
+   "tags": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "finde",
+     "finden",
+     "핀덴"
+    ],
+    [
+     "süß",
+     "süß",
+     "쥐스"
+    ],
+    [
+     "gerade",
+     "gerade",
+     "게라데"
+    ],
+    [
+     "so",
+     "so",
+     "조"
+    ],
+    [
+     "lachen",
+     "lachen",
+     "라헨"
+    ]
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "es": "Ich auch. Sagt man das auf Deutsch so: Ich war ein Idiot?",
+   "rd": "이히 아우흐. 자크트 만 다스 아우프 도이치 조: 이히 바어 아인 이디오트?",
+   "ko": "나도. 독일어로 이렇게 말해? 나 바보였어?",
+   "note": "",
+   "tags": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "auch",
+     "auch",
+     "아우흐"
+    ],
+    [
+     "Sagt",
+     "sagen",
+     "자겐"
+    ],
+    [
+     "Deutsch",
+     "deutsch",
+     "도이치"
+    ],
+    [
+     "so",
+     "so",
+     "조"
+    ],
+    [
+     "Idiot",
+     "Idiot",
+     "이디오트"
+    ]
+   ]
+  }
+ ]
+}

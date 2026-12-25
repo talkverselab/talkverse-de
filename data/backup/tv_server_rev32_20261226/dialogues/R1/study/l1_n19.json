@@ -1,0 +1,334 @@
+{
+ "id": "l1_n19",
+ "region": "R1",
+ "island": "study",
+ "kind": "chat",
+ "title": "레나도 틀려",
+ "emoji": "🗣️",
+ "scene": "언어교류 앱에서 발음이 안 되는 낱말을 Lena 에게 털어놓자, Lena 도 못 하는 낱말이 있다고 한다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Lena"
+ },
+ "genders": {
+  "B": "female"
+ },
+ "register": "casual",
+ "twist": 6,
+ "twist_type": "reveal",
+ "flags": [],
+ "purpose": [
+  "study",
+  "chat"
+ ],
+ "domain": [
+  "study"
+ ],
+ "expressions": [
+  "Ist er auch nicht von hier?",
+  "Keine Sorge",
+  "jedes Mal",
+  "gar nicht so schlecht",
+  "Du auch nicht?"
+ ],
+ "expression_notes": [
+  {
+   "de": "Ist er auch nicht von hier?",
+   "easy": "Kommt er auch aus einem anderen Land?",
+   "ko": "그 사람도 여기 사람이 아니야?"
+  },
+  {
+   "de": "Keine Sorge",
+   "easy": "Das ist kein Grund für Angst",
+   "ko": "걱정 마"
+  },
+  {
+   "de": "jedes Mal",
+   "easy": "immer, wenn es passiert",
+   "ko": "매번"
+  },
+  {
+   "de": "gar nicht so schlecht",
+   "easy": "eigentlich ziemlich gut",
+   "ko": "그렇게 나쁘지 않은"
+  },
+  {
+   "de": "Du auch nicht?",
+   "easy": "Bei dir geht es auch nicht?",
+   "ko": "너도 못 해?"
+  }
+ ],
+ "dictation": [
+  2,
+  5
+ ],
+ "level": "1 관사·격·활용 골격",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "es": "Lena, ich kriege das Wort Eichhörnchen einfach nicht hin.",
+   "rd": "레나, 이히 크리게 다스 보어트 아이히회언헨 아인파흐 니히트 힌.",
+   "ko": "레나, 다람쥐라는 낱말이 도저히 안 돼.",
+   "note": "",
+   "tags": [],
+   "emotion": "annoyed",
+   "lemmas": [
+    [
+     "kriege",
+     "kriegen",
+     "크리겐"
+    ],
+    [
+     "Wort",
+     "Wort",
+     "보어트"
+    ],
+    [
+     "Eichhörnchen",
+     "Eichhörnchen",
+     ""
+    ],
+    [
+     "einfach",
+     "einfach",
+     "아인파흐"
+    ],
+    [
+     "hin",
+     "hin",
+     "힌"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "es": "Keine Sorge. Mein Kollege sagt es auch immer falsch.",
+   "rd": "카이네 조어게. 마인 콜레게 자크트 에스 아우흐 이머 팔슈.",
+   "ko": "걱정 마. 내 동료도 늘 틀리게 말해.",
+   "note": "Keine Sorge = 걱정 마",
+   "tags": [],
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "Sorge",
+     "Sorge",
+     "조어게"
+    ],
+    [
+     "Kollege",
+     "Kollege",
+     "콜레게"
+    ],
+    [
+     "sagt",
+     "sagen",
+     "자겐"
+    ],
+    [
+     "auch",
+     "auch",
+     "아우흐"
+    ],
+    [
+     "immer",
+     "immer",
+     "이머"
+    ],
+    [
+     "falsch",
+     "falsch",
+     "팔슈"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "es": "Echt? Ist er auch nicht von hier?",
+   "rd": "에히트? 이스트 에어 아우흐 니히트 폰 히어?",
+   "ko": "진짜? 그 사람도 여기 사람이 아니야?",
+   "note": "Ist er auch nicht von hier? = 그 사람도 여기 사람이 아니야?",
+   "tags": [],
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "Echt",
+     "echt",
+     "에히트"
+    ],
+    [
+     "auch",
+     "auch",
+     "아우흐"
+    ],
+    [
+     "hier",
+     "hier",
+     "히어"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "es": "Doch. Und seine Tochter lacht jedes Mal.",
+   "rd": "도흐. 운트 자이네 토흐터 라흐트 예데스 말.",
+   "ko": "여기 사람이야. 그 집 딸이 매번 웃어.",
+   "note": "jedes Mal = 매번",
+   "tags": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "Tochter",
+     "Tochter",
+     "토흐터"
+    ],
+    [
+     "lacht",
+     "lachen",
+     "라헨"
+    ],
+    [
+     "Mal",
+     "mal",
+     "말"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "es": "Dann bin ich ja gar nicht so schlecht.",
+   "rd": "단 빈 이히 야 가어 니히트 조 슐레히트.",
+   "ko": "그럼 나 그렇게 못하는 건 아니네.",
+   "note": "gar nicht so schlecht = 그렇게 나쁘지 않은",
+   "tags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "Dann",
+     "dann",
+     "단"
+    ],
+    [
+     "ja",
+     "ja",
+     "야"
+    ],
+    [
+     "gar",
+     "gar",
+     "가어"
+    ],
+    [
+     "so",
+     "so",
+     "조"
+    ],
+    [
+     "schlecht",
+     "schlecht",
+     "슐레히트"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "es": "Ehrlich? Ich kann Streichholzschächtelchen selbst nicht sagen.",
+   "rd": "에얼리히? 이히 칸 슈트라이히홀츠셰히텔헨 젤프스트 니히트 자겐.",
+   "ko": "솔직히? 나도 작은 성냥갑이라는 말은 못 해.",
+   "note": "",
+   "tags": [],
+   "emotion": "shy",
+   "lemmas": [
+    [
+     "Ehrlich",
+     "ehrlich",
+     "에얼리히"
+    ],
+    [
+     "Streichholzschächtelchen",
+     "Streichholzschächtelche",
+     ""
+    ],
+    [
+     "selbst",
+     "selbst",
+     "젤프스트"
+    ],
+    [
+     "sagen",
+     "sagen",
+     "자겐"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "es": "Du auch nicht? Dann spielen wir heute Zungenbrecher!",
+   "rd": "두 아우흐 니히트? 단 슈필렌 비어 호이테 충엔브레허!",
+   "ko": "너도 못 해? 그럼 오늘 발음 놀이 하자!",
+   "note": "Du auch nicht? = 너도 못 해?",
+   "tags": [],
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "auch",
+     "auch",
+     "아우흐"
+    ],
+    [
+     "Dann",
+     "dann",
+     "단"
+    ],
+    [
+     "spielen",
+     "spielen",
+     "슈필렌"
+    ],
+    [
+     "heute",
+     "heute",
+     "호이테"
+    ],
+    [
+     "Zungenbrecher",
+     "Zungenbrecher",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "es": "Gut. Um acht Uhr, per Sprachnachricht!",
+   "rd": "구트. 움 아흐트 우어, 페어 슈프라흐나흐리히트!",
+   "ko": "좋아. 여덟 시에, 음성 메시지로!",
+   "note": "",
+   "tags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "Gut",
+     "gut",
+     "구트"
+    ],
+    [
+     "Uhr",
+     "Uhr",
+     "우어"
+    ],
+    [
+     "Sprachnachricht",
+     "Sprachnachricht",
+     ""
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,314 @@
+{
+ "id": "l1_n09",
+ "region": "R1",
+ "island": "culture",
+ "kind": "chat",
+ "title": "맨 앞자리",
+ "emoji": "🥁",
+ "scene": "Mia 가 오늘 밤 밴드 공연에 오라고 하는데, 사람이 많다던 공연장에 이미 자리가 맡아져 있다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Mia"
+ },
+ "genders": {
+  "B": "female"
+ },
+ "register": "casual",
+ "twist": 7,
+ "twist_type": "reveal",
+ "flags": [],
+ "purpose": [
+  "culture",
+  "chat"
+ ],
+ "domain": [
+  "culture"
+ ],
+ "expressions": [
+  "Kommst du?",
+  "Eigentlich muss ich lernen",
+  "Oh Gott",
+  "Wer denn?",
+  "ich freu mich riesig"
+ ],
+ "expression_notes": [
+  {
+   "de": "Kommst du?",
+   "easy": "Bist du auch dabei?",
+   "ko": "올 거지?"
+  },
+  {
+   "de": "Eigentlich muss ich lernen",
+   "easy": "Mein Plan war, heute zu lernen",
+   "ko": "사실 공부해야 해"
+  },
+  {
+   "de": "Oh Gott",
+   "easy": "Das ist ja schlimm",
+   "ko": "세상에"
+  },
+  {
+   "de": "Wer denn?",
+   "easy": "Welche Person war das?",
+   "ko": "누가?"
+  },
+  {
+   "de": "ich freu mich riesig",
+   "easy": "Ich bin sehr, sehr froh",
+   "ko": "나 엄청 기뻐"
+  }
+ ],
+ "dictation": [
+  2,
+  5
+ ],
+ "level": "1 관사·격·활용 골격",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "es": "Wir spielen heute Abend! Kommst du?",
+   "rd": "비어 슈필렌 호이테 아벤트! 콤스트 두?",
+   "ko": "우리 오늘 밤에 공연해! 올 거지?",
+   "note": "Kommst du? = 올 거지?",
+   "tags": [],
+   "emotion": "excited",
+   "lemmas": [
+    [
+     "spielen",
+     "spielen",
+     "슈필렌"
+    ],
+    [
+     "heute",
+     "heute",
+     "호이테"
+    ],
+    [
+     "Abend",
+     "Abend",
+     "아벤트"
+    ],
+    [
+     "Kommst",
+     "kommst",
+     "콤스트"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "es": "Eigentlich muss ich lernen. Sind viele Menschen da?",
+   "rd": "아이겐틀리히 무스 이히 레어넨. 진트 피레 멘셴 다?",
+   "ko": "사실 공부해야 하는데. 사람 많이 와?",
+   "note": "Eigentlich muss ich lernen = 사실 공부해야 해",
+   "tags": [],
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "Eigentlich",
+     "eigentlich",
+     "아이겐틀리히"
+    ],
+    [
+     "muss",
+     "muss",
+     "무스"
+    ],
+    [
+     "lernen",
+     "lernen",
+     "레어넨"
+    ],
+    [
+     "Menschen",
+     "Mensch",
+     "멘슈"
+    ],
+    [
+     "da",
+     "da",
+     "다"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "es": "Ja, total voll. Du kommst kaum durch die Tür.",
+   "rd": "야, 토탈 폴. 두 콤스트 카움 두어히 디 튀어.",
+   "ko": "응, 꽉 찼어. 문으로 들어오기도 힘들걸.",
+   "note": "",
+   "tags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "total",
+     "total",
+     "토탈"
+    ],
+    [
+     "voll",
+     "voll",
+     "폴"
+    ],
+    [
+     "kommst",
+     "kommsen",
+     "콤젠"
+    ],
+    [
+     "kaum",
+     "kaum",
+     "카움"
+    ],
+    [
+     "Tür",
+     "Tür",
+     "튀어"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "es": "Oh Gott. Dann sehe ich dich ja gar nicht.",
+   "rd": "오 고트. 단 제 이히 디히 야 가어 니히트.",
+   "ko": "세상에. 그럼 널 아예 못 보겠네.",
+   "note": "Oh Gott = 세상에",
+   "tags": [],
+   "emotion": "sad",
+   "lemmas": [
+    [
+     "Gott",
+     "Gott",
+     "고트"
+    ],
+    [
+     "Dann",
+     "dann",
+     "단"
+    ],
+    [
+     "sehe",
+     "sehen",
+     "제엔"
+    ],
+    [
+     "ja",
+     "ja",
+     "야"
+    ],
+    [
+     "gar",
+     "gar",
+     "가어"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "es": "Doch. Jemand hat dir einen Platz reserviert.",
+   "rd": "도흐. 예만트 하트 디어 아이넨 플라츠 레제어피어트.",
+   "ko": "아니야. 누가 네 자리를 맡아 놨어.",
+   "note": "",
+   "tags": [],
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "Platz",
+     "Platz",
+     "플라츠"
+    ],
+    [
+     "reserviert",
+     "reservieren",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "es": "Wer denn?",
+   "rd": "베어 덴?",
+   "ko": "누가?",
+   "note": "Wer denn? = 누가?",
+   "tags": [],
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "denn",
+     "denn",
+     "덴"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "es": "Ich! Erste Reihe, direkt vor dem Schlagzeug.",
+   "rd": "이히! 에어스테 라이에, 디렉트 포어 뎀 슐라크초이크.",
+   "ko": "나! 맨 앞줄, 드럼 바로 앞이야.",
+   "note": "",
+   "tags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "Erste",
+     "erste",
+     "에어스테"
+    ],
+    [
+     "Reihe",
+     "Reihe",
+     "라이에"
+    ],
+    [
+     "direkt",
+     "direkt",
+     "디렉트"
+    ],
+    [
+     "Schlagzeug",
+     "Schlagzeug",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "es": "Mensch, Mia! Lach nicht, aber ich freu mich riesig.",
+   "rd": "멘슈, 미아! 라흐 니히트, 아버 이히 프로이 미히 리지히.",
+   "ko": "와, 미아! 웃지 마, 나 엄청 기뻐.",
+   "note": "ich freu mich riesig = 나 엄청 기뻐",
+   "tags": [],
+   "emotion": "shy",
+   "lemmas": [
+    [
+     "Mensch",
+     "Mensch",
+     "멘슈"
+    ],
+    [
+     "Mia",
+     "en",
+     "엔"
+    ],
+    [
+     "freu",
+     "freu",
+     "프로이"
+    ],
+    [
+     "riesig",
+     "riesig",
+     "리지히"
+    ]
+   ]
+  }
+ ]
+}

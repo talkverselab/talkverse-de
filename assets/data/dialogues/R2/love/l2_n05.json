@@ -108,8 +108,8 @@
     ],
     [
      "Setz",
-     "Setz",
-     "제츠"
+     "setzen",
+     "제첸"
     ]
    ]
   },
@@ -172,8 +172,8 @@
     ],
     [
      "musste",
-     "mussen",
-     "무센"
+     "müssen",
+     "뮈센"
     ],
     [
      "erst",
@@ -192,7 +192,7 @@
     ],
     [
      "reingegangen",
-     "reingegangen",
+     "reingehen",
      ""
     ]
    ]
@@ -234,8 +234,8 @@
     ],
     [
      "hab",
-     "hab",
-     "합"
+     "haben",
+     "하벤"
     ]
    ]
   },
@@ -283,8 +283,8 @@
     ],
     [
      "machen",
-     "machen",
-     "마헨"
+     "aufmachen",
+     "아우프마헨"
     ],
     [
      "gleichzeitig",
@@ -411,8 +411,8 @@
    "lemmas": [
     [
      "bringt",
-     "bringen",
-     "브링엔"
+     "umbringen",
+     "움브링엔"
     ],
     [
      "hört",

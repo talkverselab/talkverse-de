@@ -76,7 +76,7 @@
     ],
     [
      "rangehst",
-     "rangehst",
+     "rangehen",
      ""
     ]
    ]
@@ -236,8 +236,8 @@
     ],
     [
      "meinst",
-     "meinst",
-     "마인스트"
+     "meinen",
+     "마이넨"
     ],
     [
      "aber",
@@ -246,7 +246,7 @@
     ],
     [
      "ernst",
-     "Ernst",
+     "ernst",
      "에언스트"
     ]
    ]
@@ -317,8 +317,8 @@
     ],
     [
      "Ging",
-     "ging",
-     ""
+     "gehen",
+     "게엔"
     ],
     [
      "Schlüssel",
@@ -344,8 +344,8 @@
    "lemmas": [
     [
      "Warte",
-     "Wart",
-     "바어트"
+     "warten",
+     "바어텐"
     ],
     [
      "weiß",
@@ -418,13 +418,8 @@
     ],
     [
      "Komm",
-     "komm",
-     "콤"
-    ],
-    [
-     "vorbei",
-     "vorbei",
-     "포어바이"
+     "vorbeikommen",
+     ""
     ],
     [
      "öffne",

@@ -1,0 +1,311 @@
+{
+ "id": "l1_n08",
+ "region": "R1",
+ "free": true,
+ "island": "love",
+ "kind": "chat",
+ "title": "우산은 핑계",
+ "emoji": "☂️",
+ "scene": "비가 온다며 Jonas 가 우산을 들고 도서관으로 오겠다고 하는데, 비는 이미 그쳤다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Jonas"
+ },
+ "genders": {
+  "B": "male"
+ },
+ "register": "casual",
+ "twist": 7,
+ "twist_type": "emotion",
+ "flags": [
+  "romance"
+ ],
+ "purpose": [
+  "love",
+  "chat"
+ ],
+ "domain": [
+  "love"
+ ],
+ "expressions": [
+  "Lern ruhig weiter",
+  "Ich komme schnell vorbei",
+  "hör mal",
+  "gar nicht mehr"
+ ],
+ "expression_notes": [
+  {
+   "de": "Lern ruhig weiter",
+   "easy": "Du musst jetzt nicht aufhören",
+   "ko": "계속 공부해"
+  },
+  {
+   "de": "Ich komme schnell vorbei",
+   "easy": "Ich bin gleich kurz bei dir",
+   "ko": "얼른 들를게"
+  },
+  {
+   "de": "hör mal",
+   "easy": "Ich muss dir etwas sagen",
+   "ko": "있잖아"
+  },
+  {
+   "de": "gar nicht mehr",
+   "easy": "jetzt überhaupt nicht",
+   "ko": "이제 전혀 안"
+  }
+ ],
+ "dictation": [
+  3,
+  7
+ ],
+ "level": "1 관사·격·활용 골격",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "es": "Es regnet. Hast du einen Schirm?",
+   "rd": "에스 레크네트. 하스트 두 아이넨 시엄?",
+   "ko": "비 와. 우산 있어?",
+   "note": "",
+   "tags": [],
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "regnet",
+     "regnen",
+     "레크넨"
+    ],
+    [
+     "Hast",
+     "hast",
+     "하스트"
+    ],
+    [
+     "Schirm",
+     "Schirm",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "es": "Nein. Ich sitze noch in der Bibliothek.",
+   "rd": "나인. 이히 지체 노흐 인 데어 비블리오테크.",
+   "ko": "아니. 아직 도서관에 있어.",
+   "note": "",
+   "tags": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "sitze",
+     "sitzen",
+     "지첸"
+    ],
+    [
+     "noch",
+     "noch",
+     "노흐"
+    ],
+    [
+     "Bibliothek",
+     "Bibliothek",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "es": "Lern ruhig weiter. Ich komme schnell vorbei.",
+   "rd": "레언 루이히 바이터. 이히 코메 슈넬 포어바이.",
+   "ko": "계속 공부해. 내가 얼른 들를게.",
+   "note": "Lern ruhig weiter = 계속 공부해 · Ich komme schnell vorbei = 얼른 들를게",
+   "tags": [],
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "Lern",
+     "lernen",
+     "레어넨"
+    ],
+    [
+     "ruhig",
+     "ruhig",
+     "루이히"
+    ],
+    [
+     "weiter",
+     "weiter",
+     "바이터"
+    ],
+    [
+     "komme",
+     "kommen",
+     "코멘"
+    ],
+    [
+     "schnell",
+     "schnell",
+     "슈넬"
+    ],
+    [
+     "vorbei",
+     "vorbei",
+     "포어바이"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "es": "Wegen mir? Im Regen? Wieso das denn?",
+   "rd": "베겐 미어? 임 레겐? 비조 다스 덴?",
+   "ko": "나 때문에? 빗속에? 왜?",
+   "note": "",
+   "tags": [],
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "Regen",
+     "Regen",
+     "레겐"
+    ],
+    [
+     "Wieso",
+     "wieso",
+     "비조"
+    ],
+    [
+     "denn",
+     "denn",
+     "덴"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "es": "Mein Schirm ist alt, aber groß.",
+   "rd": "마인 시엄 이스트 알트, 아버 그로스.",
+   "ko": "내 우산 낡았지만 커.",
+   "note": "",
+   "tags": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "Schirm",
+     "Schirm",
+     ""
+    ],
+    [
+     "alt",
+     "alt",
+     "알트"
+    ],
+    [
+     "groß",
+     "groß",
+     "그로스"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "es": "Jonas, hör mal. Es regnet gar nicht mehr.",
+   "rd": "요나스, 회어 말. 에스 레크네트 가어 니히트 메어.",
+   "ko": "요나스, 있잖아. 비 이제 하나도 안 와.",
+   "note": "hör mal = 있잖아 · gar nicht mehr = 이제 전혀 안",
+   "tags": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "hör",
+     "hör",
+     "회어"
+    ],
+    [
+     "mal",
+     "mal",
+     "말"
+    ],
+    [
+     "regnet",
+     "regnen",
+     "레크넨"
+    ],
+    [
+     "gar",
+     "gar",
+     "가어"
+    ],
+    [
+     "mehr",
+     "mehr",
+     "메어"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "es": "Ich weiß. Ich wollte dich einfach sehen.",
+   "rd": "이히 바이스. 이히 볼테 디히 아인파흐 제엔.",
+   "ko": "알아. 그냥 널 보고 싶었어.",
+   "note": "",
+   "tags": [],
+   "emotion": "shy",
+   "lemmas": [
+    [
+     "weiß",
+     "wissen",
+     "비센"
+    ],
+    [
+     "einfach",
+     "einfach",
+     "아인파흐"
+    ],
+    [
+     "sehen",
+     "sehen",
+     "제엔"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "es": "Dann komm trotzdem. Mit Schirm!",
+   "rd": "단 콤 트로츠뎀. 미트 시엄!",
+   "ko": "그럼 그래도 와. 우산 들고!",
+   "note": "",
+   "tags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "Dann",
+     "dann",
+     "단"
+    ],
+    [
+     "komm",
+     "kommn",
+     "콤느"
+    ],
+    [
+     "trotzdem",
+     "trotzdem",
+     "트로츠뎀"
+    ],
+    [
+     "Schirm",
+     "Schirm",
+     ""
+    ]
+   ]
+  }
+ ]
+}

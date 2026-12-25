@@ -1,0 +1,157 @@
+{
+ "id": "r0_friends_a2",
+ "region": "R0",
+ "free": true,
+ "island": "friends",
+ "kind": "short",
+ "title": "조심해!",
+ "emoji": "🚲",
+ "scene": "골목에서 Lena 의 자전거와 부딪힐 뻔한 나. 사과하고 보니 같은 건물에 산다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Lena"
+ },
+ "register": "casual",
+ "twist": 5,
+ "twist_type": "reveal",
+ "flags": [],
+ "purpose": [
+  "friends"
+ ],
+ "domain": [
+  "friends"
+ ],
+ "expressions": [
+  "Tut mir leid!"
+ ],
+ "level": "0 입문",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "es": "Tut mir leid!",
+   "rd": "투트 미어 라이트!",
+   "ko": "미안!",
+   "note": "급정거하며 바로 사과",
+   "tags": [],
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "Tut",
+     "tut",
+     ""
+    ],
+    [
+     "leid",
+     "Leid",
+     "라이트"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "es": "Alles gut? Du okay?",
+   "rd": "알레스 구트? 두 오케이?",
+   "ko": "괜찮아? 너는 괜찮아?",
+   "note": "괜찮다고 하며 상대 확인",
+   "tags": [],
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "gut",
+     "gut",
+     "구트"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "es": "Kein Problem. Fahrrad okay.",
+   "rd": "카인 프로블렘. 파라트 오케이.",
+   "ko": "문제없어. 자전거 괜찮아.",
+   "note": "자기도 괜찮다며 자전거 가리킴",
+   "tags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "Problem",
+     "Problem",
+     "프로블렘"
+    ],
+    [
+     "Fahrrad",
+     "fahren",
+     "파렌"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "es": "Wohin?",
+   "rd": "보힌?",
+   "ko": "어디로?",
+   "note": "어디 가는지 짧게 묻기",
+   "tags": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "Wohin",
+     "wohin",
+     "보힌"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "es": "Nach Hause. Hier!",
+   "rd": "나흐 하우제. 히어!",
+   "ko": "집에. 여기!",
+   "note": "옆 건물 가리키며 놀림",
+   "tags": [],
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "Hause",
+     "Haus",
+     "하우스"
+    ],
+    [
+     "Hier",
+     "hier",
+     "히어"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "es": "Echt? Ich wohne hier!",
+   "rd": "에히트? 이히 보네 히어!",
+   "ko": "진짜? 나도 여기 살아!",
+   "note": "같은 건물임을 알고 놀라 웃음",
+   "tags": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "Echt",
+     "echt",
+     "에히트"
+    ],
+    [
+     "wohne",
+     "wohnen",
+     "보넨"
+    ],
+    [
+     "hier",
+     "hier",
+     "히어"
+    ]
+   ]
+  }
+ ]
+}

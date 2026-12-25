@@ -1,0 +1,157 @@
+{
+ "id": "r0_friends_a5",
+ "region": "R0",
+ "free": true,
+ "island": "friends",
+ "kind": "short",
+ "title": "오늘이야?",
+ "emoji": "🎂",
+ "scene": "Lena 가 케이크를 들고 있다. 나는 오늘이 Lena 생일인 줄 몰랐다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Lena"
+ },
+ "register": "casual",
+ "twist": 3,
+ "twist_type": "reveal",
+ "flags": [],
+ "purpose": [
+  "friends"
+ ],
+ "domain": [
+  "friends"
+ ],
+ "expressions": [
+  "Alles Gute!"
+ ],
+ "level": "0 입문",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "es": "Oh, Kuchen!",
+   "rd": "오, 쿠헨!",
+   "ko": "오, 케이크!",
+   "note": "케이크 보고 맛있겠다",
+   "tags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "Kuchen",
+     "Kuchen",
+     "쿠헨"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "es": "Hier, für dich!",
+   "rd": "히어, 퓌어 디히!",
+   "ko": "여기, 너도 먹어!",
+   "note": "너도 먹으라고 내밈",
+   "tags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "Hier",
+     "hier",
+     "히어"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "es": "Echt jetzt? Was ist heute?",
+   "rd": "에히트 예츠트? 바스 이스트 호이테?",
+   "ko": "진짜야? 오늘 뭐야?",
+   "note": "무슨 날이냐고 묻기",
+   "tags": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "Echt",
+     "echt",
+     "에히트"
+    ],
+    [
+     "jetzt",
+     "jetzt",
+     "예츠트"
+    ],
+    [
+     "heute",
+     "heute",
+     "호이테"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "es": "Heute mein Geburtstag.",
+   "rd": "호이테 마인 게부어츠탁.",
+   "ko": "오늘 내 생일.",
+   "note": "오늘 자기 생일이라고",
+   "tags": [],
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "Heute",
+     "heute",
+     "호이테"
+    ],
+    [
+     "Geburtstag",
+     "Geburtstag",
+     "게부어츠탁"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "es": "Das ist mir peinlich! Alles Gute!",
+   "rd": "다스 이스트 미어 파인리히! 알레스 구테!",
+   "ko": "창피해! 생일 축하해!",
+   "note": "놀라며 축하하고 미안함",
+   "tags": [],
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "peinlich",
+     "peinlich",
+     "파인리히"
+    ],
+    [
+     "Gute",
+     "gut",
+     "구트"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "es": "Danke! Hier.",
+   "rd": "당케! 히어.",
+   "ko": "고마워! 여기.",
+   "note": "고맙다며 첫 조각 내밈",
+   "tags": [],
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "Danke",
+     "danke",
+     "당케"
+    ],
+    [
+     "Hier",
+     "hier",
+     "히어"
+    ]
+   ]
+  }
+ ]
+}

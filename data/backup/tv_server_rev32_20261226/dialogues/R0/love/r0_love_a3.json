@@ -1,0 +1,159 @@
+{
+ "id": "r0_love_a3",
+ "region": "R0",
+ "free": true,
+ "island": "love",
+ "kind": "short",
+ "title": "같이 쓸래?",
+ "emoji": "🌧️",
+ "scene": "갑자기 비. 우산이 없는 나 옆에 Mia 가 우산을 펴고 다가온다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Mia"
+ },
+ "register": "casual",
+ "twist": 5,
+ "twist_type": "emotion",
+ "flags": [
+  "romance"
+ ],
+ "purpose": [
+  "love"
+ ],
+ "domain": [
+  "love"
+ ],
+ "expressions": [
+  "Komm schon!"
+ ],
+ "level": "0 입문",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "es": "Oh, Regen!",
+   "rd": "오, 레겐!",
+   "ko": "오, 비!",
+   "note": "비 온다고 짧게 놀람",
+   "tags": [],
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "Regen",
+     "regen",
+     "레겐"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "es": "Zum Glück! Komm schon!",
+   "rd": "춤 글뤽! 콤 숀!",
+   "ko": "다행이다! 이리 와!",
+   "note": "우산 펴며 다가와 이리 오라고",
+   "tags": [],
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "Glück",
+     "Glück",
+     "글뤽"
+    ],
+    [
+     "Komm",
+     "kommen",
+     "코멘"
+    ],
+    [
+     "schon",
+     "schon",
+     "숀"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "es": "Gerne. Danke.",
+   "rd": "게어네. 당케.",
+   "ko": "좋아. 고마워.",
+   "note": "고맙다며 우산 밑으로",
+   "tags": [],
+   "emotion": "shy",
+   "lemmas": [
+    [
+     "Gerne",
+     "gern",
+     "게언"
+    ],
+    [
+     "Danke",
+     "danke",
+     "당케"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "es": "Kleiner Schirm.",
+   "rd": "클라이너 시엄.",
+   "ko": "작은 우산.",
+   "note": "우산이 작다며 웃음",
+   "tags": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "Kleiner",
+     "klein",
+     "클라인"
+    ],
+    [
+     "Schirm",
+     "Schirm",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "es": "Näher. Nicht nass.",
+   "rd": "네어. 니히트 나스.",
+   "ko": "더 가까이. 안 젖게.",
+   "note": "조금 더 붙으라고, 안 젖는다고",
+   "tags": [],
+   "emotion": "shy",
+   "lemmas": [
+    [
+     "Näher",
+     "Nähe",
+     "네에"
+    ],
+    [
+     "nass",
+     "nass",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "es": "Ja. Schön.",
+   "rd": "야. 쇤.",
+   "ko": "응. 좋아.",
+   "note": "응, 좋다고 작게 대답",
+   "tags": [],
+   "emotion": "shy",
+   "lemmas": [
+    [
+     "Schön",
+     "schön",
+     "쇤"
+    ]
+   ]
+  }
+ ]
+}

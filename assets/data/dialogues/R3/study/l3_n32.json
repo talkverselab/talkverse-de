@@ -122,8 +122,8 @@
    "lemmas": [
     [
      "Entschuldige",
-     "Entschuldige",
-     "엔치울디게"
+     "entschuldigen",
+     "엔트슐디겐"
     ],
     [
      "schneller",
@@ -159,8 +159,8 @@
    "lemmas": [
     [
      "Komm",
-     "komm",
-     "콤"
+     "kommen",
+     "코멘"
     ],
     [
      "schauen",
@@ -211,8 +211,8 @@
     ],
     [
      "Siehst",
-     "siehst",
-     "지스트"
+     "sehen",
+     "제엔"
     ],
     [
      "Namen",
@@ -302,8 +302,8 @@
    "lemmas": [
     [
      "Hab",
-     "hab",
-     "합"
+     "haben",
+     "하벤"
     ],
     [
      "stehst",
@@ -371,8 +371,8 @@
    "lemmas": [
     [
      "Warte",
-     "Warte",
-     "바어테"
+     "warten",
+     "바어텐"
     ],
     [
      "mal",
@@ -465,8 +465,8 @@
     ],
     [
      "Bestanden",
-     "Bestanden",
-     ""
+     "bestehen",
+     "베슈테엔"
     ],
     [
      "sogar",
@@ -480,8 +480,8 @@
     ],
     [
      "Note",
-     "Not",
-     "노트"
+     "Note",
+     ""
     ]
    ]
   },
@@ -571,8 +571,8 @@
     ],
     [
      "Komm",
-     "komm",
-     "콤"
+     "kommen",
+     "코멘"
     ],
     [
      "feiern",
@@ -581,13 +581,13 @@
     ],
     [
      "lade",
-     "Laden",
-     "라덴"
+     "einladen",
+     "아인라덴"
     ],
     [
      "ein",
-     "ein",
-     "아인"
+     "einladen",
+     "아인라덴"
     ]
    ]
   }

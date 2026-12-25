@@ -1,0 +1,590 @@
+{
+ "id": "r5_life_b1",
+ "region": "R5",
+ "free": true,
+ "island": "life",
+ "kind": "long",
+ "title": "61번째 손님",
+ "emoji": "🏠",
+ "scene": "베를린 집 보기. Felix 와 갔더니 문 앞에 백 명, 방에서는 유리병 수거함이 보이고, 줄 선 끝에 받은 건 3월 예약 번호",
+ "speakers": {
+  "A": "{name}",
+  "B": "Herr Krüger",
+  "C": "Felix"
+ },
+ "register": "mixed",
+ "twist": 6,
+ "twist_type": "chaos",
+ "flags": [],
+ "purpose": [
+  "daily_life",
+  "housing"
+ ],
+ "domain": [
+  "life"
+ ],
+ "expressions": [
+  "Guten Tag",
+  "Keine Sorge",
+  "Hör auf",
+  "Eigentlich",
+  "Oder?"
+ ],
+ "level": "5 어휘 완주",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "C",
+   "es": "Moment mal, da stehen ja mindestens hundert Leute vor der Tür!",
+   "rd": "모멘트 말, 다 슈테엔 야 민데스텐스 훈데어트 로이테 포어 데어 튀어!",
+   "ko": "잠깐, 문 앞에 최소한 백 명은 서 있어!",
+   "note": "놀람",
+   "tags": [],
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "Moment",
+     "Moment",
+     "모멘트"
+    ],
+    [
+     "mal",
+     "mal",
+     "말"
+    ],
+    [
+     "da",
+     "da",
+     "다"
+    ],
+    [
+     "stehen",
+     "stehen",
+     "슈테엔"
+    ],
+    [
+     "ja",
+     "ja",
+     "야"
+    ],
+    [
+     "mindestens",
+     "mindestens",
+     "민데스텐스"
+    ],
+    [
+     "Leute",
+     "Leute",
+     "로이테"
+    ],
+    [
+     "Tür",
+     "Tür",
+     "튀어"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "es": "Keine Sorge, wir kommen schon rein. Oder?",
+   "rd": "카이네 조어게, 비어 코멘 숀 라인. 오더?",
+   "ko": "걱정 마, 우린 들어갈 거야. 그치?",
+   "note": "밝게",
+   "tags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "Sorge",
+     "Sorge",
+     "조어게"
+    ],
+    [
+     "kommen",
+     "kommen",
+     "코멘"
+    ],
+    [
+     "schon",
+     "schon",
+     "숀"
+    ],
+    [
+     "rein",
+     "rein",
+     "라인"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "C",
+   "es": "Eigentlich sieht das nach einem riesigen Chaos aus.",
+   "rd": "아이겐틀리히 지트 다스 나흐 아이넴 리지겐 하오스 아우스.",
+   "ko": "사실 이건 엄청난 난리처럼 보여.",
+   "note": "걱정",
+   "tags": [],
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "Eigentlich",
+     "eigentlich",
+     "아이겐틀리히"
+    ],
+    [
+     "sieht",
+     "sehen",
+     "제엔"
+    ],
+    [
+     "riesigen",
+     "riesig",
+     ""
+    ],
+    [
+     "Chaos",
+     "Chaos",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "es": "Guten Tag! Bitte stellen Sie sich hinten an.",
+   "rd": "구텐 탁! 비테 슈텔렌 지 지히 힌텐 안.",
+   "ko": "안녕하세요! 뒤로 줄 서 주세요.",
+   "note": "정중히",
+   "tags": [],
+   "emotion": "polite",
+   "lemmas": [
+    [
+     "Guten",
+     "gut",
+     "구트"
+    ],
+    [
+     "Tag",
+     "Tag",
+     "탁"
+    ],
+    [
+     "stellen",
+     "stellen",
+     "슈텔렌"
+    ],
+    [
+     "hinten",
+     "hinten",
+     "힌텐"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "es": "Hör auf, das sind wirklich so viele Menschen?",
+   "rd": "회어 아우프, 다스 진트 비어클리히 조 피레 멘셴?",
+   "ko": "그만, 진짜로 이렇게 많은 사람들이야?",
+   "note": "놀람",
+   "tags": [],
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "Hör",
+     "hören",
+     "회렌"
+    ],
+    [
+     "wirklich",
+     "wirklich",
+     "비어클리히"
+    ],
+    [
+     "so",
+     "so",
+     "조"
+    ],
+    [
+     "Menschen",
+     "Mensch",
+     "멘슈"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "es": "Sie sind die einundsechzigste Person. Die Nummer für März bekommen Sie am Ende.",
+   "rd": "지 진트 디 아이눈트제히치크스테 페어존. 디 눔머 퓌어 메어츠 베코멘 지 암 엔데.",
+   "ko": "당신은 예순한 번째예요. 3월 번호는 끝에 받으실 거예요.",
+   "note": "",
+   "tags": [],
+   "emotion": "polite",
+   "lemmas": [
+    [
+     "einundsechzigste",
+     "einundsechzig",
+     ""
+    ],
+    [
+     "Person",
+     "Person",
+     "페어존"
+    ],
+    [
+     "Nummer",
+     "Nummer",
+     "눔머"
+    ],
+    [
+     "März",
+     "März",
+     ""
+    ],
+    [
+     "bekommen",
+     "bekommen",
+     "베코멘"
+    ],
+    [
+     "Ende",
+     "Ende",
+     "엔데"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "C",
+   "es": "Hör auf! Im Zimmer steht doch der Glascontainer!",
+   "rd": "회어 아우프! 임 치머 슈테트 도흐 데어 글라스콘타이너!",
+   "ko": "그만! 방에 유리병 수거함이 보이잖아!",
+   "note": "지적",
+   "tags": [],
+   "emotion": "tsukkomi",
+   "lemmas": [
+    [
+     "Hör",
+     "hören",
+     "회렌"
+    ],
+    [
+     "Zimmer",
+     "Zimmer",
+     "치머"
+    ],
+    [
+     "steht",
+     "stehen",
+     "슈테엔"
+    ],
+    [
+     "doch",
+     "doch",
+     "도흐"
+    ],
+    [
+     "Glascontainer",
+     "Glascontainer",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "es": "Eigentlich ist die Wohnung ganz okay. Oder?",
+   "rd": "아이겐틀리히 이스트 디 보눙 간츠 오케이. 오더?",
+   "ko": "사실 집은 꽤 괜찮아. 그치?",
+   "note": "중립",
+   "tags": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "Eigentlich",
+     "eigentlich",
+     "아이겐틀리히"
+    ],
+    [
+     "Wohnung",
+     "Wohnung",
+     "보눙"
+    ],
+    [
+     "ganz",
+     "ganz",
+     "간츠"
+    ],
+    [
+     "okay",
+     "Okay",
+     "오케이"
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "es": "Keine Sorge, der Container wird morgen abgeholt.",
+   "rd": "카이네 조어게, 데어 콘타이너 비어트 모어겐 아프게홀트.",
+   "ko": "걱정 마세요, 그 수거함은 내일 수거돼요.",
+   "note": "정중히",
+   "tags": [],
+   "emotion": "polite",
+   "lemmas": [
+    [
+     "Sorge",
+     "Sorge",
+     "조어게"
+    ],
+    [
+     "Container",
+     "Container",
+     ""
+    ],
+    [
+     "morgen",
+     "morgen",
+     "모어겐"
+    ],
+    [
+     "abgeholt",
+     "abholen",
+     "압홀렌"
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "C",
+   "es": "Das ist doch total unordentlich für eine Besichtigung.",
+   "rd": "다스 이스트 도흐 토탈 우노어덴트리히 퓌어 아이네 베지히티궁.",
+   "ko": "집 보기에 완전 정리가 안 됐잖아.",
+   "note": "짜증",
+   "tags": [],
+   "emotion": "annoyed",
+   "lemmas": [
+    [
+     "doch",
+     "doch",
+     "도흐"
+    ],
+    [
+     "total",
+     "total",
+     "토탈"
+    ],
+    [
+     "unordentlich",
+     "unordentlich",
+     ""
+    ],
+    [
+     "Besichtigung",
+     "Besichtigung",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "es": "Eigentlich ist die Lage super. Viele Interessenten.",
+   "rd": "아이겐틀리히 이스트 디 라게 주퍼. 피레 인테레센텐.",
+   "ko": "사실 위치는 최고예요. 관심 있는 사람이 많아요.",
+   "note": "밝게",
+   "tags": [
+    "callback:r3_life_b1"
+   ],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "Eigentlich",
+     "eigentlich",
+     "아이겐틀리히"
+    ],
+    [
+     "Lage",
+     "Lage",
+     "라게"
+    ],
+    [
+     "super",
+     "super",
+     ""
+    ],
+    [
+     "Interessenten",
+     "Interessent",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "es": "Felix, hör auf mit den Flaschen. Wir wollen die Wohnung.",
+   "rd": "페리크스, 회어 아우프 미트 덴 플라셴. 비어 볼렌 디 보눙.",
+   "ko": "펠릭스, 병 얘기 그만해. 우린 이 집 원해.",
+   "note": "놀림",
+   "tags": [],
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "hör",
+     "hören",
+     "회렌"
+    ],
+    [
+     "Flaschen",
+     "Flasche",
+     "플라셰"
+    ],
+    [
+     "wollen",
+     "wollen",
+     "볼렌"
+    ],
+    [
+     "Wohnung",
+     "Wohnung",
+     "보눙"
+    ]
+   ]
+  },
+  {
+   "num": 13,
+   "speaker": "C",
+   "es": "Keine Sorge, ich sag nichts mehr. Oder doch.",
+   "rd": "카이네 조어게, 이히 자크 니히츠 메어. 오더 도흐.",
+   "ko": "걱정 마, 더 이상 말 안 할게. 아니면 말거나.",
+   "note": "당황",
+   "tags": [],
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "Sorge",
+     "Sorge",
+     "조어게"
+    ],
+    [
+     "sag",
+     "sagen",
+     "자겐"
+    ],
+    [
+     "mehr",
+     "mehr",
+     "메어"
+    ],
+    [
+     "doch",
+     "doch",
+     "도흐"
+    ]
+   ]
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "es": "Am Ende der Schlange bekommen Sie die März-Nummer.",
+   "rd": "암 엔데 데어 슐랑에 베코멘 지 디 메어츠-눔머.",
+   "ko": "줄 끝에 3월 번호를 받으실 거예요.",
+   "note": "정중히",
+   "tags": [],
+   "emotion": "polite",
+   "lemmas": [
+    [
+     "Ende",
+     "Ende",
+     "엔데"
+    ],
+    [
+     "Schlange",
+     "Schlange",
+     ""
+    ],
+    [
+     "bekommen",
+     "bekommen",
+     "베코멘"
+    ],
+    [
+     "März-Nummer",
+     "März-Nummer",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 15,
+   "speaker": "A",
+   "es": "Dann warten wir einfach. Keine Sorge, Felix.",
+   "rd": "단 바어텐 비어 아인파흐. 카이네 조어게, 페리크스.",
+   "ko": "그럼 그냥 기다리자. 걱정 마, 펠릭스.",
+   "note": "밝게",
+   "tags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "Dann",
+     "dann",
+     "단"
+    ],
+    [
+     "warten",
+     "warten",
+     "바어텐"
+    ],
+    [
+     "einfach",
+     "einfach",
+     "아인파흐"
+    ],
+    [
+     "Sorge",
+     "Sorge",
+     "조어게"
+    ]
+   ]
+  },
+  {
+   "num": 16,
+   "speaker": "B",
+   "es": "Guten Tag noch. Viel Erfolg bei der Suche.",
+   "rd": "구텐 탁 노흐. 필 에어폴크 바이 데어 주헤.",
+   "ko": "안녕히 가세요. 집 찾기 성공하시길.",
+   "note": "",
+   "tags": [],
+   "emotion": "polite",
+   "lemmas": [
+    [
+     "Guten",
+     "gut",
+     "구트"
+    ],
+    [
+     "Tag",
+     "Tag",
+     "탁"
+    ],
+    [
+     "noch",
+     "noch",
+     "노흐"
+    ],
+    [
+     "Erfolg",
+     "Erfolg",
+     "에어폴크"
+    ],
+    [
+     "Suche",
+     "Suche",
+     "주헤"
+    ]
+   ]
+  }
+ ]
+}

@@ -45,6 +45,11 @@
 "en": "in"
 },
 {
+"ko": "네/~잖아",
+"de": "ja",
+"en": "yes"
+},
+{
 "ko": "우리",
 "de": "wir",
 "en": "we"
@@ -135,7 +140,7 @@
 "en": "that"
 },
 {
-"ko": "아직",
+"ko": "아직/더",
 "de": "noch",
 "en": "still"
 },
@@ -175,7 +180,7 @@
 "en": "now"
 },
 {
-"ko": "그 다음",
+"ko": "그 다음/그러면",
 "de": "dann",
 "en": "then"
 },
@@ -185,7 +190,7 @@
 "en": "once"
 },
 {
-"ko": "그래도",
+"ko": "그래도/~잖아",
 "de": "doch",
 "en": "yet"
 },
@@ -200,7 +205,7 @@
 "en": "no"
 },
 {
-"ko": "가다",
+"ko": "가다/(일이) 되다",
 "de": "gehen",
 "en": "go"
 },
@@ -230,7 +235,7 @@
 "en": "come"
 },
 {
-"ko": "이미",
+"ko": "이미/(재촉) 어서",
 "de": "schon",
 "en": "already"
 },
@@ -290,7 +295,7 @@
 "en": "this"
 },
 {
-"ko": "왜냐하면",
+"ko": "왜냐하면/(물음 강조) 도대체",
 "de": "denn",
 "en": "because"
 },
@@ -395,7 +400,7 @@
 "en": "before"
 },
 {
-"ko": "남자",
+"ko": "남자/(감탄) 아이고",
 "de": "Mann",
 "en": "man"
 },
@@ -465,7 +470,7 @@
 "en": "hello"
 },
 {
-"ko": "찾다",
+"ko": "찾다/~라고 생각하다",
 "de": "finden",
 "en": "find"
 },
@@ -535,7 +540,7 @@
 "en": "time"
 },
 {
-"ko": "서다",
+"ko": "서다/적혀 있다",
 "de": "stehen",
 "en": "stand"
 },
@@ -570,7 +575,7 @@
 "en": "all"
 },
 {
-"ko": "분명한",
+"ko": "분명한/물론",
 "de": "klar",
 "en": "clear"
 },
@@ -630,7 +635,7 @@
 "en": "mother"
 },
 {
-"ko": "옳은",
+"ko": "옳은/정말",
 "de": "richtig",
 "en": "right"
 },
@@ -730,7 +735,7 @@
 "en": "understand"
 },
 {
-"ko": "~라고 불리다",
+"ko": "~라고 불리다/뜻하다",
 "de": "heißen",
 "en": "be called"
 },
@@ -805,7 +810,7 @@
 "en": "actually"
 },
 {
-"ko": "그렇지 않으면",
+"ko": "그렇지 않으면/평소에",
 "de": "sonst",
 "en": "otherwise"
 },
@@ -980,6 +985,11 @@
 "en": "under"
 },
 {
+"ko": "찾다",
+"de": "suchen",
+"en": "search"
+},
+{
 "ko": "첫 번째",
 "de": "erste",
 "en": "first"
@@ -1100,7 +1110,7 @@
 "en": "clock"
 },
 {
-"ko": "놀다",
+"ko": "놀다/연주하다",
 "de": "spielen",
 "en": "play"
 },
@@ -1140,7 +1150,7 @@
 "en": "time"
 },
 {
-"ko": "조용한",
+"ko": "조용한/편하게",
 "de": "ruhig",
 "en": "calm"
 },
@@ -1510,6 +1520,11 @@
 "en": "pull"
 },
 {
+"ko": "조용한",
+"de": "leise",
+"en": "quiet"
+},
+{
 "ko": "머리",
 "de": "Kopf",
 "en": "head"
@@ -1595,7 +1610,7 @@
 "en": "parents"
 },
 {
-"ko": "자유로운",
+"ko": "자유로운/비어 있는",
 "de": "frei",
 "en": "free"
 },
@@ -1603,6 +1618,11 @@
 "ko": "감사",
 "de": "Dank",
 "en": "thanks"
+},
+{
+"ko": "그래도",
+"de": "trotzdem",
+"en": "nevertheless"
 },
 {
 "ko": "의사/박사",
@@ -1830,7 +1850,7 @@
 "en": "heart"
 },
 {
-"ko": "어떻게든",
+"ko": "어떻게든/왠지",
 "de": "irgendwie",
 "en": "somehow"
 },
@@ -2165,7 +2185,7 @@
 "en": "fault"
 },
 {
-"ko": "나르다",
+"ko": "나르다/입다",
 "de": "tragen",
 "en": "carry"
 },
@@ -2345,7 +2365,7 @@
 "en": "dramatic"
 },
 {
-"ko": "직접",
+"ko": "직접/바로",
 "de": "direkt",
 "en": "directly"
 },
@@ -2435,7 +2455,7 @@
 "en": "fly"
 },
 {
-"ko": "약",
+"ko": "대략/혹시",
 "de": "etwa",
 "en": "about"
 },
@@ -2683,6 +2703,11 @@
 "ko": "~처럼 보이다",
 "de": "scheinen",
 "en": "seem"
+},
+{
+"ko": "옳은",
+"de": "recht",
+"en": "right"
 },
 {
 "ko": "죽은 사람",
@@ -2935,6 +2960,11 @@
 "en": "in front"
 },
 {
+"ko": "나쁜/화난",
+"de": "böse",
+"en": "evil"
+},
+{
 "ko": "어쨌든",
 "de": "jedenfalls",
 "en": "anyway"
@@ -3135,7 +3165,7 @@
 "en": "argue"
 },
 {
-"ko": "달콤한",
+"ko": "달콤한/귀여운",
 "de": "süß",
 "en": "sweet"
 },
@@ -3185,7 +3215,7 @@
 "en": "surprise"
 },
 {
-"ko": "헤어지다",
+"ko": "헤어지다/나누다",
 "de": "trennen",
 "en": "separate"
 },
@@ -3330,7 +3360,7 @@
 "en": "interested"
 },
 {
-"ko": "카드",
+"ko": "카드/표",
 "de": "Karte",
 "en": "card"
 },
@@ -3538,6 +3568,11 @@
 "ko": "와인",
 "de": "Wein",
 "en": "wine"
+},
+{
+"ko": "이미",
+"de": "bereits",
+"en": "already"
 },
 {
 "ko": "바보",
@@ -4373,6 +4408,11 @@
 "ko": "끝나다",
 "de": "enden",
 "en": "end"
+},
+{
+"ko": "약",
+"de": "Medikament",
+"en": "medicine"
 },
 {
 "ko": "서명하다",
@@ -5388,6 +5428,11 @@
 "ko": "결과로 나오다",
 "de": "ergeben",
 "en": "result"
+},
+{
+"ko": "분명한",
+"de": "eindeutig",
+"en": "clear"
 },
 {
 "ko": "타다",

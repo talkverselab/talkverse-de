@@ -1,0 +1,407 @@
+{
+ "id": "l2_n04",
+ "region": "R2",
+ "island": "friends",
+ "kind": "chat",
+ "title": "레나는 다 알아",
+ "emoji": "💬",
+ "scene": "밤늦게 Lena 에게 좋아하는 사람이 생긴 것 같다고 채팅한다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Lena"
+ },
+ "genders": {
+  "B": "female"
+ },
+ "register": "casual",
+ "twist": 8,
+ "twist_type": "reveal",
+ "flags": [],
+ "purpose": [
+  "friends",
+  "chat"
+ ],
+ "domain": [
+  "friends"
+ ],
+ "expressions": [
+  "was ist los?",
+  "Lass mich raten",
+  "nicht mein Typ",
+  "Ich wusste es längst"
+ ],
+ "expression_notes": [
+  {
+   "de": "was ist los?",
+   "easy": "was ist passiert?",
+   "ko": "무슨 일이야?"
+  },
+  {
+   "de": "Lass mich raten",
+   "easy": "Ich glaube, ich weiß es schon",
+   "ko": "내가 맞혀 볼게"
+  },
+  {
+   "de": "nicht mein Typ",
+   "easy": "so eine Person gefällt mir sonst nicht",
+   "ko": "내 타입이 아니야"
+  },
+  {
+   "de": "Ich wusste es längst",
+   "easy": "Das war mir schon lange klar",
+   "ko": "난 진작 알고 있었어"
+  }
+ ],
+ "dictation": [
+  2,
+  8
+ ],
+ "level": "2 챗 실전",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "es": "Lena, bist du noch wach? Ich glaub, ich hab ein Problem.",
+   "rd": "레나, 비스트 두 노흐 바흐? 이히 글라우프, 이히 합 아인 프로블렘.",
+   "ko": "레나, 아직 안 자? 나 문제가 생긴 것 같아.",
+   "note": "",
+   "tags": [],
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "noch",
+     "noch",
+     "노흐"
+    ],
+    [
+     "wach",
+     "wach",
+     "바흐"
+    ],
+    [
+     "glaub",
+     "glaub",
+     "글라우프"
+    ],
+    [
+     "hab",
+     "hab",
+     "합"
+    ],
+    [
+     "Problem",
+     "Problem",
+     "프로블렘"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "es": "Es ist halb zwölf. Aber gut, was ist los?",
+   "rd": "에스 이스트 할프 츠뵐프. 아버 구트, 바스 이스트 로스?",
+   "ko": "지금 열한 시 반이야. 그래, 무슨 일인데?",
+   "note": "was ist los? = 무슨 일이야?",
+   "tags": [],
+   "emotion": "annoyed",
+   "lemmas": [
+    [
+     "halb",
+     "halb",
+     "할프"
+    ],
+    [
+     "gut",
+     "gut",
+     "구트"
+    ],
+    [
+     "los",
+     "los",
+     "로스"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "es": "Ich denke seit vier Tagen nur an eine Person.",
+   "rd": "이히 덴케 자이트 피어 타겐 누어 안 아이네 페어존.",
+   "ko": "나흘째 한 사람 생각만 나.",
+   "note": "",
+   "tags": [],
+   "emotion": "shy",
+   "lemmas": [
+    [
+     "denke",
+     "denken",
+     "뎅켄"
+    ],
+    [
+     "Tagen",
+     "Tag",
+     "탁"
+    ],
+    [
+     "nur",
+     "nur",
+     "누어"
+    ],
+    [
+     "Person",
+     "Person",
+     "페어존"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "es": "Aha. Und was sagt dein Herz?",
+   "rd": "아하. 운트 바스 자크트 다인 헤어츠?",
+   "ko": "아하. 그래서 네 마음은 뭐래?",
+   "note": "",
+   "tags": [],
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "Aha",
+     "aha",
+     "아하"
+    ],
+    [
+     "sagt",
+     "sagen",
+     "자겐"
+    ],
+    [
+     "Herz",
+     "Herz",
+     "헤어츠"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "es": "Es klopft irgendwie zu schnell. Eigentlich gar nicht mein Typ!",
+   "rd": "에스 클로프트 이어겐트비 추 슈넬. 아이겐틀리히 가어 니히트 마인 튑!",
+   "ko": "왠지 너무 빨리 뛰어. 원래 전혀 내 타입이 아닌데!",
+   "note": "nicht mein Typ = 내 타입이 아니야",
+   "tags": [],
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "klopft",
+     "Klopfen",
+     "클로펜"
+    ],
+    [
+     "irgendwie",
+     "irgendwie",
+     "이어겐트비"
+    ],
+    [
+     "schnell",
+     "schnell",
+     "슈넬"
+    ],
+    [
+     "Eigentlich",
+     "eigentlich",
+     "아이겐틀리히"
+    ],
+    [
+     "gar",
+     "gar",
+     "가어"
+    ],
+    [
+     "Typ",
+     "Typ",
+     "튑"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "es": "Lass mich raten: Die Person sitzt im Kurs immer neben dir.",
+   "rd": "라스 미히 라텐: 디 페어존 지츠트 임 쿠어스 이머 네벤 디어.",
+   "ko": "맞혀 볼까. 수업에서 늘 네 옆에 앉는 사람이지.",
+   "note": "Lass mich raten = 내가 맞혀 볼게",
+   "tags": [],
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "raten",
+     "raten",
+     "라텐"
+    ],
+    [
+     "Person",
+     "Person",
+     "페어존"
+    ],
+    [
+     "sitzt",
+     "sitzen",
+     "지첸"
+    ],
+    [
+     "Kurs",
+     "Kurs",
+     "쿠어스"
+    ],
+    [
+     "immer",
+     "immer",
+     "이머"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "es": "Woher weißt du das? Ich hab nie darüber gesprochen!",
+   "rd": "보헤어 바이스트 두 다스? 이히 합 니 다뤼버 게스프로헨!",
+   "ko": "어떻게 알아? 한 번도 그 얘기 안 했는데!",
+   "note": "",
+   "tags": [],
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "Woher",
+     "woher",
+     "보헤어"
+    ],
+    [
+     "weißt",
+     "weißen",
+     "바이센"
+    ],
+    [
+     "nie",
+     "nie",
+     "니"
+    ],
+    [
+     "darüber",
+     "darüber",
+     "다뤼버"
+    ],
+    [
+     "gesprochen",
+     "sprechen",
+     "슈프레헨"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "es": "Du redest seit Wochen von nichts anderem. Ich wusste es längst.",
+   "rd": "두 레데스트 자이트 보헨 폰 니히츠 안데렘. 이히 부스테 에스 렝스트.",
+   "ko": "너 몇 주째 그 얘기만 해. 난 진작 알았어.",
+   "note": "Ich wusste es längst = 난 진작 알고 있었어",
+   "tags": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "redest",
+     "redest",
+     "레데스트"
+    ],
+    [
+     "Wochen",
+     "Woche",
+     "보헤"
+    ],
+    [
+     "wusste",
+     "wussten",
+     "부스텐"
+    ],
+    [
+     "längst",
+     "längst",
+     "렝스트"
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "es": "Und was mach ich jetzt? Ich muss ständig daran denken.",
+   "rd": "운트 바스 마흐 이히 예츠트? 이히 무스 슈텐디히 다란 뎅켄.",
+   "ko": "그럼 이제 어떡해? 자꾸 그 생각만 나.",
+   "note": "",
+   "tags": [],
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "mach",
+     "machen",
+     "마헨"
+    ],
+    [
+     "jetzt",
+     "jetzt",
+     "예츠트"
+    ],
+    [
+     "ständig",
+     "ständig",
+     "슈텐디히"
+    ],
+    [
+     "daran",
+     "daran",
+     "다란"
+    ],
+    [
+     "denken",
+     "denken",
+     "뎅켄"
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "es": "Hör auf zu stöhnen und schreib einfach Hallo. Jetzt.",
+   "rd": "회어 아우프 추 슈퇴넨 운트 슈라이프 아인파흐 할로. 예츠트.",
+   "ko": "끙끙대지 말고 그냥 안녕이라고 보내. 지금.",
+   "note": "",
+   "tags": [],
+   "emotion": "tsukkomi",
+   "lemmas": [
+    [
+     "Hör",
+     "hör",
+     "회어"
+    ],
+    [
+     "stöhnen",
+     "stöhnen",
+     "슈퇴넨"
+    ],
+    [
+     "schreib",
+     "schreiben",
+     "슈라이벤"
+    ],
+    [
+     "einfach",
+     "einfach",
+     "아인파흐"
+    ],
+    [
+     "Jetzt",
+     "jetzt",
+     "예츠트"
+    ]
+   ]
+  }
+ ]
+}

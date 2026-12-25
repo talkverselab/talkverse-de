@@ -1,0 +1,414 @@
+{
+ "id": "l2_n29",
+ "region": "R2",
+ "island": "life",
+ "kind": "chat",
+ "title": "고양이부터",
+ "emoji": "🐈",
+ "scene": "Jonas 가 채팅으로 조심스럽게 같이 살자는 이야기를 꺼낸다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Jonas"
+ },
+ "genders": {
+  "B": "male"
+ },
+ "register": "casual",
+ "twist": 9,
+ "twist_type": "reveal",
+ "flags": [
+  "romance"
+ ],
+ "purpose": [
+  "life",
+  "chat"
+ ],
+ "domain": [
+  "life"
+ ],
+ "expressions": [
+  "Frag ruhig",
+  "Warum fragst du das jetzt?",
+  "am Anfang",
+  "Zieh bei uns ein"
+ ],
+ "expression_notes": [
+  {
+   "de": "Frag ruhig",
+   "easy": "Du darfst gern fragen",
+   "ko": "편하게 물어봐"
+  },
+  {
+   "de": "Warum fragst du das jetzt?",
+   "easy": "Was ist der Grund für diese Frage?",
+   "ko": "그걸 왜 지금 물어?"
+  },
+  {
+   "de": "am Anfang",
+   "easy": "in der ersten Zeit",
+   "ko": "처음에는"
+  },
+  {
+   "de": "Zieh bei uns ein",
+   "easy": "Wohn ab jetzt mit uns zusammen",
+   "ko": "우리 집에 들어와 살아"
+  }
+ ],
+ "dictation": [
+  2,
+  9
+ ],
+ "level": "2 챗 실전",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "es": "Servus. Darf ich dich was Wichtiges fragen?",
+   "rd": "제어부스. 다어프 이히 디히 바스 비히티게스 프라겐?",
+   "ko": "안녕. 중요한 거 하나 물어봐도 돼?",
+   "note": "",
+   "tags": [],
+   "emotion": "stiff",
+   "lemmas": [
+    [
+     "Wichtiges",
+     "wichtig",
+     "비히티히"
+    ],
+    [
+     "fragen",
+     "fragen",
+     "프라겐"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "es": "Oh, das klingt ernst. Frag ruhig.",
+   "rd": "오, 다스 클링트 에언스트. 프라크 루이히.",
+   "ko": "오, 진지하네. 편하게 물어봐.",
+   "note": "Frag ruhig = 편하게 물어봐",
+   "tags": [],
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "klingt",
+     "klingen",
+     "클링엔"
+    ],
+    [
+     "ernst",
+     "Ernst",
+     "에언스트"
+    ],
+    [
+     "Frag",
+     "frag",
+     "프라크"
+    ],
+    [
+     "ruhig",
+     "ruhig",
+     "루이히"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "es": "Die Wohnung über dem Geschäft wird frei. Groß, hell, zwei Zimmer.",
+   "rd": "디 보눙 위버 뎀 게셰프트 비어트 프라이. 그로스, 헬, 츠바이 치머.",
+   "ko": "가게 위층 집이 비어. 크고 밝고 방이 두 개야.",
+   "note": "",
+   "tags": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "Wohnung",
+     "Wohnung",
+     "보눙"
+    ],
+    [
+     "Geschäft",
+     "Geschäft",
+     "게셰프트"
+    ],
+    [
+     "frei",
+     "frei",
+     "프라이"
+    ],
+    [
+     "hell",
+     "hell",
+     "헬"
+    ],
+    [
+     "Zimmer",
+     "Zimmer",
+     "치머"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "es": "Schön! Deine jetzige ist ja ziemlich düster. Ziehst du um?",
+   "rd": "쇤! 다이네 예치게 이스트 야 침리히 뒤스터. 치스트 두 움?",
+   "ko": "좋네! 지금 집은 꽤 어둡잖아. 이사해?",
+   "note": "",
+   "tags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "Schön",
+     "schön",
+     "쇤"
+    ],
+    [
+     "jetzige",
+     "jetzig",
+     ""
+    ],
+    [
+     "ja",
+     "ja",
+     "야"
+    ],
+    [
+     "ziemlich",
+     "ziemlich",
+     "침리히"
+    ],
+    [
+     "düster",
+     "düster",
+     "뒤스터"
+    ],
+    [
+     "Ziehst",
+     "ziehen",
+     "치엔"
+    ],
+    [
+     "um",
+     "um",
+     "움"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "es": "Vielleicht. Aber vorher: Magst du Katzen?",
+   "rd": "필라이히트. 아버 포어헤어: 마크스트 두 카첸?",
+   "ko": "아마도. 근데 그 전에. 고양이 좋아해?",
+   "note": "",
+   "tags": [],
+   "emotion": "stiff",
+   "lemmas": [
+    [
+     "Vielleicht",
+     "vielleicht",
+     "필라이히트"
+    ],
+    [
+     "vorher",
+     "vorher",
+     "포어헤어"
+    ],
+    [
+     "Magst",
+     "magen",
+     "마겐"
+    ],
+    [
+     "Katzen",
+     "Katze",
+     "카체"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "es": "Katzen? Ja, klar. Warum fragst du das jetzt?",
+   "rd": "카첸? 야, 클라어. 바룸 프라크스트 두 다스 예츠트?",
+   "ko": "고양이? 응, 좋아하지. 그걸 왜 지금 물어?",
+   "note": "Warum fragst du das jetzt? = 그걸 왜 지금 물어?",
+   "tags": [],
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "Katzen",
+     "Katze",
+     "카체"
+    ],
+    [
+     "klar",
+     "klar",
+     "클라어"
+    ],
+    [
+     "Warum",
+     "warum",
+     "바룸"
+    ],
+    [
+     "fragst",
+     "fragen",
+     "프라겐"
+    ],
+    [
+     "jetzt",
+     "jetzt",
+     "예츠트"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "es": "Weil meine Katze am Anfang schwierig ist. Mit neuen Leuten.",
+   "rd": "바일 마이네 카체 암 안팡 슈비리히 이스트. 미트 노이엔 로이텐.",
+   "ko": "우리 고양이가 처음엔 좀 까다롭거든. 새로운 사람한테.",
+   "note": "am Anfang = 처음에는",
+   "tags": [],
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "Katze",
+     "Katze",
+     "카체"
+    ],
+    [
+     "Anfang",
+     "Anfang",
+     "안팡"
+    ],
+    [
+     "schwierig",
+     "schwierig",
+     "슈비리히"
+    ],
+    [
+     "neuen",
+     "neu",
+     "노이"
+    ],
+    [
+     "Leuten",
+     "Leute",
+     "로이테"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "es": "Moment. Wollt ihr zwei etwa, dass ich einziehe?",
+   "rd": "모멘트. 볼트 이어 츠바이 에트바, 다스 이히 아인치에?",
+   "ko": "잠깐. 너희 둘, 설마 나보고 들어오라는 거야?",
+   "note": "",
+   "tags": [],
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "Moment",
+     "Moment",
+     "모멘트"
+    ],
+    [
+     "Wollt",
+     "wollen",
+     "볼렌"
+    ],
+    [
+     "etwa",
+     "etwa",
+     "에트바"
+    ],
+    [
+     "einziehe",
+     "einziehen",
+     "아인치엔"
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "es": "Ja. Zwei Zimmer sind zu viel für mich allein. Zieh bei uns ein.",
+   "rd": "야. 츠바이 치머 진트 추 필 퓌어 미히 알라인. 치 바이 운스 아인.",
+   "ko": "응. 방 두 개는 나 혼자한테 너무 많아. 우리랑 같이 살자.",
+   "note": "Zieh bei uns ein = 우리 집에 들어와 살아",
+   "tags": [],
+   "emotion": "shy",
+   "lemmas": [
+    [
+     "Zimmer",
+     "Zimmer",
+     "치머"
+    ],
+    [
+     "allein",
+     "allein",
+     "알라인"
+    ],
+    [
+     "Zieh",
+     "zieh",
+     "치"
+    ],
+    [
+     "ein",
+     "ein",
+     "아인"
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "es": "Verdammt, ja! In deine Katze hab ich mich eh schon verliebt.",
+   "rd": "페어담트, 야! 인 다이네 카체 합 이히 미히 에 숀 페어리프트.",
+   "ko": "아 진짜, 좋아! 네 고양이한테는 어차피 벌써 반했어.",
+   "note": "",
+   "tags": [],
+   "emotion": "excited",
+   "lemmas": [
+    [
+     "Verdammt",
+     "verdammen",
+     "페어담멘"
+    ],
+    [
+     "ja",
+     "ja",
+     "야"
+    ],
+    [
+     "Katze",
+     "Katze",
+     "카체"
+    ],
+    [
+     "eh",
+     "eh",
+     "에"
+    ],
+    [
+     "schon",
+     "schon",
+     "숀"
+    ],
+    [
+     "verliebt",
+     "verlieben",
+     "페어리벤"
+    ]
+   ]
+  }
+ ]
+}

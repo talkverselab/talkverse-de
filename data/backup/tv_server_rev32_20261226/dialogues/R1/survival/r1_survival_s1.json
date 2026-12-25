@@ -1,0 +1,219 @@
+{
+ "id": "r1_survival_s1",
+ "region": "R1",
+ "free": true,
+ "island": "survival",
+ "kind": "survival",
+ "title": "네, 네, 네",
+ "emoji": "🥨",
+ "scene": "베를린 빵집. 브레첼 하나만 사러 왔는데 「Ja, bitte」밖에 말을 못 한다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Frau Neumann"
+ },
+ "register": "polite",
+ "twist": 7,
+ "twist_type": "chaos",
+ "flags": [],
+ "purpose": [
+  "ordering"
+ ],
+ "domain": [
+  "survival"
+ ],
+ "expressions": [
+  "Was darf’s sein?"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "es": "Was darf’s sein?",
+   "rd": "바스 다어프’스 자인?",
+   "ko": "뭘 드릴까요?",
+   "note": "주어 없는 가게 표현으로 자연스럽게",
+   "tags": [],
+   "emotion": "polite",
+   "lemmas": [
+    [
+     "’s",
+     "’s",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "es": "Eine Brezel, bitte.",
+   "rd": "아이네 브레첼, 비테.",
+   "ko": "브레첼 하나만 주세요.",
+   "note": "최소한으로 주문",
+   "tags": [],
+   "emotion": "stiff",
+   "lemmas": [
+    [
+     "Brezel",
+     "Brezel",
+     ""
+    ],
+    [
+     "bitte",
+     "bitte",
+     "비테"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "es": "Mit Butter?",
+   "rd": "미트 부터?",
+   "ko": "버터 바를까요?",
+   "note": "추가 옵션 제안",
+   "tags": [],
+   "emotion": "polite",
+   "lemmas": [
+    [
+     "Butter",
+     "Butter",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "es": "Wie bitte? Ja, gerne.",
+   "rd": "비 비테? 야, 게어네.",
+   "ko": "뭐라고요? 네, 좋아요.",
+   "note": "못 알아듣고 그냥 수락",
+   "tags": [],
+   "emotion": "stiff",
+   "lemmas": [
+    [
+     "Wie",
+     "wie",
+     "비"
+    ],
+    [
+     "bitte",
+     "bitte",
+     "비테"
+    ],
+    [
+     "gerne",
+     "gern",
+     "게언"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "es": "Noch einen Kaffee?",
+   "rd": "노흐 아이넨 카페?",
+   "ko": "커피도 드릴까요?",
+   "note": "또 권유",
+   "tags": [],
+   "emotion": "polite",
+   "lemmas": [
+    [
+     "Noch",
+     "noch",
+     "노흐"
+    ],
+    [
+     "Kaffee",
+     "Kaffee",
+     "카페"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "es": "Ja, gerne.",
+   "rd": "야, 게어네.",
+   "ko": "네, 좋아요.",
+   "note": "또 반사적으로 동의",
+   "tags": [],
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "gerne",
+     "gern",
+     "게언"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "es": "Und ein Stück Kuchen. Zwölf Euro, bitte.",
+   "rd": "운트 아인 슈튁 쿠헨. 츠뵐프 오이로, 비테.",
+   "ko": "케이크 한 조각까지요. 십이 유로입니다.",
+   "note": "금액 크게 올림",
+   "tags": [],
+   "emotion": "polite",
+   "lemmas": [
+    [
+     "Stück",
+     "Stück",
+     "슈튁"
+    ],
+    [
+     "Kuchen",
+     "Kuchen",
+     "쿠헨"
+    ],
+    [
+     "Euro",
+     "Euro",
+     "오이로"
+    ],
+    [
+     "bitte",
+     "bitte",
+     "비테"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "es": "Zwölf Euro? Stimmt so.",
+   "rd": "츠뵐프 오이로? 슈팀트 조.",
+   "ko": "십이 유로요? 잔돈은 됐어요.",
+   "note": "놀라 되묻고 결국 수락, 웃음",
+   "tags": [],
+   "segs": [
+    [
+     "surprised",
+     "Zwölf Euro?"
+    ],
+    [
+     "amused",
+     "Stimmt so."
+    ]
+   ],
+   "lemmas": [
+    [
+     "Euro",
+     "Euro",
+     "오이로"
+    ],
+    [
+     "Stimmt",
+     "stimmen",
+     "슈티멘"
+    ],
+    [
+     "so",
+     "so",
+     "조"
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,502 @@
+{
+ "id": "l2_n18",
+ "region": "R2",
+ "island": "love",
+ "kind": "long",
+ "title": "지금이 더 좋아",
+ "emoji": "🍂",
+ "scene": "Mia 와 산책하다가 지난 연애 이야기가 나온다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Mia"
+ },
+ "genders": {
+  "B": "female"
+ },
+ "register": "casual",
+ "twist": 11,
+ "twist_type": "emotion",
+ "flags": [
+  "romance"
+ ],
+ "purpose": [
+  "love"
+ ],
+ "domain": [
+  "love"
+ ],
+ "expressions": [
+  "Guck mal",
+  "Stört es dich, wenn",
+  "Das klingt hart",
+  "Und das wäre?",
+  "Ich lass nicht los"
+ ],
+ "expression_notes": [
+  {
+   "de": "Guck mal",
+   "easy": "Sieh mal dorthin",
+   "ko": "저기 봐"
+  },
+  {
+   "de": "Stört es dich, wenn",
+   "easy": "Ist es ein Problem für dich, wenn",
+   "ko": "~하면 불편해?"
+  },
+  {
+   "de": "Das klingt hart",
+   "easy": "Das war sicher eine schwere Zeit",
+   "ko": "힘들었겠다"
+  },
+  {
+   "de": "Und das wäre?",
+   "easy": "Was ist es genau?",
+   "ko": "그게 뭔데?"
+  },
+  {
+   "de": "Ich lass nicht los",
+   "easy": "Ich halte dich weiter fest",
+   "ko": "난 안 놓을게"
+  }
+ ],
+ "dictation": [
+  3,
+  12
+ ],
+ "level": "2 챗 실전",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "es": "Guck mal, das Büro da oben. Da hat meine letzte Beziehung angefangen.",
+   "rd": "구크 말, 다스 뷔로 다 오벤. 다 하트 마이네 레츠테 베치웅 안게팡엔.",
+   "ko": "저기 봐, 저 위 사무실. 내 지난 연애가 저기서 시작됐어.",
+   "note": "Guck mal = 저기 봐",
+   "tags": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "Guck",
+     "guck",
+     "구크"
+    ],
+    [
+     "mal",
+     "mal",
+     "말"
+    ],
+    [
+     "Büro",
+     "Büro",
+     "뷔로"
+    ],
+    [
+     "da",
+     "da",
+     "다"
+    ],
+    [
+     "oben",
+     "oben",
+     "오벤"
+    ],
+    [
+     "Da",
+     "da",
+     "다"
+    ],
+    [
+     "hat",
+     "haben",
+     "하벤"
+    ],
+    [
+     "letzte",
+     "letzt",
+     "레츠트"
+    ],
+    [
+     "Beziehung",
+     "Beziehung",
+     "베치웅"
+    ],
+    [
+     "angefangen",
+     "anfangen",
+     "안팡엔"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "es": "Oh. So direkt hast du noch nie darüber geredet.",
+   "rd": "오. 조 디렉트 하스트 두 노흐 니 다뤼버 게레데트.",
+   "ko": "아. 그 얘기 이렇게 대놓고 한 적 없잖아.",
+   "note": "",
+   "tags": [],
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "So",
+     "so",
+     "조"
+    ],
+    [
+     "direkt",
+     "direkt",
+     "디렉트"
+    ],
+    [
+     "noch",
+     "noch",
+     "노흐"
+    ],
+    [
+     "nie",
+     "nie",
+     "니"
+    ],
+    [
+     "darüber",
+     "darüber",
+     "다뤼버"
+    ],
+    [
+     "geredet",
+     "reden",
+     "레덴"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "es": "Stimmt. Stört es dich, wenn ich davon erzähle?",
+   "rd": "슈팀트. 슈퇴어트 에스 디히, 벤 이히 다폰 에어체레?",
+   "ko": "맞아. 내가 그 얘기 하면 불편해?",
+   "note": "Stört es dich, wenn = ~하면 불편해?",
+   "tags": [],
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "Stimmt",
+     "stimmen",
+     "슈티멘"
+    ],
+    [
+     "Stört",
+     "stören",
+     "슈퇴렌"
+    ],
+    [
+     "davon",
+     "davon",
+     "다폰"
+    ],
+    [
+     "erzähle",
+     "erzählen",
+     "에어첼렌"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "es": "Nein. Wie lange habt ihr euch gekannt?",
+   "rd": "나인. 비 랑에 하프트 이어 오이히 게칸트?",
+   "ko": "아니. 둘이 얼마나 알고 지냈어?",
+   "note": "",
+   "tags": [],
+   "emotion": "stiff",
+   "lemmas": [
+    [
+     "Wie",
+     "wie",
+     "비"
+    ],
+    [
+     "lange",
+     "lange",
+     "랑에"
+    ],
+    [
+     "gekannt",
+     "kennen",
+     "케넨"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "es": "Zwei Jahre. Am Anfang war es wunderbar, dann nur noch Streit.",
+   "rd": "츠바이 야레. 암 안팡 바어 에스 분더바어, 단 누어 노흐 슈트라이트.",
+   "ko": "이 년. 처음엔 정말 좋았는데 나중엔 싸움뿐이었어.",
+   "note": "",
+   "tags": [],
+   "emotion": "sad",
+   "lemmas": [
+    [
+     "Jahre",
+     "Jahr",
+     "야어"
+    ],
+    [
+     "Anfang",
+     "Anfang",
+     "안팡"
+    ],
+    [
+     "wunderbar",
+     "wunderbar",
+     "분더바어"
+    ],
+    [
+     "dann",
+     "dann",
+     "단"
+    ],
+    [
+     "nur",
+     "nur",
+     "누어"
+    ],
+    [
+     "noch",
+     "noch",
+     "노흐"
+    ],
+    [
+     "Streit",
+     "Streit",
+     "슈트라이트"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "es": "Das klingt hart. Denkst du noch oft daran?",
+   "rd": "다스 클링트 하어트. 덴크스트 두 노흐 오프트 다란?",
+   "ko": "힘들었겠다. 아직도 자주 생각나?",
+   "note": "Das klingt hart = 힘들었겠다",
+   "tags": [],
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "klingt",
+     "klingen",
+     "클링엔"
+    ],
+    [
+     "hart",
+     "hart",
+     "하어트"
+    ],
+    [
+     "Denkst",
+     "denken",
+     "뎅켄"
+    ],
+    [
+     "noch",
+     "noch",
+     "노흐"
+    ],
+    [
+     "oft",
+     "oft",
+     "오프트"
+    ],
+    [
+     "daran",
+     "daran",
+     "다란"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "es": "Kaum. Wir haben einfach nicht zusammengepasst. Irgendwann war es vorbei.",
+   "rd": "카움. 비어 하벤 아인파흐 니히트 추자멘게파스트. 이어겐트반 바어 에스 포어바이.",
+   "ko": "거의 안 나. 우린 그냥 안 맞았어. 어느 순간 끝났고.",
+   "note": "",
+   "tags": [],
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "Kaum",
+     "kaum",
+     "카움"
+    ],
+    [
+     "haben",
+     "haben",
+     "하벤"
+    ],
+    [
+     "einfach",
+     "einfach",
+     "아인파흐"
+    ],
+    [
+     "zusammengepasst",
+     "zusammengepasst",
+     ""
+    ],
+    [
+     "Irgendwann",
+     "irgendwann",
+     "이어겐트반"
+    ],
+    [
+     "vorbei",
+     "vorbei",
+     "포어바이"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "es": "Und was bedeutet das für uns?",
+   "rd": "운트 바스 베도이테트 다스 퓌어 운스?",
+   "ko": "그럼 우리한테는 그게 무슨 의미야?",
+   "note": "",
+   "tags": [],
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "bedeutet",
+     "bedeuten",
+     "베도이텐"
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "es": "Dass ich jetzt weiß, was ich will.",
+   "rd": "다스 이히 예츠트 바이스, 바스 이히 빌.",
+   "ko": "이제 내가 뭘 원하는지 안다는 거.",
+   "note": "",
+   "tags": [],
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "jetzt",
+     "jetzt",
+     "예츠트"
+    ],
+    [
+     "weiß",
+     "wissen",
+     "비센"
+    ],
+    [
+     "will",
+     "wollen",
+     "볼렌"
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "es": "Und das wäre?",
+   "rd": "운트 다스 베레?",
+   "ko": "그게 뭔데?",
+   "note": "Und das wäre? = 그게 뭔데?",
+   "tags": [],
+   "emotion": "shy",
+   "lemmas": []
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "es": "Das hier. Mit dir ist es leichter und viel schöner als damals.",
+   "rd": "다스 히어. 미트 디어 이스트 에스 라이히터 운트 필 쇠너 알스 다말스.",
+   "ko": "바로 이거. 너랑은 그때보다 편하고 훨씬 좋아.",
+   "note": "",
+   "tags": [],
+   "emotion": "shy",
+   "lemmas": [
+    [
+     "hier",
+     "hier",
+     "히어"
+    ],
+    [
+     "leichter",
+     "leicht",
+     "라이히트"
+    ],
+    [
+     "viel",
+     "viel",
+     "필"
+    ],
+    [
+     "schöner",
+     "schön",
+     "쇤"
+    ],
+    [
+     "damals",
+     "damals",
+     "다말스"
+    ]
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "es": "Dann halt meine Hand ganz fest. Ich lass nicht los.",
+   "rd": "단 할트 마이네 한트 간츠 페스트. 이히 라스 니히트 로스.",
+   "ko": "그럼 내 손 꽉 잡아. 난 안 놓을게.",
+   "note": "Ich lass nicht los = 난 안 놓을게",
+   "tags": [],
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "Dann",
+     "dann",
+     "단"
+    ],
+    [
+     "halt",
+     "halt",
+     "할트"
+    ],
+    [
+     "Hand",
+     "Hand",
+     "한트"
+    ],
+    [
+     "ganz",
+     "ganz",
+     "간츠"
+    ],
+    [
+     "fest",
+     "fest",
+     "페스트"
+    ],
+    [
+     "lass",
+     "lass",
+     "라스"
+    ],
+    [
+     "los",
+     "los",
+     "로스"
+    ]
+   ]
+  }
+ ]
+}

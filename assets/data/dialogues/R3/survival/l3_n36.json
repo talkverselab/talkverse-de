@@ -164,8 +164,8 @@
     ],
     [
      "Ampel",
-     "Amen",
-     "아멘"
+     "Ampel",
+     ""
     ],
     [
      "mitten",
@@ -174,8 +174,8 @@
     ],
     [
      "Gehweg",
-     "gehen",
-     "게엔"
+     "Gehweg",
+     ""
     ]
    ]
   },
@@ -196,7 +196,7 @@
     ],
     [
      "reingeschaut",
-     "reingeschauen",
+     "reinschauen",
      ""
     ]
    ]
@@ -418,8 +418,8 @@
     ],
     [
      "sieht",
-     "sehen",
-     "제엔"
+     "aussehen",
+     "아우스제엔"
     ],
     [
      "wirklich",
@@ -445,8 +445,8 @@
    "lemmas": [
     [
      "sieht",
-     "sehen",
-     "제엔"
+     "aussehen",
+     "아우스제엔"
     ],
     [
      "Mann",

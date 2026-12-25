@@ -1,0 +1,169 @@
+{
+ "id": "r0_friends_a1",
+ "region": "R0",
+ "free": true,
+ "island": "friends",
+ "kind": "short",
+ "title": "좋아, 고마워!",
+ "emoji": "👋",
+ "scene": "파티에서 Lena 가 이름을 묻는데, 나는 안부 인사로 알아듣는다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Lena"
+ },
+ "register": "casual",
+ "twist": 2,
+ "twist_type": "slip",
+ "flags": [],
+ "purpose": [
+  "making_friends"
+ ],
+ "domain": [
+  "friends"
+ ],
+ "expressions": [
+  "Hallo",
+  "Ach so",
+  "Wie geht's?"
+ ],
+ "level": "0 입문",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "es": "Hey! Lena hier. Wie heißt du?",
+   "rd": "헤이! 레나 히어. 비 하이스트 두?",
+   "ko": "안녕! 레나야. 이름이 뭐야?",
+   "note": "파티에서 바로 이름 묻기, 짧고 직접적으로",
+   "tags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "hier",
+     "hier",
+     "히어"
+    ],
+    [
+     "Wie",
+     "wie",
+     "비"
+    ],
+    [
+     "heißt",
+     "heißen",
+     "하이센"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "es": "Gut, danke! Super!",
+   "rd": "구트, 당케! 주퍼!",
+   "ko": "좋아, 고마워! 최고야!",
+   "note": "이름을 안부 인사로 잘못 듣고 대답한 실수",
+   "tags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "Gut",
+     "gut",
+     "구트"
+    ],
+    [
+     "danke",
+     "danken",
+     "당켄"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "es": "Haha! Nein, dein Name!",
+   "rd": "하하! 나인, 다인 나메!",
+   "ko": "하하! 아니, 네 이름이라고!",
+   "note": "웃으며 바로 정정, 웃음 킥",
+   "tags": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "Name",
+     "Name",
+     "나메"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "es": "Ach so! {name} hier.",
+   "rd": "아흐 조! {name} 히어.",
+   "ko": "아 그렇구나! {name}이야.",
+   "note": "깨닫고 짧게 이름 말하기",
+   "tags": [],
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "so",
+     "so",
+     "조"
+    ],
+    [
+     "hier",
+     "hier",
+     "히어"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "es": "Hallo {name}! Wie geht's?",
+   "rd": "할로 {name}! 비 게트스?",
+   "ko": "안녕 {name}! 잘 지내?",
+   "note": "이름 알고 진짜 안부, 살짝 놀리며",
+   "tags": [],
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "Wie",
+     "wie",
+     "비"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "es": "Gut, danke! Jetzt klar.",
+   "rd": "구트, 당케! 예츠트 클라어.",
+   "ko": "좋아, 고마워! 이제 알겠어.",
+   "note": "이번엔 맞게 대답하며 웃기",
+   "tags": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "Gut",
+     "gut",
+     "구트"
+    ],
+    [
+     "danke",
+     "danken",
+     "당켄"
+    ],
+    [
+     "Jetzt",
+     "jetzt",
+     "예츠트"
+    ],
+    [
+     "klar",
+     "klar",
+     "클라어"
+    ]
+   ]
+  }
+ ]
+}

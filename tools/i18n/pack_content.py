@@ -41,6 +41,7 @@ def main():
     ui = set(json.loads((ROOT / 'data/i18n/ui_src.json').read_text(encoding='utf-8'))['s'])
     import csv
     words = {r['ko'] for r in csv.DictReader((ROOT / 'assets/data/freq/lang_de_top.csv').open(encoding='utf-8')) if r['ko'] and not r['ex']}
+    words |= {'네'}  # 옛 낱말 뜻(12-26 에 「네/~잖아」로 바뀜) — 깔린 앱이 찾는 열쇠라 묶음에 남긴다
     out_dir = ROOT / 'build/i18n_content'
     out_dir.mkdir(parents=True, exist_ok=True)
     for old in out_dir.glob('*.json'): old.unlink()
