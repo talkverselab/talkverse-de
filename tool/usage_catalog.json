@@ -1,4 +1,5 @@
 {
+ "build": 55,
  "pages": [
   {
    "page": "r0_culture_a1",
@@ -158,7 +159,7 @@
   {
    "page": "tv_01",
    "tier": "free",
-   "title": "숫자 · 번호 좀 알려 줘"
+   "title": "숫자 · 이십구가 아니라 구십이"
   },
   {
    "page": "l1_n04",
@@ -228,12 +229,17 @@
   {
    "page": "tv_02",
    "tier": "free",
-   "title": "시간 · 반 여덟 시"
+   "title": "시간 · 반 여덟 시는 일곱 시 반"
   },
   {
    "page": "tv_04",
    "tier": "free",
-   "title": "돈 · 콜라 한 병에 판트"
+   "title": "돈 · 병값은 돌려받아"
+  },
+  {
+   "page": "tv_07",
+   "tier": "free",
+   "title": "du 와 Sie · 그냥 클라우스라고 해요"
   },
   {
    "page": "l1_n02",
@@ -313,7 +319,7 @@
   {
    "page": "tv_03",
    "tier": "free",
-   "title": "요일 · 이번 주에 시간 있어?"
+   "title": "요일 · 일요일엔 다 문 닫아"
   },
   {
    "page": "l1_n06",
@@ -346,6 +352,11 @@
    "title": "그 소녀는 다스"
   },
   {
+   "page": "tv_06",
+   "tier": "free",
+   "title": "명사의 성 · 숟가락은 남자야?"
+  },
+  {
    "page": "r1_survival_s1",
    "tier": "free",
    "title": "네, 네, 네"
@@ -353,7 +364,7 @@
   {
    "page": "tv_05",
    "tier": "free",
-   "title": "큰 숫자 · 월세는 얼마예요?"
+   "title": "큰 숫자 · 천이백한 번째"
   },
   {
    "page": "l1_n17",
@@ -471,6 +482,11 @@
    "title": "장 볼 목록"
   },
   {
+   "page": "tv_08",
+   "tier": "free",
+   "title": "격 · 어디로? 어디에?"
+  },
+  {
    "page": "l2_n01",
    "tier": "pro",
    "title": "세 시간의 이유"
@@ -586,6 +602,11 @@
    "title": "지금 뭐 해?"
   },
   {
+   "page": "tv_10",
+   "tier": "free",
+   "title": "분리동사 · 제일 중요한 건 끝에"
+  },
+  {
    "page": "r2_study_c1",
    "tier": "pro",
    "title": "숙제 오늘까지"
@@ -604,6 +625,11 @@
    "page": "r2_travel_c1",
    "tier": "pro",
    "title": "함부르크 주말"
+  },
+  {
+   "page": "tv_09",
+   "tier": "free",
+   "title": "현재완료 · 함부르크에 갔어"
   },
   {
    "page": "l3_n16",
