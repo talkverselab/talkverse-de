@@ -64,8 +64,9 @@ class _SyncScreenState extends State<SyncScreen> {
     return Scaffold(
       backgroundColor: AppColors.washi,
       body: SafeArea(
+        // 작은 화면(320×568)에서는 밀어서 본다
         child: Center(
-          child: ConstrainedBox(
+          child: SingleChildScrollView(child: ConstrainedBox(
             constraints: const BoxConstraints(maxWidth: 420),
             child: Padding(
               padding: const EdgeInsets.all(28),
@@ -110,7 +111,7 @@ class _SyncScreenState extends State<SyncScreen> {
                 ]),
               ),
             ),
-          ),
+          )),
         ),
       ),
     );

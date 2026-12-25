@@ -188,7 +188,7 @@
 "grammar/sense_course.json": "070875ac3ed8",
 "i18n/en.json": "70f38979f9f4",
 "i18n/es.json": "bde4ecc235ba",
-"i18n/fil.json": "04a9de35e2f7",
+"i18n/fil.json": "de24dea3b59a",
 "i18n/fr.json": "485c78f3b69a",
 "i18n/hi.json": "7541ac96a4b5",
 "i18n/id.json": "4c581de82579",
@@ -196,16 +196,16 @@
 "i18n/ja.json": "98b1087f0106",
 "i18n/kk.json": "b0abea11ba5b",
 "i18n/km.json": "c307277976c3",
-"i18n/lo.json": "aab0da29a090",
+"i18n/lo.json": "419ca1ae35d0",
 "i18n/mn.json": "d8636b7e72a6",
-"i18n/ms.json": "18bf81f39ba4",
+"i18n/ms.json": "22dfc110c675",
 "i18n/my.json": "4acad7e127d2",
 "i18n/nl.json": "3acf504f47a0",
-"i18n/pt.json": "8f72cb2150f0",
-"i18n/th.json": "38f18aed988f",
+"i18n/pt.json": "4ace272678ff",
+"i18n/th.json": "e3b9e799a90a",
 "i18n/uz.json": "1f1fab3f4cef",
-"i18n/vi.json": "46633f784974",
+"i18n/vi.json": "8784b925c5f9",
 "i18n/zh-Hant.json": "982545ca2486"
 },
-"rev": 29
+"rev": 30
 }
