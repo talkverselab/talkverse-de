@@ -8,7 +8,7 @@
 "dialogues/R0/friends/r0_friends_a5.json": "b7dba9de760f",
 "dialogues/R0/life/r0_life_a1.json": "b8b42884d5d1",
 "dialogues/R0/life/r0_life_a2.json": "1798ce7198d8",
-"dialogues/R0/love/r0_love_a1.json": "8a8769919cf3",
+"dialogues/R0/love/r0_love_a1.json": "425ba10229b2",
 "dialogues/R0/love/r0_love_a2.json": "d6235a418e63",
 "dialogues/R0/love/r0_love_a3.json": "da3d3d1ee0ca",
 "dialogues/R0/love/r0_love_a4.json": "be419ecf7a70",
@@ -76,9 +76,9 @@
 "dialogues/R1/travel/l1_n17.json": "98e90aac7dba",
 "dialogues/R1/travel/l1_n31.json": "a8f2e00acb26",
 "dialogues/R1/travel/l1_n35.json": "b68d6b3ec5ce",
-"dialogues/R1/travel/r1_travel_a1.json": "ccbb1c121384",
+"dialogues/R1/travel/r1_travel_a1.json": "e94cb50c2e59",
 "dialogues/R1/work/l1_n37.json": "64566ad8eebe",
-"dialogues/R1/work/r1_work_a1.json": "88481f1a4309",
+"dialogues/R1/work/r1_work_a1.json": "10a19ff8fde4",
 "dialogues/R2/culture/l2_n08.json": "1b65d773ffee",
 "dialogues/R2/culture/l2_n12.json": "39e5bc44762b",
 "dialogues/R2/culture/r2_culture_c1.json": "214e9d02f567",
@@ -94,7 +94,7 @@
 "dialogues/R2/life/l2_n14.json": "f1a40405a57b",
 "dialogues/R2/life/l2_n17.json": "ca77ee71b2bd",
 "dialogues/R2/life/l2_n29.json": "389bd7d1dcdf",
-"dialogues/R2/life/r2_life_c1.json": "e60e67860dbe",
+"dialogues/R2/life/r2_life_c1.json": "775a2aed6f3f",
 "dialogues/R2/life/r2_life_c2.json": "9e8261afc08b",
 "dialogues/R2/life/tv_08.json": "02c404c2f243",
 "dialogues/R2/love/l2_n01.json": "591ebd7cfc4b",
@@ -207,5 +207,5 @@
 "i18n/vi.json": "102bcdf4d343",
 "i18n/zh-Hant.json": "d7c11738584e"
 },
-"rev": 33
+"rev": 34
 }

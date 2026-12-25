@@ -39,14 +39,14 @@ void main() {
       await settle(t);
       expect(find.text('1단원'), findsOneWidget);
       expect(find.text('#1-20'), findsOneWidget);
-      await t.tap(find.textContaining('회화 단어 포함 (+6)'));
+      await t.tap(find.textContaining('회화 단어 포함 (+5)'));
       await t.pump();
       await t.dragUntilVisible(find.text('회화'), find.byType(ListView).first, const Offset(-120, 0));
       await t.pump();
       await t.tap(find.text('회화').last);
       await t.pump();
       await t.pump(const Duration(milliseconds: 100));
-      expect(find.text('회화 1-6'), findsOneWidget);
+      expect(find.text('회화 1-5'), findsOneWidget);
       expect(find.text('Apfelkuchen'), findsOneWidget); // 학습범위(2,504위) 밖의 회화 낱말
     });
 

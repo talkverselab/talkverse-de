@@ -1,3 +1,5 @@
+import 'package:flutter/foundation.dart' show visibleForTesting;
+
 import '../embed.dart';
 import '../screens/episode_screen.dart';
 import '../screens/grammar_lesson_screen.dart';
@@ -84,6 +86,16 @@ class ChunkIndexService {
 
   static bool _hasHangul(String s) => RegExp(r'[가-힣]').hasMatch(s);
 
+  /// 시험용 — DB 없이 문장을 넣는다.
+  @visibleForTesting
+  void debugFill(List<IndexedSentence> list) {
+    _all.clear();
+    _index.clear();
+    _surface.clear();
+    list.forEach(_add);
+    _loaded = true;
+  }
+
   String _display(String key) {
     final sf = _surface[key];
     if (sf == null || sf.isEmpty) return key;
@@ -108,8 +120,14 @@ class ChunkIndexService {
       ];
       return hits.isEmpty ? const [] : [ChunkHit(q, hits)];
     }
+    // 다른 화면 언어 — 화면에 보이는 뜻(옮긴 글)에서도 찾는다. 로마자는 두 글자부터.
+    final lq = q.toLowerCase();
+    final meant = UiLang.code == 'ko' || (lq.length < 2 && RegExp(r'^[\x00-\u024F]+$').hasMatch(lq))
+        ? const <IndexedSentence>[]
+        : [for (final s in _all) if (s.ko.isNotEmpty && UiLang.tr(s.ko).toLowerCase().contains(lq)) s];
+    final byMeaning = [if (meant.isNotEmpty) ChunkHit(q, meant)];
     final nq = _norm(q);
-    if (nq.isEmpty) return const [];
+    if (nq.isEmpty) return byMeaning;
     final keys = _index.keys.where((k) => k.contains(nq)).toList()
       ..sort((a, b) {
         final ea = a == nq ? 0 : (a.startsWith(nq) ? 1 : 2);
@@ -118,9 +136,12 @@ class ChunkIndexService {
         final c = _index[b]!.length.compareTo(_index[a]!.length);
         return c != 0 ? c : a.length.compareTo(b.length);
       });
-    return [
+    final german = [
       for (final k in keys.take(40))
         ChunkHit(_display(k), [for (final i in _index[k]!) _all[i]]),
     ];
+    // 독일어 낱말이 딱 맞으면 그것이 먼저, 뜻은 그다음. 딱 맞는 독일어가 없으면 뜻이 먼저.
+    final at = keys.isNotEmpty && keys.first == nq ? 1 : 0;
+    return [...german.take(at), ...byMeaning, ...german.skip(at)];
   }
 }

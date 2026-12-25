@@ -1,5 +1,13 @@
 # HANDOFF — talkverse-de (독일어유니버스)
 
+## 지금 상태 (12-26, lab 계정) — 하던 일 없음
+- 기다리는 것: 사용자가 「빌드」라고 하면 빌드(12-25 이후 고친 것 모두 들어감) → 새로 설치해 확인. PC 가 다시 켜지면 build 55 APK 백업. 다음 iOS 업로드 전에 `tools/ios_release.sh` 가 `** EXPORT SUCCEEDED **` 로만 성공을 판단하게 고칠 것.
+
+## 12-26 WORDCHECK2 마·바·사·아·자 (서버 rev 34, 빌드 안 함)
+- 마: 회화 칩 낱말 1,080개의 뜻이 20개 언어에 모두 있음. 사: 「표현 = 뜻」 메모 538개가 모두 그 표현이 있는 줄에 있음. 아: `chipGloss`(3fcc74d).
+- 바: 핵심 표현 4개(지금 문장에 없던 것)를 고침 — 서버. 「회화」 단어 목록 `conv_words_de.json` 을 다시 만듦(6 → 5개, 앱에만 실려 다음 빌드). **칩을 고치면 `python3 tools/conv_words.py` 도 다시 돌릴 것.**
+- 자: 표현 찾기(`ChunkIndexService.search`)가 화면 언어의 뜻에서도 찾음(다음 빌드). 시험 `test/chunk_search_meaning_test.dart`.
+
 ## 12-26 낱말을 눌렀을 때 엉뚱한 뜻 (uk WORDCHECK2 2번 · 서버 rev 33 + 뜻풀이 묶음, 빌드 안 함)
 - **회화 칩 기본형**: `tools/add_lemmas.py` 가 명사 끝을 잘라 다른 낱말에 붙이고 있었음(Schaum→schauen, Gabel→gab, Fahrrad→fahren). 회화 184편의 칩 7,707개를 모두 읽고 746줄(L1 묶음까지 806칩)을 고침 — 바로잡은 목록 `data/review/lemma_fix.tsv`, 적용 `tools/fix_lemmas.py`. 도구도 품사·대소문자가 맞는 낱말만 붙이게 고침(고친 도구로 전체를 다시 돌려 보지는 않음). 회색 칩은 844 → 약 650.
 - **대소문자 짝**(Laden 가게/laden 싣다, Morgen/morgen 등 30쌍): 앱이 대소문자 없이 찾아 늘 앞 낱말의 뜻이 나왔음 → `WordService.lookup` 이 글자 그대로 먼저 찾음. 깔린 앱에서는 약 100개 칩이 다음 빌드 전까지 짝 낱말의 뜻으로 나온다(내일 morgen → 아침).
