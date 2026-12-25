@@ -1,0 +1,146 @@
+<!-- Gemini 모델: 모드 선택 도구 열기, 현재 자동 모드 모드 사용 중 Gemini
+자동 모드 -->
+1. 줄별 자연스러움 및 수정 (의도된 오류 제외)
+1편
+7번: Leider kaum. Du lernst jedes Wort mit Artikel. → Leider kaum. Lern jedes Wort am besten gleich mit Artikel. — 구어체 카페 대화에서는 명령형(Lern ...)이 자연스럽다.
+11번: Nein, das Mädchen. Alles mit „chen“ am Ende ist das. → Nein, das Mädchen. Wörter auf -chen sind fast immer neutral. — der Kuchen 같은 예외를 배제하고 초급에게도 정확한 규칙을 준다.
+13번: Sehr schlau. Und der Kaffee? → Sehr schlau. Und was ist mit Kaffee? — 카페 맥락에서 관사 없이 Kaffee로 묻는 편이 자연스럽다.
+2편
+2번: Dir? Wir sagen bitte Sie. → Dir? Bitte Sie. — 집주인이 불쾌감을 표할 때 Wir sagen bitte Sie는 다소 교과서적·딱딱하다.
+14번: Danke. Wissen Sie was? Sagen wir du. Ich bin Klaus. → Danke. Wissen Sie was? Wir können uns duzen. Ich bin Klaus. — Sagen wir du 대신 duzen 동사를 쓰는 것이 자연스럽다.
+16번: Nur Klaus. Aber wir üben das noch. → Nur Klaus. Aber das üben wir noch. — 앞뒤 호응이 매끄럽고 구어체 리듬이 살아난다.
+3편
+3번: Okay. Die Milch ist jetzt in dem Kühlschrank. → Okay. Dann steht die Milch jetzt in dem Kühlschrank. — 우유가 냉장고 안에 '서 있다'는 동사 선택이 자연스럽다.
+8번: Super! Wohin: den. Wo: dem. → Super! Wohin: den (bei Maskulinum). Wo: dem. — 남성 명사 한정임을 덧붙여 오해를 줄인다.
+10번: In die Kiste. Bitte nicht in den Müll! → In die Pfandkiste. Bitte nicht in den Müll! — 보증금 병을 담는 맥락이 분명해진다.
+12번: Perfekt! Wohin: die. Wo: der. → Perfekt! Wohin: die (bei Femininum). Wo: der. — 여성 명사 한정임을 명시한다.
+15번: Oh. Dann ist es jetzt schön kalt. → Oh. Dann wird es jetzt schön kalt. — 상태 변화가 자연스럽다.
+4편
+5번: Nein. Du sagst: Ich bin gefahren. → Nein, ich meine: Du sagst „Ich bin gefahren“. — 규범적 지시("그렇게 말해야 한다")가 아니라 발화 교정으로 읽힌다.
+9번: Habe. Fahren, gehen, kommen: sein. Essen: haben. → Habe. Fahren, gehen, kommen mit sein – essen mit haben. — 짧은 교정 메모로 더 자연스럽다.
+14번: Ich bin in Berlin aufgewacht. Der Zug ist zurückgefahren. → Ich bin wieder in Berlin aufgewacht. Der Zug ist einfach zurückgefahren. — 왕복·되돌아온 반전이 선명해진다.
+5편
+1번: Hast du heute Abend Zeit? Ich lade dich … → Hast du heute Abend Zeit? Ich lade dich … — 메시지 끊어 보내기 설정 자체는 카톡/WhatsApp에서 가능하나, 2번·3번의 ein/aus 말장난은 실제 독일어에서 ausladen(초대를 철회하다)이 einladen의 정식 반의어라 농담으로 성립한다.
+11번: Du hörst … auf? Womit hörst du auf? → Du hörst … auf? Womit denn? — 구어체 중복을 줄인다.
+13번: Oh. … Ich hole dich schon um sechs ab. → Oh. … Dann hole ich dich schon um sechs ab. — 앞선 고백에 대한 반응 연결이 자연스럽다.
+2. 독일 현실·관행·언어 포인트 점검
+1편
+7번 Leider kaum: 과장이라기보다 초급 체감에 가깝다. 다만 완전히 무규칙은 아니므로 fast immer·meistens 같은 완충어를 곁들이는 편이 안전하다.
+11번 Alles mit „chen“ am Ende ist das: der Kuchen, dasachen류 외에 der Rachen 등 끝소리 우연 일치가 있어 틀린 규칙이 된다. 초급용으로는 Verkleinerungsformen mit -chen sind immer neutral 또는 Wörter auf -chen sind fast immer das가 적합하다.
+12·14번 말장난: Löffelchen/Messerchen은 자연스럽고 Gäbelchen은 장난스러운 축소형으로 통한다. Käffchen은 실제 쓰이는 애칭이나, Miachen은 이름 축소형이라기보다 억지 말장난에 가깝다.
+2편
+2번 Wir sagen bitte Sie: 집주인 말투로 다소 딱딱하다. Bitte Sie 또는 Wir sind beim Sie가 현실적이다.
+8·10번 (du/Sie) zu … sagen: zu jemandem Du/Sie sagen은 문법적으로 가능하나 일상에서는 duzen/siezen이 훨씬 자연스럽다.
+10번 상사에게 Immer Sie: 독일 직장에서도 직무·회사 문화에 따라 Sie가 남아 있는 곳이 있어 완전히 비현실적이진 않지만, 스타트업·IT 등에서는 du가 흔하다.
+14번 Sagen wir du: 어색하다. Wir können uns duzen이 자연스럽다.
+15번 Herr Klaus: 성(姓) 대신 이름에 Herr를 붙이는 실수는 독일어권에서도 전형적인 초급 실수라 웃음 포인트로 통한다.
+3편
+3→4번 in dem Kühlschrank → im: 교육용 시범으로는 괜찮지만, 실제 대화에서는 처음부터 im Kühlschrank가 자연스럽다.
+8·12번 den/dem, die/der: 성을 밝히지 않으면 중성(das)이나 복수(die/denen)와 혼동될 수 있으므로 괄호로 성을 명시해야 한다.
+9~11번 Kiste와 Pfand: 보증금 병을 모아 두는 Pfandkiste / Leergutkiste 관행과 맞는다. 단 Kiste만 쓰면 일반 상자로 들릴 수 있다.
+14·15번 냉장고 속 휴대폰 & schön kalt: 슬랩스틱 설정으로 통하며, schön kalt는 구어체 감탄으로 자연스럽다.
+4편
+3·9번 Bin. / Habe.: 캐릭터 설정("말수 적은 Jonas")에 부합한다.
+4번 오해 농담: Ich bin gefahren을 화자 자신의 이동으로 오해하는 개그는 성립한다.
+5번 Du sagst:: 규범 강요처럼 들릴 수 있어 교정 화법으로 다듬는 편이 낫다.
+12~15번 함부르크→베를린 왕복: 졸아서 종점·회차 열차를 놓치는 일은 실제로 일어나며, 출발지 언급이 없어도 맥락상 이해된다. ICE/IC 기준 편도 약 1시간 45분~2시간 안팎이므로 왕복 4시간은 대략 현실 범위다.
+5편
+1~3번 einladen/ausladen & …: ausladen은 실제 존재하는 반의어라 말장난이 성립하고, 끊어 보내는 …도 메신저 연출로 무난하다.
+4~5번 19시 식사·18시 30분 픽업: 약간 이르지만 과장된 친절로 이해 가능하다.
+7번 Lena의 질문: 초대자가 동석 여부를 묻는 건 약간 어색하나, 8~9번의 "둘이서만" 전개를 위한 장치로 기능한다.
+10~12번 aufhören/zuhören: 분리동사 대비 장치로 명확하다.
+13·14번: 13번은 호감·기대 신호로 읽히고, 14번 ziehe ich mich jetzt um은 반전이라기보다 실용적 마무리(약한 반전)에 가깝다.
+3. 어려운 어휘의 쉬운 대안
+Verkleinerungsform → Verben/Wörter mit -chen (1편 해설 맥락)
+Leergut → leere Flaschen (3편)
+zurückgefahren → wieder zurückgefahren (4편 맥락 유지)
+4. 반전(끝줄) 평가
+전반적으로 가벼운 시트콤형 개그로 작동한다. 1편(15번)·3편(15번)·4편(15번)은 상황 코미디로서 힘이 있고, 2편(16번)과 5편(14번)은 반전 강도가 약한 편이다.
+5. 한국어 뜻(괄호) 수정
+3편 1번: wohin은 어디에가 아니라 어디로로 고쳐야 wo(어디에)와 구분된다.
+3편 5번: 어디에 → 어디로
+3편 9번: 어디에 → 어디로
+2편 2번: Sie 라고 합시다 → Sie로 해요 (화자 톤·존댓말 정합)
+2편 14번: 우리 말 놓아요 → 우리 서로 말을 놔요 (호응 보완)
+4편 14번: 기차가 돌아왔더라 → 기차가 그냥 돌아왔더라 (einfach 반영)
+고친 판 (독일어만, 줄 번호 유지)
+1편
+Mia: Hilfst du mir? Der Löffel, die Gabel, das Messer.
+Ich: Moment. Warum ist der Löffel ein Mann?
+Mia: Kein Mann. Das ist nur Grammatik. Der Löffel.
+Ich: Und die Gabel ist eine Frau?
+Mia: Auch nicht. Die Gabel, das Messer. Einfach so.
+Ich: Gibt es eine Regel?
+Mia: Leider kaum. Lern jedes Wort am besten gleich mit Artikel.
+Ich: Okay. Der Kaffee, die Milch, das Wasser?
+Mia: Richtig! Und der Tee, die Tasse, das Glas.
+Ich: Und ein Mädchen? Die Mädchen, oder?
+Mia: Nein, das Mädchen. Wörter auf -chen sind fast immer neutral.
+Ich: Immer das? Super! Das Löffelchen, das Gäbelchen, das Messerchen!
+Mia: Sehr schlau. Und was ist mit Kaffee?
+Ich: Das Käffchen. Und du bist das Miachen.
+Mia: Nein. Einfach nein.
+2편
+Ich: Hallo, Herr Becker! Wie geht's dir?
+Herr Becker: Dir? Bitte Sie.
+Ich: Entschuldigung! Wie geht es Ihnen?
+Herr Becker: Gut, danke. Und Ihnen?
+Ich: Auch gut. Darf ich Ihnen helfen?
+Herr Becker: Gern. Die Taschen sind schwer.
+Ich: Wann sage ich denn du?
+Herr Becker: Zu Freunden, zu Kindern und in der Familie.
+Ich: Und zum Chef oder zur Ärztin?
+Herr Becker: Immer Sie. Zu mir bitte auch.
+Ich: Und Ihr Hund? Du oder Sie?
+Herr Becker: Du natürlich. Er ist ja ein Hund.
+Ich: So, hier sind Ihre Taschen.
+Herr Becker: Danke. Wissen Sie was? Wir können uns duzen. Ich bin Klaus.
+Ich: Gern! Danke, Herr Klaus. Wie geht es … dir?
+Herr Becker: Nur Klaus. Aber das üben wir noch.
+3편
+Ich: Felix, wohin kommt die Milch?
+Felix: In den Kühlschrank.
+Ich: Okay. Dann steht die Milch jetzt in dem Kühlschrank.
+Felix: Richtig! Kurz sagen wir: im Kühlschrank.
+Ich: Und wohin kommt das Brot?
+Felix: Auf den Tisch.
+Ich: Gut. Das Brot liegt jetzt auf dem Tisch.
+Felix: Super! Wohin: den (bei Maskulinum). Wo: dem.
+Ich: Und die leeren Flaschen? Wohin kommen sie?
+Felix: In die Pfandkiste. Bitte nicht in den Müll!
+Ich: Fertig. Die Flaschen sind in der Kiste.
+Felix: Perfekt! Wohin: die (bei Femininum). Wo: der.
+Ich: Moment. Wo ist mein Handy?
+Felix: Ich rufe dich an. … Es klingelt im Kühlschrank.
+Ich: Oh. Dann wird es jetzt schön kalt.
+4편
+Jonas: Na, was hast du am Wochenende gemacht?
+Ich: Ich habe nach Hamburg gefahren.
+Jonas: Bin. Ich bin gefahren.
+Ich: Du auch? Wann bist du gefahren?
+Jonas: Nein, ich meine: Du sagst „Ich bin gefahren“.
+Ich: Ach so! Ich bin nach Hamburg gefahren.
+Jonas: Gut. Und dann?
+Ich: Im Zug bin ich ein Brötchen gegessen.
+Jonas: Habe. Fahren, gehen, kommen mit sein – essen mit haben.
+Ich: Okay. Ich habe ein Brötchen gegessen.
+Jonas: Gut. Und was hast du in Hamburg gesehen?
+Ich: Nichts. Ich bin im Zug eingeschlafen.
+Jonas: Und dann?
+Ich: Ich bin wieder in Berlin aufgewacht. Der Zug ist einfach zurückgefahren.
+Jonas: Also bist du vier Stunden gefahren. Für ein Brötchen.
+5편
+Lena: Hast du heute Abend Zeit? Ich lade dich …
+Ich: Du lädst mich … ein? Oder aus?
+Lena: Warte doch! Das Wichtigste kommt am Ende: ein!
+Ich: Puh! Wann fängt das Essen an?
+Lena: Um sieben. Ich hole dich um halb sieben ab.
+Ich: Super. Ich ziehe meine beste Jacke an.
+Lena: Kommt Felix eigentlich auch mit?
+Ich: Nein. Er räumt heute die Küche auf.
+Lena: Gut. Dann sind wir zu zweit.
+Ich: Lena, ich muss dir etwas sagen. Ich höre …
+Lena: Du hörst … auf? Womit denn?
+Ich: Warte doch! Ich höre dir so gern zu.
+Lena: Oh. … Dann hole ich dich schon um sechs ab.
+Ich: Schon um sechs? Dann ziehe ich mich jetzt um.

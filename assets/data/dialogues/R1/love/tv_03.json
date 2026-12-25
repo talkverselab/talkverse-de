@@ -4,9 +4,9 @@
  "free": true,
  "island": "love",
  "kind": "chat",
- "title": "요일 · 이번 주에 시간 있어?",
+ "title": "요일 · 일요일엔 다 문 닫아",
  "emoji": "📅",
- "scene": "학습자가 Mia 에게 이번 주에 만나자고 한다. Mia 는 요일마다 할 일이 있다",
+ "scene": "월요일, Mia 의 카페. 학습자가 이번 주에 만나자고 하는데 Mia 는 요일마다 밴드 연습·일·공연이 있다. 남은 날은 독일에서 가게가 다 쉬는 일요일뿐이다",
  "speakers": {
   "A": "{name}",
   "B": "Mia"
@@ -29,16 +29,16 @@
   "love"
  ],
  "expressions": [
-  "diese Woche",
+  "Welcher Tag ist heute?",
   "Am Montag",
-  "fast alles zu",
-  "nichts zu tun"
+  "Und morgen?",
+  "alles zu"
  ],
  "expression_notes": [
   {
-   "de": "diese Woche",
-   "easy": "in den nächsten Tagen",
-   "ko": "이번 주"
+   "de": "Welcher Tag ist heute?",
+   "easy": "Was für ein Tag ist heute?",
+   "ko": "오늘 무슨 요일이야?"
   },
   {
    "de": "Am Montag",
@@ -46,31 +46,31 @@
    "ko": "월요일에"
   },
   {
-   "de": "fast alles zu",
-   "easy": "viele Läden sind geschlossen",
-   "ko": "거의 다 문을 닫아"
+   "de": "Und morgen?",
+   "easy": "Und am nächsten Tag?",
+   "ko": "그럼 내일은?"
   },
   {
-   "de": "nichts zu tun",
-   "easy": "keine Arbeit, keine Pläne",
-   "ko": "할 게 없어"
+   "de": "alles zu",
+   "easy": "alle Läden sind geschlossen",
+   "ko": "다 문 닫아"
   }
  ],
  "dictation": [
-  3,
-  9
+  4,
+  12
  ],
  "level": "1 관사·격·활용 골격",
  "turns": [
   {
    "num": 1,
    "speaker": "A",
-   "es": "Mia, hast du diese Woche Zeit?",
-   "rd": "미아, 하스트 두 디제 보헤 차이트?",
-   "ko": "미아, 이번 주에 시간 있어?",
-   "note": "diese Woche = 이번 주",
+   "es": "Mia! Welcher Tag ist heute?",
+   "rd": "미아! 벨허 탁 이스트 호이테?",
+   "ko": "미아, 오늘 무슨 요일이야?",
+   "note": "Welcher Tag ist heute? = 오늘 무슨 요일이야?",
    "tags": [],
-   "emotion": "shy",
+   "emotion": "neutral",
    "lemmas": [
     [
      "Mia",
@@ -78,9 +78,68 @@
      "엔"
     ],
     [
-     "Woche",
-     "Woche",
-     "보헤"
+     "Tag",
+     "Tag",
+     "탁"
+    ],
+    [
+     "heute",
+     "heute",
+     "호이테"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "es": "Heute ist Montag. Warum fragst du?",
+   "rd": "호이테 이스트 몬탁. 바룸 프라크스트 두?",
+   "ko": "오늘은 월요일이야. 왜 물어?",
+   "note": "",
+   "tags": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "Heute",
+     "heute",
+     "호이테"
+    ],
+    [
+     "Montag",
+     "Montag",
+     "몬탁"
+    ],
+    [
+     "Warum",
+     "warum",
+     "바룸"
+    ],
+    [
+     "fragst",
+     "fragen",
+     "프라겐"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "es": "Hast du heute Abend Zeit?",
+   "rd": "하스트 두 호이테 아벤트 차이트?",
+   "ko": "오늘 저녁에 시간 있어?",
+   "note": "",
+   "tags": [],
+   "emotion": "shy",
+   "lemmas": [
+    [
+     "heute",
+     "heute",
+     "호이테"
+    ],
+    [
+     "Abend",
+     "Abend",
+     "아벤트"
     ],
     [
      "Zeit",
@@ -90,14 +149,14 @@
    ]
   },
   {
-   "num": 2,
+   "num": 4,
    "speaker": "B",
-   "es": "Hmm. Am Montag habe ich Yoga.",
-   "rd": "흠. 암 몬탁 하베 이히 요가.",
-   "ko": "음. 월요일엔 요가가 있어.",
+   "es": "Am Montag habe ich leider Bandprobe.",
+   "rd": "암 몬탁 하베 이히 라이더 반트프로베.",
+   "ko": "월요일엔 아쉽게도 밴드 연습이 있어.",
    "note": "Am Montag = 월요일에",
    "tags": [],
-   "emotion": "neutral",
+   "emotion": "gentle",
    "lemmas": [
     [
      "Montag",
@@ -105,82 +164,107 @@
      "몬탁"
     ],
     [
-     "habe",
-     "haben",
-     "하벤"
-    ]
-   ]
-  },
-  {
-   "num": 3,
-   "speaker": "A",
-   "es": "Und am Dienstag?",
-   "rd": "운트 암 딘스탁?",
-   "ko": "그럼 화요일은?",
-   "note": "",
-   "tags": [],
-   "emotion": "neutral",
-   "lemmas": [
-    [
-     "Dienstag",
-     "Dienst",
-     "딘스트"
-    ]
-   ]
-  },
-  {
-   "num": 4,
-   "speaker": "B",
-   "es": "Am Dienstag lerne ich Spanisch.",
-   "rd": "암 딘스탁 레어네 이히 슈파니슈.",
-   "ko": "화요일엔 스페인어 공부해.",
-   "note": "",
-   "tags": [],
-   "emotion": "neutral",
-   "lemmas": [
-    [
-     "Dienstag",
-     "Dienst",
-     "딘스트"
+     "leider",
+     "leider",
+     "라이더"
     ],
     [
-     "lerne",
-     "lernen",
-     "레어넨"
-    ],
-    [
-     "Spanisch",
-     "spanisch",
-     "슈파니슈"
+     "Bandprobe",
+     "Bandprobe",
+     ""
     ]
    ]
   },
   {
    "num": 5,
    "speaker": "A",
-   "es": "Mittwoch?",
-   "rd": "미트보흐?",
-   "ko": "수요일은?",
-   "note": "",
+   "es": "Und morgen? Am Dienstag?",
+   "rd": "운트 모르겐? 암 딘스탁?",
+   "ko": "그럼 내일은? 화요일에?",
+   "note": "Und morgen? = 그럼 내일은?",
    "tags": [],
    "emotion": "neutral",
    "lemmas": [
     [
-     "Mittwoch",
-     "Mittwoch",
-     ""
+     "morgen",
+     "Morgen",
+     "모르겐"
+    ],
+    [
+     "Dienstag",
+     "Dienst",
+     "딘스트"
     ]
    ]
   },
   {
    "num": 6,
    "speaker": "B",
-   "es": "Mittwoch gehe ich mit Lena ins Kino.",
-   "rd": "미트보흐 게 이히 미트 레나 인스 키노.",
-   "ko": "수요일엔 레나랑 영화 보러 가.",
+   "es": "Morgen arbeite ich bis zehn im Café.",
+   "rd": "모르겐 아어바이테 이히 비스 첸 임 카페.",
+   "ko": "내일은 열 시까지 카페에서 일해.",
+   "note": "",
+   "tags": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "Morgen",
+     "Morgen",
+     "모르겐"
+    ],
+    [
+     "arbeite",
+     "arbeiten",
+     "아어바이텐"
+    ],
+    [
+     "Café",
+     "Café",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "es": "Übermorgen? Mittwoch ist doch gut!",
+   "rd": "위버모어겐? 미트보흐 이스트 도흐 구트!",
+   "ko": "모레는? 수요일 좋잖아!",
    "note": "",
    "tags": [],
    "emotion": "cheerful",
+   "lemmas": [
+    [
+     "Übermorgen",
+     "übermorgen",
+     "위버모어겐"
+    ],
+    [
+     "Mittwoch",
+     "Mittwoch",
+     ""
+    ],
+    [
+     "doch",
+     "doch",
+     "도흐"
+    ],
+    [
+     "gut",
+     "gut",
+     "구트"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "es": "Am Mittwoch gehe ich zum Zahnarzt. Leider.",
+   "rd": "암 미트보흐 게 이히 춤 차나어츠트. 라이더.",
+   "ko": "수요일엔 치과에 가. 아쉽지만.",
+   "note": "",
+   "tags": [],
+   "emotion": "sad",
    "lemmas": [
     [
      "Mittwoch",
@@ -193,86 +277,37 @@
      "게엔"
     ],
     [
-     "Kino",
-     "Kino",
-     "키노"
-    ]
-   ]
-  },
-  {
-   "num": 7,
-   "speaker": "A",
-   "es": "Donnerstag? Freitag?",
-   "rd": "도네어스탁? 프라이탁?",
-   "ko": "목요일? 금요일?",
-   "note": "",
-   "tags": [],
-   "emotion": "worried",
-   "lemmas": [
-    [
-     "Donnerstag",
-     "Donnerstag",
+     "Zahnarzt",
+     "Zahnarzt",
      ""
     ],
     [
-     "Freitag",
-     "Freitag",
-     "프라이탁"
-    ]
-   ]
-  },
-  {
-   "num": 8,
-   "speaker": "B",
-   "es": "Donnerstag arbeite ich lange. Freitag besuche ich meine Eltern.",
-   "rd": "도네어스탁 아어바이테 이히 랑에. 프라이탁 베주헤 이히 마이네 엘턴.",
-   "ko": "목요일엔 늦게까지 일해. 금요일엔 부모님 댁에 가.",
-   "note": "",
-   "tags": [],
-   "emotion": "neutral",
-   "lemmas": [
-    [
-     "Donnerstag",
-     "Donnerstag",
-     ""
-    ],
-    [
-     "arbeite",
-     "arbeiten",
-     "아어바이텐"
-    ],
-    [
-     "lange",
-     "lange",
-     "랑에"
-    ],
-    [
-     "Freitag",
-     "Freitag",
-     "프라이탁"
-    ],
-    [
-     "besuche",
-     "besuchen",
-     "베주헨"
-    ],
-    [
-     "Eltern",
-     "Eltern",
-     "엘턴"
+     "Leider",
+     "leider",
+     "라이더"
     ]
    ]
   },
   {
    "num": 9,
    "speaker": "A",
-   "es": "Und am Samstag?",
-   "rd": "운트 암 잠스탁?",
-   "ko": "그럼 토요일은?",
+   "es": "Donnerstag? Freitag? Samstag?",
+   "rd": "도네어스탁? 프라이탁? 잠스탁?",
+   "ko": "목요일? 금요일? 토요일?",
    "note": "",
    "tags": [],
    "emotion": "worried",
    "lemmas": [
+    [
+     "Donnerstag",
+     "Donnerstag",
+     ""
+    ],
+    [
+     "Freitag",
+     "Freitag",
+     "프라이탁"
+    ],
     [
      "Samstag",
      "Samstag",
@@ -283,13 +318,28 @@
   {
    "num": 10,
    "speaker": "B",
-   "es": "Am Samstag schlafe ich den ganzen Tag.",
-   "rd": "암 잠스탁 슐라페 이히 덴 간첸 탁.",
-   "ko": "토요일엔 하루 종일 자.",
+   "es": "Donnerstag Probe, Freitag Konzert, Samstag schlafe ich.",
+   "rd": "도네어스탁 프로베, 프라이탁 콘체어트, 잠스탁 슐라페 이히.",
+   "ko": "목요일 연습, 금요일 공연, 토요일엔 잘 거야.",
    "note": "",
    "tags": [],
    "emotion": "amused",
    "lemmas": [
+    [
+     "Donnerstag",
+     "Donnerstag",
+     ""
+    ],
+    [
+     "Probe",
+     "Probe",
+     "프로베"
+    ],
+    [
+     "Freitag",
+     "Freitag",
+     "프라이탁"
+    ],
     [
      "Samstag",
      "Samstag",
@@ -299,38 +349,33 @@
      "schlafe",
      "schlafen",
      "슐라펜"
-    ],
-    [
-     "ganzen",
-     "ganz",
-     "간츠"
-    ],
-    [
-     "Tag",
-     "Tag",
-     "탁"
     ]
    ]
   },
   {
    "num": 11,
    "speaker": "A",
-   "es": "Und Sonntag? Bitte sag Sonntag.",
-   "rd": "운트 존탁? 비테 자크 존탁.",
-   "ko": "일요일은? 제발 일요일이라고 해 줘.",
+   "es": "Dann bleibt nur der Sonntag.",
+   "rd": "단 블라이프트 누어 데어 존탁.",
+   "ko": "그럼 일요일밖에 안 남네.",
    "note": "",
    "tags": [],
    "emotion": "sad",
    "lemmas": [
     [
-     "Sonntag",
-     "Sonntag",
-     "존탁"
+     "Dann",
+     "dann",
+     "단"
     ],
     [
-     "Bitte",
-     "bitte",
-     "비테"
+     "bleibt",
+     "bleiben",
+     "블라이벤"
+    ],
+    [
+     "nur",
+     "nur",
+     "누어"
     ],
     [
      "Sonntag",
@@ -342,10 +387,54 @@
   {
    "num": 12,
    "speaker": "B",
-   "es": "Am Sonntag hat in Deutschland fast alles zu.",
-   "rd": "암 존탁 하트 인 도이치란트 파스트 알레스 추.",
-   "ko": "독일은 일요일에 거의 다 문을 닫아.",
-   "note": "fast alles zu = 거의 다 문을 닫아",
+   "es": "Am Sonntag ist in Deutschland alles zu.",
+   "rd": "암 존탁 이스트 인 도이치란트 알레스 추.",
+   "ko": "독일은 일요일에 다 문 닫아.",
+   "note": "alles zu = 다 문 닫아",
+   "tags": [],
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "Sonntag",
+     "Sonntag",
+     "존탁"
+    ]
+   ]
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "es": "Also keine Chance diese Woche?",
+   "rd": "알조 카이네 샹세 디제 보헤?",
+   "ko": "그럼 이번 주엔 가망이 없는 거야?",
+   "note": "",
+   "tags": [],
+   "emotion": "sad",
+   "lemmas": [
+    [
+     "Also",
+     "also",
+     "알조"
+    ],
+    [
+     "Chance",
+     "Chance",
+     "샹세"
+    ],
+    [
+     "Woche",
+     "Woche",
+     "보헤"
+    ]
+   ]
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "es": "Doch! Am Sonntag ist alles zu. Nur ich nicht.",
+   "rd": "도흐! 암 존탁 이스트 알레스 추. 누어 이히 니히트.",
+   "ko": "있지! 일요일엔 다 닫아. 나만 빼고.",
+   "note": "alles zu = 다 문 닫아",
    "tags": [],
    "emotion": "teasing",
    "lemmas": [
@@ -355,78 +444,68 @@
      "존탁"
     ],
     [
-     "fast",
-     "fast",
-     "파스트"
+     "Nur",
+     "nur",
+     "누어"
     ]
    ]
   },
   {
-   "num": 13,
+   "num": 15,
    "speaker": "A",
-   "es": "Oh. Also gibt es nichts zu tun?",
-   "rd": "오. 알조 깁트 에스 니히츠 추 툰?",
-   "ko": "아. 그럼 할 게 아무것도 없는 거야?",
-   "note": "nichts zu tun = 할 게 없어",
+   "es": "Wirklich? Gestern war doch auch Sonntag!",
+   "rd": "비어클리히? 게스턴 바어 도흐 아우흐 존탁!",
+   "ko": "정말? 어제도 일요일이었잖아!",
+   "note": "",
    "tags": [],
-   "emotion": "worried",
+   "emotion": "surprised",
    "lemmas": [
     [
-     "Also",
-     "also",
-     "알조"
+     "Wirklich",
+     "wirklich",
+     "비어클리히"
     ],
     [
-     "gibt",
-     "geben",
-     "게벤"
+     "Gestern",
+     "gestern",
+     "게스턴"
     ],
     [
-     "tun",
-     "tun",
-     "툰"
+     "doch",
+     "doch",
+     "도흐"
+    ],
+    [
+     "auch",
+     "auch",
+     "아우흐"
+    ],
+    [
+     "Sonntag",
+     "Sonntag",
+     "존탁"
     ]
    ]
   },
   {
-   "num": 14,
+   "num": 16,
    "speaker": "B",
-   "es": "Genau. Also habe ich Zeit! Ich warte schon seit Montag.",
-   "rd": "게나우. 알조 하베 이히 차이트! 이히 바어테 숀 자이트 몬탁.",
-   "ko": "그러니까 시간 있지! 월요일부터 기다렸어.",
+   "es": "Ja. Und gestern habe ich auf dich gewartet.",
+   "rd": "야. 운트 게스턴 하베 이히 아우프 디히 게바어테트.",
+   "ko": "응. 그리고 어제 난 널 기다렸어.",
    "note": "",
    "tags": [],
    "emotion": "shy",
    "lemmas": [
     [
-     "Genau",
-     "genau",
-     "게나우"
+     "gestern",
+     "gestern",
+     "게스턴"
     ],
     [
-     "Also",
-     "also",
-     "알조"
-    ],
-    [
-     "Zeit",
-     "Zeit",
-     "차이트"
-    ],
-    [
-     "warte",
+     "gewartet",
      "warten",
      "바어텐"
-    ],
-    [
-     "schon",
-     "schon",
-     "숀"
-    ],
-    [
-     "Montag",
-     "Montag",
-     "몬탁"
     ]
    ]
   }

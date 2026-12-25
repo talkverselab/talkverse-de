@@ -1,0 +1,111 @@
+당신은 독일 표준 독일어(Hochdeutsch) 원어민 편집자입니다. 아래는 외국인 초급(A1~A2) 학습 앱의 짧은 회화 5편 초안입니다. 각 편은 한 가지 기초(숫자·시간·요일·돈·큰 숫자)를 웃기는 장면 하나로 외우게 하는 것이 목적이며, 마지막 줄에 반전이 있습니다. 「Ich」는 학습자 본인입니다. 괄호 안은 한국어 뜻입니다.
+
+학습자가 일부러 잘못 알아듣는 줄이 있습니다: 1편 5·7번(두 자리 수를 들리는 차례대로 적음), 2편 3번(halb acht 를 8시 30분으로 앎)과 9번(Viertel nach sieben 을 7시 45분으로 앎), 5편 3번(kalt 를 「춥다」로 앎). 의도된 오류이니 내용을 바로잡지 말고, 그 뒤 고쳐 주는 흐름이 자연스러운지만 봐 주세요.
+
+검수해 주세요:
+1. 각 줄이 실제 독일인이 그 상황에서 쓰는 자연스러운 말인지. 어색하거나 틀린 줄은 번호와 함께 고친 문장을 주고, 이유를 한국어로 한 줄 적어 주세요.
+2. 독일 현실과 안 맞는 것(가격·관행·호칭·말장난)이 있으면 지적해 주세요. 특히 다음이 자연스러운지 봐 주세요.
+   - 1편: 2번 0140 으로 시작하는 번호는 일부러 지어낸 가상 번호입니다. 실제로 쓰일 수 있는 번호로 바꾸지 말고, 휴대폰 번호로 듣기에 너무 어색한지만 알려 주세요. 4·6번처럼 두 자리씩 부르다가 끝 한 자리를 「Und am Ende die Sieben」이라고 하는 것, 9번 바로 옆에 있는 Jonas 에게 전화해 「Hallo, Jonas?」라고 하는 것, 15·16번 잘못 건 빵집에 다시 전화해 브레첼을 주문하는 끝줄.
+   - 2편: 8번 「Viertel nach sieben」만 가르쳐도 되는지(지역에 따라 「viertel acht」라고도 하므로), 14번 표의 20:30 을 보고 15·16번에서 「acht Uhr dreißig」, 「Halb neun」으로 바꿔 말하는 흐름, 16번 6시 50분부터 8시 30분까지를 「fast zwei Stunden」이라고 하는 것.
+   - 3편: 12번 「Am Sonntag ist in Deutschland alles zu」가 지나친 과장인지(식당·카페·영화관은 여는 곳이 많고, Mia 도 카페에서 일함), 14번 「alles zu. Nur ich nicht」 말장난이 통하는지와 사람에게 쓴 「zu」가 「취했다」 같은 속어로 들리지 않는지, 15·16번 「어제도 일요일」에서 「널 기다렸어」로 가는 끝줄의 논리.
+   - 4편: 2·4번 Späti 의 레모네이드 1,50유로·브레첼 1,20유로 가격과 Späti 에서 브레첼을 파는 것, 8번 병값 25센트(일회용 병 기준이며, 다회용 유리병이면 8·15센트가 아닌지), 6번 2,95유로와 12번 거스름돈 2,05유로 셈, 13~15번 가게 안에서 바로 마시고 병값을 돌려받는 것, Felix 가 같이 온 친구인지 점원인지 헷갈리지 않는지(12·15번), 16번 끝줄.
+   - 5편: 2·6번 베를린 월세 kalt 850유로·warm 1.100유로와 12번 집값 30만 유로, 4번 「ohne Heizung und Wasser」라는 kalt 설명이 초급용으로 충분히 맞는지, 6번 「tausendeinhundert」와 「elfhundert」·「eintausendeinhundert」 가운데 무엇이 자연스러운지, 8번 보증금 Kaltmiete 석 달 치(2.550유로), 10번 「Zahlen schreiben wir zusammen」(백만부터는 띄어 쓰는데 이대로 괜찮은지), 11번 세놓는 집의 값을 묻는 것, 14번 「Sie sind nicht allein」이 「지원자가 더 있다」는 뜻으로 들리는지, 16번 지원자 1.200명과 「Nummer tausendzweihunderteins」 끝줄.
+3. 초급 학습자에게 너무 어려운 낱말이 있으면 쉬운 대안을 주세요.
+4. 반전(끝줄)이 독일인에게도 웃긴지 짧게 평가해 주세요.
+5. 한국어 뜻(괄호)이 독일어와 어긋나는 줄이 있으면 번호와 함께 고친 한국어 뜻을 주세요.
+고칠 것이 없는 줄은 적지 마세요. 마지막에 5편 전체를 고친 판으로 한 번 더 적어 주세요(독일어만, 줄 번호 유지).
+
+## 1편 숫자 · 이십구가 아니라 구십이
+장면: 빵집 앞에서 나 이 Jonas 의 휴대폰 번호를 받아 적는다. Jonas 는 독일식으로 두 자리씩 부르고, 나 은 들리는 차례대로 적는다. 독일어 92 는 zwei-und-neunzig, 2 를 먼저 말한다 (번호는 지어낸 가상 번호)
+1. Ich: Jonas, wie ist deine Handynummer? (요나스, 휴대폰 번호가 뭐야?)
+2. Jonas: Null, eins, vier, null. (영, 일, 사, 영.)
+3. Ich: Null, eins, vier, null. Weiter! (영, 일, 사, 영. 계속!)
+4. Jonas: Zweiundneunzig, sechsunddreißig. (구십이, 삼십육.)
+5. Ich: Zwei … neun … sechs … drei. Okay! (이… 구… 육… 삼. 됐어!)
+6. Jonas: Achtundfünfzig. Und am Ende die Sieben. (오십팔. 그리고 끝에 칠.)
+7. Ich: Acht, fünf, sieben. Fertig! Ich rufe dich an. (팔, 오, 칠. 다 됐어! 전화 걸어 볼게.)
+8. Jonas: Komisch. Mein Handy klingelt nicht. (이상하네. 내 휴대폰은 안 울리는데.)
+9. Ich: Hallo, Jonas? … Oh! Entschuldigung, falsche Nummer! (여보세요, 요나스? …앗! 죄송합니다, 잘못 걸었어요!)
+10. Jonas: Zeig mal. Zwei, neun? Nein: neun, zwei! (좀 보여 줘. 이, 구? 아니야, 구, 이야!)
+11. Ich: Aber du sagst doch: zwei und neunzig! (그치만 네가 「이, 그리고 구십」이라고 했잖아!)
+12. Jonas: Ja. Auf Deutsch kommt die kleine Zahl zuerst. (응. 독일어에서는 작은 수가 먼저 와.)
+13. Ich: Also neun, zwei, drei, sechs, fünf, acht, sieben? (그럼 구, 이, 삼, 육, 오, 팔, 칠?)
+14. Jonas: Richtig. Jetzt klingelt es. (맞아. 이제 울린다.)
+15. Ich: Die falsche Nummer war übrigens eine Bäckerei. (참, 아까 잘못 건 번호는 빵집이었어.)
+16. Jonas: Nicht löschen! Ruf noch mal an. Zehn Brezeln, bitte. (지우지 마! 다시 전화해 봐. 브레첼 열 개 부탁해.)
+
+## 2편 시간 · 반 여덟 시는 일곱 시 반
+장면: Lena 와 영화를 보기로 하고 메시지를 주고받는다. 독일어 halb acht 는 여덟 시 반이 아니라 일곱 시 반. 약속 시간에 칼같은 Lena 는 벌써 영화관 앞에 서 있다
+1. Ich: Lena, wann beginnt der Film heute? (레나, 오늘 영화 몇 시에 시작해?)
+2. Lena: Um halb acht. Sei bitte pünktlich! (일곱 시 반에. 제발 시간 맞춰 와!)
+3. Ich: Halb acht … acht Uhr dreißig. Kein Problem! (halb acht… 여덟 시 반이네. 문제없어!)
+4. Lena: Nein! Halb acht ist sieben Uhr dreißig. (아니! halb acht 는 일곱 시 반이야.)
+5. Ich: Was? Halb acht ist vor acht? (뭐? halb acht 가 여덟 시보다 앞이야?)
+6. Lena: Ja. Halb acht: eine halbe Stunde vor acht. (응. halb acht 는 여덟 시 되기 반 시간 전.)
+7. Ich: Oje. Und wann treffen wir uns? (이런. 그럼 우리는 몇 시에 만나?)
+8. Lena: Um Viertel nach sieben vor dem Kino. (일곱 시 십오 분에 영화관 앞에서.)
+9. Ich: Viertel nach sieben … sieben Uhr fünfundvierzig? (Viertel nach sieben… 일곱 시 사십오 분?)
+10. Lena: Nein, das ist Viertel vor acht! Sieben Uhr fünfzehn. (아니, 그건 Viertel vor acht 야! 일곱 시 십오 분.)
+11. Ich: Okay, okay. Wie spät ist es jetzt? (알았어, 알았어. 지금 몇 시야?)
+12. Lena: Zehn vor sieben. Ich stehe schon vor dem Kino. (일곱 시 십 분 전. 난 벌써 영화관 앞에 서 있어.)
+13. Ich: So früh? Ich bin um fünf nach sieben da. (그렇게 일찍? 난 일곱 시 오 분에 도착해.)
+14. Lena: Moment. Auf der Karte steht: zwanzig Uhr dreißig. (잠깐. 표에 이십 시 삼십 분이라고 적혀 있어.)
+15. Ich: Also acht Uhr dreißig! Ich komme um acht Uhr. (그러니까 여덟 시 반이잖아! 난 여덟 시에 갈게.)
+16. Lena: Na toll. Halb neun. Ich warte hier fast zwei Stunden. (아이고. 여덟 시 반(halb neun)이네. 난 여기서 두 시간 가까이 기다리겠다.)
+
+## 3편 요일 · 일요일엔 다 문 닫아
+장면: 월요일, Mia 의 카페. 나 이 이번 주에 만나자고 하는데 Mia 는 요일마다 밴드 연습·일·공연이 있다. 남은 날은 독일에서 가게가 다 쉬는 일요일뿐이다
+1. Ich: Mia! Welcher Tag ist heute? (미아, 오늘 무슨 요일이야?)
+2. Mia: Heute ist Montag. Warum fragst du? (오늘은 월요일이야. 왜 물어?)
+3. Ich: Hast du heute Abend Zeit? (오늘 저녁에 시간 있어?)
+4. Mia: Am Montag habe ich leider Bandprobe. (월요일엔 아쉽게도 밴드 연습이 있어.)
+5. Ich: Und morgen? Am Dienstag? (그럼 내일은? 화요일에?)
+6. Mia: Morgen arbeite ich bis zehn im Café. (내일은 열 시까지 카페에서 일해.)
+7. Ich: Übermorgen? Mittwoch ist doch gut! (모레는? 수요일 좋잖아!)
+8. Mia: Am Mittwoch gehe ich zum Zahnarzt. Leider. (수요일엔 치과에 가. 아쉽지만.)
+9. Ich: Donnerstag? Freitag? Samstag? (목요일? 금요일? 토요일?)
+10. Mia: Donnerstag Probe, Freitag Konzert, Samstag schlafe ich. (목요일 연습, 금요일 공연, 토요일엔 잘 거야.)
+11. Ich: Dann bleibt nur der Sonntag. (그럼 일요일밖에 안 남네.)
+12. Mia: Am Sonntag ist in Deutschland alles zu. (독일은 일요일에 다 문 닫아.)
+13. Ich: Also keine Chance diese Woche? (그럼 이번 주엔 가망이 없는 거야?)
+14. Mia: Doch! Am Sonntag ist alles zu. Nur ich nicht. (있지! 일요일엔 다 닫아. 나만 빼고.)
+15. Ich: Wirklich? Gestern war doch auch Sonntag! (정말? 어제도 일요일이었잖아!)
+16. Mia: Ja. Und gestern habe ich auf dich gewartet. (응. 그리고 어제 난 널 기다렸어.)
+
+## 4편 돈 · 병값은 돌려받아
+장면: Felix 와 동네 가게(Späti)에서 레모네이드와 브레첼을 산다. 값표보다 25센트가 더 나오는데, 독일에서는 병값(Pfand)을 따로 내고 빈 병을 돌려주면 돌려받는다
+1. Ich: Felix, was kostet die Limo? (펠릭스, 레모네이드 얼마야?)
+2. Felix: Eins fünfzig. Also ein Euro fünfzig. (일 오십. 그러니까 1유로 50센트.)
+3. Ich: Und die Brezel? Was kostet die? (그럼 브레첼은? 그건 얼마야?)
+4. Felix: Ein Euro zwanzig. Jonas kauft immer drei. (1유로 20센트. 요나스는 늘 세 개씩 사.)
+5. Ich: Limo und Brezel: zwei Euro siebzig. Richtig? (레모네이드랑 브레첼, 2유로 70센트. 맞지?)
+6. Felix: Fast. Zwei Euro fünfundneunzig. Mit Pfand. (거의. 2유로 95센트야. 병값까지 넣어서.)
+7. Ich: Pfand? Was ist das? (판트? 그게 뭐야?)
+8. Felix: Fünfundzwanzig Cent für die Flasche. (병값 25센트야.)
+9. Ich: Fünfundzwanzig Cent nur für die Flasche? Teuer! (병에만 25센트라고? 비싸다!)
+10. Felix: Bring die Flasche zurück. Du bekommst das Geld zurück. (병을 도로 가져와. 그러면 돈을 돌려받아.)
+11. Ich: Ach so. Hier sind fünf Euro. (아, 그렇구나. 여기 5유로.)
+12. Felix: Und du bekommst zwei Euro fünf zurück. (그럼 2유로 5센트 거슬러 받아.)
+13. Ich: Moment. Ich trinke die Limo jetzt gleich. (잠깐. 이 레모네이드 지금 바로 마실게.)
+14. Felix: Hier im Laden? Warum denn? (여기 가게 안에서? 왜?)
+15. Ich: So, leer! Fünfundzwanzig Cent zurück, bitte. (자, 다 비웠어! 25센트 돌려주세요.)
+16. Felix: Die Brezel hat kein Pfand. Iss bitte langsam! (브레첼엔 병값 없어. 제발 천천히 먹어!)
+
+## 5편 큰 숫자 · 천이백한 번째
+장면: 나 이 베를린에서 집을 보러 간다. 집주인 Herr Becker 가 월세(kalt·warm)와 보증금, 집값을 알려 준다. 독일어는 큰 숫자도 한 낱말로 붙여 쓴다
+1. Ich: Guten Tag, Herr Becker. Wie hoch ist die Miete? (안녕하세요, 베커 씨. 월세가 얼마예요?)
+2. Herr Becker: Achthundertfünfzig Euro kalt. (칼트(kalt)로 850유로예요.)
+3. Ich: Kalt? Ist die Wohnung kalt? (kalt 요? 집이 추워요?)
+4. Herr Becker: Nein. Kalt heißt: ohne Heizung und Wasser. (아니요. kalt 는 난방비·물값을 뺀 값이에요.)
+5. Ich: Ach so. Und warm? (아, 그렇군요. 그럼 warm 은요?)
+6. Herr Becker: Warm sind es tausendeinhundert Euro im Monat. (다 넣으면(warm) 한 달에 1,100유로예요.)
+7. Ich: Tausendeinhundert! Und die Kaution? (천백 유로! 그럼 보증금은요?)
+8. Herr Becker: Drei Kaltmieten. Also zweitausendfünfhundertfünfzig Euro. (칼트 월세 석 달 치요. 그러니까 2,550유로예요.)
+9. Ich: Zweitausendfünfhundertfünfzig? Ist das wirklich ein Wort? (zweitausendfünfhundertfünfzig? 그게 정말 한 낱말이에요?)
+10. Herr Becker: Ja. Zahlen schreiben wir zusammen. (네. 숫자는 붙여서 써요.)
+11. Ich: Und kaufen? Was kostet die Wohnung dann? (그럼 사면요? 그때는 이 집이 얼마예요?)
+12. Herr Becker: Dreihunderttausend Euro. (30만 유로예요.)
+13. Ich: Hundert, tausend, zehntausend, hunderttausend, eine Million … Ich miete lieber! (백, 천, 만, 십만, 백만… 차라리 빌릴게요!)
+14. Herr Becker: Gut. Aber Sie sind nicht allein. (좋아요. 그런데 혼자가 아니세요.)
+15. Ich: Wie viele Leute wollen die Wohnung denn? (이 집을 원하는 사람이 몇 명인데요?)
+16. Herr Becker: Bis heute tausendzweihundert. Sie sind Nummer tausendzweihunderteins. (오늘까지 1,200명요. 손님은 1,201번이세요.)

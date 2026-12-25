@@ -91,7 +91,7 @@
   {
    "num": 7,
    "speaker": "B",
-   "es": "Leider kaum. Du lernst jedes Wort mit Artikel.",
+   "es": "Leider kaum. Lern jedes Wort mit Artikel.",
    "ko": "아쉽지만 거의 없어. 낱말마다 관사랑 같이 외워.",
    "emotion": "gentle",
    "src": "base"
@@ -123,8 +123,8 @@
   {
    "num": 11,
    "speaker": "B",
-   "es": "Nein, das Mädchen. Alles mit „chen“ am Ende ist das.",
-   "ko": "아니, das Mädchen. 끝이 chen 이면 전부 das 야.",
+   "es": "Nein, das Mädchen. Verkleinerungen mit „-chen“ sind immer das.",
+   "ko": "아니, das Mädchen. 작고 귀엽게 부르는 -chen 이 붙으면 늘 das 야.",
    "emotion": "amused",
    "src": "base"
   },

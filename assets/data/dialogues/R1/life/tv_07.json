@@ -1,0 +1,482 @@
+{
+ "id": "tv_07",
+ "region": "R1",
+ "free": true,
+ "island": "life",
+ "kind": "chat",
+ "title": "du 와 Sie · 그냥 클라우스라고 해요",
+ "emoji": "🤝",
+ "scene": "계단에서 집주인 Herr Becker 를 만난 학습자가 반말(du)로 인사한다. 장바구니를 들어 드리며 언제 du 를 쓰고 언제 Sie 를 쓰는지 배운다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Herr Becker"
+ },
+ "genders": {
+  "B": "male"
+ },
+ "register": "polite",
+ "twist": 14,
+ "twist_type": "reveal",
+ "series": "토크버스 필수 회화",
+ "duzen": true,
+ "flags": [],
+ "purpose": [
+  "life",
+  "chat"
+ ],
+ "domain": [
+  "life"
+ ],
+ "expressions": [
+  "Entschuldigung",
+  "Wie geht es Ihnen?",
+  "Darf ich Ihnen helfen?",
+  "Sagen wir du"
+ ],
+ "expression_notes": [
+  {
+   "de": "Entschuldigung",
+   "easy": "Tut mir leid",
+   "ko": "죄송합니다"
+  },
+  {
+   "de": "Wie geht es Ihnen?",
+   "easy": "Geht es Ihnen gut?",
+   "ko": "어떻게 지내세요?"
+  },
+  {
+   "de": "Darf ich Ihnen helfen?",
+   "easy": "Kann ich etwas für Sie tun?",
+   "ko": "도와 드릴까요?"
+  },
+  {
+   "de": "Sagen wir du",
+   "easy": "Wir können du sagen",
+   "ko": "우리 말 놓아요"
+  }
+ ],
+ "dictation": [
+  3,
+  14
+ ],
+ "level": "1 관사·격·활용 골격",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "es": "Hallo, Herr Becker! Wie geht's dir?",
+   "rd": "할로, 헤어 베커! 비 게트스 디어?",
+   "ko": "안녕하세요, 베커 씨! 잘 지내?",
+   "note": "",
+   "tags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "Herr",
+     "Herr",
+     "헤어"
+    ],
+    [
+     "Wie",
+     "wie",
+     "비"
+    ],
+    [
+     "geht's",
+     "gehen",
+     "게엔"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "es": "Dir? Sagen Sie bitte Sie zu mir.",
+   "rd": "디어? 자겐 지 비테 지 추 미어.",
+   "ko": "dir 라고요? 나한테는 Sie 라고 해 주세요.",
+   "note": "",
+   "tags": [],
+   "emotion": "stiff",
+   "lemmas": [
+    [
+     "Sagen",
+     "sagen",
+     "자겐"
+    ],
+    [
+     "bitte",
+     "bitte",
+     "비테"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "es": "Entschuldigung! Wie geht es Ihnen?",
+   "rd": "엔트슐디궁! 비 게트 에스 이넨?",
+   "ko": "죄송합니다! 어떻게 지내세요?",
+   "note": "Entschuldigung = 죄송합니다 · Wie geht es Ihnen? = 어떻게 지내세요?",
+   "tags": [],
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "Entschuldigung",
+     "Entschuldigung",
+     "엔트슐디궁"
+    ],
+    [
+     "Wie",
+     "wie",
+     "비"
+    ],
+    [
+     "geht",
+     "gehen",
+     "게엔"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "es": "Gut, danke. Und Ihnen?",
+   "rd": "구트, 당케. 운트 이넨?",
+   "ko": "잘 지내요, 고마워요. 그쪽은요?",
+   "note": "",
+   "tags": [],
+   "emotion": "polite",
+   "lemmas": [
+    [
+     "Gut",
+     "gut",
+     "구트"
+    ],
+    [
+     "danke",
+     "danken",
+     "당켄"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "es": "Auch gut. Darf ich Ihnen helfen?",
+   "rd": "아우흐 구트. 다어프 이히 이넨 헬펜?",
+   "ko": "저도요. 도와 드릴까요?",
+   "note": "Darf ich Ihnen helfen? = 도와 드릴까요?",
+   "tags": [],
+   "emotion": "polite",
+   "lemmas": [
+    [
+     "Auch",
+     "auch",
+     "아우흐"
+    ],
+    [
+     "gut",
+     "gut",
+     "구트"
+    ],
+    [
+     "helfen",
+     "helfen",
+     "헬펜"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "es": "Gern. Die Taschen sind schwer.",
+   "rd": "게언. 디 타셴 진트 슈베어.",
+   "ko": "그래 주면 좋죠. 장바구니가 무거워요.",
+   "note": "",
+   "tags": [],
+   "emotion": "polite",
+   "lemmas": [
+    [
+     "Gern",
+     "gern",
+     "게언"
+    ],
+    [
+     "Taschen",
+     "Tasche",
+     "타셰"
+    ],
+    [
+     "schwer",
+     "schwer",
+     "슈베어"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "es": "Wann sage ich denn du?",
+   "rd": "반 자게 이히 덴 두?",
+   "ko": "그럼 du 는 언제 써요?",
+   "note": "",
+   "tags": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "Wann",
+     "wann",
+     "반"
+    ],
+    [
+     "sage",
+     "sagen",
+     "자겐"
+    ],
+    [
+     "denn",
+     "denn",
+     "덴"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "es": "Zu Freunden, zu Kindern und in der Familie.",
+   "rd": "추 프로인덴, 추 킨데언 운트 인 데어 파밀리에.",
+   "ko": "친구한테, 아이들한테, 그리고 가족끼리요.",
+   "note": "",
+   "tags": [],
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "Freunden",
+     "Freund",
+     "프로인트"
+    ],
+    [
+     "Kindern",
+     "Kind",
+     "킨트"
+    ],
+    [
+     "Familie",
+     "Familie",
+     "파밀리에"
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "es": "Und zum Chef oder zur Ärztin?",
+   "rd": "운트 춤 셰프 오더 추어 에어츠틴?",
+   "ko": "그럼 상사나 의사 선생님한테는요?",
+   "note": "",
+   "tags": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "Chef",
+     "Chef",
+     "셰프"
+    ],
+    [
+     "Ärztin",
+     "Ärztin",
+     "에어츠틴"
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "es": "Immer Sie. Zu mir bitte auch.",
+   "rd": "이머 지. 추 미어 비테 아우흐.",
+   "ko": "언제나 Sie 예요. 나한테도요.",
+   "note": "",
+   "tags": [],
+   "emotion": "stiff",
+   "lemmas": [
+    [
+     "Immer",
+     "immer",
+     "이머"
+    ],
+    [
+     "bitte",
+     "bitte",
+     "비테"
+    ],
+    [
+     "auch",
+     "auch",
+     "아우흐"
+    ]
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "es": "Und Ihr Hund? Du oder Sie?",
+   "rd": "운트 이어 훈트? 두 오더 지?",
+   "ko": "그럼 강아지는요? du 예요, Sie 예요?",
+   "note": "",
+   "tags": [],
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "Hund",
+     "Hund",
+     "훈트"
+    ]
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "es": "Du natürlich. Er ist ja ein Hund.",
+   "rd": "두 나튀얼리히. 에어 이스트 야 아인 훈트.",
+   "ko": "당연히 du 죠. 개잖아요.",
+   "note": "",
+   "tags": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "natürlich",
+     "natürlich",
+     "나튀얼리히"
+    ],
+    [
+     "ja",
+     "ja",
+     "야"
+    ],
+    [
+     "Hund",
+     "Hund",
+     "훈트"
+    ]
+   ]
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "es": "So, hier sind Ihre Taschen.",
+   "rd": "조, 히어 진트 이레 타셴.",
+   "ko": "자, 장바구니 여기 있어요.",
+   "note": "",
+   "tags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "So",
+     "so",
+     "조"
+    ],
+    [
+     "hier",
+     "hier",
+     "히어"
+    ],
+    [
+     "Taschen",
+     "Tasche",
+     "타셰"
+    ]
+   ]
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "es": "Danke. Wissen Sie was? Sagen wir du. Ich bin Klaus.",
+   "rd": "당케. 비센 지 바스? 자겐 비어 두. 이히 빈 클라우스.",
+   "ko": "고마워요. 있잖아요, 우리 말 놓아요. 난 클라우스야.",
+   "note": "Sagen wir du = 우리 말 놓아요",
+   "tags": [],
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "Danke",
+     "danke",
+     "당케"
+    ],
+    [
+     "Wissen",
+     "wissen",
+     "비센"
+    ],
+    [
+     "Sagen",
+     "sagen",
+     "자겐"
+    ]
+   ]
+  },
+  {
+   "num": 15,
+   "speaker": "A",
+   "es": "Gern! Danke, Herr Klaus. Wie geht es … dir?",
+   "rd": "게언! 당케, 헤어 클라우스. 비 게트 에스 … 디어?",
+   "ko": "좋아요! 고마워요, 클라우스 씨. 어떻게… 지내?",
+   "note": "",
+   "tags": [],
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "Gern",
+     "gern",
+     "게언"
+    ],
+    [
+     "Danke",
+     "danke",
+     "당케"
+    ],
+    [
+     "Herr",
+     "Herr",
+     "헤어"
+    ],
+    [
+     "Wie",
+     "wie",
+     "비"
+    ],
+    [
+     "geht",
+     "gehen",
+     "게엔"
+    ]
+   ]
+  },
+  {
+   "num": 16,
+   "speaker": "B",
+   "es": "Nur Klaus. Aber wir üben das noch.",
+   "rd": "누어 클라우스. 아버 비어 위벤 다스 노흐.",
+   "ko": "그냥 클라우스. 그래도 좀 더 연습하자.",
+   "note": "",
+   "tags": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "Nur",
+     "nur",
+     "누어"
+    ],
+    [
+     "üben",
+     "üben",
+     "위벤"
+    ],
+    [
+     "noch",
+     "noch",
+     "노흐"
+    ]
+   ]
+  }
+ ]
+}

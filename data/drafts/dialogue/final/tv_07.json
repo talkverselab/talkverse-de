@@ -51,8 +51,8 @@
   {
    "num": 2,
    "speaker": "B",
-   "es": "Dir? Wir sagen bitte Sie.",
-   "ko": "dir 라고요? 우리는 Sie 라고 합시다.",
+   "es": "Dir? Sagen Sie bitte Sie zu mir.",
+   "ko": "dir 라고요? 나한테는 Sie 라고 해 주세요.",
    "emotion": "stiff",
    "src": "base"
   },

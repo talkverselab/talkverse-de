@@ -168,8 +168,8 @@
   {
    "num": 16,
    "speaker": "B",
-   "es": "Na toll. Halb neun. Ich warte hier fast zwei Stunden.",
-   "ko": "아이고. 여덟 시 반(halb neun)이네. 난 여기서 두 시간 가까이 기다리겠다.",
+   "es": "Na toll, halb neun! Ich warte hier über eine Stunde.",
+   "ko": "아이고, 여덟 시 반(halb neun)이네! 난 여기서 한 시간 넘게 기다리겠다.",
    "emotion": "sad",
    "src": "base"
   }

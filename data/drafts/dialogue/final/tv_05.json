@@ -115,8 +115,8 @@
   {
    "num": 10,
    "speaker": "B",
-   "es": "Ja. Zahlen schreiben wir zusammen.",
-   "ko": "네. 숫자는 붙여서 써요.",
+   "es": "Ja. Zahlen unter einer Million schreiben wir zusammen.",
+   "ko": "네. 백만보다 작은 수는 붙여서 써요.",
    "emotion": "amused",
    "src": "base"
   },

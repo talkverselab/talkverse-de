@@ -147,8 +147,8 @@
   {
    "num": 14,
    "speaker": "A",
-   "es": "Ich bin in Berlin aufgewacht. Der Zug ist zurückgefahren.",
-   "ko": "베를린에서 깼어. 기차가 돌아왔더라.",
+   "es": "Ich bin wieder in Berlin aufgewacht. Der Zug ist zurückgefahren.",
+   "ko": "깨어 보니 다시 베를린이었어. 기차가 돌아왔더라.",
    "emotion": "flustered",
    "src": "base"
   },

@@ -44,7 +44,7 @@
    "num": 1,
    "speaker": "A",
    "es": "Felix, wohin kommt die Milch?",
-   "ko": "펠릭스, 우유는 어디에 넣어?",
+   "ko": "펠릭스, 우유는 어디로 가?",
    "emotion": "neutral",
    "src": "base"
   },
@@ -76,7 +76,7 @@
    "num": 5,
    "speaker": "A",
    "es": "Und wohin kommt das Brot?",
-   "ko": "그럼 빵은 어디에 둬?",
+   "ko": "그럼 빵은 어디로 가?",
    "emotion": "neutral",
    "src": "base"
   },
@@ -99,8 +99,8 @@
   {
    "num": 8,
    "speaker": "B",
-   "es": "Super! Wohin: den. Wo: dem.",
-   "ko": "잘했어! 어디로: den. 어디에: dem.",
+   "es": "Super! Der Tisch. Wohin: den. Wo: dem.",
+   "ko": "잘했어! der Tisch 는 어디로: den. 어디에: dem.",
    "emotion": "cheerful",
    "src": "base"
   },
@@ -108,7 +108,7 @@
    "num": 9,
    "speaker": "A",
    "es": "Und die leeren Flaschen? Wohin kommen sie?",
-   "ko": "그럼 빈 병은? 어디에 넣어?",
+   "ko": "그럼 빈 병은? 어디로 가?",
    "emotion": "neutral",
    "src": "base"
   },
@@ -131,8 +131,8 @@
   {
    "num": 12,
    "speaker": "B",
-   "es": "Perfekt! Wohin: die. Wo: der.",
-   "ko": "완벽해! 어디로: die. 어디에: der.",
+   "es": "Perfekt! Die Kiste. Wohin: die. Wo: der.",
+   "ko": "완벽해! die Kiste 는 어디로: die. 어디에: der.",
    "emotion": "excited",
    "src": "base"
   },

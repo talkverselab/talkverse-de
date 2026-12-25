@@ -1,5 +1,14 @@
 # HANDOFF — talkverse-de (독일어유니버스)
 
+## 12-25 필수 회화 10편 서버 올림 — rev 27 (사용자 승인, uk 전달)
+- 제미나이 검수(`gemini_turn.py`, 창 9226 — 모델 표시는 「자동 모드」로 나옴, 3.1 Pro 고정 아님): 프롬프트·답 `data/newdlg/TV/gemini_*_20261225_{a,b}.txt`. 프롬프트 만들기·고칠 줄 고르기는 Opus 5.6(`claude -p --model claude-opus-5-6`). 11줄 고침(02·05·06·07·08·09), 지적 40개는 이유를 적어 반영 안 함(가상 번호 0140 유지 포함).
+- 20개 언어 번역 Opus 5.6: `data/i18n/content_tr/<코드>/tv_essential.json`(248문장씩). vi 화면 문구 「토크버스 필수 회화」도 채움.
+- 올림: tv_01~05 를 Fable 판으로 교체 + tv_06~10 새로(R1 06·07, R2 08·09·10), 모두 `free`·`series`. 올리기 전 서버 사본 `data/backup/tv_server_rev26_20261225/`(되돌리기: 이 다섯 파일을 assets 에 넣고 tv_06~10 지운 뒤 다시 publish). 올린 뒤 서버에서 다시 읽어 10편 일치 확인.
+- ⚠ `tools/free_episodes_de.py --write` 는 필수 회화를 일반 R1 편으로 쳐서 free 를 지운다 — 돌리면 tv_* 의 free 를 다시 켤 것(이번엔 돌린 뒤 되돌림, 다른 편 변화 없음).
+- tv_07 은 du/Sie 편이라 app_map 의 flags 에 `duzen`. `tools/tv_rd_fix.py` 를 R1·R2 전체 tv 로 넓히고 읽기 고침 추가.
+- 그림·음성은 아직 없음(새로 만드는 것은 승인 밖). 앱 빌드 안 함 — 깔린 앱은 rev 27 을 받아 필수 줄에 10편이 보여야 함(다음 일괄 빌드 때 화면 컷 확인).
+- 아티팩트는 계정이 바뀌어 새 주소: https://claude.ai/artifact/TPCpWT8v9bpWGjztBQ4K6t (옛 QyL7bR8s… 는 world 계정 것, 옛 판).
+
 ## 12-21 필수 회화 tv_06~10 원고(Fable) · 그림 계획 87편
 - 새 편 원고만 씀: `data/drafts/dialogue/final/tv_06~10.json` + `app_map_de.tsv` 5줄. 06 명사의 성(Mia) · 07 du/Sie(Herr Becker) · 08 격 wohin/wo(Felix) · 09 현재완료 haben/sein(Jonas) · 10 분리동사(Lena, 러브).
 - **아직 안 한 것(사용자가 말할 때까지)**: dialogue_to_app 변환·assets·서버 올림·태그·빌드·번역·음성·그림 요청. 제미나이 검수 못 함(이 세션 크롬 없음).

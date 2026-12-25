@@ -1,0 +1,108 @@
+당신은 독일 표준 독일어(Hochdeutsch) 원어민 편집자입니다. 아래는 외국인 초급(A1~A2) 학습 앱의 짧은 회화 5편 초안입니다. 각 편은 한 가지 기초(명사의 성·du와 Sie·격(어디로/어디에)·현재완료(haben/sein)·분리동사)를 웃기는 장면 하나로 외우게 하는 것이 목적이며, 마지막 줄에 반전이 있습니다. 「Ich」는 학습자 본인입니다. 괄호 안은 한국어 뜻이고, 각 편 위의 「장면」은 상황 설명입니다.
+
+의도된 오류가 있습니다. 4편 2번(Ich habe … gefahren)과 8번(bin ich … gegessen)은 한국어 뜻에 '잘못 말함'이라고 적힌 대로 학습자가 일부러 틀리게 말하는 줄입니다. 고치지 말고, 그 뒤 Jonas가 고쳐 주는 흐름(3~6번, 9~10번)이 자연스러운지만 봐 주세요. 1편 10번(Die Mädchen), 2편 1번(집주인에게 dir)과 15번(Herr Klaus)도 장면상 일부러 넣은 실수이니 같은 방식으로 봐 주세요. 마지막의 고친 판에도 이 오류들은 그대로 남겨 주세요.
+
+검수해 주세요:
+1. 각 줄이 실제 독일인이 그 상황에서 쓰는 자연스러운 말인지. 어색하거나 틀린 줄은 번호와 함께 고친 문장을 주고, 이유를 한국어로 한 줄 적어 주세요.
+2. 독일 현실과 안 맞는 것(관행·호칭·셈·문법 설명·말장난)이 있으면 지적해 주세요. 특히 다음이 맞고 자연스러운지 봐 주세요.
+   - 1편: 7번 성에 규칙이 거의 없다(Leider kaum)는 설명이 지나치지 않은지. 11번 「Alles mit „chen“ am Ende ist das」가 der Kuchen 같은 낱말 때문에 틀린 규칙이 되지 않는지, 그렇다면 초급에게 맞는 짧은 표현은 무엇인지. 12번 Löffelchen·Gäbelchen·Messerchen과 14번 Käffchen·Miachen이 말장난으로 통하는지.
+   - 2편: 2번 「Wir sagen bitte Sie」가 집주인이 실제로 할 말인지, 너무 딱딱하지 않은지. 8번과 10번의 「(du/Sie) zu … sagen」 꼴이 자연스러운지. 10번 상사에게 「Immer Sie」가 요즘 독일 직장 현실과 맞는지. 14번처럼 Sie를 고집하던 집주인이 곧바로 du를 제안하는 것과 「Sagen wir du」라는 말이 자연스러운지. 15번 「Herr Klaus」가 웃음 포인트로 통하는지.
+   - 3편: 3번에서 줄이지 않은 「in dem Kühlschrank」를 먼저 말하고 4번에서 im을 알려 주는 흐름. 8번 「Wohin: den. Wo: dem」과 12번 「Wohin: die. Wo: der」가 남성·여성 명사에만 맞는데, 성을 밝히지 않아 오해를 주지 않는지. 9~11번 빈 병을 Kiste에 모으는 것이 보증금(Pfand) 관행과 맞는지, Kiste가 알맞은 낱말인지. 14번 냉장고 안의 휴대폰이 울리는 설정과 끝줄 「schön kalt」.
+   - 4편: 3번 「Bin.」, 9번 「Habe.」처럼 한 낱말로 고쳐 주는 말투. 4번에서 학습자가 Jonas의 「Ich bin gefahren」을 Jonas 자신의 이야기로 오해하는 농담이 통하는지, 5번 「Du sagst: …」가 "그렇게 말해야 한다"는 뜻으로 읽히는지. 12~14번 함부르크에서 못 깨고 같은 기차로 베를린까지 돌아오는 일이 있을 법한지, 출발지가 베를린이라는 말이 앞에 없어도 이해되는지. 15번 왕복 「vier Stunden」이 베를린~함부르크 기차 시간으로 맞는지.
+   - 5편: 1~3번 einladen과 ausladen(초대를 취소하다)의 말장난이 자연스러운지, 메시지에서 문장을 「…」로 끊어 보내는 설정이 어색하지 않은지. 4~5번 일곱 시 식사에 초대한 사람이 여섯 시 반에 데리러 오는 것. 7번 초대한 Lena가 「Kommt Felix eigentlich auch mit?」라고 묻는 것이 맞는지. 10~12번 aufhören과 zuhören의 말장난. 13번이 호감 표시로 읽히는지, 14번 「ziehe ich mich jetzt um」이 끝줄 반전으로 충분한지.
+   (가격과 전화번호는 이 원고에 나오지 않습니다.)
+3. 초급 학습자에게 너무 어려운 낱말이 있으면 쉬운 대안을 주세요.
+4. 반전(끝줄)이 독일인에게도 웃긴지 짧게 평가해 주세요.
+5. 한국어 뜻(괄호)이 독일어와 어긋나는 줄이 있으면 번호와 함께 고친 한국어 뜻을 주세요. 빠지거나 더해진 뜻, 반말·존댓말이 du/Sie와 안 맞는 곳도 봐 주세요. 특히 3편 1·5·9번은 wohin을 「어디에」로 옮겨 wo와 구별되지 않는데, 「어디로」가 나을지 알려 주세요.
+
+고칠 것이 없는 줄은 적지 마세요. 마지막에 5편 전체를 고친 판으로 한 번 더 적어 주세요(독일어만, 줄 번호 유지).
+
+## 1편 명사의 성 · 숟가락은 남자야?
+장면: Mia 의 카페에서 나 이 식탁 차리는 것을 돕는다. 숟가락은 der, 포크는 die, 칼은 das — 규칙이 거의 없다는 말에 나 이 꾀를 낸다
+1. Mia: Hilfst du mir? Der Löffel, die Gabel, das Messer. (나 좀 도와줄래? 숟가락(der), 포크(die), 칼(das).)
+2. Ich: Moment. Warum ist der Löffel ein Mann? (잠깐. 숟가락이 왜 남자야?)
+3. Mia: Kein Mann. Das ist nur Grammatik. Der Löffel. (남자가 아니야. 그냥 문법이야. der Löffel.)
+4. Ich: Und die Gabel ist eine Frau? (그럼 포크는 여자야?)
+5. Mia: Auch nicht. Die Gabel, das Messer. Einfach so. (그것도 아니야. die Gabel, das Messer. 그냥 그래.)
+6. Ich: Gibt es eine Regel? (규칙이 있어?)
+7. Mia: Leider kaum. Du lernst jedes Wort mit Artikel. (아쉽지만 거의 없어. 낱말마다 관사랑 같이 외워.)
+8. Ich: Okay. Der Kaffee, die Milch, das Wasser? (알았어. der Kaffee, die Milch, das Wasser?)
+9. Mia: Richtig! Und der Tee, die Tasse, das Glas. (맞아! 그리고 der Tee, die Tasse, das Glas.)
+10. Ich: Und ein Mädchen? Die Mädchen, oder? (그럼 여자아이는? die Mädchen 이지?)
+11. Mia: Nein, das Mädchen. Alles mit „chen“ am Ende ist das. (아니, das Mädchen. 끝이 chen 이면 전부 das 야.)
+12. Ich: Immer das? Super! Das Löffelchen, das Gäbelchen, das Messerchen! (늘 das 라고? 좋았어! das Löffelchen, das Gäbelchen, das Messerchen!)
+13. Mia: Sehr schlau. Und der Kaffee? (꽤 똑똑한데. 그럼 커피는?)
+14. Ich: Das Käffchen. Und du bist das Miachen. (das Käffchen. 그리고 넌 das Miachen 이야.)
+15. Mia: Nein. Einfach nein. (아니. 그냥 안 돼.)
+
+## 2편 du 와 Sie · 그냥 클라우스라고 해요
+장면: 계단에서 집주인 Herr Becker 를 만난 나 이 반말(du)로 인사한다. 장바구니를 들어 드리며 언제 du 를 쓰고 언제 Sie 를 쓰는지 배운다
+1. Ich: Hallo, Herr Becker! Wie geht's dir? (안녕하세요, 베커 씨! 잘 지내?)
+2. Herr Becker: Dir? Wir sagen bitte Sie. (dir 라고요? 우리는 Sie 라고 합시다.)
+3. Ich: Entschuldigung! Wie geht es Ihnen? (죄송합니다! 어떻게 지내세요?)
+4. Herr Becker: Gut, danke. Und Ihnen? (잘 지내요, 고마워요. 그쪽은요?)
+5. Ich: Auch gut. Darf ich Ihnen helfen? (저도요. 도와 드릴까요?)
+6. Herr Becker: Gern. Die Taschen sind schwer. (그래 주면 좋죠. 장바구니가 무거워요.)
+7. Ich: Wann sage ich denn du? (그럼 du 는 언제 써요?)
+8. Herr Becker: Zu Freunden, zu Kindern und in der Familie. (친구한테, 아이들한테, 그리고 가족끼리요.)
+9. Ich: Und zum Chef oder zur Ärztin? (그럼 상사나 의사 선생님한테는요?)
+10. Herr Becker: Immer Sie. Zu mir bitte auch. (언제나 Sie 예요. 나한테도요.)
+11. Ich: Und Ihr Hund? Du oder Sie? (그럼 강아지는요? du 예요, Sie 예요?)
+12. Herr Becker: Du natürlich. Er ist ja ein Hund. (당연히 du 죠. 개잖아요.)
+13. Ich: So, hier sind Ihre Taschen. (자, 장바구니 여기 있어요.)
+14. Herr Becker: Danke. Wissen Sie was? Sagen wir du. Ich bin Klaus. (고마워요. 있잖아요, 우리 말 놓아요. 난 클라우스야.)
+15. Ich: Gern! Danke, Herr Klaus. Wie geht es … dir? (좋아요! 고마워요, 클라우스 씨. 어떻게… 지내?)
+16. Herr Becker: Nur Klaus. Aber wir üben das noch. (그냥 클라우스. 그래도 좀 더 연습하자.)
+
+## 3편 격 · 어디로? 어디에?
+장면: 셰어하우스 부엌에서 Felix 와 장 본 것을 정리한다. 어디로(wohin) 넣느냐와 어디에(wo) 있느냐에 따라 관사가 den/dem, die/der 로 바뀐다
+1. Ich: Felix, wohin kommt die Milch? (펠릭스, 우유는 어디에 넣어?)
+2. Felix: In den Kühlschrank. (냉장고 안으로.)
+3. Ich: Okay. Die Milch ist jetzt in dem Kühlschrank. (알았어. 우유는 이제 냉장고 안에 있어.)
+4. Felix: Richtig! Kurz sagen wir: im Kühlschrank. (맞아! 줄여서 im Kühlschrank 라고 해.)
+5. Ich: Und wohin kommt das Brot? (그럼 빵은 어디에 둬?)
+6. Felix: Auf den Tisch. (식탁 위로.)
+7. Ich: Gut. Das Brot liegt jetzt auf dem Tisch. (좋아. 빵은 이제 식탁 위에 있어.)
+8. Felix: Super! Wohin: den. Wo: dem. (잘했어! 어디로: den. 어디에: dem.)
+9. Ich: Und die leeren Flaschen? Wohin kommen sie? (그럼 빈 병은? 어디에 넣어?)
+10. Felix: In die Kiste. Bitte nicht in den Müll! (상자 안으로. 제발 쓰레기통에는 넣지 마!)
+11. Ich: Fertig. Die Flaschen sind in der Kiste. (다 했어. 병은 상자 안에 있어.)
+12. Felix: Perfekt! Wohin: die. Wo: der. (완벽해! 어디로: die. 어디에: der.)
+13. Ich: Moment. Wo ist mein Handy? (잠깐. 내 휴대폰 어디 있지?)
+14. Felix: Ich rufe dich an. … Es klingelt im Kühlschrank. (내가 전화해 볼게. …냉장고 안에서 울리는데.)
+15. Ich: Oh. Dann ist es jetzt schön kalt. (아. 그럼 지금 시원하겠네.)
+
+## 4편 현재완료 · 함부르크에 갔어
+장면: 월요일, Jonas 가 주말에 뭐 했냐고 묻는다. 나 은 haben 과 sein 을 자꾸 바꿔 말하고, 말수 적은 Jonas 가 한 낱말씩 고쳐 준다
+1. Jonas: Na, was hast du am Wochenende gemacht? (그래, 주말에 뭐 했어?)
+2. Ich: Ich habe nach Hamburg gefahren. (나 함부르크에 갔어. (habe 라고 잘못 말함))
+3. Jonas: Bin. Ich bin gefahren. (bin. Ich bin gefahren 이야.)
+4. Ich: Du auch? Wann bist du gefahren? (너도? 넌 언제 갔어?)
+5. Jonas: Nein. Du sagst: Ich bin gefahren. (아니. 네가 그렇게 말해야 한다고. Ich bin gefahren.)
+6. Ich: Ach so! Ich bin nach Hamburg gefahren. (아, 그렇구나! 나 함부르크에 갔어.)
+7. Jonas: Gut. Und dann? (좋아. 그다음엔?)
+8. Ich: Im Zug bin ich ein Brötchen gegessen. (기차에서 빵을 먹었어. (이번엔 bin 이라고 잘못 말함))
+9. Jonas: Habe. Fahren, gehen, kommen: sein. Essen: haben. (habe. 가다·걷다·오다는 sein. 먹다는 haben.)
+10. Ich: Okay. Ich habe ein Brötchen gegessen. (알았어. 나 빵을 먹었어.)
+11. Jonas: Gut. Und was hast du in Hamburg gesehen? (좋아. 함부르크에서는 뭘 봤어?)
+12. Ich: Nichts. Ich bin im Zug eingeschlafen. (아무것도. 기차에서 잠들었어.)
+13. Jonas: Und dann? (그다음엔?)
+14. Ich: Ich bin in Berlin aufgewacht. Der Zug ist zurückgefahren. (베를린에서 깼어. 기차가 돌아왔더라.)
+15. Jonas: Also bist du vier Stunden gefahren. Für ein Brötchen. (그러니까 네 시간을 탄 거네. 빵 하나 먹으려고.)
+
+## 5편 분리동사 · 제일 중요한 건 끝에
+장면: 저녁에 Lena 와 메시지를 주고받는다. 독일어 분리동사는 앞부분이 문장 끝으로 가서, 끝까지 읽어야 초대인지 취소인지 알 수 있다
+1. Lena: Hast du heute Abend Zeit? Ich lade dich … (오늘 저녁에 시간 있어? 내가 너를…)
+2. Ich: Du lädst mich … ein? Oder aus? (나를… 초대한다고(ein)? 아니면 취소한다고(aus)?)
+3. Lena: Warte doch! Das Wichtigste kommt am Ende: ein! (좀 기다려 봐! 제일 중요한 건 끝에 와. 초대한다고!)
+4. Ich: Puh! Wann fängt das Essen an? (휴! 식사는 몇 시에 시작해?)
+5. Lena: Um sieben. Ich hole dich um halb sieben ab. (일곱 시. 여섯 시 반에 데리러 갈게.)
+6. Ich: Super. Ich ziehe meine beste Jacke an. (좋아. 제일 좋은 재킷 입고 갈게.)
+7. Lena: Kommt Felix eigentlich auch mit? (그런데 펠릭스도 같이 와?)
+8. Ich: Nein. Er räumt heute die Küche auf. (아니. 걔는 오늘 부엌 치워.)
+9. Lena: Gut. Dann sind wir zu zweit. (잘됐다. 그럼 우리 둘이네.)
+10. Ich: Lena, ich muss dir etwas sagen. Ich höre … (레나, 너한테 할 말이 있어. 나는…)
+11. Lena: Du hörst … auf? Womit hörst du auf? (…그만둔다고(auf)? 뭘 그만두는데?)
+12. Ich: Warte doch! Ich höre dir so gern zu. (좀 기다려 봐! 난 네 얘기 듣는 게 참 좋아(zu).)
+13. Lena: Oh. … Ich hole dich schon um sechs ab. (아. …여섯 시에 벌써 데리러 갈게.)
+14. Ich: Schon um sechs? Dann ziehe ich mich jetzt um. (벌써 여섯 시에? 그럼 지금 옷 갈아입을게.)

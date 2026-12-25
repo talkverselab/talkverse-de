@@ -70,7 +70,7 @@ void main() {
       expect(free('R0').every((x) => x), isTrue);
       expect(free('R1'), firstN('R1', shown('R1').length ~/ 2));
       expect(free('R1').where((x) => x).length, 29); // 58편의 절반(새 회화 40편이 들어온 뒤, 2026-12-03)
-      expect(ds.essentials.length, 5);
+      expect(ds.essentials.length, 10);
       expect(ds.essentials.every(svc.dialogueFree), isTrue);
       for (final r in ['R4', 'R5']) {
         expect(free(r), firstN(r, 5), reason: r);
@@ -81,10 +81,10 @@ void main() {
       expect(freeIds('R3'), {'r3_survival_b1', 'r3_survival_b2', 'r3_survival_b3', 'r3_friends_b1', 'r3_love_b1'});
       expect(free('R2').where((x) => !x).length, 39); // 44편
       expect(free('R3').where((x) => !x).length, 45); // 50편
-      expect(ds.all.where(svc.dialogueFree).length - ds.list(region: 'L1').length, 66); // 179편 중 66편(필수 5편 포함)
+      expect(ds.all.where(svc.dialogueFree).length - ds.list(region: 'L1').length, 71); // 184편 중 71편(필수 10편 포함)
 
       // 새 회화 110편(tools/dialogue_to_app.py)도 옛 편과 같은 꼴로 읽힌다 — L1→R1 40 · L2→R2 30 · L3→R3 40
-      expect([for (final r in ['R1', 'R2', 'R3']) ds.count(r)], [63, 44, 50]); // R1 = 58 + 필수 5
+      expect([for (final r in ['R1', 'R2', 'R3']) ds.count(r)], [63 + 2, 44 + 3, 50]); // R1 = 58 + 필수 7(01~07), R2 = 44 + 필수 3(08~10)
       final fresh = ds.all.where((d) => RegExp(r'^l[123]_n\d+$').hasMatch(d.id)).toList();
       expect(fresh.length, 110);
       for (final d in fresh) {
