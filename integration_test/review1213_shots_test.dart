@@ -44,7 +44,7 @@ void main() {
     UiLang.chosen = true;
     await LearnerPrefs.load();
     await AchievementService.instance.load();
-    await t.pumpWidget(const GermanUniverseApp());
+    await t.pumpWidget(GermanUniverseApp(startup: ValueNotifier(false)));
     await wait(t, 3000);
     await UiLang.set('en');
     await wait(t, 6000);

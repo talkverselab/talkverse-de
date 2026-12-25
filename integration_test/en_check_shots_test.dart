@@ -77,7 +77,7 @@ void main() {
     await CurriculumService.instance.ensureLoaded();
     final grammar = await GrammarLesson.loadAll();
 
-    await t.pumpWidget(const GermanUniverseApp());
+    await t.pumpWidget(GermanUniverseApp(startup: ValueNotifier(false)));
     await wait(t, 3000);
     await UiLang.set('en');
     await wait(t, 8000); // 뜻풀이 묶음 받기

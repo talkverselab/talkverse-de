@@ -103,7 +103,7 @@ void main() {
     final newEp = ds.byId('l1_n01')!; // 12-03 새 회화(무료)
     final locked = ds.byId('l2_n30')!; // 잠긴 편
 
-    await t.pumpWidget(const GermanUniverseApp());
+    await t.pumpWidget(GermanUniverseApp(startup: ValueNotifier(false)));
     await wait(t, 3000);
 
     // ── 한국어 화면

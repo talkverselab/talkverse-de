@@ -44,7 +44,7 @@ void main() {
     UiLang.chosen = true;
     await LearnerPrefs.load();
     await AchievementService.instance.load();
-    await t.pumpWidget(const GermanUniverseApp());
+    await t.pumpWidget(GermanUniverseApp(startup: ValueNotifier(false)));
     await wait(t, 4000);
     final nav = t.state<NavigatorState>(find.byType(Navigator).first);
     nav.push(MaterialPageRoute<void>(builder: (_) => const DialogueHomeScreen()));

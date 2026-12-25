@@ -21,10 +21,13 @@ class SeedLoader {
     final bundled = await bundledVersion();
     if (prefs.getInt(_kDbVersion) == bundled) return;
 
-    await db.delete(db.words).go();
-    await _seedWords();
-    await _seedVerbs();
-    await _seedTurns();
+    // 한 묶음으로 — 중간에 앱이 꺼지거나 실패하면 옛 자료와 학습 기록이 그대로 남고, 다음에 켤 때 다시 한다.
+    await db.transaction(() async {
+      await db.delete(db.words).go();
+      await _seedWords();
+      await _seedVerbs();
+      await _seedTurns();
+    });
 
     await prefs.setInt(_kDbVersion, bundled);
   }
@@ -94,7 +97,11 @@ class SeedLoader {
   }
 
   /// L1~L3 전체 턴 시딩. 'episodes' 또는 'dialogues' 키 사용.
+  /// 같은 턴(단계·편·턴 번호)은 쓰던 id 를 그대로 받는다 — 배운 문장·즐겨찾기(user_progress)와 말하기 통과 기록(`speak_best_<id>`)이
+  /// id 로 묶여 있어, 다시 채워도 지워지거나 다른 문장에 붙지 않는다(사용자 결정 2026-12-26). 새 턴은 쓴 적 없는 id 를 받는다.
   Future<void> _seedTurns() async {
+    final oldIds = {for (final t in await db.select(db.turns).get()) (t.level, t.episodeId, t.num): t.id};
+    final kept = <int>{};
     final batch = <Insertable<TurnRow>>[];
     for (final level in ['L1', 'L2', 'L3']) {
       final Map<String, dynamic> data;
@@ -112,7 +119,10 @@ class SeedLoader {
         final turns = (epMap['turns'] as List?) ?? [];
         for (final t in turns) {
           final m = t as Map<String, dynamic>;
+          final id = oldIds.remove((level, epId, m['num'] as int));
+          if (id != null) kept.add(id);
           batch.add(TurnsCompanion.insert(
+            id: Value.absentIfNull(id),
             level: level,
             variety: Value(variety),
             episodeId: Value(epId),
@@ -128,8 +138,7 @@ class SeedLoader {
       }
     }
     if (batch.isNotEmpty) {
-      // 재시딩: 이전 버전 턴·진행 기록 제거 후 삽입 (turnId 재발급)
-      await db.delete(db.userProgress).go();
+      await (db.delete(db.userProgress)..where((p) => p.turnId.isNotIn(kept))).go(); // 없어진 턴의 기록만 버린다
       await db.delete(db.turns).go();
       await db.batch((b) => b.insertAll(db.turns, batch));
     }

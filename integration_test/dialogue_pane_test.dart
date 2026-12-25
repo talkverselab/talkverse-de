@@ -43,7 +43,7 @@ void main() {
     UiLang.chosen = true; // 화면 언어 고르기 화면은 건너뛴다
     await LearnerPrefs.load();
     await AchievementService.instance.load();
-    await t.pumpWidget(const GermanUniverseApp());
+    await t.pumpWidget(GermanUniverseApp(startup: ValueNotifier(false)));
     await wait(t, 1500);
     await shot(t, '01_home_wide');
 

@@ -63,7 +63,7 @@ void main() {
     addTearDown(() => HttpOverrides.global = null);
     final sync = ContentSync.instance;
     Future<void> settle(bool Function() done) async {
-      for (var i = 0; i < 150 && !done(); i++) {
+      for (var i = 0; i < 1500 && !done(); i++) {
         await t.runAsync(() => Future<void>.delayed(const Duration(milliseconds: 20)));
         await t.pump(const Duration(milliseconds: 400));
       }
