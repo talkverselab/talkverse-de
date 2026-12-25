@@ -189,10 +189,13 @@ class DialogueService {
 
   Future<void> _load() async {
     _lastOpened = (await Prefs.getInstance()).getString(_prefLast);
+    final sync = ScriptSync.instance;
+    await sync.init();
+    final before = sync.rev;
     await _readAll();
     // 서버에 더 새 원고가 있으면 뒤에서 받아 다시 읽는다(없거나 실패하면 그대로) — 일본어앱 빌드 113 과 같은 꼴
-    ScriptSync.instance.refresh().then((changed) async {
-      if (!changed) return;
+    sync.refresh().then((changed) async {
+      if (!changed && sync.rev == before) return; // 읽는 사이에 받기가 끝났을 수도 있다
       await _readAll();
       revision.value++;
     });

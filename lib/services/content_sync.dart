@@ -46,6 +46,10 @@ class ContentSync {
   Map<String, Map<int, String>> sceneIndex = {}; // 편id → {컷 → 키(?v 포함)} — ArtService 가 네트워크 전에 본다
   String get base => _base;
 
+  /// 켤 때 그림 목록을 기다리는 시간 — 처음 설치는 내려받기 화면을 띄워야 하니 8초, 받아 본 기기는 3초(늦으면 다음에 켤 때).
+  Future<Duration> startupWait() async =>
+      Duration(seconds: (await Prefs.getInstance()).getString(_prefVersion) == null ? 8 : 3);
+
   /// 시작 때 한 번. 색인을 읽고 매니페스트를 받아 "받을 게 있는지"를 돌려준다(오프라인이면 false).
   Future<bool> init({bool large = false}) async {
     _large = large;
@@ -77,8 +81,7 @@ class ContentSync {
 
   Future<bool> _fetchManifests(Prefs prefs) async {
     try {
-      final w = await _get(wordsManifestUrl);
-      final s = await _get(sceneManifestUrl);
+      final (w, s) = await (_get(wordsManifestUrl), _get(sceneManifestUrl)).wait; // 차례로 받으면 그만큼 늦다
       if (w == null || s == null) return false;
       _wanted.clear();
       final wj = json.decode(w) as Map<String, dynamic>;
@@ -218,7 +221,7 @@ class ContentSync {
       req.headers.set(HttpHeaders.userAgentHeader, 'talkverse-de/0.1');
       final res = await req.close().timeout(const Duration(seconds: 12));
       if (res.statusCode != 200) return null;
-      return await res.transform(utf8.decoder).join();
+      return await res.transform(utf8.decoder).join().timeout(const Duration(seconds: 20));
     } finally {
       client.close(force: true);
     }

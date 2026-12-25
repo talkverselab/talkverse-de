@@ -88,10 +88,13 @@ class _GrammarHubScreenState extends State<GrammarHubScreen> {
 
   Future<void> _load() async {
     await CurriculumService.instance.ensureLoaded();
+    final sync = ScriptSync.instance;
+    await sync.init();
+    final before = sync.rev;
     final l = await GrammarLesson.loadAll();
     if (mounted) setState(() => _lessons = l);
     // 이번 실행에서 서버 원고를 아직 확인하지 않았으면 확인하고, 바뀌었으면 다시 읽는다
-    if (await ScriptSync.instance.refresh() && mounted) {
+    if ((await sync.refresh() || sync.rev != before) && mounted) {
       final l2 = await GrammarLesson.loadAll();
       if (mounted) setState(() => _lessons = l2);
     }

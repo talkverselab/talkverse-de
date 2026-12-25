@@ -258,6 +258,33 @@ void main() {
       expect(tr('한 판 더? 어서!'), '한 판 더? 어서!');
     });
 
+    test('앱을 연 뒤에 서버 원고가 늦게 와도 번역을 다시 읽고 화면에 알린다', () async {
+      final dir = Directory.systemTemp.createTempSync('ui_lang_late');
+      final keep = ScriptSync.instance;
+      addTearDown(() {
+        ScriptSync.instance = keep;
+        dir.deleteSync(recursive: true);
+      });
+      const late = '{"s":{"저장":"保存（新）"}}';
+      final sha = sha1.convert(utf8.encode(late)).toString().substring(0, 12);
+      ScriptSync.instance = ScriptSync.forTest(
+          dir: dir,
+          baseline: {'rev': 1, 'files': {'i18n/ja.json': 'old'}},
+          fetch: (url) async => url.contains('i18n_content')
+              ? null
+              : url.endsWith('/index.json')
+                  ? json.encode({'rev': 2, 'files': {'i18n/ja.json': sha}})
+                  : late);
+      SharedPreferences.setMockInitialValues({'de_migrated_v1': true, 'de_ui_lang': 'ja'});
+      await UiLang.init();
+      expect(tr('저장'), isNot('保存（新）'));
+      final before = UiLang.contentRev.value;
+      expect(await ScriptSync.instance.refresh(), isTrue);
+      await UiLang.reload();
+      expect(tr('저장'), '保存（新）');
+      expect(UiLang.contentRev.value, before + 1);
+    });
+
     test('기기에 받아 둔 묶음을 켤 때 읽는다 — 고른 언어 것만', () async {
       final dir = Directory.systemTemp.createTempSync('ui_lang_content');
       final keep = ScriptSync.instance;

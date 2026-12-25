@@ -64,6 +64,16 @@ void main() {
     expect(dir.existsSync(), isFalse);
   });
 
+  test('켤 때 여러 곳이 함께 읽어도 받아 둔 원고를 놓치지 않는다', () async {
+    File('${dir.path}/state.json').writeAsStringSync(json.encode({'rev': 3, 'files': {a: sha(newA)}, 'removed': []}));
+    File('${dir.path}/files/$a')
+      ..createSync(recursive: true)
+      ..writeAsStringSync(newA);
+    final s = ScriptSync.forTest(dir: dir, fetch: (_) async => null, baseline: base(2));
+    s.init().ignore(); // 먼저 부른 쪽이 아직 읽는 중
+    expect(await s.load(a), newA);
+  });
+
   test('내용이 sha 와 다르거나 받다가 실패하면 아무것도 바꾸지 않는다', () async {
     Future<String?> fetch(String url) async => url.endsWith('/index.json')
         ? json.encode({

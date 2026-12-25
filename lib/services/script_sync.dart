@@ -32,7 +32,7 @@ class ScriptSync {
 
   static const root = 'https://auth.talkverse.uk/art/script/de';
   static const _kBaseline = 'assets/data/script_rev.json';
-  static const startupWait = Duration(seconds: 6); // 외부 리뷰 12-13 — 느린 망에서 시작 화면이 오래 멈추지 않게(묶인 원고로 먼저 열고 뒤에서 받음)
+  static const startupWait = Duration(seconds: 3); // 6초였음(12-25 전 언어 공통 3초) — 느린 망에서 시작 화면이 오래 멈추지 않게(묶인 원고로 먼저 열고 뒤에서 받음)
 
   Directory? _testDir;
   Map<String, dynamic>? _testBaseline;
@@ -40,6 +40,7 @@ class ScriptSync {
 
   Directory? _dir;
   bool _ready = false;
+  Future<void>? _initing;
   int baseRev = 0;
   Map<String, String> _base = {};
 
@@ -63,9 +64,14 @@ class ScriptSync {
   Iterable<String> get added => _over.keys.where((p) => !_base.containsKey(p));
 
   /// 기기 상태만 읽는다(네트워크 없음). 여러 번 불러도 한 번만.
+  /// 켤 때 여러 곳이 함께 부르므로, 읽는 중이면 끝날 때까지 같이 기다린다.
   Future<void> init() async {
     if (_ready) return;
+    await (_initing ??= _init());
     _ready = true;
+  }
+
+  Future<void> _init() async {
     try {
       final b = _testBaseline ?? json.decode(utf8.decode((await rootBundle.load(assetPath(_kBaseline))).buffer.asUint8List())) as Map<String, dynamic>;
       baseRev = (b['rev'] as int?) ?? 0;
@@ -114,8 +120,10 @@ class ScriptSync {
   Future<bool> _refresh() async {
     await init();
     if (_dir == null) return false;
+    final client = HttpClient()..connectionTimeout = const Duration(seconds: 8); // 파일마다 새로 연결하지 않는다
+    Future<String?> get(String url) => _fetch != null ? _fetch!(url) : _read(client, url, const Duration(seconds: 12));
     try {
-      final body = await (_fetch ?? _get)('$root/index.json');
+      final body = await get('$root/index.json');
       if (body == null) return false;
       final j = json.decode(body) as Map<String, dynamic>;
       final r = (j['rev'] as int?) ?? 0;
@@ -136,7 +144,7 @@ class ScriptSync {
         }
       }
       Future<bool> one(MapEntry<String, String> e) async {
-        final text = await (_fetch ?? _get)('$root/${e.key}?v=${e.value}');
+        final text = await get('$root/${e.key}?v=${e.value}');
         if (text == null || !sha1.convert(utf8.encode(text)).toString().startsWith(e.value)) return false;
         json.decode(text);
         final f = File('${_dir!.path}/files/${e.key}');
@@ -169,6 +177,8 @@ class ScriptSync {
     } catch (e) {
       debugPrint('ScriptSync: 받기 실패 $e');
       return false;
+    } finally {
+      client.close(force: true);
     }
   }
 
@@ -218,13 +228,20 @@ class ScriptSync {
   Future<String?> _get(String url, [Duration wait = const Duration(seconds: 12)]) async {
     final client = HttpClient()..connectionTimeout = const Duration(seconds: 8);
     try {
-      final req = await client.getUrl(Uri.parse(url));
-      req.headers.set(HttpHeaders.userAgentHeader, 'talkverse-de/0.1');
-      final res = await req.close().timeout(wait);
-      if (res.statusCode != 200) return null;
-      return await res.transform(utf8.decoder).join();
+      return await _read(client, url, wait);
     } finally {
       client.close(force: true);
     }
+  }
+
+  static Future<String?> _read(HttpClient client, String url, Duration wait) async {
+    final req = await client.getUrl(Uri.parse(url));
+    req.headers.set(HttpHeaders.userAgentHeader, 'talkverse-de/0.1');
+    final res = await req.close().timeout(wait);
+    if (res.statusCode != 200) {
+      await res.drain<void>().timeout(wait);
+      return null;
+    }
+    return await res.transform(utf8.decoder).join().timeout(const Duration(seconds: 60)); // 본문이 끊겨도 끝없이 기다리지 않게
   }
 }
