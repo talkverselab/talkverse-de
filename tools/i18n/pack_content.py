@@ -45,6 +45,9 @@ def main():
     out_dir.mkdir(parents=True, exist_ok=True)
     for old in out_dir.glob('*.json'): old.unlink()
     index = {}
+    # 앱은 고른 언어 묶음 밑에 영어 묶음을 깔고 낱말 열쇠(「낱말<탭>뜻」)를 가장 먼저 찾는다 → 영어에만 있는 낱말 열쇠는 다른 언어 화면에 영어로 나온다(12-26).
+    # 그래서 영어의 낱말 열쇠는 모든 언어에 그 언어 번역으로 채운다.
+    en_keys = [k for k in json.loads((ROOT / 'data/i18n/content_tr/en/word_homonym.json').read_text(encoding='utf-8')) if '\t' in k]
     tr_dir = ROOT / 'data/i18n/content_tr'
     for d in sorted(tr_dir.iterdir()) if tr_dir.exists() else []:
         if not d.is_dir(): continue
@@ -73,6 +76,13 @@ def main():
                 if HAN.search(PH.sub('', tr)): han += 1; continue
                 if phs(ko) != phs(tr): ph += 1; continue
                 s[ko] = tr
+        ui_tr = json.loads((ROOT / f'assets/data/i18n/{d.name}.json').read_text(encoding='utf-8'))['s']
+        for k in en_keys:
+            if k in c: continue
+            ko = k.split('\t', 1)[1]
+            own = c.get(ko) or ui_tr.get(ko) or s.get(ko)
+            if not own: print(f'  ⚠ {d.name}: {k!r} 번역 없음 — 앱에서 영어로 나옴'); continue
+            c[k] = own
         f = out_dir / f'{d.name}.json'
         f.write_text(json.dumps({'s': s, 't': [], 'c': c}, ensure_ascii=False, separators=(',', ':')), encoding='utf-8')
         index[d.name] = hashlib.sha1(f.read_bytes()).hexdigest()[:12]
