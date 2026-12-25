@@ -8,7 +8,7 @@
  "scene": "약국에서 감기약을 사려는데 약사가 뜻밖의 처방을 한다",
  "speakers": {
   "A": "{name}",
-  "B": "Apothekerin"
+  "B": "Frau Braun"
  },
  "genders": {
   "B": "female"

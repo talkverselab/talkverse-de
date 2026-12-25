@@ -6,7 +6,7 @@
  "scene": "식당에서 친구와 식사를 마치고 후식과 계산서를 부탁한다.",
  "speakers": {
   "A": "{name}",
-  "B": "식당 종업원"
+  "B": "Herr Wolf"
  },
  "register": "polite",
  "twist": 8,

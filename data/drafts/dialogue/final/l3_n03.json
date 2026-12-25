@@ -6,7 +6,7 @@
  "scene": "기차역 안내 창구에서 열차가 취소됐다는 말을 듣는다.",
  "speakers": {
   "A": "{name}",
-  "B": "역 직원"
+  "B": "Frau Huber"
  },
  "register": "polite",
  "words": [

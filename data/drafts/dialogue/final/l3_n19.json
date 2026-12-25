@@ -6,7 +6,7 @@
  "scene": "우체국 창구에서 이사한 친구에게 소포를 부치려 한다.",
  "speakers": {
   "A": "{name}",
-  "B": "우체국 직원"
+  "B": "Frau Krause"
  },
  "register": "polite",
  "twist": 8,

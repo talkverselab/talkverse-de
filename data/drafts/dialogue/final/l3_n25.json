@@ -6,7 +6,7 @@
  "scene": "은행 창구에서 {name} 이 처음으로 계좌를 만든다.",
  "speakers": {
   "A": "{name}",
-  "B": "은행 직원"
+  "B": "Herr Zimmermann"
  },
  "register": "polite",
  "twist": 9,

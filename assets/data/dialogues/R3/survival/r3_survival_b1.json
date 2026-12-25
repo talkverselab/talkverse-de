@@ -9,7 +9,7 @@
  "scene": "Jonas 와 빵집에서 브레첼 두 개를 주문하려다 「zwölf」라고 말해 버린다",
  "speakers": {
   "A": "{name}",
-  "B": "Verkäuferin",
+  "B": "Frau Fischer",
   "C": "Jonas"
  },
  "register": "mixed",

@@ -8,7 +8,7 @@
  "scene": "우체국 창구에서 이사한 친구에게 소포를 부치려 한다",
  "speakers": {
   "A": "{name}",
-  "B": "Postangestellte"
+  "B": "Frau Krause"
  },
  "genders": {
   "B": "female"

@@ -6,7 +6,7 @@
  "scene": "옷가게에서 {name} 이 작은 스웨터를 큰 치수로 바꾸려는데 노란색만 남아 있다.",
  "speakers": {
   "A": "{name}",
-  "B": "옷가게 점원"
+  "B": "Frau Hoffmann"
  },
  "register": "polite",
  "twist": 11,

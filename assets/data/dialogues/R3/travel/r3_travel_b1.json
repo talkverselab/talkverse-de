@@ -8,7 +8,7 @@
  "scene": "Lena 와 자전거를 싣고 기차에 탔는데, 검표원이 승차권을 보더니 문제가 하나가 아니라고 한다",
  "speakers": {
   "A": "{name}",
-  "B": "Schaffnerin",
+  "B": "Frau König",
   "C": "Lena"
  },
  "register": "mixed",

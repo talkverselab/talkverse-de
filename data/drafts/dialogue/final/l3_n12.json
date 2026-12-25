@@ -6,7 +6,7 @@
  "scene": "관청 창구에서 전입 신고를 하려는데 서류가 하나 모자라다.",
  "speakers": {
   "A": "{name}",
-  "B": "관청 직원"
+  "B": "Frau Weber"
  },
  "register": "polite",
  "twist": 11,

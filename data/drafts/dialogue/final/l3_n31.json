@@ -6,7 +6,7 @@
  "scene": "미용실에서 {name} 이 머리끝만 조금 잘라 달라고 한다.",
  "speakers": {
   "A": "{name}",
-  "B": "미용사"
+  "B": "Frau Hartmann"
  },
  "register": "polite",
  "twist": 8,

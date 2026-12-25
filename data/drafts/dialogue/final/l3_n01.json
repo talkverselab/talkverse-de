@@ -6,7 +6,7 @@
  "scene": "아침 빵집에서 처음 주문하다가 빵 이름을 잘못 말한다.",
  "speakers": {
   "A": "{name}",
-  "B": "빵집 점원"
+  "B": "Frau Schröder"
  },
  "register": "polite",
  "words": [

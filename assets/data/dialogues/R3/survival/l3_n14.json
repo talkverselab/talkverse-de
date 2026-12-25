@@ -8,7 +8,7 @@
  "scene": "병원 진료실에서 아픈 곳의 이름을 몰라 몸짓으로 설명한다",
  "speakers": {
   "A": "{name}",
-  "B": "Ärztin"
+  "B": "Frau Dr. Meyer"
  },
  "genders": {
   "B": "female"

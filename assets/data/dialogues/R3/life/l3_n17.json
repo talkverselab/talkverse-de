@@ -8,7 +8,7 @@
  "scene": "세 놓은 방을 보러 가서 집주인의 안내를 받는다",
  "speakers": {
   "A": "{name}",
-  "B": "Vermieter"
+  "B": "Herr Schäfer"
  },
  "genders": {
   "B": "male"

@@ -6,7 +6,7 @@
  "scene": "문 닫기 십 분 전 박물관 매표소에 {name} 이 숨을 헐떡이며 도착한다.",
  "speakers": {
   "A": "{name}",
-  "B": "박물관 직원"
+  "B": "Herr Koch"
  },
  "register": "polite",
  "twist": 8,

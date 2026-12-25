@@ -9,7 +9,7 @@
  "scene": "슈퍼마켓 빈 병 반환기 앞. 기계가 병을 계속 뱉어 내고 직원과 Lena 가 끼어든다",
  "speakers": {
   "A": "{name}",
-  "B": "Verkäuferin",
+  "B": "Frau Klein",
   "C": "Lena"
  },
  "register": "mixed",

@@ -6,7 +6,7 @@
  "scene": "버스에 탄 {name} 이 기사에게 표를 보여 주는데 잘못 산 표다.",
  "speakers": {
   "A": "{name}",
-  "B": "버스 기사"
+  "B": "Herr Schmitt"
  },
  "register": "polite",
  "twist": 12,

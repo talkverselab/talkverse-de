@@ -8,7 +8,7 @@
  "scene": "아침 빵집에서 처음 주문하다가 빵 이름을 잘못 말한다",
  "speakers": {
   "A": "{name}",
-  "B": "Verkäuferin"
+  "B": "Frau Schröder"
  },
  "genders": {
   "B": "female"

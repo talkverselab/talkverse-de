@@ -8,7 +8,7 @@
  "scene": "길에서 지갑을 주운 내가 근처에 서 있던 경찰에게 맡기려 한다",
  "speakers": {
   "A": "{name}",
-  "B": "Polizistin"
+  "B": "Frau Walter"
  },
  "genders": {
   "B": "female"
