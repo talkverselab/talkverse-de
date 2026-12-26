@@ -1211,7 +1211,7 @@ rank,word,reading,ko,en,pos,level,picturable,ex
 1210,Versuch,페어주흐,시도,attempt,noun-m,R5,N,
 1211,starten,슈타어텐,시작하다,start,verb,R5,N,
 1212,gespannt,게슈판트,기대되는,curious,adj,R5,N,
-1213,Bulle,불레,경찰(낮춤말),cop (slang),noun-m,R5,Y,
+1213,Bulle,불레,황소,bull,noun-m,R5,Y,
 1214,auftauchen,아우프타우헨,나타나다,appear,verb,R5,N,
 1215,Bus,부스,버스,bus,noun-m,R5,Y,
 1216,nachts,나흐츠,밤에,at night,adv,R5,N,
@@ -1329,7 +1329,7 @@ rank,word,reading,ko,en,pos,level,picturable,ex
 1328,Erinnerung,에어인네룽,기억,memory,noun-f,R5,N,
 1329,ähnlich,엔리히,비슷한,similar,adj,R5,N,
 1330,erhalten,에어할텐,받다,receive,verb,R5,N,
-1331,Affäre,아페레,불륜,affair,noun-f,R5,N,
+1331,Affäre,아페레,사건/스캔들,affair/scandal,noun-f,R5,N,
 1332,unmöglich,운뫼클리히,불가능한,impossible,adj,R5,N,
 1333,hattesben,하테스벤,,,,R5,N,활용형
 1334,Prinz,프린츠,왕자,prince,noun-m,R5,Y,
@@ -1485,7 +1485,7 @@ rank,word,reading,ko,en,pos,level,picturable,ex
 1484,verantwortlich,페어안트보어틀리히,책임 있는,responsible,adj,R6,N,
 1485,keuchen,코이헨,헐떡이다,pant,verb,R6,N,
 1486,übrig,위브리히,남은,left over,adj,R6,N,
-1487,Führer,퓌러,지도자,leader,noun-m,R6,N,
+1487,Führer,퓌러,지도자/안내자,leader/guide,noun-m,R6,N,
 1488,angespannte,안게슈판테,,,,R6,N,음향 자막
 1489,freut,프로이트,,,,R6,N,활용형
 1490,stürzen,슈튀어첸,넘어지다,fall,verb,R6,Y,

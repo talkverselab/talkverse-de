@@ -1163,7 +1163,7 @@ rank,word,reading,ko,en,pos,level,picturable
 1167,schwören,슈뵈렌,맹세하다,swear,verb,R5,N
 1168,Hölle,횔레,지옥,hell,noun-f,R5,N
 1169,verantwortlich,페어안트보어틀리히,책임 있는,responsible,adj,R5,N
-1170,Führer,퓌러,지도자,leader,noun-m,R5,N
+1170,Führer,퓌러,지도자/안내자,leader/guide,noun-m,R5,N
 1171,dunkel,둥켈,어두운,dark,adj,R5,Y
 1172,klirren,클리렌,쨍그랑거리다,clink,verb,R5,N
 1173,Prinz,프린츠,왕자,prince,noun-m,R5,Y
@@ -1172,7 +1172,7 @@ rank,word,reading,ko,en,pos,level,picturable
 1176,nochmal,노흐말,한 번 더,again,adv,R5,N
 1177,drinnen,드리넨,안에,inside,adv,R5,N
 1178,warm,바엄,따뜻한,warm,adj,R5,N
-1179,Affäre,아페레,불륜,affair,noun-f,R5,N
+1179,Affäre,아페레,사건/스캔들,affair/scandal,noun-f,R5,N
 1180,sparen,슈파렌,저축하다,save,verb,R5,Y
 1181,womit,보밋,무엇으로,with what,adv,R5,N
 1182,Restaurant,레스토랑,식당,restaurant,noun-n,R5,Y
@@ -1217,7 +1217,7 @@ rank,word,reading,ko,en,pos,level,picturable
 1221,stoßen,슈토센,밀치다,push,verb,R5,Y
 1222,Fleisch,플라이슈,고기,meat,noun-n,R5,Y
 1223,putzen,푸첸,청소하다,clean,verb,R5,Y
-1224,Bulle,불레,경찰(낮춤말),cop (slang),noun-m,R5,Y
+1224,Bulle,불레,황소,bull,noun-m,R5,Y
 1225,Reifen,라이펜,타이어,tire,noun-m,R5,Y
 1226,Bauch,바우흐,배,belly,noun-m,R5,Y
 1227,schneiden,슈나이덴,자르다,cut,verb,R5,Y

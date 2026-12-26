@@ -4710,9 +4710,9 @@
 "en": "curious"
 },
 {
-"ko": "경찰(낮춤말)",
+"ko": "황소",
 "de": "Bulle",
-"en": "cop (slang)"
+"en": "bull"
 },
 {
 "ko": "나타나다",
@@ -5170,9 +5170,9 @@
 "en": "similar"
 },
 {
-"ko": "불륜",
+"ko": "사건/스캔들",
 "de": "Affäre",
-"en": "affair"
+"en": "affair/scandal"
 },
 {
 "ko": "불가능한",
@@ -5725,9 +5725,9 @@
 "en": "left over"
 },
 {
-"ko": "지도자",
+"ko": "지도자/안내자",
 "de": "Führer",
-"en": "leader"
+"en": "leader/guide"
 },
 {
 "ko": "넘어지다",
@@ -9698,9 +9698,5 @@
 "ko": "데이터",
 "de": "Daten",
 "en": "data"
-},
-{
-"ko": "직진",
-"de": "geradeaus"
 }
 ]
