@@ -1,0 +1,127 @@
+{
+ "id": "r0_study_a1",
+ "region": "R0",
+ "free": true,
+ "island": "study",
+ "kind": "short",
+ "title": "여기 비었어?",
+ "emoji": "📚",
+ "scene": "어학원 첫날. 내가 빈자리를 묻자 Mia 가 가방을 치운다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Mia"
+ },
+ "register": "casual",
+ "twist": 4,
+ "twist_type": "emotion",
+ "flags": [
+  "romance"
+ ],
+ "purpose": [
+  "study"
+ ],
+ "domain": [
+  "study"
+ ],
+ "expressions": [
+  "Frei?"
+ ],
+ "level": "0 입문",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "es": "Hallo. Frei?",
+   "rd": "할로. 프라이?",
+   "ko": "안녕. 비었어?",
+   "note": "여기 자리 비었냐고 묻기",
+   "tags": [],
+   "emotion": "polite",
+   "lemmas": [
+    [
+     "Frei",
+     "frei",
+     "프라이"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "es": "Nein.",
+   "rd": "나인.",
+   "ko": "아니.",
+   "note": "원래 안 비었다고",
+   "tags": [],
+   "emotion": "teasing",
+   "lemmas": []
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "es": "Oh, sorry.",
+   "rd": "오, 조뤼.",
+   "ko": "오, 미안.",
+   "note": "아 미안, 하고 돌아섬",
+   "tags": [],
+   "emotion": "flustered",
+   "lemmas": []
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "es": "Klar. Für dich.",
+   "rd": "클라어. 퓌어 디히.",
+   "ko": "그래. 너한테는.",
+   "note": "가방 치우며 너한테는 비었다고",
+   "tags": [],
+   "emotion": "shy",
+   "lemmas": [
+    [
+     "Klar",
+     "klar",
+     "클라어"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "es": "Danke. Ich neu.",
+   "rd": "당케. 이히 노이.",
+   "ko": "고마워. 나 새로.",
+   "note": "고맙다며 앉고 자기도 새로 왔다고",
+   "tags": [],
+   "emotion": "shy",
+   "lemmas": [
+    [
+     "Danke",
+     "danke",
+     "당케"
+    ],
+    [
+     "neu",
+     "neu",
+     "노이"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "es": "Ich auch! Cool.",
+   "rd": "이히 아우흐! 콜.",
+   "ko": "나도! 좋아.",
+   "note": "자기도 새로 왔다며 좋다고",
+   "tags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "auch",
+     "auch",
+     "아우흐"
+    ]
+   ]
+  }
+ ]
+}

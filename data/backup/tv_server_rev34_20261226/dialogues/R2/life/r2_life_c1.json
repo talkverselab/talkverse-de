@@ -1,0 +1,339 @@
+{
+ "id": "r2_life_c1",
+ "region": "R2",
+ "island": "life",
+ "kind": "chat",
+ "speakers": {
+  "A": "{name}",
+  "B": "Felix"
+ },
+ "register": "chat",
+ "flags": [],
+ "purpose": [
+  "daily_life",
+  "chat"
+ ],
+ "domain": [
+  "life"
+ ],
+ "level": "2 챗 실전",
+ "title": "병 하나에 25센트",
+ "emoji": "🍾",
+ "scene": "셰어하우스 채팅. 쓰레기통이 꽉 차서 병을 버리려는데 Felix 가 말린다 — 보증금(Pfand) 병이다",
+ "twist": 7,
+ "twist_type": "chaos",
+ "expressions": [
+  "Echt?"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "es": "Felix, Müll ist voll. Wohin mit den Flaschen? 🍾",
+   "rd": "페리크스, 뮐 이스트 폴. 보힌 미트 덴 플라셴? 🍾",
+   "ko": "펠릭스, 쓰레기통 꽉 찼어. 병 어디다 버려? 🍾",
+   "note": "구어체로 상황 설명 강화",
+   "tags": [],
+   "ui": "bubble",
+   "at": "19:10",
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "Müll",
+     "Müll",
+     ""
+    ],
+    [
+     "voll",
+     "voll",
+     "폴"
+    ],
+    [
+     "Wohin",
+     "wohin",
+     "보힌"
+    ],
+    [
+     "Flaschen",
+     "Flasche",
+     "플라셰"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "es": "Halt! Nicht in den Müll. Die sind Pfand 😱",
+   "rd": "할트! 니히트 인 덴 뮐. 디 진트 판트 😱",
+   "ko": "멈춰! 쓰레기통 말고. 그거 보증금 병이야 😱",
+   "note": "분리수거 규칙을 직설적으로 강조",
+   "tags": [],
+   "ui": "bubble",
+   "at": "19:11",
+   "emotion": "shout",
+   "lemmas": [
+    [
+     "Halt",
+     "halt",
+     "할트"
+    ],
+    [
+     "Müll",
+     "Müll",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "es": "Pfand? Was ist das denn?",
+   "rd": "판트? 바스 이스트 다스 덴?",
+   "ko": "보증금? 그게 무슨 뜻이야?",
+   "note": "놀라움으로 질문",
+   "tags": [],
+   "ui": "bubble",
+   "at": "19:11",
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "denn",
+     "denn",
+     "덴"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "es": "Du bringst sie zum Supermarkt. Pro Flasche gibt's Geld zurück.",
+   "rd": "두 브링스트 지 춤 주페어마어크트. 프로 플라셰 기프트스 겔트 추뤽.",
+   "ko": "슈퍼에 가져가면 병마다 돈을 돌려받아.",
+   "note": "설명을 간단하게",
+   "tags": [],
+   "ui": "bubble",
+   "at": "19:12",
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "bringst",
+     "bringen",
+     "브링엔"
+    ],
+    [
+     "Supermarkt",
+     "Supermarkt",
+     ""
+    ],
+    [
+     "Flasche",
+     "Flasche",
+     "플라셰"
+    ],
+    [
+     "gibt's",
+     "geben",
+     "게벤"
+    ],
+    [
+     "Geld",
+     "Geld",
+     "겔트"
+    ],
+    [
+     "zurück",
+     "zurück",
+     "추뤽"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "es": "Echt? Wie viel denn?",
+   "rd": "에히트? 비 필 덴?",
+   "ko": "진짜? 얼마나?",
+   "note": "흥분하며 확인",
+   "tags": [],
+   "ui": "bubble",
+   "at": "19:12",
+   "emotion": "excited",
+   "lemmas": [
+    [
+     "Echt",
+     "echt",
+     "에히트"
+    ],
+    [
+     "Wie",
+     "wie",
+     "비"
+    ],
+    [
+     "denn",
+     "denn",
+     "덴"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "es": "Fünfundzwanzig Cent. Ich zähl mal … warte.",
+   "rd": "퓐푼트츠반치히 켄트. 이히 첼 말 … 바어테.",
+   "ko": "이십오 센트. 잠깐 세어 볼게.",
+   "note": "친절하게 계산 시작",
+   "tags": [],
+   "ui": "bubble",
+   "at": "19:13",
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "zähl",
+     "zählen",
+     "첼렌"
+    ],
+    [
+     "mal",
+     "mal",
+     "말"
+    ],
+    [
+     "warte",
+     "warten",
+     "바어텐"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "es": "Achtundvierzig Flaschen! Das sind zwölf Euro 🤑",
+   "rd": "아흐툰트피어치히 플라셴! 다스 진트 츠뵐프 오이로 🤑",
+   "ko": "마흔여덟 병! 십이 유로야 🤑",
+   "note": "트위스트에서 금액 놀라움 강화",
+   "tags": [],
+   "ui": "bubble",
+   "at": "19:15",
+   "emotion": "excited",
+   "lemmas": [
+    [
+     "Flaschen",
+     "Flasche",
+     "플라셰"
+    ],
+    [
+     "Euro",
+     "Euro",
+     "오이로"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "es": "Zwölf Euro?! Und die liegen hier seit Monaten?",
+   "rd": "츠뵐프 오이로?! 운트 디 리겐 히어 자이트 모나텐?",
+   "ko": "십이 유로?! 몇 달째 여기 있었던 거야?",
+   "note": "놀라움 크게",
+   "tags": [],
+   "ui": "bubble",
+   "at": "19:15",
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "Euro",
+     "Euro",
+     "오이로"
+    ],
+    [
+     "liegen",
+     "liegen",
+     "리겐"
+    ],
+    [
+     "hier",
+     "hier",
+     "히어"
+    ],
+    [
+     "Monaten",
+     "Monat",
+     "모나트"
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "es": "Ja. Die sind für dich. Willkommen in der WG 😇",
+   "rd": "야. 디 진트 퓌어 디히. 빌코멘 인 데어 프크 😇",
+   "ko": "응. 너 주려고 모은 거야. 우리 집 온 거 환영해 😇",
+   "note": "다정하게 선물로",
+   "tags": [],
+   "ui": "bubble",
+   "at": "19:16",
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "Willkommen",
+     "willkommen",
+     "빌코멘"
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "es": "Felix, du bist der Beste!",
+   "rd": "페리크스, 두 비스트 데어 베스테!",
+   "ko": "펠릭스, 너 최고야!",
+   "note": "기쁨 표현",
+   "tags": [],
+   "ui": "bubble",
+   "at": "19:16",
+   "emotion": "excited",
+   "lemmas": [
+    [
+     "Beste",
+     "gut",
+     "구트"
+    ]
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "es": "Aber du bringst sie weg. Regel Nummer eins 😏",
+   "rd": "아버 두 브링스트 지 베크. 레겔 눔머 아인스 😏",
+   "ko": "대신 네가 가져가야 해. 규칙 일번 😏",
+   "note": "규칙을 장난스럽게 상기",
+   "tags": [],
+   "ui": "bubble",
+   "at": "19:17",
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "bringst",
+     "bringen",
+     "브링엔"
+    ],
+    [
+     "weg",
+     "weg",
+     "베크"
+    ],
+    [
+     "Regel",
+     "Regel",
+     "레겔"
+    ],
+    [
+     "Nummer",
+     "Nummer",
+     "눔머"
+    ]
+   ]
+  }
+ ]
+}

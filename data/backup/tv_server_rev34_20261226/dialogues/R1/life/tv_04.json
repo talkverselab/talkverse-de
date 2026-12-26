@@ -1,0 +1,480 @@
+{
+ "id": "tv_04",
+ "region": "R1",
+ "free": true,
+ "island": "life",
+ "kind": "chat",
+ "title": "돈 · 병값은 돌려받아",
+ "emoji": "🥤",
+ "scene": "Felix 와 동네 가게(Späti)에서 레모네이드와 브레첼을 산다. 값표보다 25센트가 더 나오는데, 독일에서는 병값(Pfand)을 따로 내고 빈 병을 돌려주면 돌려받는다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Felix"
+ },
+ "genders": {
+  "B": "male"
+ },
+ "register": "casual",
+ "twist": 15,
+ "twist_type": "reveal",
+ "series": "토크버스 필수 회화",
+ "flags": [],
+ "purpose": [
+  "life",
+  "chat"
+ ],
+ "domain": [
+  "life"
+ ],
+ "expressions": [
+  "Was kostet die?",
+  "Eins fünfzig",
+  "Mit Pfand",
+  "Du bekommst das Geld zurück"
+ ],
+ "expression_notes": [
+  {
+   "de": "Was kostet die?",
+   "easy": "Wie viel kostet sie?",
+   "ko": "그건 얼마야?"
+  },
+  {
+   "de": "Eins fünfzig",
+   "easy": "Ein Euro und fünfzig Cent",
+   "ko": "1유로 50센트"
+  },
+  {
+   "de": "Mit Pfand",
+   "easy": "Mit dem Geld für die Flasche",
+   "ko": "병값까지 넣어서"
+  },
+  {
+   "de": "Du bekommst das Geld zurück",
+   "easy": "Das Geld kommt wieder zu dir",
+   "ko": "돈을 돌려받아"
+  }
+ ],
+ "dictation": [
+  2,
+  12
+ ],
+ "level": "1 관사·격·활용 골격",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "es": "Felix, was kostet die Limo?",
+   "rd": "펠릭스, 바스 코스테트 디 리모?",
+   "ko": "펠릭스, 레모네이드 얼마야?",
+   "note": "Was kostet die? = 그건 얼마야?",
+   "tags": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "kostet",
+     "kosten",
+     "코스텐"
+    ],
+    [
+     "Limo",
+     "Limo",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "es": "Eins fünfzig. Also ein Euro fünfzig.",
+   "rd": "아인스 퓐프치히. 알조 아인 오이로 퓐프치히.",
+   "ko": "일 오십. 그러니까 1유로 50센트.",
+   "note": "Eins fünfzig = 1유로 50센트",
+   "tags": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "Also",
+     "also",
+     "알조"
+    ],
+    [
+     "Euro",
+     "Euro",
+     "오이로"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "es": "Und die Brezel? Was kostet die?",
+   "rd": "운트 디 브레첼? 바스 코스테트 디?",
+   "ko": "그럼 브레첼은? 그건 얼마야?",
+   "note": "Was kostet die? = 그건 얼마야?",
+   "tags": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "kostet",
+     "kosten",
+     "코스텐"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "es": "Ein Euro zwanzig. Jonas kauft immer drei.",
+   "rd": "아인 오이로 츠반치히. 요나스 카우프트 이머 드라이.",
+   "ko": "1유로 20센트. 요나스는 늘 세 개씩 사.",
+   "note": "",
+   "tags": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "Euro",
+     "Euro",
+     "오이로"
+    ],
+    [
+     "kauft",
+     "kaufen",
+     "카우펜"
+    ],
+    [
+     "immer",
+     "immer",
+     "이머"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "es": "Limo und Brezel: zwei Euro siebzig. Richtig?",
+   "rd": "리모 운트 브레첼: 츠바이 오이로 지프치히. 리히티히?",
+   "ko": "레모네이드랑 브레첼, 2유로 70센트. 맞지?",
+   "note": "",
+   "tags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "Limo",
+     "Limo",
+     ""
+    ],
+    [
+     "Euro",
+     "Euro",
+     "오이로"
+    ],
+    [
+     "Richtig",
+     "richtig",
+     "리히티히"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "es": "Fast. Zwei Euro fünfundneunzig. Mit Pfand.",
+   "rd": "파스트. 츠바이 오이로 퓐프운트노인치히. 미트 판트.",
+   "ko": "거의. 2유로 95센트야. 병값까지 넣어서.",
+   "note": "Mit Pfand = 병값까지 넣어서",
+   "tags": [],
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "Fast",
+     "fast",
+     "파스트"
+    ],
+    [
+     "Euro",
+     "Euro",
+     "오이로"
+    ],
+    [
+     "fünfundneunzig",
+     "fünfundneunzig",
+     ""
+    ],
+    [
+     "Pfand",
+     "Pfand",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "es": "Pfand? Was ist das?",
+   "rd": "판트? 바스 이스트 다스?",
+   "ko": "판트? 그게 뭐야?",
+   "note": "",
+   "tags": [],
+   "emotion": "surprised",
+   "lemmas": []
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "es": "Fünfundzwanzig Cent für die Flasche.",
+   "rd": "퓐프운트츠반치히 센트 퓌어 디 플라셰.",
+   "ko": "병값 25센트야.",
+   "note": "",
+   "tags": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "Flasche",
+     "Flasche",
+     "플라셰"
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "es": "Fünfundzwanzig Cent nur für die Flasche? Teuer!",
+   "rd": "퓐프운트츠반치히 센트 누어 퓌어 디 플라셰? 토이어!",
+   "ko": "병에만 25센트라고? 비싸다!",
+   "note": "",
+   "tags": [],
+   "emotion": "annoyed",
+   "lemmas": [
+    [
+     "nur",
+     "nur",
+     "누어"
+    ],
+    [
+     "Flasche",
+     "Flasche",
+     "플라셰"
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "es": "Bring die Flasche zurück. Du bekommst das Geld zurück.",
+   "rd": "브링 디 플라셰 추뤽. 두 베콤스트 다스 겔트 추뤽.",
+   "ko": "병을 도로 가져와. 그러면 돈을 돌려받아.",
+   "note": "Du bekommst das Geld zurück = 돈을 돌려받아",
+   "tags": [],
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "Flasche",
+     "Flasche",
+     "플라셰"
+    ],
+    [
+     "zurück",
+     "zurück",
+     "추뤽"
+    ],
+    [
+     "bekommst",
+     "bekommen",
+     "베코멘"
+    ],
+    [
+     "Geld",
+     "Geld",
+     "겔트"
+    ],
+    [
+     "zurück",
+     "zurück",
+     "추뤽"
+    ]
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "es": "Ach so. Hier sind fünf Euro.",
+   "rd": "아흐 조. 히어 진트 퓐프 오이로.",
+   "ko": "아, 그렇구나. 여기 5유로.",
+   "note": "",
+   "tags": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "so",
+     "so",
+     "조"
+    ],
+    [
+     "Hier",
+     "hier",
+     "히어"
+    ],
+    [
+     "Euro",
+     "Euro",
+     "오이로"
+    ]
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "es": "Und du bekommst zwei Euro fünf zurück.",
+   "rd": "운트 두 베콤스트 츠바이 오이로 퓐프 추뤽.",
+   "ko": "그럼 2유로 5센트 거슬러 받아.",
+   "note": "",
+   "tags": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "bekommst",
+     "bekommen",
+     "베코멘"
+    ],
+    [
+     "Euro",
+     "Euro",
+     "오이로"
+    ],
+    [
+     "zurück",
+     "zurück",
+     "추뤽"
+    ]
+   ]
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "es": "Moment. Ich trinke die Limo jetzt gleich.",
+   "rd": "모멘트. 이히 트린케 디 리모 예츠트 글라이히.",
+   "ko": "잠깐. 이 레모네이드 지금 바로 마실게.",
+   "note": "",
+   "tags": [],
+   "emotion": "excited",
+   "lemmas": [
+    [
+     "Moment",
+     "Moment",
+     "모멘트"
+    ],
+    [
+     "trinke",
+     "trinken",
+     "트링켄"
+    ],
+    [
+     "Limo",
+     "Limo",
+     ""
+    ],
+    [
+     "jetzt",
+     "jetzt",
+     "예츠트"
+    ],
+    [
+     "gleich",
+     "gleich",
+     "글라이히"
+    ]
+   ]
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "es": "Hier im Laden? Warum denn?",
+   "rd": "히어 임 라덴? 바룸 덴?",
+   "ko": "여기 가게 안에서? 왜?",
+   "note": "",
+   "tags": [],
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "Hier",
+     "hier",
+     "히어"
+    ],
+    [
+     "Laden",
+     "Laden",
+     "라덴"
+    ],
+    [
+     "Warum",
+     "warum",
+     "바룸"
+    ],
+    [
+     "denn",
+     "denn",
+     "덴"
+    ]
+   ]
+  },
+  {
+   "num": 15,
+   "speaker": "A",
+   "es": "So, leer! Fünfundzwanzig Cent zurück, bitte.",
+   "rd": "조, 레어! 퓐프운트츠반치히 센트 추뤽, 비테.",
+   "ko": "자, 다 비웠어! 25센트 돌려주세요.",
+   "note": "",
+   "tags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "So",
+     "so",
+     "조"
+    ],
+    [
+     "leer",
+     "leer",
+     "레어"
+    ],
+    [
+     "zurück",
+     "zurück",
+     "추뤽"
+    ]
+   ]
+  },
+  {
+   "num": 16,
+   "speaker": "B",
+   "es": "Die Brezel hat kein Pfand. Iss bitte langsam!",
+   "rd": "디 브레첼 하트 카인 판트. 이스 비테 랑잠!",
+   "ko": "브레첼엔 병값 없어. 제발 천천히 먹어!",
+   "note": "",
+   "tags": [],
+   "emotion": "tsukkomi",
+   "lemmas": [
+    [
+     "hat",
+     "haben",
+     "하벤"
+    ],
+    [
+     "Pfand",
+     "Pfand",
+     ""
+    ],
+    [
+     "bitte",
+     "bitte",
+     "비테"
+    ],
+    [
+     "langsam",
+     "langsam",
+     "랑잠"
+    ]
+   ]
+  }
+ ]
+}

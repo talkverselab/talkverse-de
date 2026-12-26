@@ -3,6 +3,12 @@
 ## 지금 상태 (12-26, lab 계정) — 하던 일 없음
 - 기다리는 것: 사용자가 「빌드」라고 하면 빌드(12-25 이후 고친 것 모두 들어감) → 새로 설치해 확인. PC 가 다시 켜지면 build 55 APK 백업. 다음 iOS 업로드 전에 `tools/ios_release.sh` 가 `** EXPORT SUCCEEDED **` 로만 성공을 판단하게 고칠 것.
 
+## 12-26 WORDFIX3 낱말 73개·독음 (서버 rev 35, 빌드 안 함)
+- 지적 73개 중 72개는 단어표 `ex` 칸(가르치지 않음)이 차 있어 앱이 읽지 않는 줄 — 고칠 것 없음. **단어표를 읽는 도구는 `ex` 가 찬 줄을 건너뛸 것.**
+- 단어표 독음 6개 고침(wahrscheinlich·Wahrheit·zwar·Vergangenheit·fordern·wandern). 앞의 셋은 r 이, Vergangenheit 는 ng 가 빠져 있었음.
+- `tools/rd_de.py` 규칙 고침(-eig, 앞가지 뒤 st·sp·sch·g, 모음 사이 l, nk, -ern·-eln, 모음 사이 h) → 회화·문법·여행 낱말의 독음 340곳을 바로잡음. 옛 규칙이 만든 글자나 단어표와 어긋난 것만 바꿨고 손으로 쓴 나머지는 그대로.
+- 되돌릴 때: 서버 옛 사본 `data/backup/tv_server_rev34_20261226/`.
+
 ## 12-26 WORDCHECK2 마·바·사·아·자 (서버 rev 34, 빌드 안 함)
 - 마: 회화 칩 낱말 1,080개의 뜻이 20개 언어에 모두 있음. 사: 「표현 = 뜻」 메모 538개가 모두 그 표현이 있는 줄에 있음. 아: `chipGloss`(3fcc74d).
 - 바: 핵심 표현 4개(지금 문장에 없던 것)를 고침 — 서버. 「회화」 단어 목록 `conv_words_de.json` 을 다시 만듦(6 → 5개, 앱에만 실려 다음 빌드). **칩을 고치면 `python3 tools/conv_words.py` 도 다시 돌릴 것.**

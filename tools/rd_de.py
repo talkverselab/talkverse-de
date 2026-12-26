@@ -22,7 +22,7 @@ def syl(c, v, j=''):
 
 # 모음(긴 것부터)
 VOW = [('aa', ['ㅏ']), ('ee', ['ㅔ']), ('oo', ['ㅗ']), ('ie', ['ㅣ']), ('ei', ['ㅏ', 'ㅣ']), ('ai', ['ㅏ', 'ㅣ']), ('ay', ['ㅏ', 'ㅣ']),
-       ('eu', ['ㅗ', 'ㅣ']), ('äu', ['ㅗ', 'ㅣ']), ('au', ['ㅏ', 'ㅜ']), ('ah', ['ㅏ']), ('eh', ['ㅔ']), ('ih', ['ㅣ']), ('oh', ['ㅗ']), ('uh', ['ㅜ']),
+       ('ey', ['ㅔ', 'ㅣ']), ('eu', ['ㅗ', 'ㅣ']), ('äu', ['ㅗ', 'ㅣ']), ('au', ['ㅏ', 'ㅜ']), ('ah', ['ㅏ']), ('eh', ['ㅔ']), ('ih', ['ㅣ']), ('oh', ['ㅗ']), ('uh', ['ㅜ']),
        ('äh', ['ㅔ']), ('öh', ['ㅚ']), ('üh', ['ㅟ']), ('a', ['ㅏ']), ('e', ['ㅔ']), ('i', ['ㅣ']), ('o', ['ㅗ']), ('u', ['ㅜ']),
        ('ä', ['ㅔ']), ('ö', ['ㅚ']), ('ü', ['ㅟ']), ('y', ['ㅟ'])]
 # 첫소리(긴 것부터): (철자, 앞에 붙는 자음 음절들, 초성)
@@ -44,10 +44,14 @@ VSET = 'aeiouäöüy'
 def norm(w):
     """철자를 소리에 가깝게 고친다: 겹자음 하나로, -ig·-lich·-tion, 모음 사이 h 묵음, 끝 -er·-ern."""
     w = w.lower()
-    w = re.sub(r'ig$', 'ich', w)
+    w = re.sub(r'eig$', 'eik', w)                      # zeig·Teig·steig 는 [k] — 아래 -ig[ç] 와 다르다
+    w = re.sub(r'(?<!e)ig(t|st)?$', lambda m: 'ich' + (m.group(1) or ''), w)
+    w = re.sub(r'(?<=[^aeiouäöüy])[td]s$', 'z', w)     # nichts·rechts·abends
     w = re.sub(r'ige(n|r|s|m)?$', lambda m: 'ige' + (m.group(1) or ''), w)
     w = re.sub(r'tion(en)?$', lambda m: 'zion' + (m.group(1) or ''), w)
-    w = re.sub(r'([aeouäöü])h(e|en|er|t|st)$', r'\1\2', w)
+    w = re.sub(r'([aeouäöü])h(e|en|er)$', r'\1|\2', w)
+    w = re.sub(r'([aeouäöü])h(t|st)$', r'\1\2', w)
+    w = re.sub(r'(?<=[aeiouäöü])nk(?!omm|auf|ling)', 'ngk', w)          # denken·Bank — [ŋk]
     w = re.sub(r'(ff|pp|tt|bb|dd|gg|kk|rr)', lambda m: m.group(1)[0], w)
     return w
 
@@ -64,7 +68,23 @@ def cluster(w, i):
     return None, 0
 
 
+# 앞가지 — 뒤를 새 낱말처럼 읽는다(auf·stehen → 아우프슈테엔, ent·schuldigen → 엔트슐디겐, an·gekommen → 안게코멘).
+# (철자, 독음, 뒤가 이 꼴일 때만). 이 꼴이어도 앞가지가 아닌 낱말은 NOT_PRE.
+_SP = r's[tp][aeiouäöürl]'
+PRE = [('über', '위버', r'[^aeiouäöün]|a'), ('unter', '운터', r'[^aeiouäöün]|[aeiou]'), ('wieder', '비더', r'[^aeiouäöün]'), ('hinter', '힌터', r'[^aeiouäöün]'),
+       ('weiter', '바이터', r'[^aeiouäöüensr]'), ('irgend', '이어겐트', r'.'), ('aus', '아우스', _SP + r'|s[aeiouäöü]|[aeiouäöü]|sch'), ('auf', '아우프', _SP + r'|f'),
+       ('ent', '엔트', _SP + r'|sch'), ('ver', '페어', _SP + r'|[aeiouäöürl]'), ('vor', '포어', _SP + r'|l'), ('mit', '미트', _SP + r'|[aeiou]'), ('ein', '아인', _SP + r'|g|k'),
+       ('an', '안', _SP + r'|ge|gr|k[aeolrä]'), ('un', '운', _SP + r'|ge|gl|k'), ('um', '움', _SP), ('ab', '압', _SP), ('er', '에어', r'r|l|sch|sp'), ('be', '베', _SP + r'|e'),
+       ('ge', '게', _SP), ('zu', '추', _SP + r'|l')]
+NOT_PRE = re.compile(r'(best(e[mnrs]?|ens|er)?|gest(ern|e|en)|einst(ens)?|uns.*|aust(er|ern|ria.*|ralien)|angel.*|anker|anke|ungar.*|vera|ausen|beere?n?|beet|unter[nes]?|unters?t?e[nrsm]?|erst.*|verein(t|en|igt)?z?)$')
+
+
 def word_rule(w):
+    w = w.lower()
+    if not NOT_PRE.match(w):
+        for a, k, after in PRE:
+            if w.startswith(a) and len(w) > len(a) + 2 and re.match(after, w[len(a):]):
+                return k + word_rule(w[len(a):])
     w = norm(w)
     out = []
     i = 0
@@ -131,6 +151,9 @@ def word_rule(w):
             out.append('치'); i = k; continue
         if s:
             v = list(v)
+            if a == 'l' and out and i > 0:
+                if _nojong(out[-1]) and out[-1] != '어' or out[-1] == '어' and w[i - 1] == 'r':
+                    out[-1] = _addj(out[-1], 'ㄹ')
             if mod == 'y': v[0] = YV.get(v[0], v[0])
             if mod == 'w': v[0] = WV.get(v[0], v[0])
             if mod == 'sh': v[0] = SHV.get(v[0], v[0])
@@ -138,6 +161,10 @@ def word_rule(w):
             # 낱말 끝 -er
             if k2 == n - 1 and s == 'e' and w[k2] == 'r':
                 out.append(syl(c, 'ㅓ')); i = n; break
+            if s == 'e' and w[k2:] == 'rn' and re.search('[aeiouäöüy]', w[:i]):
+                out.append(syl(c, 'ㅓ', 'ㄴ')); i = n; break
+            if s == 'e' and w[k2:] == 'ln':
+                out.append(syl(c, 'ㅔ', 'ㄹ')); out.append('른'); i = n; break
             cj, used = _coda(w, k2)
             if len(v) == 2:
                 out.append(syl(c, v[0])); out.append(syl('ㅇ', v[1], cj))
@@ -206,9 +233,12 @@ EXTRA = {
     'kein': '카인', 'keine': '카이네', 'keinen': '카이넨', 'mein': '마인', 'meine': '마이네', 'meinen': '마이넨', 'dein': '다인', 'deine': '다이네', 'deinen': '다이넨',
     'und': '운트', 'oder': '오더', 'aber': '아버', 'auch': '아우흐', 'noch': '노흐', 'doch': '도흐', 'nach': '나흐', 'mal': '말', 'ja': '야', 'nein': '나인', 'nee': '네',
     'was': '바스', 'wer': '베어', 'wie': '비', 'wo': '보', 'wann': '반', 'warum': '바룸', 'hier': '히어', 'da': '다', 'jetzt': '예츠트', 'schon': '숀', 'sehr': '제어',
-    'bitte': '비테', 'danke': '당케', 'hallo': '할로', 'tschüss': '취스', 'okay': '오케이', 'ok': '오케이', 'gut': '구트', 'gern': '게른', 'gerne': '게르네',
+    'bitte': '비테', 'danke': '당케', 'hallo': '할로', 'tschüss': '취스', 'okay': '오케이', 'ok': '오케이', 'gut': '구트', 'gern': '게언',
     'ach': '아흐', 'oh': '오', 'na': '나', 'hm': '흠', 'hmm': '흠', 'äh': '에', 'ähm': '엠', 'haha': '하하', 'hey': '헤이', 'hi': '하이', 'krass': '크라스', 'echt': '에히트',
     'sag': '자크', 'komm': '콤', 'geht': '게트', 'gibt': '깁트', 'weiß': '바이스', 'macht': '마흐트', 'mach': '마흐', 'nichts': '니히츠', 'etwas': '에트바스', 'alles': '알레스',
+    'komme': '코메', 'kommst': '콤스트', 'kommt': '콤트', 'gerne': '게어네', 'op': '오페', 'felix': '펠릭스', 'berlin': '베를린', 'viele': '필레', 'geht’s': '게츠', 'gehts': '게츠',
+    'modern': '모데언', 'jahrelang': '야레랑', 'wlan': '벨란', 'coole': '쿨레', 'charts': '차어츠', 'croissant': '크루아상', 'croissants': '크루아상스', 'einkaufsliste': '아인카우프스리스테', 'fehlern': '페얼런',
+    'drübergelegt': '드뤼버겔레크트', 'unordentlich': '운오어덴틀리히', 'zuverlässig': '추페어레시히', 'war': '바어', 'warst': '바어스트', 'wart': '바어트',
     'entschuldigung': '엔트슐디궁', 'kaffee': '카페', 'wasser': '바서', 'heute': '호이테', 'morgen': '모어겐', 'nachmittag': '나흐미탁',
 }
 TABLE = _load()

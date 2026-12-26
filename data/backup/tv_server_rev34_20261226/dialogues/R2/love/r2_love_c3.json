@@ -1,0 +1,306 @@
+{
+ "id": "r2_love_c3",
+ "region": "R2",
+ "island": "love",
+ "kind": "chat",
+ "title": "보고 싶다는 말",
+ "emoji": "💬",
+ "scene": "Mia 가 짧은 음성 메시지 대신 글로 보낸 한마디를 내가 다르게 읽는다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Mia"
+ },
+ "register": "chat",
+ "twist": 6,
+ "twist_type": "emotion",
+ "flags": [
+  "romance"
+ ],
+ "purpose": [
+  "love"
+ ],
+ "domain": [
+  "love"
+ ],
+ "expressions": [
+  "Hab dich vermisst."
+ ],
+ "level": "2 챗 실전",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "es": "Warst du heute beschäftigt?",
+   "rd": "바어스트 두 호이테 베셰프티크트?",
+   "ko": "오늘 바빴어?",
+   "note": "빈 칸을 R2 채팅체로",
+   "tags": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "Warst",
+     "sein",
+     "자인"
+    ],
+    [
+     "heute",
+     "heute",
+     "호이테"
+    ],
+    [
+     "beschäftigt",
+     "beschäftigen",
+     "베셰프티겐"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "es": "Hab den ganzen Tag gearbeitet. Keine Zeit.",
+   "rd": "합 덴 간첸 탁 게아어바이테트. 카이네 차이트.",
+   "ko": "하루 종일 일했어. 시간 없었어.",
+   "note": "현재완료로",
+   "tags": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "Hab",
+     "haben",
+     "하벤"
+    ],
+    [
+     "ganzen",
+     "ganz",
+     "간츠"
+    ],
+    [
+     "Tag",
+     "Tag",
+     "탁"
+    ],
+    [
+     "gearbeitet",
+     "arbeiten",
+     "아어바이텐"
+    ],
+    [
+     "Zeit",
+     "Zeit",
+     "차이트"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "es": "Hab im Café die Tür angeschaut.",
+   "rd": "합 임 카프é 디 튀어 앙에샤우트.",
+   "ko": "카페에서 문만 봤어.",
+   "note": "수줍게",
+   "tags": [],
+   "emotion": "shy",
+   "lemmas": [
+    [
+     "Hab",
+     "haben",
+     "하벤"
+    ],
+    [
+     "Café",
+     "Café",
+     ""
+    ],
+    [
+     "Tür",
+     "Tür",
+     "튀어"
+    ],
+    [
+     "angeschaut",
+     "anschauen",
+     "안샤우엔"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "es": "Auf Kunden gewartet?",
+   "rd": "아우프 쿤덴 게바어테트?",
+   "ko": "손님 기다린 거야?",
+   "note": "짧게 물어보며",
+   "tags": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "Kunden",
+     "Kunde",
+     "쿤데"
+    ],
+    [
+     "gewartet",
+     "warten",
+     "바어텐"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "es": "Nicht Kunden. Eigentlich...",
+   "rd": "니히트 쿤덴. 아이겐틀리히...",
+   "ko": "손님 말고. 사실은...",
+   "note": "말을 흐리며",
+   "tags": [],
+   "emotion": "shy",
+   "lemmas": [
+    [
+     "Kunden",
+     "Kunde",
+     "쿤데"
+    ],
+    [
+     "Eigentlich",
+     "eigentlich",
+     "아이겐틀리히"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "es": "Hab dich vermisst. Du warst nicht da.",
+   "rd": "합 디히 페어미스트. 두 바어스트 니히트 다.",
+   "ko": "네가 안 와서 보고 싶었어.",
+   "note": "수줍게",
+   "tags": [],
+   "emotion": "shy",
+   "lemmas": [
+    [
+     "Hab",
+     "haben",
+     "하벤"
+    ],
+    [
+     "vermisst",
+     "vermissen",
+     "페어미센"
+    ],
+    [
+     "warst",
+     "sein",
+     "자인"
+    ],
+    [
+     "da",
+     "da",
+     "다"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "es": "Mich? Ich auch.",
+   "rd": "미히? 이히 아우흐.",
+   "ko": "나를? 나도.",
+   "note": "놀라며",
+   "tags": [],
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "auch",
+     "auch",
+     "아우흐"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "es": "Wenn jemand anders kommt, bin ich enttäuscht.",
+   "rd": "벤 예만트 안더스 콤트, 빈 이히 엔토이슈트.",
+   "ko": "다른 사람이 들어오면 실망해.",
+   "note": "장난스럽게",
+   "tags": [],
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "anders",
+     "anders",
+     "안더스"
+    ],
+    [
+     "kommt",
+     "kommen",
+     "코멘"
+    ],
+    [
+     "enttäuscht",
+     "enttäuschen",
+     "엔트토이셴"
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "es": "Morgen will ich dich sehen.",
+   "rd": "모어겐 빌 이히 디히 제엔.",
+   "ko": "내일은 꼭 보러 갈게.",
+   "note": "부드럽게",
+   "tags": [],
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "Morgen",
+     "morgen",
+     "모어겐"
+    ],
+    [
+     "sehen",
+     "sehen",
+     "제엔"
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "es": "Dann schau ich die Tür an. Schlaf gut.",
+   "rd": "단 샤우 이히 디 튀어 안. 슐라프 구트.",
+   "ko": "그럼 문 계속 보고 있을게. 잘 자.",
+   "note": "수줍게",
+   "tags": [],
+   "emotion": "shy",
+   "lemmas": [
+    [
+     "Dann",
+     "dann",
+     "단"
+    ],
+    [
+     "schau",
+     "anschauen",
+     "안샤우엔"
+    ],
+    [
+     "Tür",
+     "Tür",
+     "튀어"
+    ],
+    [
+     "Schlaf",
+     "schlafen",
+     "슐라펜"
+    ],
+    [
+     "gut",
+     "gut",
+     "구트"
+    ]
+   ]
+  }
+ ]
+}

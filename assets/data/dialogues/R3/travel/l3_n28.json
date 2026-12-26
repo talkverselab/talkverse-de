@@ -61,7 +61,7 @@
    "num": 1,
    "speaker": "B",
    "es": "So, ich hab Pause. Zeig mal, was hast du für unser langes Wochenende gefunden?",
-   "rd": "조, 이히 합 파우제. 차이히 말, 바스 하스트 두 퓌어 운저 랑에스 보헨엔데 게푼덴?",
+   "rd": "조, 이히 합 파우제. 차이크 말, 바스 하스트 두 퓌어 운저 랑에스 보헨엔데 게푼덴?",
    "ko": "자, 나 쉬는 시간이야. 봐 봐, 긴 주말에 갈 데 뭐 찾았어?",
    "note": "",
    "tags": [],
@@ -261,7 +261,7 @@
    "num": 6,
    "speaker": "A",
    "es": "Und ich will wandern. Beim Wandern bin ich endlich mal nicht so angespannt.",
-   "rd": "운트 이히 빌 반데언. 바임 반데언 빈 이히 엔틀리히 말 니히트 조 안게슈판트.",
+   "rd": "운트 이히 빌 반던. 바임 반던 빈 이히 엔틀리히 말 니히트 조 안게슈판트.",
    "ko": "난 걷고 싶어. 산길을 걸어야 긴장이 좀 풀리거든.",
    "note": "",
    "tags": [],
@@ -270,12 +270,12 @@
     [
      "wandern",
      "wandern",
-     "반데언"
+     "반던"
     ],
     [
      "Wandern",
      "wandern",
-     "반데언"
+     "반던"
     ],
     [
      "endlich",
@@ -325,7 +325,7 @@
    "num": 8,
    "speaker": "A",
    "es": "Na ja. Vielleicht gibt's ja eine Lösung, mit der wir beide leben können.",
-   "rd": "나 야. 필라이히트 기프트스 야 아이네 뢰중, 미트 데어 비어 바이데 레벤 쾨넨.",
+   "rd": "나 야. 필라이히트 기프츠 야 아이네 뢰중, 미트 데어 비어 바이데 레벤 쾨넨.",
    "ko": "글쎄. 둘 다 괜찮은 방법이 있을지도 몰라.",
    "note": "",
    "tags": [],
@@ -475,7 +475,7 @@
     [
      "wanderst",
      "wandern",
-     "반데언"
+     "반던"
     ],
     [
      "schwimme",
@@ -488,7 +488,7 @@
    "num": 12,
    "speaker": "A",
    "es": "Das überrascht mich aber. Warum sagst du das erst jetzt?",
-   "rd": "다스 위베라슈트 미히 아버. 바룸 자크스트 두 다스 에어스트 예츠트?",
+   "rd": "다스 위버라슈트 미히 아버. 바룸 자크스트 두 다스 에어스트 예츠트?",
    "ko": "이건 좀 놀랍네. 그걸 왜 이제야 말해?",
    "note": "",
    "tags": [],

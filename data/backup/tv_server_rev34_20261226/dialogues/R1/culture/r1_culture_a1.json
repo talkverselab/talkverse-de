@@ -1,0 +1,247 @@
+{
+ "id": "r1_culture_a1",
+ "region": "R1",
+ "island": "culture",
+ "kind": "short",
+ "speakers": {
+  "A": "{name}",
+  "B": "Mia"
+ },
+ "register": "casual",
+ "flags": [],
+ "purpose": [
+  "culture",
+  "grammar_perfect"
+ ],
+ "domain": [
+  "culture"
+ ],
+ "level": "1 관사·격·활용 골격",
+ "title": "재킷 두고 왔어",
+ "emoji": "🧥",
+ "scene": "Mia 의 공연 다음 날. 재킷을 찾으러 갔다가 어젯밤 얘기를 듣는다",
+ "twist": 6,
+ "twist_type": "reveal",
+ "expressions": [
+  "Echt jetzt?",
+  "Doch"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "es": "Ich habe meine Jacke vergessen.",
+   "rd": "이히 하베 마이네 야케 페어게센.",
+   "ko": "나 재킷 두고 왔어.",
+   "note": "당황하며 시작",
+   "tags": [],
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "Jacke",
+     "Jacke",
+     "야케"
+    ],
+    [
+     "vergessen",
+     "vergessen",
+     "페어게센"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "es": "Die liegt hier. Gestern war super!",
+   "rd": "디 리크트 히어. 게스턴 바어 주퍼!",
+   "ko": "여기 있어. 어제 완전 좋았어!",
+   "note": "밝게",
+   "tags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "liegt",
+     "liegen",
+     "리겐"
+    ],
+    [
+     "hier",
+     "hier",
+     "히어"
+    ],
+    [
+     "Gestern",
+     "gestern",
+     "게스턴"
+    ],
+    [
+     "super",
+     "super",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "es": "Echt jetzt? Das Konzert war gut?",
+   "rd": "에히트 예츠트? 다스 콘체어트 바어 구트?",
+   "ko": "진짜? 공연 좋았어?",
+   "note": "밝게",
+   "tags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "Echt",
+     "echt",
+     "에히트"
+    ],
+    [
+     "jetzt",
+     "jetzt",
+     "예츠트"
+    ],
+    [
+     "Konzert",
+     "Konzert",
+     ""
+    ],
+    [
+     "gut",
+     "gut",
+     "구트"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "es": "Doch! Du hast getanzt. Sehr wild.",
+   "rd": "도흐! 두 하스트 게탄츠트. 제어 빌트.",
+   "ko": "응! 너 춤췄어. 아주 격하게.",
+   "note": "놀림",
+   "tags": [],
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "getanzt",
+     "tanzen",
+     "탄첸"
+    ],
+    [
+     "Sehr",
+     "sehr",
+     "제어"
+    ],
+    [
+     "wild",
+     "wild",
+     "빌트"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "es": "Ich? Das weiß ich nicht mehr.",
+   "rd": "이히? 다스 바이스 이히 니히트 메어.",
+   "ko": "내가? 그거 더 이상 기억 안 나.",
+   "note": "걱정",
+   "tags": [],
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "weiß",
+     "wissen",
+     "비센"
+    ],
+    [
+     "mehr",
+     "mehr",
+     "메어"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "es": "Doch. Du hast die Jacke auf die Bühne geworfen.",
+   "rd": "도흐. 두 하스트 디 야케 아우프 디 뷔네 게보어펜.",
+   "ko": "응. 너 재킷을 무대에 던졌어.",
+   "note": "",
+   "tags": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "Jacke",
+     "Jacke",
+     "야케"
+    ],
+    [
+     "Bühne",
+     "Bühne",
+     "뷔네"
+    ],
+    [
+     "geworfen",
+     "werfen",
+     "베어펜"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "es": "Echt jetzt? Das war ich?",
+   "rd": "에히트 예츠트? 다스 바어 이히?",
+   "ko": "진짜? 그게 나였어?",
+   "note": "놀람",
+   "tags": [],
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "Echt",
+     "echt",
+     "에히트"
+    ],
+    [
+     "jetzt",
+     "jetzt",
+     "예츠트"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "es": "Ja. Und dann hast du gelacht. Sehr laut.",
+   "rd": "야. 운트 단 하스트 두 게라흐트. 제어 라우트.",
+   "ko": "응. 그리고 너 웃었어. 아주 크게.",
+   "note": "놀림",
+   "tags": [],
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "dann",
+     "dann",
+     "단"
+    ],
+    [
+     "gelacht",
+     "lachen",
+     "라헨"
+    ],
+    [
+     "Sehr",
+     "sehr",
+     "제어"
+    ],
+    [
+     "laut",
+     "laut",
+     "라우트"
+    ]
+   ]
+  }
+ ]
+}

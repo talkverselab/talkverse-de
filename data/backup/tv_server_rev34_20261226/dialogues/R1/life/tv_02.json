@@ -1,0 +1,507 @@
+{
+ "id": "tv_02",
+ "region": "R1",
+ "free": true,
+ "island": "life",
+ "kind": "chat",
+ "title": "시간 · 반 여덟 시는 일곱 시 반",
+ "emoji": "🕢",
+ "scene": "Lena 와 영화를 보기로 하고 메시지를 주고받는다. 독일어 halb acht 는 여덟 시 반이 아니라 일곱 시 반. 약속 시간에 칼같은 Lena 는 벌써 영화관 앞에 서 있다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Lena"
+ },
+ "genders": {
+  "B": "female"
+ },
+ "register": "casual",
+ "twist": 14,
+ "twist_type": "reveal",
+ "series": "토크버스 필수 회화",
+ "flags": [],
+ "purpose": [
+  "life",
+  "chat"
+ ],
+ "domain": [
+  "life"
+ ],
+ "expressions": [
+  "Um halb acht",
+  "Viertel nach sieben",
+  "Viertel vor acht",
+  "Wie spät ist es jetzt?",
+  "Zehn vor sieben"
+ ],
+ "expression_notes": [
+  {
+   "de": "Um halb acht",
+   "easy": "Um sieben Uhr dreißig",
+   "ko": "일곱 시 반에"
+  },
+  {
+   "de": "Viertel nach sieben",
+   "easy": "sieben Uhr fünfzehn",
+   "ko": "일곱 시 십오 분"
+  },
+  {
+   "de": "Viertel vor acht",
+   "easy": "sieben Uhr fünfundvierzig",
+   "ko": "여덟 시 십오 분 전"
+  },
+  {
+   "de": "Wie spät ist es jetzt?",
+   "easy": "Wie viel Uhr ist es jetzt?",
+   "ko": "지금 몇 시야?"
+  },
+  {
+   "de": "Zehn vor sieben",
+   "easy": "sechs Uhr fünfzig",
+   "ko": "일곱 시 십 분 전"
+  }
+ ],
+ "dictation": [
+  4,
+  10
+ ],
+ "level": "1 관사·격·활용 골격",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "es": "Lena, wann beginnt der Film heute?",
+   "rd": "레나, 반 베긴트 데어 필름 호이테?",
+   "ko": "레나, 오늘 영화 몇 시에 시작해?",
+   "note": "",
+   "tags": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "beginnt",
+     "beginnen",
+     "베긴넨"
+    ],
+    [
+     "Film",
+     "Film",
+     "필름"
+    ],
+    [
+     "heute",
+     "heute",
+     "호이테"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "es": "Um halb acht. Sei bitte pünktlich!",
+   "rd": "움 할프 아흐트. 자이 비테 퓡크틀리히!",
+   "ko": "일곱 시 반에. 제발 시간 맞춰 와!",
+   "note": "Um halb acht = 일곱 시 반에",
+   "tags": [],
+   "emotion": "stiff",
+   "lemmas": [
+    [
+     "halb",
+     "halb",
+     "할프"
+    ],
+    [
+     "bitte",
+     "bitte",
+     "비테"
+    ],
+    [
+     "pünktlich",
+     "pünktlich",
+     "퓡크틀리히"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "es": "Halb acht … acht Uhr dreißig. Kein Problem!",
+   "rd": "할프 아흐트 … 아흐트 우어 드라이시히. 카인 프로블렘!",
+   "ko": "halb acht… 여덟 시 반이네. 문제없어!",
+   "note": "",
+   "tags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "Halb",
+     "halb",
+     "할프"
+    ],
+    [
+     "Uhr",
+     "Uhr",
+     "우어"
+    ],
+    [
+     "Problem",
+     "Problem",
+     "프로블렘"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "es": "Nein! Halb acht ist sieben Uhr dreißig.",
+   "rd": "나인! 할프 아흐트 이스트 지벤 우어 드라이시히.",
+   "ko": "아니! halb acht 는 일곱 시 반이야.",
+   "note": "",
+   "tags": [],
+   "emotion": "shout",
+   "lemmas": [
+    [
+     "Halb",
+     "halb",
+     "할프"
+    ],
+    [
+     "Uhr",
+     "Uhr",
+     "우어"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "es": "Was? Halb acht ist vor acht?",
+   "rd": "바스? 할프 아흐트 이스트 포어 아흐트?",
+   "ko": "뭐? halb acht 가 여덟 시보다 앞이야?",
+   "note": "",
+   "tags": [],
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "Halb",
+     "halb",
+     "할프"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "es": "Ja. Halb acht: eine halbe Stunde vor acht.",
+   "rd": "야. 할프 아흐트: 아이네 할베 슈툰데 포어 아흐트.",
+   "ko": "응. halb acht 는 여덟 시 되기 반 시간 전.",
+   "note": "",
+   "tags": [],
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "Halb",
+     "halb",
+     "할프"
+    ],
+    [
+     "halbe",
+     "halb",
+     "할프"
+    ],
+    [
+     "Stunde",
+     "Stunde",
+     "슈툰데"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "es": "Oje. Und wann treffen wir uns?",
+   "rd": "오예. 운트 반 트레펜 비어 운스?",
+   "ko": "이런. 그럼 우리는 몇 시에 만나?",
+   "note": "",
+   "tags": [],
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "wann",
+     "wann",
+     "반"
+    ],
+    [
+     "treffen",
+     "treffen",
+     "트레펜"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "es": "Um Viertel nach sieben vor dem Kino.",
+   "rd": "움 피어텔 나흐 지벤 포어 뎀 키노.",
+   "ko": "일곱 시 십오 분에 영화관 앞에서.",
+   "note": "Viertel nach sieben = 일곱 시 십오 분",
+   "tags": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "Viertel",
+     "Viertel",
+     ""
+    ],
+    [
+     "Kino",
+     "Kino",
+     "키노"
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "es": "Viertel nach sieben … sieben Uhr fünfundvierzig?",
+   "rd": "피어텔 나흐 지벤 … 지벤 우어 퓐프운트피어치히?",
+   "ko": "Viertel nach sieben… 일곱 시 사십오 분?",
+   "note": "Viertel nach sieben = 일곱 시 십오 분",
+   "tags": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "Viertel",
+     "Viertel",
+     ""
+    ],
+    [
+     "Uhr",
+     "Uhr",
+     "우어"
+    ],
+    [
+     "fünfundvierzig",
+     "fünfundvierzig",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "es": "Nein, das ist Viertel vor acht! Sieben Uhr fünfzehn.",
+   "rd": "나인, 다스 이스트 피어텔 포어 아흐트! 지벤 우어 퓐프첸.",
+   "ko": "아니, 그건 Viertel vor acht 야! 일곱 시 십오 분.",
+   "note": "Viertel vor acht = 여덟 시 십오 분 전",
+   "tags": [],
+   "emotion": "annoyed",
+   "lemmas": [
+    [
+     "Viertel",
+     "Viertel",
+     ""
+    ],
+    [
+     "Uhr",
+     "Uhr",
+     "우어"
+    ]
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "es": "Okay, okay. Wie spät ist es jetzt?",
+   "rd": "오케이, 오케이. 비 슈페트 이스트 에스 예츠트?",
+   "ko": "알았어, 알았어. 지금 몇 시야?",
+   "note": "Wie spät ist es jetzt? = 지금 몇 시야?",
+   "tags": [],
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "Okay",
+     "Okay",
+     "오케이"
+    ],
+    [
+     "okay",
+     "Okay",
+     "오케이"
+    ],
+    [
+     "Wie",
+     "wie",
+     "비"
+    ],
+    [
+     "spät",
+     "spät",
+     "슈페트"
+    ],
+    [
+     "jetzt",
+     "jetzt",
+     "예츠트"
+    ]
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "es": "Zehn vor sieben. Ich stehe schon vor dem Kino.",
+   "rd": "첸 포어 지벤. 이히 슈테 숀 포어 뎀 키노.",
+   "ko": "일곱 시 십 분 전. 난 벌써 영화관 앞에 서 있어.",
+   "note": "Zehn vor sieben = 일곱 시 십 분 전",
+   "tags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "stehe",
+     "stehen",
+     "슈테엔"
+    ],
+    [
+     "schon",
+     "schon",
+     "숀"
+    ],
+    [
+     "Kino",
+     "Kino",
+     "키노"
+    ]
+   ]
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "es": "So früh? Ich bin um fünf nach sieben da.",
+   "rd": "조 프뤼? 이히 빈 움 퓐프 나흐 지벤 다.",
+   "ko": "그렇게 일찍? 난 일곱 시 오 분에 도착해.",
+   "note": "",
+   "tags": [],
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "So",
+     "so",
+     "조"
+    ],
+    [
+     "früh",
+     "früh",
+     "프뤼"
+    ],
+    [
+     "da",
+     "da",
+     "다"
+    ]
+   ]
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "es": "Moment. Auf der Karte steht: zwanzig Uhr dreißig.",
+   "rd": "모멘트. 아우프 데어 카어테 슈테트: 츠반치히 우어 드라이시히.",
+   "ko": "잠깐. 표에 이십 시 삼십 분이라고 적혀 있어.",
+   "note": "",
+   "tags": [],
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "Moment",
+     "Moment",
+     "모멘트"
+    ],
+    [
+     "Karte",
+     "Karte",
+     "카어테"
+    ],
+    [
+     "steht",
+     "stehen",
+     "슈테엔"
+    ],
+    [
+     "Uhr",
+     "Uhr",
+     "우어"
+    ]
+   ]
+  },
+  {
+   "num": 15,
+   "speaker": "A",
+   "es": "Also acht Uhr dreißig! Ich komme um acht Uhr.",
+   "rd": "알조 아흐트 우어 드라이시히! 이히 코메 움 아흐트 우어.",
+   "ko": "그러니까 여덟 시 반이잖아! 난 여덟 시에 갈게.",
+   "note": "",
+   "tags": [],
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "Also",
+     "also",
+     "알조"
+    ],
+    [
+     "Uhr",
+     "Uhr",
+     "우어"
+    ],
+    [
+     "komme",
+     "kommen",
+     "코멘"
+    ],
+    [
+     "Uhr",
+     "Uhr",
+     "우어"
+    ]
+   ]
+  },
+  {
+   "num": 16,
+   "speaker": "B",
+   "es": "Na toll, halb neun! Ich warte hier über eine Stunde.",
+   "rd": "나 톨, 할프 노인! 이히 바어테 히어 위버 아이네 슈툰데.",
+   "ko": "아이고, 여덟 시 반(halb neun)이네! 난 여기서 한 시간 넘게 기다리겠다.",
+   "note": "",
+   "tags": [],
+   "emotion": "sad",
+   "lemmas": [
+    [
+     "toll",
+     "toll",
+     "톨"
+    ],
+    [
+     "halb",
+     "halb",
+     "할프"
+    ],
+    [
+     "warte",
+     "warten",
+     "바어텐"
+    ],
+    [
+     "hier",
+     "hier",
+     "히어"
+    ],
+    [
+     "über",
+     "über",
+     "위버"
+    ],
+    [
+     "Stunde",
+     "Stunde",
+     "슈툰데"
+    ]
+   ]
+  }
+ ]
+}

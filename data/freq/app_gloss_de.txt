@@ -923,3 +923,4 @@
 = medizinisch 메디치니슈
 = Energie 에네어기
 = Regen 레겐
+= Vergangenheit 페어강엔하이트

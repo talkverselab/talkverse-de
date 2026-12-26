@@ -1,0 +1,601 @@
+{
+ "id": "r5_culture_b1",
+ "region": "R5",
+ "free": true,
+ "island": "culture",
+ "kind": "long",
+ "title": "범인은 분리수거를 안 했다",
+ "emoji": "🔍",
+ "scene": "일요일 밤 셰어하우스 거실. 셋이 범죄 드라마 〈마지막 문〉을 보는데, 결정적 순간 펠릭스가 리모컨을 잡는다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Felix",
+  "C": "Mia"
+ },
+ "register": "casual",
+ "twist": 9,
+ "twist_type": "chaos",
+ "flags": [],
+ "purpose": [
+  "culture",
+  "tv"
+ ],
+ "domain": [
+  "culture"
+ ],
+ "expressions": [
+  "Moment mal",
+  "Schon gut",
+  "Warte mal",
+  "Genau"
+ ],
+ "level": "5 어휘 완주",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "C",
+   "es": "Gleich kommt die Szene, in der der Mörder die Tür öffnet!",
+   "rd": "글라이히 콤트 디 스체네, 인 데어 데어 뫼어더 디 튀어 외프네트!",
+   "ko": "곧 살인범이 문을 여는 장면이야!",
+   "note": "흥분해서 시작",
+   "tags": [],
+   "emotion": "excited",
+   "lemmas": [
+    [
+     "Gleich",
+     "gleich",
+     "글라이히"
+    ],
+    [
+     "kommt",
+     "kommen",
+     "코멘"
+    ],
+    [
+     "Szene",
+     "Szene",
+     "스체네"
+    ],
+    [
+     "Mörder",
+     "Mörder",
+     "뫼어더"
+    ],
+    [
+     "Tür",
+     "Tür",
+     "튀어"
+    ],
+    [
+     "öffnet",
+     "öffnen",
+     "외프넨"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "es": "Moment mal. Der Fernseher ist zu laut für Sonntagabend.",
+   "rd": "모멘트 말. 데어 페언제어 이스트 추 라우트 퓌어 존타가벤트.",
+   "ko": "잠깐. 일요일 저녁에 텔레비전이 너무 시끄러워.",
+   "note": "짜증",
+   "tags": [
+    "callback:r5_life_b1"
+   ],
+   "emotion": "annoyed",
+   "lemmas": [
+    [
+     "Moment",
+     "Moment",
+     "모멘트"
+    ],
+    [
+     "mal",
+     "mal",
+     "말"
+    ],
+    [
+     "Fernseher",
+     "Fernseher",
+     "페언제어"
+    ],
+    [
+     "laut",
+     "laut",
+     "라우트"
+    ],
+    [
+     "Sonntagabend",
+     "Sonntagabend",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "es": "Schon gut, wir drehen leiser. Warte mal.",
+   "rd": "숀 구트, 비어 드레엔 라이저. 바어테 말.",
+   "ko": "괜찮아, 우리가 줄일게. 잠깐만.",
+   "note": "당황",
+   "tags": [],
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "Schon",
+     "schon",
+     "숀"
+    ],
+    [
+     "gut",
+     "gut",
+     "구트"
+    ],
+    [
+     "drehen",
+     "drehen",
+     "드레엔"
+    ],
+    [
+     "leiser",
+     "leise",
+     "라이제"
+    ],
+    [
+     "Warte",
+     "warten",
+     "바어텐"
+    ],
+    [
+     "mal",
+     "mal",
+     "말"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "C",
+   "es": "Felix, du bist schlimmer als der Detektiv in der Serie.",
+   "rd": "페리크스, 두 비스트 슐리머 알스 데어 데테크티프 인 데어 제리.",
+   "ko": "펠릭스, 너 드라마 속 형사보다 더 심해.",
+   "note": "놀림",
+   "tags": [],
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "schlimmer",
+     "schlimm",
+     "슐림"
+    ],
+    [
+     "Detektiv",
+     "Detektiv",
+     ""
+    ],
+    [
+     "Serie",
+     "Serie",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "es": "Genau, lass uns doch einfach gucken!",
+   "rd": "게나우, 라스 운스 도흐 아인파흐 구켄!",
+   "ko": "맞아, 그냥 보자고!",
+   "note": "지적",
+   "tags": [],
+   "emotion": "tsukkomi",
+   "lemmas": [
+    [
+     "Genau",
+     "genau",
+     "게나우"
+    ],
+    [
+     "lass",
+     "lassen",
+     "라센"
+    ],
+    [
+     "doch",
+     "doch",
+     "도흐"
+    ],
+    [
+     "einfach",
+     "einfach",
+     "아인파흐"
+    ],
+    [
+     "gucken",
+     "gucken",
+     "구켄"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "C",
+   "es": "Der Typ, der die Tür aufmacht, ist total verdächtig.",
+   "rd": "데어 튑, 데어 디 튀어 아우프마흐트, 이스트 토탈 페어데히티히.",
+   "ko": "문을 여는 그 남자 완전 수상해.",
+   "note": "재미있게",
+   "tags": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "Typ",
+     "Typ",
+     "튑"
+    ],
+    [
+     "Tür",
+     "Tür",
+     "튀어"
+    ],
+    [
+     "aufmacht",
+     "aufmachen",
+     "아우프마헨"
+    ],
+    [
+     "total",
+     "total",
+     "토탈"
+    ],
+    [
+     "verdächtig",
+     "verdächtig",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "es": "Warte mal. Im Hintergrund steht eine gelbe Tonne. Falsch sortiert!",
+   "rd": "바어테 말. 임 힌터그룬트 슈테트 아이네 겔베 토네. 팔슈 조어티어트!",
+   "ko": "잠깐. 배경에 노란 통이 있어. 잘못 분리됐어!",
+   "note": "지적",
+   "tags": [],
+   "emotion": "tsukkomi",
+   "lemmas": [
+    [
+     "Warte",
+     "warten",
+     "바어텐"
+    ],
+    [
+     "mal",
+     "mal",
+     "말"
+    ],
+    [
+     "Hintergrund",
+     "Hintergrund",
+     "힌터그룬트"
+    ],
+    [
+     "steht",
+     "stehen",
+     "슈테엔"
+    ],
+    [
+     "gelbe",
+     "gelb",
+     ""
+    ],
+    [
+     "Tonne",
+     "Tonne",
+     ""
+    ],
+    [
+     "Falsch",
+     "falsch",
+     "팔슈"
+    ],
+    [
+     "sortiert",
+     "sortieren",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "es": "Echt jetzt? Das ist der entscheidende Moment!",
+   "rd": "에히트 예츠트? 다스 이스트 데어 엔치아이덴데 모멘트!",
+   "ko": "진짜로? 지금이 결정적인 순간이야!",
+   "note": "흥분",
+   "tags": [],
+   "emotion": "excited",
+   "lemmas": [
+    [
+     "Echt",
+     "echt",
+     "에히트"
+    ],
+    [
+     "jetzt",
+     "jetzt",
+     "예츠트"
+    ],
+    [
+     "entscheidende",
+     "entscheidend",
+     ""
+    ],
+    [
+     "Moment",
+     "Moment",
+     "모멘트"
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "es": "Ich muss den Ton leiser machen. Die Nachbarn...",
+   "rd": "이히 무스 덴 톤 라이저 마헨. 디 나흐바언...",
+   "ko": "소리를 줄여야 해. 이웃들이...",
+   "note": "리모컨을 잡음",
+   "tags": [],
+   "emotion": "shout",
+   "lemmas": [
+    [
+     "Ton",
+     "Ton",
+     "톤"
+    ],
+    [
+     "leiser",
+     "leise",
+     "라이제"
+    ],
+    [
+     "machen",
+     "machen",
+     "마헨"
+    ],
+    [
+     "Nachbarn",
+     "Nachbar",
+     "나흐바어"
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "C",
+   "es": "Felix! Nicht jetzt! Wir verpassen alles!",
+   "rd": "페리크스! 니히트 예츠트! 비어 페어파센 알레스!",
+   "ko": "펠릭스! 지금 안 돼! 다 놓쳐!",
+   "note": "소리침",
+   "tags": [],
+   "emotion": "shout",
+   "lemmas": [
+    [
+     "jetzt",
+     "jetzt",
+     "예츠트"
+    ],
+    [
+     "verpassen",
+     "verpassen",
+     "페어파센"
+    ]
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "es": "Gib die Fernbedienung zurück! Sofort!",
+   "rd": "기프 디 페른베디눙 추뤽! 조포어트!",
+   "ko": "리모컨 돌려줘! 당장!",
+   "note": "소리침",
+   "tags": [],
+   "emotion": "shout",
+   "lemmas": [
+    [
+     "Gib",
+     "geben",
+     ""
+    ],
+    [
+     "Fernbedienung",
+     "Fernbedienung",
+     "페른베디눙"
+    ],
+    [
+     "zurück",
+     "zurück",
+     "추뤽"
+    ],
+    [
+     "Sofort",
+     "sofort",
+     "조포어트"
+    ]
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "es": "Schon gut. Aber die Tonne war wirklich falsch.",
+   "rd": "숀 구트. 아버 디 토네 바어 비어클리히 팔슈.",
+   "ko": "괜찮아. 근데 그 통은 진짜 잘못됐어.",
+   "note": "놀람",
+   "tags": [],
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "Schon",
+     "schon",
+     "숀"
+    ],
+    [
+     "gut",
+     "gut",
+     "구트"
+    ],
+    [
+     "Tonne",
+     "Tonne",
+     ""
+    ],
+    [
+     "wirklich",
+     "wirklich",
+     "비어클리히"
+    ],
+    [
+     "falsch",
+     "falsch",
+     "팔슈"
+    ]
+   ]
+  },
+  {
+   "num": 13,
+   "speaker": "C",
+   "es": "Der Mörder hat den Müll nicht getrennt – und du auch nicht!",
+   "rd": "데어 뫼어더 하트 덴 뮐 니히트 게트렌트 – 운트 두 아우흐 니히트!",
+   "ko": "범인이 분리를 안 했고, 너도 안 했어!",
+   "note": "지적",
+   "tags": [],
+   "emotion": "tsukkomi",
+   "lemmas": [
+    [
+     "Mörder",
+     "Mörder",
+     "뫼어더"
+    ],
+    [
+     "Müll",
+     "Müll",
+     "뮐"
+    ],
+    [
+     "getrennt",
+     "trennen",
+     "트렌넨"
+    ],
+    [
+     "auch",
+     "auch",
+     "아우흐"
+    ]
+   ]
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "es": "Genau. Regeln gelten überall. Auch im Fernsehen.",
+   "rd": "게나우. 레겔른 겔텐 위버알. 아우흐 임 페언제엔.",
+   "ko": "맞아. 규칙은 어디서나 적용돼. 텔레비전에서도.",
+   "note": "재미있게",
+   "tags": [
+    "callback:r5_life_b1"
+   ],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "Genau",
+     "genau",
+     "게나우"
+    ],
+    [
+     "Regeln",
+     "Regel",
+     "레겔"
+    ],
+    [
+     "gelten",
+     "gelten",
+     "겔텐"
+    ],
+    [
+     "überall",
+     "überall",
+     "위버알"
+    ],
+    [
+     "Auch",
+     "auch",
+     "아우흐"
+    ],
+    [
+     "Fernsehen",
+     "Fernsehen",
+     "페언제엔"
+    ]
+   ]
+  },
+  {
+   "num": 15,
+   "speaker": "A",
+   "es": "Du hast uns den besten Teil geklaut, Felix.",
+   "rd": "두 하스트 운스 덴 베스텐 타일 게클라우트, 페리크스.",
+   "ko": "네가 제일 좋은 부분을 훔쳐 갔어, 펠릭스.",
+   "note": "놀림",
+   "tags": [],
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "besten",
+     "gut",
+     "구트"
+    ],
+    [
+     "Teil",
+     "Teil",
+     "타일"
+    ],
+    [
+     "geklaut",
+     "klauen",
+     "클라우엔"
+    ]
+   ]
+  },
+  {
+   "num": 16,
+   "speaker": "C",
+   "es": "Nächstes Mal verstecken wir die Fernbedienung vor dir.",
+   "rd": "네히스테스 말 페어슈테켄 비어 디 페른베디눙 포어 디어.",
+   "ko": "다음엔 너한테서 리모컨을 숨길 거야.",
+   "note": "웃으며",
+   "tags": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "Nächstes",
+     "nächst",
+     "네히스트"
+    ],
+    [
+     "Mal",
+     "Mal",
+     "말"
+    ],
+    [
+     "verstecken",
+     "verstecken",
+     "페어슈테켄"
+    ],
+    [
+     "Fernbedienung",
+     "Fernbedienung",
+     "페른베디눙"
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,448 @@
+{
+ "id": "r2_friends_c1",
+ "region": "R2",
+ "free": true,
+ "island": "friends",
+ "kind": "chat",
+ "speakers": {
+  "A": "{name}",
+  "B": "Lena"
+ },
+ "register": "chat",
+ "flags": [],
+ "purpose": [
+  "friends",
+  "chat"
+ ],
+ "domain": [
+  "friends"
+ ],
+ "level": "2 챗 실전",
+ "title": "100번 버스는 양방향",
+ "emoji": "🚌",
+ "scene": "카페에서 기다리는 Lena 와의 채팅. 버스가 늦더니 반대 방향으로 간다",
+ "twist": 5,
+ "twist_type": "chaos",
+ "expressions": [
+  "Oh Mann",
+  "Das gibt's doch nicht",
+  "Doch",
+  "Pünktlich",
+  "Okay"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "es": "Lena, sorry! Der Bus ist richtig spät 🙈",
+   "rd": "레나, 조뤼! 데어 부스 이스트 리히티히 슈페트 🙈",
+   "ko": "레나, 미안! 버스가 정말 늦어 🙈",
+   "note": "구어체와 당황감을 초안보다 강화",
+   "tags": [],
+   "ui": "bubble",
+   "at": "18:02",
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "Bus",
+     "Bus",
+     "부스"
+    ],
+    [
+     "richtig",
+     "richtig",
+     "리히티히"
+    ],
+    [
+     "spät",
+     "spät",
+     "슈페트"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "es": "Wie lange denn? Ich sitz schon im Café und warte 😤",
+   "rd": "비 랑에 덴? 이히 지츠 숀 임 카프é 운트 바어테 😤",
+   "ko": "얼마나 더? 나 벌써 카페에 앉아 기다리고 있어 😤",
+   "note": "레나의 정시 성격으로 짜증을 세게 표현",
+   "tags": [],
+   "ui": "bubble",
+   "at": "18:03",
+   "emotion": "annoyed",
+   "lemmas": [
+    [
+     "Wie",
+     "wie",
+     "비"
+    ],
+    [
+     "lange",
+     "lange",
+     "랑에"
+    ],
+    [
+     "denn",
+     "denn",
+     "덴"
+    ],
+    [
+     "sitz",
+     "sitzen",
+     "지첸"
+    ],
+    [
+     "schon",
+     "schon",
+     "숀"
+    ],
+    [
+     "Café",
+     "Café",
+     ""
+    ],
+    [
+     "warte",
+     "warten",
+     "바어텐"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "es": "Zehn Minuten, sagt die App.",
+   "rd": "첸 미누텐, 자크트 디 아프.",
+   "ko": "십 분, 앱이 그래.",
+   "note": "앱 정보를 간단하게",
+   "tags": [],
+   "ui": "bubble",
+   "at": "18:03",
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "Minuten",
+     "Minute",
+     "미누테"
+    ],
+    [
+     "sagt",
+     "sagen",
+     "자겐"
+    ],
+    [
+     "App",
+     "App",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "es": "Okay. Ich bestell dir schon mal einen Kaffee.",
+   "rd": "오케이. 이히 베스텔 디어 숀 말 아이넨 카페.",
+   "ko": "알았어. 네 커피 먼저 시켜 둘게.",
+   "note": "배려를 자연스러운 구어로",
+   "tags": [],
+   "ui": "bubble",
+   "at": "18:04",
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "Okay",
+     "Okay",
+     "오케이"
+    ],
+    [
+     "bestell",
+     "bestellen",
+     "베슈텔렌"
+    ],
+    [
+     "schon",
+     "schon",
+     "숀"
+    ],
+    [
+     "mal",
+     "mal",
+     "말"
+    ],
+    [
+     "Kaffee",
+     "Kaffee",
+     "카페"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "es": "Warte mal! Der Bus fährt plötzlich zurück 😳",
+   "rd": "바어테 말! 데어 부스 페어트 플뢰츨리히 추뤽 😳",
+   "ko": "잠깐만! 버스가 갑자기 반대로 가 😳",
+   "note": "트위스트에서 갑작스러운 혼돈 추가",
+   "tags": [],
+   "ui": "bubble",
+   "at": "18:12",
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "Warte",
+     "warten",
+     "바어텐"
+    ],
+    [
+     "mal",
+     "mal",
+     "말"
+    ],
+    [
+     "Bus",
+     "Bus",
+     "부스"
+    ],
+    [
+     "fährt",
+     "fahren",
+     "파렌"
+    ],
+    [
+     "plötzlich",
+     "plötzlich",
+     "플뢰츨리히"
+    ],
+    [
+     "zurück",
+     "zurück",
+     "추뤽"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "es": "Zurück?! Welchen Bus hast du genommen?",
+   "rd": "추뤽?! 벨헨 부스 하스트 두 게노멘?",
+   "ko": "반대로?! 어떤 버스 탔어?",
+   "note": "놀라움과 질책을 믹스",
+   "tags": [],
+   "ui": "bubble",
+   "at": "18:12",
+   "emotion": "tsukkomi",
+   "lemmas": [
+    [
+     "Zurück",
+     "zurück",
+     "추뤽"
+    ],
+    [
+     "Bus",
+     "Bus",
+     "부스"
+    ],
+    [
+     "genommen",
+     "nehmen",
+     "네멘"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "es": "Die Hundert. Ist das richtig?",
+   "rd": "디 훈데어트. 이스트 다스 리히티히?",
+   "ko": "백 번. 그거 맞아?",
+   "note": "걱정스럽게 확인",
+   "tags": [],
+   "ui": "bubble",
+   "at": "18:13",
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "Hundert",
+     "hundert",
+     ""
+    ],
+    [
+     "richtig",
+     "richtig",
+     "리히티히"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "es": "Die Hundert fährt in beide Richtungen, ne? 😂",
+   "rd": "디 훈데어트 페어트 인 바이데 리히퉁엔, 네? 😂",
+   "ko": "백 번은 양방향으로 다 다녀, 맞지? 😂",
+   "note": "사실을 털어놓음",
+   "tags": [],
+   "ui": "bubble",
+   "at": "18:13",
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "Hundert",
+     "hundert",
+     ""
+    ],
+    [
+     "fährt",
+     "fahren",
+     "파렌"
+    ],
+    [
+     "Richtungen",
+     "Richtung",
+     "리히퉁"
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "es": "Oh Mann. Ich steig jetzt aus.",
+   "rd": "오 만. 이히 슈타이히 예츠트 아우스.",
+   "ko": "아 진짜. 지금 내릴게.",
+   "note": "포기와 당황",
+   "tags": [],
+   "ui": "bubble",
+   "at": "18:14",
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "Oh",
+     "oh",
+     "오"
+    ],
+    [
+     "Mann",
+     "Mann",
+     "만"
+    ],
+    [
+     "steig",
+     "aussteigen",
+     "아우스슈타이겐"
+    ],
+    [
+     "jetzt",
+     "jetzt",
+     "예츠트"
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "es": "Gut. Dein Kaffee wird kalt. Ich trink ihn jetzt 😇",
+   "rd": "구트. 다인 카페 비어트 칼트. 이히 트린크 인 예츠트 😇",
+   "ko": "좋아. 네 커피 식어. 내가 마실게 😇",
+   "note": "장난과 놀림 강화",
+   "tags": [],
+   "ui": "bubble",
+   "at": "18:14",
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "Gut",
+     "gut",
+     "구트"
+    ],
+    [
+     "Kaffee",
+     "Kaffee",
+     "카페"
+    ],
+    [
+     "kalt",
+     "kalt",
+     "칼트"
+    ],
+    [
+     "trink",
+     "trinken",
+     "트링켄"
+    ],
+    [
+     "jetzt",
+     "jetzt",
+     "예츠트"
+    ]
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "es": "Lena! Das gibt's doch nicht!",
+   "rd": "레나! 다스 기프트스 도흐 니히트!",
+   "ko": "레나! 말도 안 돼!",
+   "note": "외침으로 강하게 반응",
+   "tags": [],
+   "ui": "bubble",
+   "at": "18:15",
+   "emotion": "shout",
+   "lemmas": [
+    [
+     "gibt's",
+     "geben",
+     "게벤"
+    ],
+    [
+     "doch",
+     "doch",
+     "도흐"
+    ]
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "es": "Doch. Komm ab jetzt pünktlich. Dann kriegst du Kaffee ☕",
+   "rd": "도흐. 콤 압 예츠트 퓡크틀리히. 단 크리크스트 두 카페 ☕",
+   "ko": "그럴 거야. 앞으로 시간 맞춰 와. 그럼 커피도 줄 거야 ☕",
+   "note": "직설적인 장난으로",
+   "tags": [],
+   "ui": "bubble",
+   "at": "18:15",
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "Komm",
+     "kommen",
+     "코멘"
+    ],
+    [
+     "jetzt",
+     "jetzt",
+     "예츠트"
+    ],
+    [
+     "pünktlich",
+     "pünktlich",
+     "퓡크틀리히"
+    ],
+    [
+     "Dann",
+     "dann",
+     "단"
+    ],
+    [
+     "kriegst",
+     "kriegen",
+     "크리겐"
+    ],
+    [
+     "Kaffee",
+     "Kaffee",
+     "카페"
+    ]
+   ]
+  }
+ ]
+}

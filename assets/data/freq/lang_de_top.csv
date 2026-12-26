@@ -455,7 +455,7 @@ rank,word,reading,ko,en,pos,level,picturable,ex
 454,langsam,랑잠,천천히,slowly,adj,R4,N,
 455,versprechen,페어슈프레헨,약속하다,promise,verb,R4,N,
 456,lesen,레젠,읽다,read,verb,R4,Y,
-457,wahrscheinlich,바샤인리히,아마,probably,adv,R4,N,
+457,wahrscheinlich,바어샤인리히,아마,probably,adv,R4,N,
 458,irgendwas,이어겐트바스,뭔가,something,pron,R4,N,
 459,Klang,클랑,소리,sound,noun-m,R4,N,
 460,fehlen,페엘렌,부족하다,miss,verb,R4,N,
@@ -497,7 +497,7 @@ rank,word,reading,ko,en,pos,level,picturable,ex
 496,glücklich,글뤽리히,행복한,happy,adj,R4,Y,
 497,Schau,샤우,,,,R4,N,활용형
 498,Dame,다메,숙녀,lady,noun-f,R4,Y,
-499,zwar,츠바,~이긴 하지만,indeed,adv,R4,N,
+499,zwar,츠바어,~이긴 하지만,indeed,adv,R4,N,
 500,ziemlich,침리히,꽤,quite,adv,R4,N,
 501,Leid,라이트,유감/고통,sorry,noun-n,R4,N,
 502,hinter,힌터,뒤에,behind,prep,R4,Y,
@@ -524,7 +524,7 @@ rank,word,reading,ko,en,pos,level,picturable,ex
 523,Hotel,호텔,호텔,hotel,noun-n,R4,Y,
 524,Schuld,슐트,잘못,fault,noun-f,R4,N,
 525,tragen,트라겐,나르다/입다,carry,verb,R4,Y,
-526,Wahrheit,바하이트,진실,truth,noun-f,R4,N,
+526,Wahrheit,바어하이트,진실,truth,noun-f,R4,N,
 527,wär,베어,,,,R4,N,활용형
 528,klingen,클링엔,~처럼 들리다,sound,verb,R4,N,
 529,willen,빌렌,~을 위하여(um … willen),for the sake of,prep,R4,N,
@@ -642,7 +642,7 @@ rank,word,reading,ko,en,pos,level,picturable,ex
 641,Tier,티어,동물,animal,noun-n,R4,Y,
 642,sowieso,조비조,어차피,anyway,adv,R4,N,
 643,mitnehmen,미트네멘,가져가다,take along,verb,R4,N,
-644,ey,에위,,,,R4,N,감탄음·조각
+644,ey,에이,,,,R4,N,감탄음·조각
 645,Teil,타일,부분,part,noun-m,R4,N,
 646,irgendwo,이어겐트보,어딘가,somewhere,adv,R4,N,
 647,überlegen,위버레겐,숙고하다,consider,verb,R4,N,
@@ -689,7 +689,7 @@ rank,word,reading,ko,en,pos,level,picturable,ex
 688,verstecken,페어슈테켄,숨기다,hide,verb,R4,Y,
 689,bring,브링,,,,R4,N,활용형
 690,Echt,에히트,,,,R4,N,겹침
-691,OP,오프,,,,R4,N,감탄음·조각
+691,OP,오페,,,,R4,N,감탄음·조각
 692,brechen,브레헨,부수다,break,verb,R4,Y,
 693,musstn,무스튼,,,,R4,N,활용형
 694,funktionieren,풍치오니렌,작동하다,work,verb,R4,N,
@@ -948,7 +948,7 @@ rank,word,reading,ko,en,pos,level,picturable,ex
 947,benutzen,베누첸,사용하다,use,verb,R5,N,
 948,Wunder,분더,기적,miracle,noun-n,R5,N,
 949,lösen,뢰젠,풀다,solve,verb,R5,N,
-950,Entschuldigen,엔치울디겐,,,,R5,N,겹침
+950,Entschuldigen,엔트슐디겐,,,,R5,N,겹침
 951,verraten,페어라텐,누설하다/배신하다,betray,verb,R5,N,
 952,Richtung,리히퉁,방향,direction,noun-f,R5,N,
 953,Ehe,에에,결혼 생활,marriage,noun-f,R5,N,
@@ -1013,7 +1013,7 @@ rank,word,reading,ko,en,pos,level,picturable,ex
 1012,hassen,하센,미워하다,hate,verb,R5,N,
 1013,Winter,빈터,겨울,winter,noun-m,R5,Y,
 1014,vorsichtig,포어지히티히,조심스러운,careful,adj,R5,N,
-1015,zeig,차이히,,,,R5,N,활용형
+1015,zeig,차이크,,,,R5,N,활용형
 1016,bellen,벨렌,짖다,bark,verb,R5,Y,
 1017,Erfolg,에어폴크,성공,success,noun-m,R5,N,
 1018,treten,트레텐,차다,kick,verb,R5,Y,
@@ -1178,7 +1178,7 @@ rank,word,reading,ko,en,pos,level,picturable,ex
 1177,Hoffnung,호프눙,희망,hope,noun-f,R5,N,
 1178,Hinweis,힌바이스,단서,hint,noun-m,R5,N,
 1179,küssen,퀴센,키스하다,kiss,verb,R5,Y,
-1180,Verstehe,페어스테,,,,R5,N,활용형
+1180,Verstehe,페어슈테에,,,,R5,N,활용형
 1181,annehmen,안네멘,받아들이다,accept,verb,R5,N,
 1182,Wand,반트,벽,wall,noun-f,R5,Y,
 1183,we,베,,,,R5,N,감탄음·조각
@@ -1194,7 +1194,7 @@ rank,word,reading,ko,en,pos,level,picturable,ex
 1193,russisch,루시슈,러시아의,Russian,adj,R5,N,
 1194,Körper,쾨어퍼,몸,body,noun-m,R5,Y,
 1195,Tschuldigung,치울디궁,,,,R5,N,줄인 말·활용형
-1196,Entschuldige,엔치울디게,,,,R5,N,활용형
+1196,Entschuldige,엔트슐디게,,,,R5,N,활용형
 1197,Kirche,키어헤,교회,church,noun-f,R5,Y,
 1198,überzeugen,위버초이겐,설득하다,convince,verb,R5,N,
 1199,freu,프로이,,,,R5,N,활용형
@@ -1322,7 +1322,7 @@ rank,word,reading,ko,en,pos,level,picturable,ex
 1321,Mutti,무티,엄마(애칭),mom,noun-f,R5,N,
 1322,extra,엑스트라,일부러,extra,adv,R5,N,
 1323,Kampf,캄프,싸움,fight,noun-m,R5,Y,
-1324,versteh,페어스테,,,,R5,N,활용형
+1324,versteh,페어슈테,,,,R5,N,활용형
 1325,freundlich,프로인틀리히,친절한,friendly,adj,R5,N,
 1326,verklingen,페어클링엔,잦아들다,fade away,verb,R5,N,
 1327,ausgehen,아우스게엔,외출하다,go out,verb,R5,N,
@@ -1339,7 +1339,7 @@ rank,word,reading,ko,en,pos,level,picturable,ex
 1338,verbinden,페어빈덴,연결하다,connect,verb,R5,N,
 1339,scheiden,샤이덴,헤어지다/이혼시키다,divorce,verb,R5,N,
 1340,zwingen,츠빙엔,강요하다,force,verb,R5,N,
-1341,verstehst,페어스테스트,,,,R5,N,활용형
+1341,verstehst,페어슈테스트,,,,R5,N,활용형
 1342,richtig,리히티히,옳은/정말,right,adj,R5,N,겹침
 1343,Katze,카체,고양이,cat,noun-f,R5,Y,
 1344,fahr,파어,,,,R5,N,활용형
@@ -1369,7 +1369,7 @@ rank,word,reading,ko,en,pos,level,picturable,ex
 1368,Rechnung,레히눙,계산서,bill,noun-f,R5,Y,
 1369,frag,프라크,,,,R5,N,활용형
 1370,herausfinden,헤라우스핀덴,알아내다,find out,verb,R5,N,
-1371,verstehsen,페어스테젠,,,,R5,N,활용형
+1371,verstehsen,페어슈테젠,,,,R5,N,활용형
 1372,bravo,브라보,브라보,bravo,interj,R5,N,
 1373,inzwischen,인츠비셴,그 사이에,meanwhile,adv,R5,N,
 1374,Eis,아이스,아이스크림,ice cream,noun-n,R5,Y,
@@ -1429,7 +1429,7 @@ rank,word,reading,ko,en,pos,level,picturable,ex
 1428,Krankheit,크랑크하이트,병,illness,noun-f,R5,N,
 1429,Freiheit,프라이하이트,자유,freedom,noun-f,R5,N,
 1430,summen,주멘,흥얼거리다,hum,verb,R5,N,
-1431,denk,덴크,,,,R5,N,활용형
+1431,denk,뎅크,,,,R5,N,활용형
 1432,Tor,토어,문,gate,noun-n,R5,Y,
 1433,Griff,그리프,손잡이/쥐기,handle,noun-m,R5,N,
 1434,leg,레크,,,,R5,N,활용형
@@ -1486,7 +1486,7 @@ rank,word,reading,ko,en,pos,level,picturable,ex
 1485,keuchen,코이헨,헐떡이다,pant,verb,R6,N,
 1486,übrig,위브리히,남은,left over,adj,R6,N,
 1487,Führer,퓌러,지도자,leader,noun-m,R6,N,
-1488,angespannte,앙에스판테,,,,R6,N,음향 자막
+1488,angespannte,안게슈판테,,,,R6,N,음향 자막
 1489,freut,프로이트,,,,R6,N,활용형
 1490,stürzen,슈튀어첸,넘어지다,fall,verb,R6,Y,
 1491,Kunst,쿤스트,예술,art,noun-f,R6,Y,
@@ -1553,7 +1553,7 @@ rank,word,reading,ko,en,pos,level,picturable,ex
 1552,Graf,그라프,백작,count,noun-m,R6,N,
 1553,Risiko,리지코,위험,risk,noun-n,R6,N,
 1554,Kontrolle,콘트롤레,통제,control,noun-f,R6,N,
-1555,Denk,덴크,,,,R6,N,활용형
+1555,Denk,뎅크,,,,R6,N,활용형
 1556,umsonst,움존스트,공짜로,free,adv,R6,N,
 1557,dasselbe,다스젤베,같은 것,the same,pron,R6,N,
 1558,Betrieb,베트리프,회사/운영,business,noun-m,R6,N,
@@ -1610,7 +1610,7 @@ rank,word,reading,ko,en,pos,level,picturable,ex
 1609,heimlich,하임리히,몰래,secret,adv,R6,N,
 1610,guckn,구큰,,,,R6,N,활용형
 1611,entfernen,엔트페어넨,제거하다,remove,verb,R6,N,
-1612,Vergangenheit,페어간엔하이트,과거,past,noun-f,R6,N,
+1612,Vergangenheit,페어강엔하이트,과거,past,noun-f,R6,N,
 1613,ächzn,에히츤,,,,R6,N,음향 자막
 1614,boah,보아,,,,R6,N,감탄음·조각
 1615,sammeln,자멜른,모으다,collect,verb,R6,N,
@@ -1678,13 +1678,13 @@ rank,word,reading,ko,en,pos,level,picturable,ex
 1677,malen,말렌,그리다,paint,verb,R6,Y,
 1678,Einbruch,아인브루흐,침입,burglary,noun-m,R6,Y,
 1679,Notfall,노트팔,비상사태,emergency,noun-m,R6,N,
-1680,entschuldige,엔치울디게,,,,R6,N,활용형
+1680,entschuldige,엔트슐디게,,,,R6,N,활용형
 1681,normalerweise,노어말러바이제,보통,normally,adv,R6,N,
 1682,darin,다린,그 안에,in it,adv,R6,N,
 1683,nachdenklich,나흐뎅클리히,생각에 잠긴,thoughtful,adj,R6,Y,
 1684,quasi,크바지,사실상,virtually,adv,R6,N,
 1685,Hütte,휘테,오두막,hut,noun-f,R6,Y,
-1686,verarschen,페라어셴,,,,R6,N,비속어·수위
+1686,verarschen,페어아어셴,,,,R6,N,비속어·수위
 1687,Melodie,멜로디,멜로디,melody,noun-f,R6,N,
 1688,ordentlich,오어덴틀리히,단정한/제대로 된,tidy,adj,R6,N,
 1689,Großvater,그로스파터,할아버지,grandfather,noun-m,R6,Y,
@@ -1704,7 +1704,7 @@ rank,word,reading,ko,en,pos,level,picturable,ex
 1703,jederzeit,예더차이트,언제든지,anytime,adv,R6,N,
 1704,lassn,라슨,,,,R6,N,활용형
 1705,irren,이렌,착각하다,be wrong,verb,R6,N,
-1706,gelogen,게로겐,,,,R6,N,활용형
+1706,gelogen,겔로겐,,,,R6,N,활용형
 1707,geraten,게라텐,빠지다,get into,verb,R6,N,
 1708,Telefonklingeln,텔레폰클링엘른,전화벨,phone ringing,noun-n,R6,Y,
 1709,bedanken,베당켄,감사 인사를 하다,thank,verb,R6,N,
@@ -1765,7 +1765,7 @@ rank,word,reading,ko,en,pos,level,picturable,ex
 1764,absagen,압자겐,취소하다,cancel,verb,R6,N,
 1765,hattest,하테스트,,,,R6,N,활용형
 1766,erscheinen,에어샤이넨,나타나다,appear,verb,R6,N,
-1767,gehts,게트스,,,,R6,N,줄인 말·활용형
+1767,gehts,게츠,,,,R6,N,줄인 말·활용형
 1768,Geburt,게부어트,출생,birth,noun-f,R6,Y,
 1769,Prozess,프로체스,재판,trial,noun-m,R6,N,
 1770,Heimat,하이마트,고향,homeland,noun-f,R6,N,
@@ -1939,7 +1939,7 @@ rank,word,reading,ko,en,pos,level,picturable,ex
 1938,Trick,트리크,속임수/요령,trick,noun-m,R6,N,
 1939,verzweifelt,페어츠바이펠트,절망한,desperate,adj,R6,N,
 1940,Sau,자우,암퇘지,sow,noun-f,R6,Y,
-1941,denkst,덴크스트,,,,R6,N,활용형
+1941,denkst,뎅크스트,,,,R6,N,활용형
 1942,link,링크,왼쪽의,left,adj,R6,N,
 1943,Freitag,프라이탁,금요일,Friday,noun-m,R6,N,
 1944,gebrauchen,게브라우헨,사용하다,use,verb,R6,N,
@@ -2033,7 +2033,7 @@ rank,word,reading,ko,en,pos,level,picturable,ex
 2032,Flughafen,플루크하펜,공항,airport,noun-m,R6,Y,
 2033,Pech,페히,불운,bad luck,noun-n,R6,N,
 2034,Ex,에크스,,,,R6,N,감탄음·조각
-2035,hlen,흐렌,,,,R6,N,감탄음·조각
+2035,hlen,흘렌,,,,R6,N,감탄음·조각
 2036,dauernd,다우언트,계속/끊임없이,constantly,adv,R6,N,
 2037,Summe,주메,금액/합계,sum,noun-f,R6,N,
 2038,angreifen,안그라이펜,공격하다,attack,verb,R6,Y,
@@ -2090,7 +2090,7 @@ rank,word,reading,ko,en,pos,level,picturable,ex
 2089,dat,다트,,,,R6,N,줄인 말·활용형
 2090,weggehen,베크게엔,떠나다/나가다,go away,verb,R6,N,
 2091,stehn,슈텐,,,,R6,N,활용형
-2092,beeil,베일,,,,R6,N,활용형
+2092,beeil,베아일,,,,R6,N,활용형
 2093,Hauptmann,하우프트만,대위,captain (army),noun-m,R6,N,
 2094,Beerdigung,베에어디궁,장례식,funeral,noun-f,R6,N,
 2095,zugeben,추게벤,인정하다,admit,verb,R6,N,
@@ -2109,7 +2109,7 @@ rank,word,reading,ko,en,pos,level,picturable,ex
 2108,Verbrechen,페어브레헨,범죄,crime,noun-n,R6,N,
 2109,Ware,바레,상품,goods,noun-f,R6,N,
 2110,Abschied,압시트,작별,farewell,noun-m,R6,N,
-2111,fordern,포어데언,요구하다,demand,verb,R6,N,
+2111,fordern,포어던,요구하다,demand,verb,R6,N,
 2112,Schreibtisch,슈라이프티슈,책상,desk,noun-m,R6,Y,
 2113,Strom,슈트롬,전기/큰 강,electricity,noun-m,R6,N,
 2114,logisch,로기슈,논리적인/당연한,logical,adj,R6,N,
@@ -2196,7 +2196,7 @@ rank,word,reading,ko,en,pos,level,picturable,ex
 2195,Zettel,체텔,쪽지,note,noun-m,R6,Y,
 2196,SMS,에스엠에스,문자 메시지,text message,noun-f,R6,Y,
 2197,höchstens,회히스텐스,기껏해야,at most,adv,R6,N,
-2198,angelogen,앙에로겐,,,,R6,N,활용형
+2198,angelogen,앙엘로겐,,,,R6,N,활용형
 2199,Tu,투,,,,R6,N,감탄음·조각
 2200,lauter,라우터,온통/순전히,nothing but,adv,R6,N,
 2201,Höhe,회에,높이,height,noun-f,R6,N,
@@ -2342,7 +2342,7 @@ rank,word,reading,ko,en,pos,level,picturable,ex
 2341,Blutdruck,블루트드루크,혈압,blood pressure,noun-m,R6,N,
 2342,Wiese,비제,풀밭,meadow,noun-f,R6,Y,
 2343,Missverständnis,미스페어슈텐트니스,오해,misunderstanding,noun-n,R6,N,
-2344,verstehn,페어스텐,,,,R6,N,활용형
+2344,verstehn,페어슈텐,,,,R6,N,활용형
 2345,Papi,파피,아빠(애칭),daddy,noun-m,R6,N,
 2346,nachweisen,나흐바이젠,증명하다/입증하다,prove,verb,R6,N,
 2347,nehm,넴,,,,R6,N,활용형
@@ -2462,7 +2462,7 @@ rank,word,reading,ko,en,pos,level,picturable,ex
 2461,herrschen,헤어셴,지배하다/(상태가) 계속되다,rule,verb,R6,N,
 2462,Zusammenhang,추자멘항,관련/맥락,connection,noun-m,R6,N,
 2463,Staatsanwaltschaft,슈타츠안발트샤프트,검찰,public prosecutor's office,noun-f,R6,N,
-2464,Untertitelung,운테어티테룽,,,,R6,N,음향 자막
+2464,Untertitelung,운터티텔룽,,,,R6,N,음향 자막
 2465,Gutachten,구트아흐텐,감정서/소견서,expert report,noun-n,R6,N,
 2466,zart,차어트,여린/부드러운,tender,adj,R6,N,
 2467,Kneipe,크나이페,술집,pub,noun-f,R6,Y,
@@ -2479,13 +2479,13 @@ rank,word,reading,ko,en,pos,level,picturable,ex
 2478,frech,프레히,건방진/버릇없는,cheeky,adj,R6,N,
 2479,Regierung,레기룽,정부,government,noun-f,R6,N,
 2480,Unternehmen,운터네멘,회사,company,noun-n,R6,N,
-2481,Verstehen,페어스텐,,,,R6,N,겹침
+2481,Verstehen,페어슈테엔,,,,R6,N,겹침
 2482,verpiss,페어피스,,,,R6,N,비속어·수위
 2483,Blatt,블라트,잎/종이 한 장,leaf,noun-n,R6,Y,
 2484,spanisch,슈파니슈,스페인의,Spanish,adj,R6,N,
 2485,Oberst,오베어스트,대령,colonel,noun-m,R6,N,
 2486,relativ,렐라티프,비교적/상대적인,relative,adj,R6,N,
-2487,wandern,반데언,걸어서 여행하다/등산하다,hike,verb,R6,Y,
+2487,wandern,반던,걸어서 여행하다/등산하다,hike,verb,R6,Y,
 2488,treu,트로이,충실한,faithful,adj,R6,N,
 2489,satt,자트,배부른,full,adj,R6,N,
 2490,dünn,뒨,얇은/마른,thin,adj,R6,N,
@@ -2500,7 +2500,7 @@ rank,word,reading,ko,en,pos,level,picturable,ex
 2499,Unterricht,운터리히트,수업,lessons,noun-m,R6,N,
 2500,Tumor,투모어,종양,tumor,noun-m,R6,N,
 2501,grüßen,그뤼센,인사하다,greet,verb,R6,Y,
-2502,Gratulier,그라투리어,,,,R6,N,활용형
+2502,Gratulier,그라툴리어,,,,R6,N,활용형
 2503,Herzinfarkt,헤어츠인파어크트,심근경색,heart attack,noun-m,R6,N,
 2504,Güte,귀테,선량함/(Meine Güte! 세상에),goodness,noun-f,R6,N,
 2535,entspannen,엔트슈파넨,긴장을 풀다,relax,verb,X,Y,

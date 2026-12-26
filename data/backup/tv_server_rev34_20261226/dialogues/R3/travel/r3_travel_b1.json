@@ -1,0 +1,524 @@
+{
+ "id": "r3_travel_b1",
+ "region": "R3",
+ "island": "travel",
+ "kind": "survival",
+ "title": "정확하게 늦어",
+ "emoji": "🚆",
+ "scene": "Lena 와 자전거를 싣고 기차에 탔는데, 검표원이 승차권을 보더니 문제가 하나가 아니라고 한다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Frau König",
+  "C": "Lena"
+ },
+ "register": "mixed",
+ "twist": 9,
+ "twist_type": "chaos",
+ "flags": [],
+ "purpose": [
+  "transport"
+ ],
+ "domain": [
+  "travel"
+ ],
+ "expressions": [
+  "Guten Tag",
+  "Oh Mann",
+  "Pünktlich"
+ ],
+ "level": "3 그래머2",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "es": "Guten Tag! Die Fahrkarten bitte.",
+   "rd": "구텐 탁! 디 파어카어텐 비테.",
+   "ko": "안녕하세요! 승차권 보여 주세요.",
+   "note": "검표 시작",
+   "tags": [],
+   "emotion": "polite",
+   "lemmas": [
+    [
+     "Guten",
+     "gut",
+     "구트"
+    ],
+    [
+     "Tag",
+     "Tag",
+     "탁"
+    ],
+    [
+     "Fahrkarten",
+     "Fahrkarte",
+     ""
+    ],
+    [
+     "bitte",
+     "bitte",
+     "비테"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "es": "Hier, bitte. Wir fahren nach Berlin.",
+   "rd": "히어, 비테. 비어 파렌 나흐 베어린.",
+   "ko": "여기요. 저희 베를린으로 가요.",
+   "note": "정중히 제시",
+   "tags": [],
+   "emotion": "polite",
+   "lemmas": [
+    [
+     "Hier",
+     "hier",
+     "히어"
+    ],
+    [
+     "fahren",
+     "fahren",
+     "파렌"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "es": "Das Fahrrad braucht eine Extra-Karte.",
+   "rd": "다스 파라트 브라우흐트 아이네 엑스트라-카어테.",
+   "ko": "자전거는 추가 표가 필요해요.",
+   "note": "경직되게 지적",
+   "tags": [],
+   "emotion": "stiff",
+   "lemmas": [
+    [
+     "Fahrrad",
+     "Fahrrad",
+     "파라트"
+    ],
+    [
+     "braucht",
+     "brauchen",
+     "브라우헨"
+    ],
+    [
+     "Extra-Karte",
+     "Extra-Karte",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "C",
+   "es": "Wir sind pünktlich. Das reicht doch, oder?",
+   "rd": "비어 진트 퓡크틀리히. 다스 라이히트 도흐, 오더?",
+   "ko": "우리 정시야. 그거면 되지, 응?",
+   "note": "직설적으로 밝게",
+   "tags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "pünktlich",
+     "pünktlich",
+     "퓡크틀리히"
+    ],
+    [
+     "reicht",
+     "reichen",
+     "라이헨"
+    ],
+    [
+     "doch",
+     "doch",
+     "도흐"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "es": "Nein. Und die Karte ist nur für eine Person.",
+   "rd": "나인. 운트 디 카어테 이스트 누어 퓌어 아이네 페어존.",
+   "ko": "아니요. 그리고 표는 한 명만 가능해요.",
+   "note": "정중히 설명",
+   "tags": [],
+   "emotion": "polite",
+   "lemmas": [
+    [
+     "Karte",
+     "Karte",
+     "카어테"
+    ],
+    [
+     "nur",
+     "nur",
+     "누어"
+    ],
+    [
+     "Person",
+     "Person",
+     "페어존"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "es": "Oh Mann, wir haben das nicht gewusst.",
+   "rd": "오 만, 비어 하벤 다스 니히트 게부스트.",
+   "ko": "아 망, 저희 그걸 몰랐어요.",
+   "note": "당황",
+   "tags": [],
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "Oh",
+     "oh",
+     "오"
+    ],
+    [
+     "Mann",
+     "Mann",
+     "만"
+    ],
+    [
+     "gewusst",
+     "wissen",
+     "비센"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "es": "Das Fahrrad steht auch im falschen Wagen.",
+   "rd": "다스 파라트 슈테트 아우흐 임 팔셴 바겐.",
+   "ko": "자전거도 잘못된 칸에 있어요.",
+   "note": "추가 문제",
+   "tags": [],
+   "emotion": "polite",
+   "lemmas": [
+    [
+     "Fahrrad",
+     "Fahrrad",
+     "파라트"
+    ],
+    [
+     "steht",
+     "stehen",
+     "슈테엔"
+    ],
+    [
+     "auch",
+     "auch",
+     "아우흐"
+    ],
+    [
+     "falschen",
+     "falsch",
+     "팔슈"
+    ],
+    [
+     "Wagen",
+     "Wagen",
+     "바겐"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "C",
+   "es": "Aber wir sind genau pünktlich angekommen!",
+   "rd": "아버 비어 진트 게나우 퓡크틀리히 앙에코멘!",
+   "ko": "근데 우리 정확히 정시에 도착했어!",
+   "note": "밝게 강조",
+   "tags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "genau",
+     "genau",
+     "게나우"
+    ],
+    [
+     "pünktlich",
+     "pünktlich",
+     "퓡크틀리히"
+    ],
+    [
+     "angekommen",
+     "ankommen",
+     "안코멘"
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "es": "Probleme: keine Fahrradkarte, falscher Wagen, und die Karte ist abgelaufen.",
+   "rd": "프로블레메: 카이네 파라트카어테, 팔서 바겐, 운트 디 카어테 이스트 아프게라우펜.",
+   "ko": "문제: 자전거 표 없고, 잘못된 칸, 그리고 표가 만료됐어요.",
+   "note": "여러 문제 지적",
+   "tags": [],
+   "emotion": "stiff",
+   "lemmas": [
+    [
+     "Probleme",
+     "Problem",
+     "프로블렘"
+    ],
+    [
+     "Fahrradkarte",
+     "Fahrradkarte",
+     ""
+    ],
+    [
+     "falscher",
+     "falsch",
+     "팔슈"
+    ],
+    [
+     "Wagen",
+     "Wagen",
+     "바겐"
+    ],
+    [
+     "Karte",
+     "Karte",
+     "카어테"
+    ],
+    [
+     "abgelaufen",
+     "ablaufen",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "es": "Oh Mann, das sind ja drei Sachen auf einmal!",
+   "rd": "오 만, 다스 진트 야 드라이 자헨 아우프 아인말!",
+   "ko": "아 망, 한 번에 세 가지나!",
+   "note": "지적",
+   "tags": [],
+   "emotion": "tsukkomi",
+   "lemmas": [
+    [
+     "Mann",
+     "Mann",
+     "만"
+    ],
+    [
+     "ja",
+     "ja",
+     "야"
+    ],
+    [
+     "Sachen",
+     "Sache",
+     "자헤"
+    ],
+    [
+     "einmal",
+     "einmal",
+     "아인말"
+    ]
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "C",
+   "es": "Die Karte... ich dachte, die gilt noch.",
+   "rd": "디 카어테... 이히 다흐테, 디 길트 노흐.",
+   "ko": "표는... 아직 유효한 줄 알았어.",
+   "note": "당황하며 인정",
+   "tags": [],
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "Karte",
+     "Karte",
+     "카어테"
+    ],
+    [
+     "dachte",
+     "denken",
+     "뎅켄"
+    ],
+    [
+     "gilt",
+     "gelten",
+     "겔텐"
+    ],
+    [
+     "noch",
+     "noch",
+     "노흐"
+    ]
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "es": "Nächstes Mal besser planen.",
+   "rd": "네히스테스 말 베서 플라넨.",
+   "ko": "다음엔 더 잘 계획하세요.",
+   "note": "재미있게",
+   "tags": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "Nächstes",
+     "nächst",
+     "네히스트"
+    ],
+    [
+     "Mal",
+     "Mal",
+     "말"
+    ],
+    [
+     "besser",
+     "gut",
+     "구트"
+    ],
+    [
+     "planen",
+     "planen",
+     "플라넨"
+    ]
+   ]
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "es": "Müssen wir jetzt Strafe zahlen?",
+   "rd": "뮈센 비어 예츠트 슈트라페 찰렌?",
+   "ko": "지금 벌금 내야 해요?",
+   "note": "걱정",
+   "tags": [],
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "jetzt",
+     "jetzt",
+     "예츠트"
+    ],
+    [
+     "Strafe",
+     "Strafe",
+     ""
+    ],
+    [
+     "zahlen",
+     "zahlen",
+     "찰렌"
+    ]
+   ]
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "es": "Nein, diesmal nur eine Warnung. Guten Tag.",
+   "rd": "나인, 디스말 누어 아이네 바어눙. 구텐 탁.",
+   "ko": "아니요, 이번엔 경고만 할게요. 안녕히 가세요.",
+   "note": "",
+   "tags": [],
+   "emotion": "polite",
+   "lemmas": [
+    [
+     "diesmal",
+     "diesmal",
+     "디스말"
+    ],
+    [
+     "nur",
+     "nur",
+     "누어"
+    ],
+    [
+     "Warnung",
+     "Warnung",
+     ""
+    ],
+    [
+     "Guten",
+     "gut",
+     "구트"
+    ],
+    [
+     "Tag",
+     "Tag",
+     "탁"
+    ]
+   ]
+  },
+  {
+   "num": 15,
+   "speaker": "C",
+   "es": "Wir bleiben trotzdem pünktlich.",
+   "rd": "비어 블라이벤 트로츠뎀 퓡크틀리히.",
+   "ko": "그래도 우린 정시로 남을 거야.",
+   "note": "직설적으로",
+   "tags": [],
+   "emotion": "stiff",
+   "lemmas": [
+    [
+     "bleiben",
+     "bleiben",
+     "블라이벤"
+    ],
+    [
+     "trotzdem",
+     "trotzdem",
+     "트로츠뎀"
+    ],
+    [
+     "pünktlich",
+     "pünktlich",
+     "퓡크틀리히"
+    ]
+   ]
+  },
+  {
+   "num": 16,
+   "speaker": "A",
+   "es": "Dein Fahrrad macht immer Chaos, Lena.",
+   "rd": "다인 파라트 마흐트 이머 하오스, 레나.",
+   "ko": "네 자전거가 항상 난리야, 레나.",
+   "note": "놀리며",
+   "tags": [],
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "Fahrrad",
+     "Fahrrad",
+     "파라트"
+    ],
+    [
+     "macht",
+     "machen",
+     "마헨"
+    ],
+    [
+     "immer",
+     "immer",
+     "이머"
+    ],
+    [
+     "Chaos",
+     "Chaos",
+     ""
+    ],
+    [
+     "Lena",
+     "Lena",
+     ""
+    ]
+   ]
+  }
+ ]
+}

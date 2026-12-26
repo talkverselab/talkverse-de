@@ -1,0 +1,464 @@
+{
+ "id": "tv_10",
+ "region": "R2",
+ "free": true,
+ "island": "love",
+ "kind": "chat",
+ "title": "분리동사 · 제일 중요한 건 끝에",
+ "emoji": "💌",
+ "scene": "저녁에 Lena 와 메시지를 주고받는다. 독일어 분리동사는 앞부분이 문장 끝으로 가서, 끝까지 읽어야 초대인지 취소인지 알 수 있다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Lena"
+ },
+ "genders": {
+  "B": "female"
+ },
+ "register": "casual",
+ "twist": 12,
+ "twist_type": "emotion",
+ "series": "토크버스 필수 회화",
+ "flags": [
+  "romance"
+ ],
+ "purpose": [
+  "love",
+  "chat"
+ ],
+ "domain": [
+  "love"
+ ],
+ "expressions": [
+  "Hast du heute Abend Zeit?",
+  "Warte doch",
+  "zu zweit",
+  "ich muss dir etwas sagen"
+ ],
+ "expression_notes": [
+  {
+   "de": "Hast du heute Abend Zeit?",
+   "easy": "Bist du heute Abend frei?",
+   "ko": "오늘 저녁에 시간 있어?"
+  },
+  {
+   "de": "Warte doch",
+   "easy": "Nicht so schnell",
+   "ko": "좀 기다려 봐"
+  },
+  {
+   "de": "zu zweit",
+   "easy": "nur wir zwei",
+   "ko": "둘이서"
+  },
+  {
+   "de": "ich muss dir etwas sagen",
+   "easy": "ich möchte dir etwas erzählen",
+   "ko": "너한테 할 말이 있어"
+  }
+ ],
+ "dictation": [
+  5,
+  12
+ ],
+ "level": "2 챗 실전",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "es": "Hast du heute Abend Zeit? Ich lade dich …",
+   "rd": "하스트 두 호이테 아벤트 차이트? 이히 라데 디히 …",
+   "ko": "오늘 저녁에 시간 있어? 내가 너를…",
+   "note": "Hast du heute Abend Zeit? = 오늘 저녁에 시간 있어?",
+   "tags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "heute",
+     "heute",
+     "호이테"
+    ],
+    [
+     "Abend",
+     "Abend",
+     "아벤트"
+    ],
+    [
+     "Zeit",
+     "Zeit",
+     "차이트"
+    ],
+    [
+     "lade",
+     "einladen",
+     "아인라덴"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "es": "Du lädst mich … ein? Oder aus?",
+   "rd": "두 레트스트 미히 … 아인? 오더 아우스?",
+   "ko": "나를… 초대한다고(ein)? 아니면 취소한다고(aus)?",
+   "note": "",
+   "tags": [],
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "lädst",
+     "einladen",
+     "아인라덴"
+    ],
+    [
+     "ein",
+     "einladen",
+     "아인라덴"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "es": "Warte doch! Das Wichtigste kommt am Ende: ein!",
+   "rd": "바어테 도흐! 다스 비히티크스테 콤트 암 엔데: 아인!",
+   "ko": "좀 기다려 봐! 제일 중요한 건 끝에 와. 초대한다고!",
+   "note": "Warte doch = 좀 기다려 봐",
+   "tags": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "Warte",
+     "warten",
+     "바어텐"
+    ],
+    [
+     "doch",
+     "doch",
+     "도흐"
+    ],
+    [
+     "Wichtigste",
+     "wichtig",
+     "비히티히"
+    ],
+    [
+     "kommt",
+     "kommen",
+     "코멘"
+    ],
+    [
+     "Ende",
+     "Ende",
+     "엔데"
+    ],
+    [
+     "ein",
+     "einladen",
+     "아인라덴"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "es": "Puh! Wann fängt das Essen an?",
+   "rd": "푸! 반 펭트 다스 에센 안?",
+   "ko": "휴! 식사는 몇 시에 시작해?",
+   "note": "",
+   "tags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "Wann",
+     "wann",
+     "반"
+    ],
+    [
+     "fängt",
+     "anfangen",
+     "안팡엔"
+    ],
+    [
+     "Essen",
+     "Essen",
+     "에센"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "es": "Um sieben. Ich hole dich um halb sieben ab.",
+   "rd": "움 지벤. 이히 홀레 디히 움 할프 지벤 압.",
+   "ko": "일곱 시. 여섯 시 반에 데리러 갈게.",
+   "note": "",
+   "tags": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "hole",
+     "abholen",
+     "압홀렌"
+    ],
+    [
+     "halb",
+     "halb",
+     "할프"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "es": "Super. Ich ziehe meine beste Jacke an.",
+   "rd": "주퍼. 이히 치에 마이네 베스테 야케 안.",
+   "ko": "좋아. 제일 좋은 재킷 입고 갈게.",
+   "note": "",
+   "tags": [],
+   "emotion": "excited",
+   "lemmas": [
+    [
+     "ziehe",
+     "anziehen",
+     "안치엔"
+    ],
+    [
+     "beste",
+     "gut",
+     "구트"
+    ],
+    [
+     "Jacke",
+     "Jacke",
+     "야케"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "es": "Kommt Felix eigentlich auch mit?",
+   "rd": "콤트 펠릭스 아이겐틀리히 아우흐 미트?",
+   "ko": "그런데 펠릭스도 같이 와?",
+   "note": "",
+   "tags": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "Kommt",
+     "mitkommen",
+     "미트코멘"
+    ],
+    [
+     "eigentlich",
+     "eigentlich",
+     "아이겐틀리히"
+    ],
+    [
+     "auch",
+     "auch",
+     "아우흐"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "es": "Nein. Er räumt heute die Küche auf.",
+   "rd": "나인. 에어 로임트 호이테 디 퀴헤 아우프.",
+   "ko": "아니. 걔는 오늘 부엌 치워.",
+   "note": "",
+   "tags": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "räumt",
+     "aufräumen",
+     ""
+    ],
+    [
+     "heute",
+     "heute",
+     "호이테"
+    ],
+    [
+     "Küche",
+     "Küche",
+     "퀴헤"
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "es": "Gut. Dann sind wir zu zweit.",
+   "rd": "구트. 단 진트 비어 추 츠바이트.",
+   "ko": "잘됐다. 그럼 우리 둘이네.",
+   "note": "zu zweit = 둘이서",
+   "tags": [],
+   "emotion": "shy",
+   "lemmas": [
+    [
+     "Gut",
+     "gut",
+     "구트"
+    ],
+    [
+     "Dann",
+     "dann",
+     "단"
+    ],
+    [
+     "zweit",
+     "zwei",
+     "츠바이"
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "es": "Lena, ich muss dir etwas sagen. Ich höre …",
+   "rd": "레나, 이히 무스 디어 에트바스 자겐. 이히 회레 …",
+   "ko": "레나, 너한테 할 말이 있어. 나는…",
+   "note": "ich muss dir etwas sagen = 너한테 할 말이 있어",
+   "tags": [],
+   "emotion": "shy",
+   "lemmas": [
+    [
+     "muss",
+     "müssen",
+     "뮈센"
+    ],
+    [
+     "sagen",
+     "sagen",
+     "자겐"
+    ],
+    [
+     "höre",
+     "hören",
+     "회렌"
+    ]
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "es": "Du hörst … auf? Womit hörst du auf?",
+   "rd": "두 회어스트 … 아우프? 보미트 회어스트 두 아우프?",
+   "ko": "…그만둔다고(auf)? 뭘 그만두는데?",
+   "note": "",
+   "tags": [],
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "hörst",
+     "aufhören",
+     "아우프회렌"
+    ],
+    [
+     "Womit",
+     "womit",
+     "보밋"
+    ],
+    [
+     "hörst",
+     "aufhören",
+     "아우프회렌"
+    ]
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "es": "Warte doch! Ich höre dir so gern zu.",
+   "rd": "바어테 도흐! 이히 회레 디어 조 게언 추.",
+   "ko": "좀 기다려 봐! 난 네 얘기 듣는 게 참 좋아(zu).",
+   "note": "Warte doch = 좀 기다려 봐",
+   "tags": [],
+   "emotion": "shy",
+   "lemmas": [
+    [
+     "Warte",
+     "warten",
+     "바어텐"
+    ],
+    [
+     "doch",
+     "doch",
+     "도흐"
+    ],
+    [
+     "höre",
+     "zuhören",
+     ""
+    ],
+    [
+     "so",
+     "so",
+     "조"
+    ],
+    [
+     "gern",
+     "gern",
+     "게언"
+    ]
+   ]
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "es": "Oh. … Ich hole dich schon um sechs ab.",
+   "rd": "오. … 이히 홀레 디히 숀 움 젝스 압.",
+   "ko": "아. …여섯 시에 벌써 데리러 갈게.",
+   "note": "",
+   "tags": [],
+   "emotion": "shy",
+   "lemmas": [
+    [
+     "hole",
+     "abholen",
+     "압홀렌"
+    ],
+    [
+     "schon",
+     "schon",
+     "숀"
+    ]
+   ]
+  },
+  {
+   "num": 14,
+   "speaker": "A",
+   "es": "Schon um sechs? Dann ziehe ich mich jetzt um.",
+   "rd": "숀 움 젝스? 단 치에 이히 미히 예츠트 움.",
+   "ko": "벌써 여섯 시에? 그럼 지금 옷 갈아입을게.",
+   "note": "",
+   "tags": [],
+   "emotion": "excited",
+   "lemmas": [
+    [
+     "Schon",
+     "schon",
+     "숀"
+    ],
+    [
+     "Dann",
+     "dann",
+     "단"
+    ],
+    [
+     "ziehe",
+     "umziehen",
+     "움치엔"
+    ],
+    [
+     "jetzt",
+     "jetzt",
+     "예츠트"
+    ]
+   ]
+  }
+ ]
+}

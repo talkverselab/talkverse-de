@@ -1,0 +1,538 @@
+{
+ "id": "r3_life_b1",
+ "region": "R3",
+ "island": "life",
+ "kind": "long",
+ "title": "일요일의 유리병",
+ "emoji": "🍾",
+ "scene": "일요일 아침, 룸메이트 Felix 의 규칙표대로 유리병을 버리다가 이웃 Frau Becker 에게 걸린다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Frau Becker",
+  "C": "Felix"
+ },
+ "register": "mixed",
+ "twist": 9,
+ "twist_type": "chaos",
+ "flags": [],
+ "purpose": [
+  "daily_life"
+ ],
+ "domain": [
+  "life"
+ ],
+ "expressions": [
+  "Entschuldigung",
+  "Tut mir leid",
+  "Ach so",
+  "Genau",
+  "Wollen wir uns duzen?",
+  "Gerne"
+ ],
+ "duzen": true,
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "es": "Entschuldigung, aber Glas wegwerfen am Sonntag ist verboten!",
+   "rd": "엔트슐디궁, 아버 글라스 베크베어펜 암 존탁 이스트 페어보텐!",
+   "ko": "실례합니다, 일요일에 유리병 버리는 건 금지예요!",
+   "note": "이웃이 규칙 위반을 지적하며 시작",
+   "tags": [],
+   "emotion": "annoyed",
+   "lemmas": [
+    [
+     "Entschuldigung",
+     "Entschuldigung",
+     "엔트슐디궁"
+    ],
+    [
+     "Glas",
+     "Glas",
+     "글라스"
+    ],
+    [
+     "wegwerfen",
+     "wegwerfen",
+     ""
+    ],
+    [
+     "Sonntag",
+     "Sonntag",
+     "존탁"
+    ],
+    [
+     "verboten",
+     "verbieten",
+     "페어비텐"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "es": "Tut mir leid. Ich wusste das nicht.",
+   "rd": "투트 미어 라이트. 이히 부스테 다스 니히트.",
+   "ko": "죄송합니다. 몰랐어요.",
+   "note": "짧게 사과",
+   "tags": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "Tut",
+     "tun",
+     "툰"
+    ],
+    [
+     "leid",
+     "leid",
+     "라이트"
+    ],
+    [
+     "wusste",
+     "wissen",
+     "비센"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "es": "Die Flaschen müssen nach Farbe getrennt sein!",
+   "rd": "디 플라셴 뮈센 나흐 파어베 게트렌트 자인!",
+   "ko": "병은 색깔별로 분리해야 해요!",
+   "note": "더 짜증내며 규칙 강조",
+   "tags": [],
+   "emotion": "annoyed",
+   "lemmas": [
+    [
+     "Flaschen",
+     "Flasche",
+     "플라셰"
+    ],
+    [
+     "Farbe",
+     "Farbe",
+     "파어베"
+    ],
+    [
+     "getrennt",
+     "trennen",
+     "트렌넨"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "es": "Mein Mitbewohner hat eine Tabelle dafür.",
+   "rd": "마인 미트베보너 하트 아이네 타벨레 다퓌어.",
+   "ko": "제 룸메이트가 그걸 위한 표가 있어요.",
+   "note": "펠릭스 규칙 언급",
+   "tags": [],
+   "emotion": "polite",
+   "lemmas": [
+    [
+     "Mitbewohner",
+     "Mitbewohner",
+     ""
+    ],
+    [
+     "Tabelle",
+     "Tabelle",
+     ""
+    ],
+    [
+     "dafür",
+     "dafür",
+     "다퓌어"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "es": "Ach so. Und trotzdem sonntags?",
+   "rd": "아흐 조. 운트 트로츠뎀 존타크스?",
+   "ko": "아, 그렇군요. 그래도 일요일에?",
+   "note": "이해하면서도 의문",
+   "tags": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "so",
+     "so",
+     "조"
+    ],
+    [
+     "trotzdem",
+     "trotzdem",
+     "트로츠뎀"
+    ],
+    [
+     "sonntags",
+     "Sonntag",
+     "존탁"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "es": "Er sagt, früh am Morgen geht das. Entschuldigung.",
+   "rd": "에어 자크트, 프뤼 암 모어겐 게트 다스. 엔트슐디궁.",
+   "ko": "그분이 아침 일찍은 괜찮다고 해요. 죄송해요.",
+   "note": "정중히 설명",
+   "tags": [],
+   "emotion": "polite",
+   "lemmas": [
+    [
+     "sagt",
+     "sagen",
+     "자겐"
+    ],
+    [
+     "früh",
+     "früh",
+     "프뤼"
+    ],
+    [
+     "Morgen",
+     "Morgen",
+     "모어겐"
+    ],
+    [
+     "geht",
+     "gehen",
+     "게엔"
+    ],
+    [
+     "Entschuldigung",
+     "Entschuldigung",
+     "엔트슐디궁"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "es": "Der Felix? Der große Junge von nebenan?",
+   "rd": "데어 페리크스? 데어 그로세 융에 폰 네베난?",
+   "ko": "펠릭스요? 옆집 그 큰 청년?",
+   "note": "놀람",
+   "tags": [],
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "große",
+     "groß",
+     "그로스"
+    ],
+    [
+     "Junge",
+     "Junge",
+     "융에"
+    ],
+    [
+     "nebenan",
+     "nebenan",
+     "네베난"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "es": "Ja, genau. Er ist sehr streng mit dem Müll.",
+   "rd": "야, 게나우. 에어 이스트 제어 슈트렝 미트 뎀 뮐.",
+   "ko": "네, 맞아요. 그분은 쓰레기 분리에 아주 엄격해요.",
+   "note": "확인",
+   "tags": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "genau",
+     "genau",
+     "게나우"
+    ],
+    [
+     "sehr",
+     "sehr",
+     "제어"
+    ],
+    [
+     "streng",
+     "streng",
+     "슈트렝"
+    ],
+    [
+     "Müll",
+     "Müll",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "C",
+   "es": "Halt! Die grüne Flasche gehört in den grünen Behälter!!",
+   "rd": "할트! 디 그뤼네 플라셰 게회어트 인 덴 그뤼넨 베헬터!!",
+   "ko": "잠깐! 초록 병은 초록 통에 넣어야 해!!",
+   "note": "뛰어나와 소리침",
+   "tags": [],
+   "emotion": "shout",
+   "lemmas": [
+    [
+     "Halt",
+     "halten",
+     "할텐"
+    ],
+    [
+     "grüne",
+     "grün",
+     "그륀"
+    ],
+    [
+     "Flasche",
+     "Flasche",
+     "플라셰"
+    ],
+    [
+     "gehört",
+     "gehören",
+     "게회렌"
+    ],
+    [
+     "grünen",
+     "grün",
+     "그륀"
+    ],
+    [
+     "Behälter",
+     "Behälter",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "es": "Was machen Sie denn hier?!",
+   "rd": "바스 마헨 지 덴 히어?!",
+   "ko": "여기서 뭘 하시는 거예요?!",
+   "note": "놀라 소리",
+   "tags": [],
+   "emotion": "shout",
+   "lemmas": [
+    [
+     "machen",
+     "machen",
+     "마헨"
+    ],
+    [
+     "denn",
+     "denn",
+     "덴"
+    ],
+    [
+     "hier",
+     "hier",
+     "히어"
+    ]
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "C",
+   "es": "Die Regeln sind klar. Getrennt nach Farbe.",
+   "rd": "디 레겔른 진트 클라어. 게트렌트 나흐 파어베.",
+   "ko": "규칙은 명확해요. 색깔별로 분리.",
+   "note": "경직되게 주장",
+   "tags": [],
+   "emotion": "stiff",
+   "lemmas": [
+    [
+     "Regeln",
+     "Regel",
+     "레겔"
+    ],
+    [
+     "klar",
+     "klar",
+     "클라어"
+    ],
+    [
+     "Getrennt",
+     "trennen",
+     "트렌넨"
+    ],
+    [
+     "Farbe",
+     "Farbe",
+     "파어베"
+    ]
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "es": "Am Sonntagmorgen so laut? Das ist doch verrückt!",
+   "rd": "암 존타크모어겐 조 라우트? 다스 이스트 도흐 페어뤼크트!",
+   "ko": "일요일 아침에 이렇게 시끄럽게? 진짜 미쳤네!",
+   "note": "지적하며 한탄",
+   "tags": [],
+   "emotion": "tsukkomi",
+   "lemmas": [
+    [
+     "Sonntagmorgen",
+     "Sonntagmorgen",
+     ""
+    ],
+    [
+     "so",
+     "so",
+     "조"
+    ],
+    [
+     "laut",
+     "laut",
+     "라우트"
+    ],
+    [
+     "doch",
+     "doch",
+     "도흐"
+    ],
+    [
+     "verrückt",
+     "verrückt",
+     "페어뤼크트"
+    ]
+   ]
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "es": "Felix, du übertreibst mal wieder total.",
+   "rd": "페리크스, 두 위베어트라이프스트 말 비더 토탈.",
+   "ko": "펠릭스, 너 또 완전 오버하는구나.",
+   "note": "웃으며 지적",
+   "tags": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "übertreibst",
+     "übertreiben",
+     ""
+    ],
+    [
+     "mal",
+     "mal",
+     "말"
+    ],
+    [
+     "wieder",
+     "wieder",
+     "비더"
+    ],
+    [
+     "total",
+     "total",
+     "토탈"
+    ]
+   ]
+  },
+  {
+   "num": 14,
+   "speaker": "C",
+   "es": "Tut mir leid, Frau Becker. Ich wollte nur helfen.",
+   "rd": "투트 미어 라이트, 프라우 베커. 이히 볼테 누어 헬펜.",
+   "ko": "죄송해요, 베커 부인. 그냥 도와주려 했어요.",
+   "note": "당황하며 사과",
+   "tags": [],
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "Tut",
+     "tun",
+     "툰"
+    ],
+    [
+     "leid",
+     "leid",
+     "라이트"
+    ],
+    [
+     "Frau",
+     "Frau",
+     "프라우"
+    ],
+    [
+     "nur",
+     "nur",
+     "누어"
+    ],
+    [
+     "helfen",
+     "helfen",
+     "헬펜"
+    ]
+   ]
+  },
+  {
+   "num": 15,
+   "speaker": "B",
+   "es": "Wollen wir uns duzen? Dann ist es einfacher.",
+   "rd": "볼렌 비어 운스 두첸? 단 이스트 에스 아인파허.",
+   "ko": "우리 서로 반말해? 그럼 더 편할 거야.",
+   "note": "분위기 풀어 제안",
+   "tags": [],
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "duzen",
+     "duzen",
+     ""
+    ],
+    [
+     "Dann",
+     "dann",
+     "단"
+    ],
+    [
+     "einfacher",
+     "einfach",
+     "아인파흐"
+    ]
+   ]
+  },
+  {
+   "num": 16,
+   "speaker": "A",
+   "es": "Gerne! Danke fürs Verständnis.",
+   "rd": "게어네! 당케 퓌어스 페어스텐트니스.",
+   "ko": "좋아요! 이해해 주셔서 감사해요.",
+   "note": "수락하며",
+   "tags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "Gerne",
+     "gern",
+     "게언"
+    ],
+    [
+     "Danke",
+     "danke",
+     "당케"
+    ],
+    [
+     "Verständnis",
+     "Verständnis",
+     ""
+    ]
+   ]
+  }
+ ],
+ "level": "3 그래머2"
+}

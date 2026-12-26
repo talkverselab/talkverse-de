@@ -1,0 +1,271 @@
+{
+ "id": "r2_friends_c3",
+ "region": "R2",
+ "free": true,
+ "island": "friends",
+ "kind": "chat",
+ "title": "깜짝 파티 단톡",
+ "emoji": "💬",
+ "scene": "Jonas 깜짝 생일 파티 단톡방. 그런데 Jonas 가 이 방에 들어와 있다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Lena",
+  "C": "Jonas"
+ },
+ "register": "chat",
+ "twist": 6,
+ "twist_type": "chaos",
+ "flags": [],
+ "purpose": [
+  "friends"
+ ],
+ "domain": [
+  "friends"
+ ],
+ "expressions": [
+  "Pssst."
+ ],
+ "level": "2 챗 실전",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "es": "Sag mal, Samstag Party. Überraschung.",
+   "rd": "자크 말, 잠스탁 파어튀. 위버라슝.",
+   "ko": "있잖아, 토요일 파티. 깜짝이야.",
+   "note": "신나게",
+   "tags": [],
+   "emotion": "excited",
+   "lemmas": [
+    [
+     "mal",
+     "mal",
+     "말"
+    ],
+    [
+     "Samstag",
+     "Samstag",
+     "잠스탁"
+    ],
+    [
+     "Überraschung",
+     "Überraschung",
+     "위버라슝"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "es": "Ich kauf den Kuchen.",
+   "rd": "이히 카우프 덴 쿠헨.",
+   "ko": "내가 케이크 살게.",
+   "note": "밝게 제안하며",
+   "tags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "kauf",
+     "kaufen",
+     "카우펜"
+    ],
+    [
+     "Kuchen",
+     "Kuchen",
+     "쿠헨"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "es": "Pssst, dass Jonas nichts weiß.",
+   "rd": "프스스트, 다스 요나스 니히츠 바이스.",
+   "ko": "쉿, 요나스가 모르게.",
+   "note": "단호하게",
+   "tags": [],
+   "emotion": "stiff",
+   "lemmas": [
+    [
+     "Pssst",
+     "Pssst",
+     ""
+    ],
+    [
+     "weiß",
+     "wissen",
+     "비센"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "es": "Na klar. Geheimnis.",
+   "rd": "나 클라어. 게하임니스.",
+   "ko": "당연하지. 비밀이야.",
+   "note": "짧게 동의하며",
+   "tags": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "klar",
+     "klar",
+     "클라어"
+    ],
+    [
+     "Geheimnis",
+     "Geheimnis",
+     "게하임니스"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "es": "Schoko-Kuchen passt gut.",
+   "rd": "쇼코-쿠헨 파스트 구트.",
+   "ko": "초콜릿 케이크가 좋아.",
+   "note": "즐겁게 제안하며",
+   "tags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "Schoko-Kuchen",
+     "Schoko-Kuchen",
+     ""
+    ],
+    [
+     "passt",
+     "passen",
+     "파센"
+    ],
+    [
+     "gut",
+     "gut",
+     "구트"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "C",
+   "es": "Erdbeere besser.",
+   "rd": "에어트베레 베서.",
+   "ko": "딸기가 더 좋아.",
+   "note": "한 단어로 끼어들게",
+   "tags": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "Erdbeere",
+     "Erdbeere",
+     ""
+    ],
+    [
+     "besser",
+     "gut",
+     "구트"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "es": "Ernsthaft? Warum bist du hier?",
+   "rd": "에언스타프트? 바룸 비스트 두 히어?",
+   "ko": "진짜? 왜 여기 있어?",
+   "note": "놀라며",
+   "tags": [],
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "Ernsthaft",
+     "ernsthaft",
+     ""
+    ],
+    [
+     "Warum",
+     "warum",
+     "바룸"
+    ],
+    [
+     "hier",
+     "hier",
+     "히어"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "es": "Das gibt's doch nicht. Gruppe von Jonas Handy.",
+   "rd": "다스 기프트스 도흐 니히트. 그루페 폰 요나스 헨디.",
+   "ko": "그럴 리가 없어. 요나스 휴대폰으로 만든 그룹이야.",
+   "note": "당황스럽게",
+   "tags": [],
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "gibt's",
+     "geben",
+     "게벤"
+    ],
+    [
+     "doch",
+     "doch",
+     "도흐"
+    ],
+    [
+     "Gruppe",
+     "Gruppe",
+     "그루페"
+    ],
+    [
+     "Handy",
+     "Handy",
+     "헨디"
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "C",
+   "es": "Tu überrascht.",
+   "rd": "투 위베라슈트.",
+   "ko": "놀란 척할게.",
+   "note": "짧게 웃으며",
+   "tags": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "überrascht",
+     "überraschen",
+     "위버라셴"
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "es": "Dann Erdbeer-Kuchen. Haha.",
+   "rd": "단 에어트베어-쿠헨. 하하.",
+   "ko": "그럼 딸기 케이크로. 하하.",
+   "note": "웃으며",
+   "tags": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "Dann",
+     "dann",
+     "단"
+    ],
+    [
+     "Erdbeer-Kuchen",
+     "Erdbeer-Kuchen",
+     ""
+    ]
+   ]
+  }
+ ]
+}

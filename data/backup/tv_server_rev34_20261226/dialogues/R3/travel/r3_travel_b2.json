@@ -1,0 +1,349 @@
+{
+ "id": "r3_travel_b2",
+ "region": "R3",
+ "island": "travel",
+ "kind": "long",
+ "title": "검표원",
+ "emoji": "🚆",
+ "scene": "지역 열차. 검표원이 오자 내가 앱 표를 못 찾는다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Herr Lehmann",
+  "C": "Jonas"
+ },
+ "register": "mixed",
+ "twist": 9,
+ "twist_type": "reveal",
+ "flags": [],
+ "purpose": [
+  "travel"
+ ],
+ "domain": [
+  "travel"
+ ],
+ "expressions": [
+  "Moment mal."
+ ],
+ "level": "3 그래머2",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "es": "Die Fahrkarte, bitte. Zeigen Sie sie.",
+   "rd": "디 파어카어테, 비테. 차이겐 지 지.",
+   "ko": "표 보여 주세요.",
+   "note": "Sie로 단호하게",
+   "tags": [],
+   "emotion": "stiff",
+   "lemmas": [
+    [
+     "Fahrkarte",
+     "Fahrkarte",
+     ""
+    ],
+    [
+     "Zeigen",
+     "zeigen",
+     "차이겐"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "es": "Moment mal, sie ist in der App.",
+   "rd": "모멘트 말, 지 이스트 인 데어 아프.",
+   "ko": "잠깐만, 앱에 있어.",
+   "note": "당황스럽게",
+   "tags": [],
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "Moment",
+     "Moment",
+     "모멘트"
+    ],
+    [
+     "mal",
+     "mal",
+     "말"
+    ],
+    [
+     "App",
+     "App",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "es": "Die App lädt nur.",
+   "rd": "디 아프 레트 누어.",
+   "ko": "앱이 로딩만 돼.",
+   "note": "걱정하며",
+   "tags": [],
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "App",
+     "App",
+     ""
+    ],
+    [
+     "lädt",
+     "laden",
+     "라덴"
+    ],
+    [
+     "nur",
+     "nur",
+     "누어"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "C",
+   "es": "Wlan an.",
+   "rd": "프란 안.",
+   "ko": "와이파이 켜.",
+   "note": "짧게 조언하며",
+   "tags": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "Wlan",
+     "Wlan",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "es": "Können Sie auch den Ausweis zeigen?",
+   "rd": "쾨넨 지 아우흐 덴 아우스바이스 차이겐?",
+   "ko": "신분증도 보여 주실 수 있어요?",
+   "note": "Sie로 단호하게",
+   "tags": [],
+   "emotion": "stiff",
+   "lemmas": [
+    [
+     "auch",
+     "auch",
+     "아우흐"
+    ],
+    [
+     "Ausweis",
+     "Ausweis",
+     ""
+    ],
+    [
+     "zeigen",
+     "zeigen",
+     "차이겐"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "es": "Hier ist der Ausweis. Ich hab das Ticket gekauft.",
+   "rd": "히어 이스트 데어 아우스바이스. 이히 합 다스 티케트 게카우프트.",
+   "ko": "여기 신분증이에요. 표는 분명히 샀어요.",
+   "note": "걱정하며",
+   "tags": [],
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "Hier",
+     "hier",
+     "히어"
+    ],
+    [
+     "Ausweis",
+     "Ausweis",
+     ""
+    ],
+    [
+     "Ticket",
+     "Ticket",
+     ""
+    ],
+    [
+     "gekauft",
+     "kaufen",
+     "카우펜"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "es": "Keine Zeit. Vielleicht müssen Sie an der nächsten Station aussteigen.",
+   "rd": "카이네 차이트. 필라이히트 뮈센 지 안 데어 네히스텐 슈타치온 아우스타이겐.",
+   "ko": "시간이 없어요. 다음 역에서 내려야 할 수도 있어요.",
+   "note": "단호하게",
+   "tags": [],
+   "emotion": "stiff",
+   "lemmas": [
+    [
+     "Zeit",
+     "Zeit",
+     "차이트"
+    ],
+    [
+     "Vielleicht",
+     "vielleicht",
+     "필라이히트"
+    ],
+    [
+     "nächsten",
+     "nächst",
+     "네히스트"
+    ],
+    [
+     "Station",
+     "Station",
+     "슈타치온"
+    ],
+    [
+     "aussteigen",
+     "aussteigen",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "C",
+   "es": "Hab beide Tickets auf meinem Handy gekauft.",
+   "rd": "합 바이데 티케트스 아우프 마이넴 헨디 게카우프트.",
+   "ko": "내 휴대폰으로 둘 표 같이 샀어.",
+   "note": "담담하게",
+   "tags": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "Hab",
+     "haben",
+     "하벤"
+    ],
+    [
+     "Tickets",
+     "Ticket",
+     ""
+    ],
+    [
+     "Handy",
+     "Handy",
+     "헨디"
+    ],
+    [
+     "gekauft",
+     "kaufen",
+     "카우펜"
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "es": "Beide sind gültig. Entschuldigung.",
+   "rd": "바이데 진트 귈티히. 엔트슐디궁.",
+   "ko": "둘 다 유효해요. 미안합니다.",
+   "note": "정중하게",
+   "tags": [],
+   "emotion": "polite",
+   "lemmas": [
+    [
+     "gültig",
+     "gültig",
+     ""
+    ],
+    [
+     "Entschuldigung",
+     "Entschuldigung",
+     "엔트슐디궁"
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "es": "Warum sagst du das nicht früher?",
+   "rd": "바룸 자크스트 두 다스 니히트 프뤼어?",
+   "ko": "왜 진작 말 안 했어?",
+   "note": "따지며",
+   "tags": [],
+   "emotion": "tsukkomi",
+   "lemmas": [
+    [
+     "Warum",
+     "warum",
+     "바룸"
+    ],
+    [
+     "sagst",
+     "sagen",
+     "자겐"
+    ],
+    [
+     "früher",
+     "früh",
+     "프뤼"
+    ]
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "C",
+   "es": "Du hast nicht gefragt.",
+   "rd": "두 하스트 니히트 게프라크트.",
+   "ko": "네가 안 물어봤잖아.",
+   "note": "웃으며 짧게",
+   "tags": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "gefragt",
+     "fragen",
+     "프라겐"
+    ]
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "es": "Zum Glück alles gut. Gute Reise.",
+   "rd": "춤 글뤽 알레스 구트. 구테 라이제.",
+   "ko": "다행히 다 괜찮아요. 좋은 여행 되세요.",
+   "note": "부드럽게",
+   "tags": [],
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "Glück",
+     "Glück",
+     "글뤽"
+    ],
+    [
+     "gut",
+     "gut",
+     "구트"
+    ],
+    [
+     "Gute",
+     "gut",
+     "구트"
+    ],
+    [
+     "Reise",
+     "Reise",
+     "라이제"
+    ]
+   ]
+  }
+ ]
+}

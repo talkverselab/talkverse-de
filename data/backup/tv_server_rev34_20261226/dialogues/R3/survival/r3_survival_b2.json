@@ -1,0 +1,340 @@
+{
+ "id": "r3_survival_b2",
+ "region": "R3",
+ "free": true,
+ "island": "survival",
+ "kind": "long",
+ "title": "병이 안 들어가요",
+ "emoji": "🛒",
+ "scene": "슈퍼마켓 빈 병 반환기 앞. 기계가 병을 계속 뱉어 내고 직원과 Lena 가 끼어든다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Frau Klein",
+  "C": "Lena"
+ },
+ "register": "mixed",
+ "twist": 8,
+ "twist_type": "chaos",
+ "flags": [],
+ "purpose": [
+  "survival"
+ ],
+ "domain": [
+  "survival"
+ ],
+ "expressions": [
+  "Entschuldigung."
+ ],
+ "level": "3 그래머2",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "es": "Der Pfandautomat funktioniert nicht.",
+   "rd": "데어 판다우토마트 푼크티오니어트 니히트.",
+   "ko": "빈 병 반환기가 안 돼.",
+   "note": "짜증 나게",
+   "tags": [],
+   "emotion": "annoyed",
+   "lemmas": [
+    [
+     "Pfandautomat",
+     "Pfandautomat",
+     ""
+    ],
+    [
+     "funktioniert",
+     "funktionieren",
+     "풍치오니렌"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "C",
+   "es": "Versuch das Etikett nach oben.",
+   "rd": "페어주흐 다스 에티케트 나흐 오벤.",
+   "ko": "라벨을 위로 넣어 봐.",
+   "note": "담담하게 조언하며",
+   "tags": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "Versuch",
+     "versuchen",
+     "페어주헨"
+    ],
+    [
+     "Etikett",
+     "Etikett",
+     ""
+    ],
+    [
+     "oben",
+     "oben",
+     "오벤"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "es": "Kommt trotzdem wieder raus.",
+   "rd": "콤트 트로츠뎀 비더 라우스.",
+   "ko": "그래도 다시 나와.",
+   "note": "짜증 나게",
+   "tags": [],
+   "emotion": "annoyed",
+   "lemmas": [
+    [
+     "Kommt",
+     "kommen",
+     "코멘"
+    ],
+    [
+     "trotzdem",
+     "trotzdem",
+     "트로츠뎀"
+    ],
+    [
+     "wieder",
+     "wieder",
+     "비더"
+    ],
+    [
+     "raus",
+     "raus",
+     "라우스"
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "es": "Entschuldigung, kann ich Ihnen helfen?",
+   "rd": "엔트슐디궁, 칸 이히 이넨 헬펜?",
+   "ko": "저기요, 도와드릴까요?",
+   "note": "Sie로 정중하게",
+   "tags": [],
+   "emotion": "polite",
+   "lemmas": [
+    [
+     "Entschuldigung",
+     "Entschuldigung",
+     "엔트슐디궁"
+    ],
+    [
+     "helfen",
+     "helfen",
+     "헬펜"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "es": "Diese Flasche geht nicht rein.",
+   "rd": "디제 플라셰 게트 니히트 라인.",
+   "ko": "이 병이 안 들어가요.",
+   "note": "Sie로 설명하며",
+   "tags": [],
+   "emotion": "polite",
+   "lemmas": [
+    [
+     "Flasche",
+     "Flasche",
+     "플라셰"
+    ],
+    [
+     "geht",
+     "gehen",
+     "게엔"
+    ],
+    [
+     "rein",
+     "rein",
+     "라인"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "es": "Die Flasche ist nicht von hier.",
+   "rd": "디 플라셰 이스트 니히트 폰 히어.",
+   "ko": "이 병은 여기서 산 게 아니에요.",
+   "note": "단호하게",
+   "tags": [],
+   "emotion": "stiff",
+   "lemmas": [
+    [
+     "Flasche",
+     "Flasche",
+     "플라셰"
+    ],
+    [
+     "hier",
+     "hier",
+     "히어"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "C",
+   "es": "Alle unsere Flaschen sind von hier.",
+   "rd": "알레 운제레 플라셴 진트 폰 히어.",
+   "ko": "우리 집 병은 다 여기서 산 거야.",
+   "note": "wir 넣어 끼어들며",
+   "tags": [],
+   "emotion": "annoyed",
+   "lemmas": [
+    [
+     "Flaschen",
+     "Flasche",
+     "플라셰"
+    ],
+    [
+     "hier",
+     "hier",
+     "히어"
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "es": "Das gibt's doch nicht. Der Automat ist voll.",
+   "rd": "다스 기프트스 도흐 니히트. 데어 아우토마트 이스트 폴.",
+   "ko": "그럴 리가 없어. 기계가 꽉 찼어요.",
+   "note": "놀라며",
+   "tags": [],
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "gibt's",
+     "geben",
+     "게벤"
+    ],
+    [
+     "doch",
+     "doch",
+     "도흐"
+    ],
+    [
+     "Automat",
+     "Automat",
+     ""
+    ],
+    [
+     "voll",
+     "voll",
+     "폴"
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "es": "Die Flaschen fallen alle raus, während wir leeren.",
+   "rd": "디 플라셴 팔렌 알레 라우스, 베렌트 비어 레렌.",
+   "ko": "우리가 비우는 동안 병이 우르르 쏟아져요.",
+   "note": "놀라며",
+   "tags": [],
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "Flaschen",
+     "Flasche",
+     "플라셰"
+    ],
+    [
+     "fallen",
+     "fallen",
+     "팔렌"
+    ],
+    [
+     "raus",
+     "raus",
+     "라우스"
+    ],
+    [
+     "leeren",
+     "leeren",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "es": "Wir sammeln sie alle ein. Haha.",
+   "rd": "비어 자멜른 지 알레 아인. 하하.",
+   "ko": "다 같이 주워 담아. 하하.",
+   "note": "웃으며",
+   "tags": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "sammeln",
+     "sammeln",
+     "자멜른"
+    ],
+    [
+     "ein",
+     "einsammeln",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "es": "Ich schreibe den Bon für die Kasse.",
+   "rd": "이히 슈라이베 덴 본 퓌어 디 카세.",
+   "ko": "영수증을 손으로 써 드릴게요.",
+   "note": "부드럽게",
+   "tags": [],
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "schreibe",
+     "schreiben",
+     "슈라이벤"
+    ],
+    [
+     "Kasse",
+     "Kasse",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "C",
+   "es": "Zum Glück Kaffeegeld verdient.",
+   "rd": "춤 글뤽 카페겔트 페어딘트.",
+   "ko": "다행히 오늘 커피값 벌었어.",
+   "note": "밝게",
+   "tags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "Glück",
+     "Glück",
+     "글뤽"
+    ],
+    [
+     "Kaffeegeld",
+     "Kaffeegeld",
+     ""
+    ],
+    [
+     "verdient",
+     "verdienen",
+     "페어디넨"
+    ]
+   ]
+  }
+ ]
+}

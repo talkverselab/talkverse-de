@@ -1,0 +1,431 @@
+{
+ "id": "r4_work_b1",
+ "region": "R4",
+ "free": true,
+ "island": "work",
+ "kind": "long",
+ "title": "나쁘지 않았어요",
+ "emoji": "📊",
+ "scene": "첫 발표 뒤 상사가 「나쁘지 않았다」고만 했다. 걱정이 된 내가 동료 Jonas 에게 묻는다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Jonas"
+ },
+ "register": "casual",
+ "twist": 12,
+ "twist_type": "reveal",
+ "flags": [],
+ "purpose": [
+  "work"
+ ],
+ "domain": [
+  "work"
+ ],
+ "expressions": [
+  "Klar",
+  "Moment mal",
+  "Keine Ahnung",
+  "Ernsthaft?"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "es": "Der Chef hat nur gesagt, dass es nicht schlecht war.",
+   "rd": "데어 셰프 하트 누어 게자크트, 다스 에스 니히트 슐레히트 바어.",
+   "ko": "상사가 나쁘지 않았다고만 했어.",
+   "note": "걱정하며 시작",
+   "tags": [],
+   "emotion": "stiff",
+   "lemmas": [
+    [
+     "Chef",
+     "Chef",
+     "셰프"
+    ],
+    [
+     "nur",
+     "nur",
+     "누어"
+    ],
+    [
+     "gesagt",
+     "sagen",
+     "자겐"
+    ],
+    [
+     "schlecht",
+     "schlecht",
+     "슐레히트"
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "es": "Klar. Das sagt er immer.",
+   "rd": "클라어. 다스 자크트 에어 이머.",
+   "ko": "그렇지. 그 사람은 항상 그렇게 말해.",
+   "note": "짧게",
+   "tags": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "Klar",
+     "klar",
+     "클라어"
+    ],
+    [
+     "sagt",
+     "sagen",
+     "자겐"
+    ],
+    [
+     "immer",
+     "immer",
+     "이머"
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "es": "Ernsthaft? Ich dachte, er hasst die Präsentation.",
+   "rd": "에언스타프트? 이히 다흐테, 에어 하스트 디 프레젠타치온.",
+   "ko": "진짜? 난 그가 발표를 싫어하는 줄 알았어.",
+   "note": "걱정",
+   "tags": [],
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "Ernsthaft",
+     "ernsthaft",
+     ""
+    ],
+    [
+     "dachte",
+     "denken",
+     "뎅켄"
+    ],
+    [
+     "hasst",
+     "hassen",
+     "하센"
+    ],
+    [
+     "Präsentation",
+     "Präsentation",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "es": "Moment mal. Die Präsentation, die du gehalten hast, war okay.",
+   "rd": "모멘트 말. 디 프레젠타치온, 디 두 게할텐 하스트, 바어 오케이.",
+   "ko": "잠깐. 네가 한 발표는 괜찮았어.",
+   "note": "관계문으로 놀람",
+   "tags": [],
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "Moment",
+     "Moment",
+     "모멘트"
+    ],
+    [
+     "mal",
+     "mal",
+     "말"
+    ],
+    [
+     "Präsentation",
+     "Präsentation",
+     ""
+    ],
+    [
+     "gehalten",
+     "halten",
+     "할텐"
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "es": "Aber er hat nichts Nettes gesagt.",
+   "rd": "아버 에어 하트 니히츠 네테스 게자크트.",
+   "ko": "근데 그는 좋은 말을 하나도 안 했어.",
+   "note": "걱정",
+   "tags": [],
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "Nettes",
+     "nett",
+     "네트"
+    ],
+    [
+     "gesagt",
+     "sagen",
+     "자겐"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "es": "Keine Ahnung. Bei mir war es genauso.",
+   "rd": "카이네 아눙. 바이 미어 바어 에스 게나우조.",
+   "ko": "몰라. 나한테도 똑같았어.",
+   "note": "놀람",
+   "tags": [],
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "Ahnung",
+     "Ahnung",
+     "아눙"
+    ],
+    [
+     "genauso",
+     "genauso",
+     "게나우조"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "es": "Dann bin ich wohl durchgefallen.",
+   "rd": "단 빈 이히 볼 두어히게팔렌.",
+   "ko": "그럼 난 아마 떨어진 거야.",
+   "note": "슬프게",
+   "tags": [],
+   "emotion": "sad",
+   "lemmas": [
+    [
+     "Dann",
+     "dann",
+     "단"
+    ],
+    [
+     "wohl",
+     "wohl",
+     "볼"
+    ],
+    [
+     "durchgefallen",
+     "durchfallen",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "es": "Wenn er dich feuern würde, hätte er mehr gesagt.",
+   "rd": "벤 에어 디히 포이에언 뷔어데, 헤테 에어 메어 게자크트.",
+   "ko": "그가 널 해고할 거면 더 말했을 거야.",
+   "note": "접속법 II로 재미있게",
+   "tags": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "feuern",
+     "feuern",
+     ""
+    ],
+    [
+     "mehr",
+     "mehr",
+     "메어"
+    ],
+    [
+     "gesagt",
+     "sagen",
+     "자겐"
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "es": "Ernsthaft? Du denkst, es war gut?",
+   "rd": "에언스타프트? 두 덴크스트, 에스 바어 구트?",
+   "ko": "진짜? 네가 보기에 좋았다고?",
+   "note": "걱정",
+   "tags": [],
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "Ernsthaft",
+     "ernsthaft",
+     ""
+    ],
+    [
+     "denkst",
+     "denken",
+     "뎅켄"
+    ],
+    [
+     "gut",
+     "gut",
+     "구트"
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "es": "Klar. Nicht schlecht heißt bei ihm gut.",
+   "rd": "클라어. 니히트 슐레히트 하이스트 바이 임 구트.",
+   "ko": "그렇지. 그에게 나쁘지 않다는 건 좋다는 뜻이야.",
+   "note": "웃으며",
+   "tags": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "Klar",
+     "klar",
+     "클라어"
+    ],
+    [
+     "schlecht",
+     "schlecht",
+     "슐레히트"
+    ],
+    [
+     "heißt",
+     "heißen",
+     "하이센"
+    ],
+    [
+     "gut",
+     "gut",
+     "구트"
+    ]
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "es": "Moment mal, wirklich?",
+   "rd": "모멘트 말, 비어클리히?",
+   "ko": "잠깐, 진짜로?",
+   "note": "놀람",
+   "tags": [],
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "Moment",
+     "Moment",
+     "모멘트"
+    ],
+    [
+     "mal",
+     "mal",
+     "말"
+    ],
+    [
+     "wirklich",
+     "wirklich",
+     "비어클리히"
+    ]
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "es": "Ja. Er hat mir später gesagt, dass deine Charts krass waren.",
+   "rd": "야. 에어 하트 미어 슈페터 게자크트, 다스 다이네 하어트스 크라스 바렌.",
+   "ko": "응. 그가 나중에 나한테 네 차트가 대박이었다고 했어.",
+   "note": "",
+   "tags": [],
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "später",
+     "spät",
+     "슈페트"
+    ],
+    [
+     "gesagt",
+     "sagen",
+     "자겐"
+    ],
+    [
+     "Charts",
+     "Chart",
+     ""
+    ],
+    [
+     "krass",
+     "krass",
+     "크라스"
+    ]
+   ]
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "es": "Ernsthaft? Warum sagt er mir das nicht direkt?",
+   "rd": "에언스타프트? 바룸 자크트 에어 미어 다스 니히트 디렉트?",
+   "ko": "진짜? 왜 나한테 직접 안 말해?",
+   "note": "걱정",
+   "tags": [],
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "Ernsthaft",
+     "ernsthaft",
+     ""
+    ],
+    [
+     "Warum",
+     "warum",
+     "바룸"
+    ],
+    [
+     "sagt",
+     "sagen",
+     "자겐"
+    ],
+    [
+     "direkt",
+     "direkt",
+     "디렉트"
+    ]
+   ]
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "es": "Weil er so ist. Keine Ahnung warum.",
+   "rd": "바일 에어 조 이스트. 카이네 아눙 바룸.",
+   "ko": "그가 원래 그래서. 왜인지는 몰라.",
+   "note": "",
+   "tags": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "so",
+     "so",
+     "조"
+    ],
+    [
+     "Ahnung",
+     "Ahnung",
+     "아눙"
+    ],
+    [
+     "warum",
+     "warum",
+     "바룸"
+    ]
+   ]
+  }
+ ],
+ "level": "4 어려운 문법"
+}
