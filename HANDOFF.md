@@ -3,6 +3,10 @@
 ## 지금 상태 (12-26, lab 계정) — 하던 일 없음
 - 기다리는 것: 사용자가 「빌드」라고 하면 빌드(12-25 이후 고친 것 모두 들어감) → 새로 설치해 확인. PC 가 다시 켜지면 build 55 APK 백업. 다음 iOS 업로드 전에 `tools/ios_release.sh` 가 `** EXPORT SUCCEEDED **` 로만 성공을 판단하게 고칠 것.
 
+## 12-26 회화 그림이 대사보다 앞서 나오던 것 (다음 빌드부터)
+- `ArtService.cutNo`: 줄 i·N줄·C장 → 컷 i×C÷N+1(전에는 두 줄에 한 컷). 여자판은 여자판 컷 수로 셈. 시험 `test/scene_cut_test.dart`.
+- 전체 시험은 `flutter test --no-pub -j 5` 한 번으로(10초쯤). 여러 프로세스로 나눠 동시에 돌리면 `build/native_assets` 를 두고 부딪친다.
+
 ## 12-26 WORDFIX3 낱말 73개·독음 (서버 rev 35, 빌드 안 함)
 - 지적 73개 중 72개는 단어표 `ex` 칸(가르치지 않음)이 차 있어 앱이 읽지 않는 줄 — 고칠 것 없음. **단어표를 읽는 도구는 `ex` 가 찬 줄을 건너뛸 것.**
 - 단어표 독음 6개 고침(wahrscheinlich·Wahrheit·zwar·Vergangenheit·fordern·wandern). 앞의 셋은 r 이, Vergangenheit 는 ng 가 빠져 있었음.
