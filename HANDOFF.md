@@ -1,11 +1,15 @@
 # HANDOFF — talkverse-de (독일어유니버스)
 
-## 지금 상태 (12-27) — 하던 일 없음
+## 지금 상태 (12-28) — 하던 일 없음
 - 기다리는 것: 사용자가 「빌드」라고 하면 빌드(12-25 이후 고친 것 모두 들어감) → 새로 설치해 확인. PC 가 다시 켜지면 build 55 APK 백업. 다음 iOS 업로드 전에 `tools/ios_release.sh` 가 `** EXPORT SUCCEEDED **` 로만 성공을 판단하게 고칠 것.
+
+## 12-28 회화 그림 21편 84컷 더 올림 → 모두 55편 220컷 (빌드 필요 없음, 원고 rev 35 그대로)
+- l2_n12 · l2_n26 · l3_n05 · l3_n11 · l3_n12 · l3_n14 · l3_n23 · l3_n26 · l3_n28 · l3_n35 · r0_friends_a4 · r0_love_a1 · r1_life_a3 · r1_study_a1 · r1_work_a1 · r3_friends_b1 · r3_life_b2 · r3_survival_b2 · r3_work_b1 · r4_work_b1 · r5_work_b1 (그림 = READY/klein_conv_de_20261228_PASS4).
+- 아직 서버에 0컷: 다시 그리는 31편 52컷(READY/klein_conv_de_REDO5.json, l2_n05 포함)과 r0_travel_a1. r0_travel_a1 은 새 3컷(`klein_conv_de_20261227_redo/r0_travel_a1/cut3_r4b.jpg`)이 괜찮아 보여 uk 에 통과인지 물어 둠. 통과하면 대사와 맞춰 본 뒤 네 컷을 한꺼번에 올림.
 
 ## 12-27 회화 그림 18편 72컷 더 올림 → 모두 34편 136컷 (빌드 필요 없음)
 - l2_n25 · l2_n30 · l3_n02 · l3_n03 · l3_n06 · l3_n08 · l3_n10 · l3_n15 · l3_n19 · l3_n20 · l3_n24 · l3_n25 · l3_n36 · r1_life_a1 · r1_love_a1 · r1_love_a2 · r3_life_b1 · r4_love_b1 (그림 = READY/klein_conv_de_20261227_PASS3).
-- 보류(서버에 0컷): r0_travel_a1 (3컷 브레첼 봉투가 잡은 손 없이 떠 있음), l2_n05 (1·3·4컷 다시 그리는 중). uk 가 통과를 알리면 대사와 맞춰 본 뒤 네 컷을 한꺼번에 올림.
+- 그때 보류한 r0_travel_a1 · l2_n05 는 위 12-28 항목.
 
 ## 12-27 회화 그림 16편 64컷 서버에 올림 (빌드 필요 없음)
 - l3_n34 · r3_survival_b3 · l2_n08 · l2_n18 · l3_n01 · l3_n04 · l3_n13 · l3_n21 · l3_n31 · l3_n38 · r0_friends_a1 · r0_love_a2 · l3_n29 · r0_friends_a2 · r0_study_a1 · r1_culture_a1. 올리기 = `~/talkverse/de-art/scene/de/<편>/` 에 두고 `/usr/bin/python3 tools/scene_upload.py <편…>`.
