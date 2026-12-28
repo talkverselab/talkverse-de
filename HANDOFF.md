@@ -1,11 +1,15 @@
 # HANDOFF — talkverse-de (독일어유니버스)
 
-## 지금 상태 (12-28) — 하던 일 없음
+## 지금 상태 (12-29) — 하던 일 없음
 - 기다리는 것: 사용자가 「빌드」라고 하면 빌드(12-25 이후 고친 것 모두 들어감) → 새로 설치해 확인. PC 가 다시 켜지면 build 55 APK 백업. 다음 iOS 업로드 전에 `tools/ios_release.sh` 가 `** EXPORT SUCCEEDED **` 로만 성공을 판단하게 고칠 것.
+
+## 12-29 회화 그림 6편 24컷 더 올림 → 모두 80편 320컷 (빌드 필요 없음)
+- l2_n17 · l2_n22 · l3_n07 · l3_n09 · l3_n37 · r3_travel_b1 (고른 장 = READY/klein_conv_de_REDO5·6·7.json 의 picks 를 차례로 합친 것).
+- 아직 서버에 0컷인 7편 9컷: l2_n05 3 · l2_n11 2 · l2_n19 1 · l3_n33 2 · r0_life_a2 1·2·3 · **l3_n30 3 · r3_travel_b2 3**(뒤의 둘은 uk 통과였으나 갈색 머리가 Jonas 의 초록 재킷을 입어 두 사람이 섞임 — 보류하고 uk 에 알림). uk 가 통과를 알리면 대사와 맞춰 보고(**머리색과 옷이 맞는지도 볼 것**) 네 컷을 한꺼번에 올림.
 
 ## 12-28 밤 회화 그림 18편 72컷 더 올림 → 모두 74편 296컷 (빌드 필요 없음, 원고 rev 35 그대로)
 - l2_n06 · l2_n14 · l2_n24 · l3_n16 · l3_n17 · l3_n18 · l3_n22 · l3_n27 · l3_n32 · l3_n39 · l3_n40 · r0_friends_a3 · r1_culture_a2 · r1_travel_a1 · r3_survival_b1 · r4_life_b1 · r5_life_b1 · r5_travel_b1 (고른 장 = READY/klein_conv_de_REDO5.json 과 REDO6.json 의 picks 를 합친 것).
-- 아직 서버에 0컷인 13편: 6차로 다시 그리는 12편 16컷(REDO6.json 의 redo) + 보류한 r0_life_a2(「옆방」 통화인데 1~3컷에서 둘이 한 방에 마주 섬 — uk 에 알림). uk 가 통과를 알리면 대사와 맞춰 본 뒤 네 컷을 한꺼번에 올림.
+- 그때 남은 13편은 위 항목.
 
 ## 12-28 회화 그림 22편 88컷 더 올림 → 모두 56편 224컷 (빌드 필요 없음, 원고 rev 35 그대로)
 - l2_n12 · l2_n26 · l3_n05 · l3_n11 · l3_n12 · l3_n14 · l3_n23 · l3_n26 · l3_n28 · l3_n35 · r0_friends_a4 · r0_love_a1 · r1_life_a3 · r1_study_a1 · r1_work_a1 · r3_friends_b1 · r3_life_b2 · r3_survival_b2 · r3_work_b1 · r4_work_b1 · r5_work_b1 (그림 = READY/klein_conv_de_20261228_PASS4) · r0_travel_a1 (PASS3 의 1·2·4컷 + `_redo` 의 cut3_r4b).
