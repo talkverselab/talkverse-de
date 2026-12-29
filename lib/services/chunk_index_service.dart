@@ -1,8 +1,10 @@
 import 'package:flutter/foundation.dart' show visibleForTesting;
 
+import '../data/entitlement.dart';
 import '../embed.dart';
 import '../screens/episode_screen.dart';
 import '../screens/grammar_lesson_screen.dart';
+import 'curriculum_service.dart';
 import 'speak_match.dart';
 import '../core/l10n.dart';
 
@@ -13,7 +15,12 @@ class IndexedSentence {
   final String ko; // 뜻
   final String source; // '회화 · 제목' | '문법 · 강의'
   final String gender; // TTS 음성
-  const IndexedSentence(this.tl, this.rd, this.ko, this.source, this.gender);
+  final int step; // 문법 예문이면 문법 목록에서 몇 번째 스텝인지(0부터), 회화 문장은 -1
+  const IndexedSentence(this.tl, this.rd, this.ko, this.source, this.gender, {this.step = -1});
+
+  /// 지금 보여도 되는 문장인가 — 잠긴 문법 스텝의 예문은 이용권이 있을 때만(문법 목록의 자물쇠와 같은 규칙, 12-29).
+  /// 회화 문장은 모두 무료 편의 것이다(test/card_lock_test.dart 가 지킨다).
+  bool get open => step < 0 || Entitlement.premium || step < CurriculumService.instance.freeSteps;
 }
 
 /// 청크 = 단어 1개 또는 이어진 단어 2~3개. 검색어가 들어간 청크별로 문장을 모은다.
@@ -38,6 +45,7 @@ class ChunkIndexService {
   Future<void> ensureLoaded() async {
     if (_loaded) return;
     await EpisodeCatalog.instance.ensureLoaded();
+    await CurriculumService.instance.ensureLoaded(); // 문법 무료 스텝 수
     final titles = {
       for (final m in EpisodeCatalog.instance.all) '${m.level}/${m.id}': m.title,
     };
@@ -51,13 +59,13 @@ class ChunkIndexService {
         EpisodeCatalog.instance.speaker(t.level, t.speaker).gender,
       ));
     }
-    for (final l in await GrammarLesson.loadAll()) {
+    for (final (i, l) in (await GrammarLesson.loadAll()).indexed) {
       for (final p in l.patterns) {
         for (final ex in (p['examples'] as List? ?? const []).whereType<Map>()) {
           final tl = '${ex['tl'] ?? ''}';
           if (tl.isEmpty) continue;
           _add(IndexedSentence(tl, '${ex['rd'] ?? ''}', '${ex['ko'] ?? ''}',
-              trf('문법 · {0}', [l.title]), 'female'));
+              trf('문법 · {0}', [l.title]), 'female', step: i));
         }
       }
     }
@@ -102,11 +110,17 @@ class ChunkIndexService {
     return (sf.entries.toList()..sort((a, b) => b.value.compareTo(a.value))).first.key;
   }
 
+  /// 이 청크가 든 문장 가운데 지금 보여도 되는 것.
+  List<IndexedSentence> _open(String key) => [for (final i in _index[key]!) if (_all[i].open) _all[i]];
+
   /// 자주 나오는 단어 (검색 전 추천 칩).
   List<String> topWords(int n) {
-    final singles = _index.entries.where((e) => !e.key.contains(' ') && e.key.length > 1).toList()
-      ..sort((a, b) => b.value.length.compareTo(a.value.length));
-    return [for (final e in singles.take(n)) _display(e.key)];
+    final singles = [
+      for (final e in _index.entries)
+        if (!e.key.contains(' ') && e.key.length > 1)
+          if (_open(e.key).length case final c when c > 0) (e.key, c),
+    ]..sort((a, b) => b.$2.compareTo(a.$2));
+    return [for (final e in singles.take(n)) _display(e.$1)];
   }
 
   List<ChunkHit> search(String query) {
@@ -116,7 +130,7 @@ class ChunkIndexService {
     if (_hasHangul(q)) {
       final hits = [
         for (final s in _all)
-          if (s.ko.contains(q) || s.rd.contains(q)) s,
+          if (s.open && (s.ko.contains(q) || s.rd.contains(q))) s,
       ];
       return hits.isEmpty ? const [] : [ChunkHit(q, hits)];
     }
@@ -124,21 +138,26 @@ class ChunkIndexService {
     final lq = q.toLowerCase();
     final meant = UiLang.code == 'ko' || (lq.length < 2 && RegExp(r'^[\x00-\u024F]+$').hasMatch(lq))
         ? const <IndexedSentence>[]
-        : [for (final s in _all) if (s.ko.isNotEmpty && UiLang.tr(s.ko).toLowerCase().contains(lq)) s];
+        : [for (final s in _all) if (s.open && s.ko.isNotEmpty && UiLang.tr(s.ko).toLowerCase().contains(lq)) s];
     final byMeaning = [if (meant.isNotEmpty) ChunkHit(q, meant)];
     final nq = _norm(q);
     if (nq.isEmpty) return byMeaning;
-    final keys = _index.keys.where((k) => k.contains(nq)).toList()
+    final found = {
+      for (final k in _index.keys)
+        if (k.contains(nq))
+          if (_open(k) case final list when list.isNotEmpty) k: list,
+    };
+    final keys = found.keys.toList()
       ..sort((a, b) {
         final ea = a == nq ? 0 : (a.startsWith(nq) ? 1 : 2);
         final eb = b == nq ? 0 : (b.startsWith(nq) ? 1 : 2);
         if (ea != eb) return ea.compareTo(eb);
-        final c = _index[b]!.length.compareTo(_index[a]!.length);
+        final c = found[b]!.length.compareTo(found[a]!.length);
         return c != 0 ? c : a.length.compareTo(b.length);
       });
     final german = [
       for (final k in keys.take(40))
-        ChunkHit(_display(k), [for (final i in _index[k]!) _all[i]]),
+        ChunkHit(_display(k), found[k]!),
     ];
     // 독일어 낱말이 딱 맞으면 그것이 먼저, 뜻은 그다음. 딱 맞는 독일어가 없으면 뜻이 먼저.
     final at = keys.isNotEmpty && keys.first == nq ? 1 : 0;

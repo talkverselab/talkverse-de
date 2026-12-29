@@ -13,6 +13,7 @@ import 'chunk_search_screen.dart';
 import 'curriculum_screen.dart';
 import 'custom_script_screen.dart';
 import 'dialogue_screen.dart';
+import '../services/curriculum_service.dart';
 import '../services/dialogue_service.dart';
 import 'grammar_lesson_screen.dart';
 import 'profile_screen.dart';
@@ -301,16 +302,15 @@ class _TodayMissionState extends State<_TodayMission> {
     _load();
   }
 
-  /// 검수된 회화에서 고른다 — 마지막으로 연 편, 없으면 첫 편(무료). 옛 스타터 편(L1 · 첫 인사, 초안 5편)은 쓰지 않는다(12-08 화면 리뷰).
+  /// 검수된 회화에서 고른다 — 마지막으로 연 편, 없거나 잠겼으면 열려 있는 첫 편. 옛 스타터 편(L1 · 첫 인사, 초안 5편)은 쓰지 않는다(12-08 화면 리뷰).
   Future<void> _load() async {
     final svc = DialogueService.instance;
     await svc.ensureLoaded();
-    final last = svc.lastOpenedId != null ? svc.byId(svc.lastOpenedId!) : null;
-    final d = last ?? (svc.all.isNotEmpty ? svc.all.first : null);
+    final d = CurriculumService.instance.cardDialogue;
     if (mounted) {
       setState(() {
         _d = d;
-        _resume = last != null;
+        _resume = d != null && d.id == svc.lastOpenedId;
       });
     }
   }

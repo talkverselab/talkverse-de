@@ -443,6 +443,14 @@ class CurriculumService {
   /// 앱의 회화 목록에 든 편만 본다 — 「내 맞춤 회화」로 만든 편은 여기 규칙이 아니다(그쪽 한도는 따로).
   bool dialogueLocked(Dialogue d) => !Entitlement.premium && !dialogueFree(d) && DialogueService.instance.byId(d.id) != null;
 
+  /// 첫 대사가 보이는 카드(홈 · 회화 첫 화면)에 올릴 편 — 마지막으로 연 편, 없거나 지금 잠겼으면 열려 있는 첫 편.
+  /// 기간제 이용권이 끝나면 전에 열었던 유료 편이 「마지막으로 연 편」으로 남아 있다(12-29).
+  Dialogue? get cardDialogue {
+    final ds = DialogueService.instance;
+    final last = ds.lastOpenedId == null ? null : ds.byId(ds.lastOpenedId!);
+    return last != null && !dialogueLocked(last) ? last : ds.all.where((d) => !dialogueLocked(d)).firstOrNull;
+  }
+
   /// 코스의 편 가운데 지금 열 수 있는 편 — 연습 목록·시험이 쓴다. 잠긴 편이 섞인 옛 코스도 열 수 있는 편만 다 연습하면 시험이 열린다.
   List<Dialogue> courseOpen(Course c) => [
         for (final id in c.dialogueIds)
